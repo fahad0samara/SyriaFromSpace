@@ -1,0 +1,7 @@
+dataset,provider,product,role,coverage,resolution,access,license_attribution,validation_status,notes
+Landsat Collection 2,USGS/NASA,Surface Reflectance,Long-term vegetation analysis,To verify,30 m,Open access,Review product terms,Not checked,Primary candidate
+Sentinel-2,Copernicus,Surface Reflectance,Recent higher-detail vegetation analysis,To verify,10-20 m,Open access,Review product terms,Not checked,Primary candidate
+MODIS,NASA,Vegetation indices,Consistent long-term time series,To verify,250m-1km depending product,Open access,Review terms,Not checked,Candidate
+CHIRPS,Climate Hazards Center,Precipitation,Precipitation context,To verify,Product-specific,Open access,Review terms,Not checked,Candidate
+ERA5-Land,Copernicus/ECMWF,Reanalysis,Climate context,To verify,Product-specific,Open access,Review terms,Not checked,Candidate
+ESA WorldCover,ESA,Land cover,Land-cover context,2020/2021 product years,10 m,Open access,Review CC BY 4.0 attribution,Not checked,Not ground truth

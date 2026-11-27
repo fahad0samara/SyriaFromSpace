@@ -1,0 +1,13 @@
+requests
+pandas
+numpy
+matplotlib
+rasterio
+geopandas
+shapely
+pystac-client
+planetary-computer
+xarray
+rioxarray
+folium
+streamlit
