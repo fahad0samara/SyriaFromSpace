@@ -4,19 +4,21 @@
 - [x] Create isolated project folder.
 - [x] Define project identity and scope.
 - [x] Define open-data-only rules.
+- [x] Initialize version-controlled repository and isolated Python environment.
 
 ## Phase 1 — Dataset feasibility audit
-- [ ] Evaluate national boundary source and license.
-- [ ] Compare candidate vegetation products and coverage.
-- [ ] Identify reliable rainfall context datasets.
-- [ ] Record acquisition, processing, and sharing constraints.
-- [ ] Choose initial analysis period based on coverage and reproducibility.
+- [x] Candidate dataset shortlist.
+- [x] Obtain generalized Syria boundary for AOI prototyping.
+- [x] Confirm catalogue availability in sample date windows.
+- [ ] Complete paginated, polygon-based scene inventory.
+- [ ] Evaluate cloud-free seasonal coverage and regional gaps.
+- [ ] Record license/attribution requirements and choose baseline period.
 
 ## Phase 2 — Data acquisition and processing
 - [ ] Build reproducible acquisition workflow.
-- [ ] Create project AOI and spatial masks.
+- [ ] Create AOI spatial masks.
 - [ ] Build QA and missing-data checks.
-- [ ] Create baseline products.
+- [ ] Create seasonal baseline products.
 
 ## Phase 3 — Analysis
 - [ ] Seasonal metrics and annual summaries.
@@ -26,7 +28,7 @@
 
 ## Phase 4 — Visual storytelling
 - [ ] Design publication-quality map series.
-- [ ] Create before/after or temporal comparisons with matched seasons.
+- [ ] Create matched-season comparisons.
 - [ ] Create concise report and infographic.
 
 ## Phase 5 — Public release
