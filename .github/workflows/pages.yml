@@ -34,6 +34,7 @@ jobs:
           cp web/index.html site/index.html
           cp web/governorates.html site/governorates.html
           cp web/monthly-analysis.html site/monthly-analysis.html
+          cp web/anomalies.html site/anomalies.html
           cp -R web/assets/. site/assets/
           cp outputs/figures/syria_green_watch_atlas.png site/assets/
           cp outputs/figures/syria_chirps_anomaly_2024_2025.png site/assets/
@@ -54,6 +55,8 @@ jobs:
           cp outputs/reports/landcover_seasonal_ndvi_chirps_association.csv site/assets/
           cp outputs/reports/landcover_seasonal_ndvi_country.csv site/assets/
           cp docs/LANDCOVER_SEASONAL_RESPONSE.md site/LANDCOVER_SEASONAL_RESPONSE.md
+          cp docs/GOVERNORATE_ANOMALIES.md site/GOVERNORATE_ANOMALIES.md
+          cp -R web/assets/anomalies site/assets/
           cp outputs/reports/national_winter_metrics.json site/assets/
           cp outputs/reports/national_winter_metrics.csv site/assets/
           cp outputs/reports/governorate_winter_metrics.json site/assets/
