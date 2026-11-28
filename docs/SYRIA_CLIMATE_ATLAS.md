@@ -3,6 +3,8 @@
 ## Deliverables
 - Print-ready landscape A4 PDF: `outputs/atlas/Syria_Climate_Atlas_2001-2025.pdf`
 - Public landing page: `web/atlas.html`
+- 14-page governorate profile supplement: `outputs/atlas/Syria_Climate_Atlas_Governorate_Profiles.pdf`
+- Profile builder: `src/build_governorate_atlas_profiles.py`
 - Rebuild script: `src/build_syria_climate_atlas.py`
 
 ## Scope
@@ -26,7 +28,7 @@ From the repository root, run:
 .\.venv\Scripts\python.exe src\build_syria_climate_atlas.py
 ```
 
-The script uses ReportLab Platypus to generate the PDF and writes the landing page. It reuses the checked figures already present in `outputs/figures`.
+The national atlas builder uses ReportLab Platypus and reuses checked figures in `outputs/figures`. The governorate profile builder uses the COD-AB v02 ADM1 GeoJSON plus the validated governorate winter and LST summary CSVs to create one profile per governorate. Both PDFs are separate products.
 
 ## Sources
 - NASA Terra MODIS MOD13Q1.061 NDVI, DOI: 10.5067/MODIS/MOD13Q1.061
