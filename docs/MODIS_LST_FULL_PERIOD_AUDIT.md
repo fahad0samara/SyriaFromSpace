@@ -57,7 +57,7 @@ OLS slopes are also provided in the trend output; method agreement/disagreement 
 - MOD11A2's 8-day compositing/QA design and clear-sky sampling can introduce sampling effects.
 - Trends and anomalies are descriptive; no significance tests or causal claims.
 - The climate/NDVI associations are descriptive and may reflect land cover, elevation, seasonality, sampling, and other confounding influences.
-- No public website, manuscript, atlas, Git commit, or deployment has been updated by this audit.
+- The full-period audit was followed by a separate trend-sensitivity audit and a governorate spatial atlas. The public LST page now includes the sensitivity figure and maps; the manuscript remains untouched.
 
 ## Output files
 - `outputs/reports/modis_lst_8day_governorate_metrics.csv`
@@ -68,9 +68,15 @@ OLS slopes are also provided in the trend output; method agreement/disagreement 
 - `outputs/reports/modis_lst_climate_vegetation_merged.csv`
 - `outputs/reports/modis_lst_ndvi_precip_correlations.csv`
 - `outputs/reports/modis_lst_analysis_manifest.json`
+- `outputs/reports/modis_lst_trend_sensitivity.csv`
+- `outputs/reports/modis_lst_correlation_sensitivity.csv`
+- `outputs/figures/modis_lst/lst_trend_sensitivity.png`
+- `outputs/figures/modis_lst/lst_governorate_spatial_atlas.png`
+- `outputs/figures/modis_lst/lst_strict_qa_acceptance_maps.png`
+- `docs/MODIS_LST_SPATIAL_ATLAS.md`
 
 ## Audit disposition
-**FULL SERIES PROCESSING: COMPLETE.** **ANALYSIS: COMPUTED; QA-QUALIFIED; NOT YET PUBLISHED.** A next-stage figure/map design and independent review of trend sensitivity, QA pathways, missing date handling, and anomalous low strict-QA areas are recommended before website integration.
+**FULL SERIES PROCESSING: COMPLETE.** **ANALYSIS: COMPUTED; QA-QUALIFIED.** Trend sensitivity has been assessed by excluding the incomplete 2022–23 season; governorate spatial maps and strict-QA acceptance maps have been generated and visually reviewed. The public LST page includes these figures with the relevant qualifications. The manuscript remains untouched.
 
 
 ## Trend and correlation sensitivity audit (2026-11-28)
