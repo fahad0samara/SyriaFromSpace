@@ -47,11 +47,14 @@ a{color:var(--green)}table{border-collapse:collapse;width:100%;font-size:13px}td
 <p><b>Administrative units:</b> HDX/OCHA COD-AB Syria ADM1 v02, 14 governorates. Analytical reference boundaries, not a legal boundary determination.</p>
 <p><b>Seasonal status:</b> 322 governorate-season records are complete and 14 are incomplete because of the single missing 2022-10-16 composite. No missing values are interpolated.</p>
 </div></section>
-<section id="data"><div class="eyebrow">06 / Reproducibility</div><h2>Data and analysis files</h2><div class="panel"><div class="downloads">
+<section><div class="eyebrow">06 / Robustness check</div><h2>Does the incomplete 2022–23 season change the trend picture?</h2><div class="panel"><img src="assets/lst/lst_trend_sensitivity.png" alt="Comparison of governorate Theil-Sen LST trend slopes using all 24 winters and excluding incomplete winter 2022-23"><p class="small">Each point compares a governorate's Theil–Sen slope from all 24 winters (horizontal axis) with the estimate after excluding 2022–23 entirely (vertical axis). The dashed line marks identical estimates. Nighttime Strict-QA slopes remain positive in all 14 governorates in both samples. For daytime Strict-QA, Rural Damascus is the only governorate whose slope changes sign, from −0.049 to +0.170 °C/decade. OLS and Theil–Sen directions agree within each sample for all 14 governorates, but magnitudes vary; all estimates are descriptive and have no p-values.</p></div><div class="warning"><b>Interpretation:</b> do not treat 2022–23 as complete. This sensitivity analysis excludes it from the trend fit, and the original seasonal table continues to mark all 14 governorate records for that winter as incomplete.</div></section>
+<section id="data"><div class="eyebrow">07 / Reproducibility</div><h2>Data and analysis files</h2><div class="panel"><div class="downloads">
 <a href="assets/lst/modis_lst_governorate_winter_summary.csv">Seasonal governorate summary (CSV)</a>
 <a href="assets/lst/modis_lst_governorate_trends.csv">Trend estimates (CSV)</a>
 <a href="assets/lst/modis_lst_governorate_winter_anomalies.csv">Seasonal anomalies (CSV)</a>
 <a href="assets/lst/modis_lst_ndvi_precip_correlations.csv">LST–NDVI–rainfall correlations (CSV)</a>
+<a href="assets/lst/modis_lst_trend_sensitivity.csv">Trend sensitivity (24 vs 23 winters, CSV)</a>
+<a href="assets/lst/modis_lst_correlation_sensitivity.csv">Correlation sensitivity (24 vs 23 winters, CSV)</a>
 <a href="MODIS_LST_FULL_PERIOD_AUDIT.md">Full-period audit note</a>
 <a href="MODIS_LST_8DAY_PROCESSING_METHOD.md">Processing method</a>
 <a href="https://github.com/fahad0samara/SyriaFromSpace">Source repository</a>

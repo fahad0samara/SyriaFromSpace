@@ -71,3 +71,32 @@ OLS slopes are also provided in the trend output; method agreement/disagreement 
 
 ## Audit disposition
 **FULL SERIES PROCESSING: COMPLETE.** **ANALYSIS: COMPUTED; QA-QUALIFIED; NOT YET PUBLISHED.** A next-stage figure/map design and independent review of trend sensitivity, QA pathways, missing date handling, and anomalous low strict-QA areas are recommended before website integration.
+
+
+## Trend and correlation sensitivity audit (2026-11-28)
+A targeted sensitivity analysis was performed after the full-period series audit. Seasonal slopes were recalculated for each of the 14 governorates using both OLS and Theil–Sen, separately for daytime/nighttime and Strict-QA/Detailed-review seasonal means.
+
+Two samples were compared:
+- **All 24 winters:** 2001–02 through 2024–25.
+- **23-winter sensitivity:** the incomplete 2022–23 season was excluded in full, rather than treating its 26 available composite dates as a complete season.
+
+### Trend robustness results
+- OLS and Theil–Sen have the same direction in all 14 governorates for each of the four metric/pathway combinations in both samples (14/14 sign agreement in each comparison).
+- **Strict-QA daytime:** Theil–Sen range is -0.219 to +0.711 °C/decade in the 24-winter sample, and -0.146 to +0.839 °C/decade after excluding 2022–23. Rural Damascus is the sole governorate whose Theil–Sen sign changes between samples: -0.049 to +0.170 °C/decade.
+- **Strict-QA nighttime:** Theil–Sen slopes remain positive in all 14 governorates in both samples; ranges are +0.499 to +0.921 °C/decade (24 winters) and +0.499 to +0.906 °C/decade (23 winters).
+- **Detailed-review daytime:** Theil–Sen range is -0.258 to +0.665 °C/decade (24 winters) and -0.184 to +0.781 °C/decade (23 winters); no governorate changes sign.
+- **Detailed-review nighttime:** all 14 slopes remain positive; ranges are +0.607 to +0.941 °C/decade and +0.621 to +0.915 °C/decade, respectively.
+- The 2022–23 omission changes some magnitudes, particularly daytime estimates; the sensitivity figure is provided to make this visible. Neither pathway should be interpreted as a significance test.
+
+### Climate-association sensitivity
+The simple mean of the 14 governorate-level daytime Strict-QA Pearson coefficients changes as follows when 2022–23 is excluded:
+- NDVI: -0.255 (24 winters) to -0.248 (23 winters); mean Spearman rho -0.260 to -0.246.
+- Mean monthly precipitation: -0.224 to -0.235; mean Spearman rho -0.174 to -0.188.
+These remain descriptive averages of governorate-specific correlations, not pooled estimates, inferential statistics, or evidence of causation.
+
+### New sensitivity outputs
+- `outputs/reports/modis_lst_trend_sensitivity.csv` — OLS and Theil–Sen slopes for all four metrics, both samples.
+- `outputs/reports/modis_lst_correlation_sensitivity.csv` — per-governorate correlation coefficients for both samples.
+- `outputs/figures/modis_lst/lst_trend_sensitivity.png` — visual comparison of daytime/nighttime Strict-QA Theil–Sen slopes.
+
+**Disposition:** Trend estimates are method-consistent within each sample, but daytime Strict-QA sensitivity for Rural Damascus and the magnitude changes elsewhere must be disclosed. Nighttime Strict-QA directions are more stable to omission of the incomplete season. These remain descriptive results without p-values or causal interpretation.
