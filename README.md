@@ -103,3 +103,8 @@ CHIRPS v3 monthly precipitation grids are summed over Octoberâ€“April. Rain
 Project code and documentation are released under the MIT License. Third-party datasets retain their own terms and attribution requirements.
 
 
+
+## Seasonal land-cover response
+
+See [seasonal NDVI response by land-cover class](docs/LANDCOVER_SEASONAL_RESPONSE.md) and the reproducible analysis in src/analyze_landcover_seasonal_response.py.
+

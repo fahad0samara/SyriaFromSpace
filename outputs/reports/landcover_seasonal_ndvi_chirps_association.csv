@@ -1,0 +1,155 @@
+adm1_pcode,adm1_name,class_code,landcover_class,paired_seasons,minimum_class_pixels_per_season,pearson_r_ndvi_vs_chirps,spearman_rho_ndvi_vs_chirps,interpretation
+SY01,Damascus,10,Tree cover,24,100,0.34750430,0.30000000,Descriptive association only; no causal or significance inference
+SY01,Damascus,20,Shrubland,0,100,,,Descriptive association only; no causal or significance inference
+SY01,Damascus,30,Grassland,24,100,0.30481731,0.21391304,Descriptive association only; no causal or significance inference
+SY01,Damascus,40,Cropland,24,100,0.49207322,0.52869565,Descriptive association only; no causal or significance inference
+SY01,Damascus,50,Built-up,24,100,0.36645537,0.36521739,Descriptive association only; no causal or significance inference
+SY01,Damascus,60,Bare / sparse vegetation,0,100,,,Descriptive association only; no causal or significance inference
+SY01,Damascus,70,Snow and ice,0,100,,,Excluded class
+SY01,Damascus,80,Permanent water,0,100,,,Excluded class
+SY01,Damascus,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY01,Damascus,95,Mangroves,0,100,,,Excluded class
+SY01,Damascus,100,Moss and lichen,0,100,,,Excluded class
+SY02,Aleppo,10,Tree cover,24,100,0.71399120,0.63130435,Descriptive association only; no causal or significance inference
+SY02,Aleppo,20,Shrubland,24,100,0.76547950,0.74260870,Descriptive association only; no causal or significance inference
+SY02,Aleppo,30,Grassland,24,100,0.71188002,0.63304348,Descriptive association only; no causal or significance inference
+SY02,Aleppo,40,Cropland,24,100,0.72511508,0.64434783,Descriptive association only; no causal or significance inference
+SY02,Aleppo,50,Built-up,24,100,0.74291281,0.69826087,Descriptive association only; no causal or significance inference
+SY02,Aleppo,60,Bare / sparse vegetation,24,100,0.68449341,0.60086957,Descriptive association only; no causal or significance inference
+SY02,Aleppo,70,Snow and ice,0,100,,,Excluded class
+SY02,Aleppo,80,Permanent water,24,100,,,Excluded class
+SY02,Aleppo,90,Herbaceous wetland,23,100,-0.17638706,-0.24802372,Descriptive association only; no causal or significance inference
+SY02,Aleppo,95,Mangroves,0,100,,,Excluded class
+SY02,Aleppo,100,Moss and lichen,0,100,,,Excluded class
+SY03,Rural Damascus,10,Tree cover,24,100,0.19571578,0.16695652,Descriptive association only; no causal or significance inference
+SY03,Rural Damascus,20,Shrubland,24,100,0.02763359,-0.06869565,Descriptive association only; no causal or significance inference
+SY03,Rural Damascus,30,Grassland,24,100,0.17958092,0.10608696,Descriptive association only; no causal or significance inference
+SY03,Rural Damascus,40,Cropland,24,100,0.27849833,0.17478261,Descriptive association only; no causal or significance inference
+SY03,Rural Damascus,50,Built-up,24,100,0.36516067,0.31130435,Descriptive association only; no causal or significance inference
+SY03,Rural Damascus,60,Bare / sparse vegetation,24,100,0.00900065,-0.08260870,Descriptive association only; no causal or significance inference
+SY03,Rural Damascus,70,Snow and ice,0,100,,,Excluded class
+SY03,Rural Damascus,80,Permanent water,0,100,,,Excluded class
+SY03,Rural Damascus,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY03,Rural Damascus,95,Mangroves,0,100,,,Excluded class
+SY03,Rural Damascus,100,Moss and lichen,0,100,,,Excluded class
+SY04,Homs,10,Tree cover,24,100,0.22921156,0.12956522,Descriptive association only; no causal or significance inference
+SY04,Homs,20,Shrubland,24,100,0.23629038,0.14173913,Descriptive association only; no causal or significance inference
+SY04,Homs,30,Grassland,24,100,0.40791517,0.30086957,Descriptive association only; no causal or significance inference
+SY04,Homs,40,Cropland,24,100,0.30876808,0.26869565,Descriptive association only; no causal or significance inference
+SY04,Homs,50,Built-up,24,100,0.31319288,0.25565217,Descriptive association only; no causal or significance inference
+SY04,Homs,60,Bare / sparse vegetation,24,100,0.37939729,0.22086957,Descriptive association only; no causal or significance inference
+SY04,Homs,70,Snow and ice,0,100,,,Excluded class
+SY04,Homs,80,Permanent water,24,100,,,Excluded class
+SY04,Homs,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY04,Homs,95,Mangroves,0,100,,,Excluded class
+SY04,Homs,100,Moss and lichen,0,100,,,Excluded class
+SY05,Hama,10,Tree cover,24,100,0.30834444,0.30173913,Descriptive association only; no causal or significance inference
+SY05,Hama,20,Shrubland,24,100,0.43415754,0.40608696,Descriptive association only; no causal or significance inference
+SY05,Hama,30,Grassland,24,100,0.47122680,0.26956522,Descriptive association only; no causal or significance inference
+SY05,Hama,40,Cropland,24,100,0.44485306,0.38434783,Descriptive association only; no causal or significance inference
+SY05,Hama,50,Built-up,24,100,0.43395092,0.38608696,Descriptive association only; no causal or significance inference
+SY05,Hama,60,Bare / sparse vegetation,24,100,0.41000019,0.08434783,Descriptive association only; no causal or significance inference
+SY05,Hama,70,Snow and ice,0,100,,,Excluded class
+SY05,Hama,80,Permanent water,24,100,,,Excluded class
+SY05,Hama,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY05,Hama,95,Mangroves,0,100,,,Excluded class
+SY05,Hama,100,Moss and lichen,0,100,,,Excluded class
+SY06,Lattakia,10,Tree cover,24,100,0.37872983,0.37739130,Descriptive association only; no causal or significance inference
+SY06,Lattakia,20,Shrubland,24,100,0.20707535,0.17565217,Descriptive association only; no causal or significance inference
+SY06,Lattakia,30,Grassland,24,100,0.38655731,0.42521739,Descriptive association only; no causal or significance inference
+SY06,Lattakia,40,Cropland,24,100,0.43229919,0.41217391,Descriptive association only; no causal or significance inference
+SY06,Lattakia,50,Built-up,24,100,0.54642888,0.60347826,Descriptive association only; no causal or significance inference
+SY06,Lattakia,60,Bare / sparse vegetation,24,100,0.22689421,0.29478261,Descriptive association only; no causal or significance inference
+SY06,Lattakia,70,Snow and ice,0,100,,,Excluded class
+SY06,Lattakia,80,Permanent water,24,100,,,Excluded class
+SY06,Lattakia,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY06,Lattakia,95,Mangroves,0,100,,,Excluded class
+SY06,Lattakia,100,Moss and lichen,0,100,,,Excluded class
+SY07,Idleb,10,Tree cover,24,100,0.58378398,0.40956522,Descriptive association only; no causal or significance inference
+SY07,Idleb,20,Shrubland,24,100,0.63622244,0.52782609,Descriptive association only; no causal or significance inference
+SY07,Idleb,30,Grassland,24,100,0.68653122,0.55565217,Descriptive association only; no causal or significance inference
+SY07,Idleb,40,Cropland,24,100,0.64705029,0.53043478,Descriptive association only; no causal or significance inference
+SY07,Idleb,50,Built-up,24,100,0.65295225,0.59826087,Descriptive association only; no causal or significance inference
+SY07,Idleb,60,Bare / sparse vegetation,24,100,0.78887554,0.72347826,Descriptive association only; no causal or significance inference
+SY07,Idleb,70,Snow and ice,0,100,,,Excluded class
+SY07,Idleb,80,Permanent water,24,100,,,Excluded class
+SY07,Idleb,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY07,Idleb,95,Mangroves,0,100,,,Excluded class
+SY07,Idleb,100,Moss and lichen,0,100,,,Excluded class
+SY08,Al-Hasakeh,10,Tree cover,24,100,0.53556457,0.33043478,Descriptive association only; no causal or significance inference
+SY08,Al-Hasakeh,20,Shrubland,0,100,,,Descriptive association only; no causal or significance inference
+SY08,Al-Hasakeh,30,Grassland,24,100,0.75117563,0.59130435,Descriptive association only; no causal or significance inference
+SY08,Al-Hasakeh,40,Cropland,24,100,0.81905283,0.65565217,Descriptive association only; no causal or significance inference
+SY08,Al-Hasakeh,50,Built-up,24,100,0.79284284,0.67130435,Descriptive association only; no causal or significance inference
+SY08,Al-Hasakeh,60,Bare / sparse vegetation,24,100,0.72322757,0.52000000,Descriptive association only; no causal or significance inference
+SY08,Al-Hasakeh,70,Snow and ice,0,100,,,Excluded class
+SY08,Al-Hasakeh,80,Permanent water,24,100,,,Excluded class
+SY08,Al-Hasakeh,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY08,Al-Hasakeh,95,Mangroves,0,100,,,Excluded class
+SY08,Al-Hasakeh,100,Moss and lichen,0,100,,,Excluded class
+SY09,Deir-ez-Zor,10,Tree cover,24,100,0.32161812,0.18521739,Descriptive association only; no causal or significance inference
+SY09,Deir-ez-Zor,20,Shrubland,24,100,0.43141928,0.26521739,Descriptive association only; no causal or significance inference
+SY09,Deir-ez-Zor,30,Grassland,24,100,0.61661449,0.36869565,Descriptive association only; no causal or significance inference
+SY09,Deir-ez-Zor,40,Cropland,24,100,0.66120523,0.39391304,Descriptive association only; no causal or significance inference
+SY09,Deir-ez-Zor,50,Built-up,24,100,0.60186048,0.44956522,Descriptive association only; no causal or significance inference
+SY09,Deir-ez-Zor,60,Bare / sparse vegetation,24,100,0.63097778,0.41913043,Descriptive association only; no causal or significance inference
+SY09,Deir-ez-Zor,70,Snow and ice,0,100,,,Excluded class
+SY09,Deir-ez-Zor,80,Permanent water,24,100,,,Excluded class
+SY09,Deir-ez-Zor,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY09,Deir-ez-Zor,95,Mangroves,0,100,,,Excluded class
+SY09,Deir-ez-Zor,100,Moss and lichen,0,100,,,Excluded class
+SY10,Tartous,10,Tree cover,24,100,0.19759302,0.29043478,Descriptive association only; no causal or significance inference
+SY10,Tartous,20,Shrubland,24,100,0.08531477,0.13652174,Descriptive association only; no causal or significance inference
+SY10,Tartous,30,Grassland,24,100,0.13465793,0.24347826,Descriptive association only; no causal or significance inference
+SY10,Tartous,40,Cropland,24,100,0.21285487,0.26956522,Descriptive association only; no causal or significance inference
+SY10,Tartous,50,Built-up,24,100,0.42225666,0.42869565,Descriptive association only; no causal or significance inference
+SY10,Tartous,60,Bare / sparse vegetation,0,100,,,Descriptive association only; no causal or significance inference
+SY10,Tartous,70,Snow and ice,0,100,,,Excluded class
+SY10,Tartous,80,Permanent water,24,100,,,Excluded class
+SY10,Tartous,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY10,Tartous,95,Mangroves,0,100,,,Excluded class
+SY10,Tartous,100,Moss and lichen,0,100,,,Excluded class
+SY11,Ar-Raqqa,10,Tree cover,24,100,0.29762194,0.15739130,Descriptive association only; no causal or significance inference
+SY11,Ar-Raqqa,20,Shrubland,0,100,,,Descriptive association only; no causal or significance inference
+SY11,Ar-Raqqa,30,Grassland,24,100,0.53725559,0.45130435,Descriptive association only; no causal or significance inference
+SY11,Ar-Raqqa,40,Cropland,24,100,0.60365946,0.40695652,Descriptive association only; no causal or significance inference
+SY11,Ar-Raqqa,50,Built-up,24,100,0.56936052,0.46000000,Descriptive association only; no causal or significance inference
+SY11,Ar-Raqqa,60,Bare / sparse vegetation,24,100,0.60673194,0.49565217,Descriptive association only; no causal or significance inference
+SY11,Ar-Raqqa,70,Snow and ice,0,100,,,Excluded class
+SY11,Ar-Raqqa,80,Permanent water,24,100,,,Excluded class
+SY11,Ar-Raqqa,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY11,Ar-Raqqa,95,Mangroves,0,100,,,Excluded class
+SY11,Ar-Raqqa,100,Moss and lichen,0,100,,,Excluded class
+SY12,Dar'a,10,Tree cover,24,100,0.37869946,0.38000000,Descriptive association only; no causal or significance inference
+SY12,Dar'a,20,Shrubland,0,100,,,Descriptive association only; no causal or significance inference
+SY12,Dar'a,30,Grassland,24,100,0.45341819,0.38869565,Descriptive association only; no causal or significance inference
+SY12,Dar'a,40,Cropland,24,100,0.34288092,0.24173913,Descriptive association only; no causal or significance inference
+SY12,Dar'a,50,Built-up,24,100,0.45537342,0.44869565,Descriptive association only; no causal or significance inference
+SY12,Dar'a,60,Bare / sparse vegetation,24,100,0.40102338,0.44434783,Descriptive association only; no causal or significance inference
+SY12,Dar'a,70,Snow and ice,0,100,,,Excluded class
+SY12,Dar'a,80,Permanent water,24,100,,,Excluded class
+SY12,Dar'a,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY12,Dar'a,95,Mangroves,0,100,,,Excluded class
+SY12,Dar'a,100,Moss and lichen,0,100,,,Excluded class
+SY13,As-Sweida,10,Tree cover,24,100,0.32849715,0.39565217,Descriptive association only; no causal or significance inference
+SY13,As-Sweida,20,Shrubland,24,100,0.34237089,0.40173913,Descriptive association only; no causal or significance inference
+SY13,As-Sweida,30,Grassland,24,100,0.42204585,0.50869565,Descriptive association only; no causal or significance inference
+SY13,As-Sweida,40,Cropland,24,100,0.36314204,0.45043478,Descriptive association only; no causal or significance inference
+SY13,As-Sweida,50,Built-up,24,100,0.38695977,0.43739130,Descriptive association only; no causal or significance inference
+SY13,As-Sweida,60,Bare / sparse vegetation,24,100,0.21106703,0.30782609,Descriptive association only; no causal or significance inference
+SY13,As-Sweida,70,Snow and ice,0,100,,,Excluded class
+SY13,As-Sweida,80,Permanent water,0,100,,,Excluded class
+SY13,As-Sweida,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY13,As-Sweida,95,Mangroves,0,100,,,Excluded class
+SY13,As-Sweida,100,Moss and lichen,0,100,,,Excluded class
+SY14,Quneitra,10,Tree cover,24,100,0.33082500,0.35391304,Descriptive association only; no causal or significance inference
+SY14,Quneitra,20,Shrubland,24,100,0.37068159,0.33739130,Descriptive association only; no causal or significance inference
+SY14,Quneitra,30,Grassland,24,100,0.40067971,0.42434783,Descriptive association only; no causal or significance inference
+SY14,Quneitra,40,Cropland,24,100,0.36892288,0.38956522,Descriptive association only; no causal or significance inference
+SY14,Quneitra,50,Built-up,24,100,0.43643598,0.43217391,Descriptive association only; no causal or significance inference
+SY14,Quneitra,60,Bare / sparse vegetation,0,100,,,Descriptive association only; no causal or significance inference
+SY14,Quneitra,70,Snow and ice,0,100,,,Excluded class
+SY14,Quneitra,80,Permanent water,24,100,,,Excluded class
+SY14,Quneitra,90,Herbaceous wetland,0,100,,,Descriptive association only; no causal or significance inference
+SY14,Quneitra,95,Mangroves,0,100,,,Excluded class
+SY14,Quneitra,100,Moss and lichen,0,100,,,Excluded class

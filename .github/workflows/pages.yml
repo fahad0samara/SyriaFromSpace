@@ -10,6 +10,7 @@ on:
       - 'docs/GOVERNORATE_ROBUSTNESS.md'
       - 'docs/SPATIAL_NDVI_TRENDS.md'
       - 'docs/WORLDCOVER_STRATIFIED_NDVI.md'
+      - 'docs/LANDCOVER_SEASONAL_RESPONSE.md'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -46,6 +47,11 @@ jobs:
           cp outputs/reports/landcover_stratified_ndvi_summary.csv site/assets/
           cp outputs/reports/syria_landcover_class_summary.csv site/assets/
           cp docs/WORLDCOVER_STRATIFIED_NDVI.md site/WORLDCOVER_STRATIFIED_NDVI.md
+          cp outputs/figures/syria_seasonal_ndvi_by_landcover_class.png site/assets/
+          cp outputs/reports/landcover_seasonal_ndvi_by_governorate.csv site/assets/
+          cp outputs/reports/landcover_seasonal_ndvi_chirps_association.csv site/assets/
+          cp outputs/reports/landcover_seasonal_ndvi_country.csv site/assets/
+          cp docs/LANDCOVER_SEASONAL_RESPONSE.md site/LANDCOVER_SEASONAL_RESPONSE.md
           cp outputs/reports/national_winter_metrics.json site/assets/
           cp outputs/reports/national_winter_metrics.csv site/assets/
           cp outputs/reports/governorate_winter_metrics.json site/assets/
