@@ -4,6 +4,8 @@ on:
     branches: [main, master]
     paths:
       - 'web/**'
+      - 'outputs/atlas/**'
+      - 'src/build_syria_climate_atlas.py'
       - 'outputs/figures/**'
       - 'outputs/reports/national_winter_metrics.*'
       - 'outputs/reports/governorate_*'
@@ -41,6 +43,9 @@ jobs:
           cp web/anomalies.html site/anomalies.html
           cp web/lst-analysis.html site/lst-analysis.html
           cp web/climate-intelligence.html site/climate-intelligence.html
+          cp web/atlas.html site/atlas.html
+          mkdir -p site/assets/atlas
+          cp outputs/atlas/Syria_Climate_Atlas_2001-2025.pdf site/assets/atlas/
           cp -R web/assets/. site/assets/
           cp docs/MODIS_LST_FULL_PERIOD_AUDIT.md site/MODIS_LST_FULL_PERIOD_AUDIT.md
           cp docs/MODIS_LST_SPATIAL_ATLAS.md site/MODIS_LST_SPATIAL_ATLAS.md
