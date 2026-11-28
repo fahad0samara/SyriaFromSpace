@@ -1,0 +1,43 @@
+adm1_pcode,adm1_name,rainfall_lag_months,pearson_r,paired_months,coverage_filter,interpretation
+SY01,Damascus,0,0.06016555334805351,126,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY01,Damascus,1,0.2281432904523699,80,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY01,Damascus,2,0.5722699116618141,61,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY02,Aleppo,0,0.2726070299558035,147,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY02,Aleppo,1,0.5126954451743235,111,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY02,Aleppo,2,0.6197444927677411,81,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY03,Rural Damascus,0,0.09698133670717622,168,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY03,Rural Damascus,1,0.17941198973173994,144,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY03,Rural Damascus,2,0.15482979297295704,120,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY04,Homs,0,0.22543532649145512,168,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY04,Homs,1,0.25100959499757003,144,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY04,Homs,2,0.23146787607732183,120,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY05,Hama,0,0.23147192332812228,164,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY05,Hama,1,0.4488437185405865,137,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY05,Hama,2,0.543015243306484,113,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY06,Lattakia,0,0.24803956045759862,162,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY06,Lattakia,1,0.24179794773443886,134,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY06,Lattakia,2,0.22462200806143826,109,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY07,Idleb,0,0.22411443916563015,149,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY07,Idleb,1,0.5246118554579511,113,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY07,Idleb,2,0.6347514375657204,85,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY08,Al-Hasakeh,0,0.34767560676769804,165,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY08,Al-Hasakeh,1,0.4857900341839847,139,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY08,Al-Hasakeh,2,0.5073338824396919,114,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY09,Deir-ez-Zor,0,0.26304588030708714,168,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY09,Deir-ez-Zor,1,0.3209700530738311,144,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY09,Deir-ez-Zor,2,0.3021475264743475,120,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY10,Tartous,0,0.1789819460360019,166,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY10,Tartous,1,0.2827473331730887,140,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY10,Tartous,2,0.27400716870539926,116,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY11,Ar-Raqqa,0,0.2261716699585485,168,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY11,Ar-Raqqa,1,0.3224197732554212,144,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY11,Ar-Raqqa,2,0.2825224748712219,120,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY12,Dar'a,0,-0.0009608400405555116,167,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY12,Dar'a,1,0.402743111840482,142,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY12,Dar'a,2,0.6238059269267606,118,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY13,As-Sweida,0,0.15320453690834385,168,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY13,As-Sweida,1,0.48357668282633554,144,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY13,As-Sweida,2,0.509348272031612,120,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY14,Quneitra,0,0.22380348139196432,165,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY14,Quneitra,1,0.6040695410506317,138,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
+SY14,Quneitra,2,0.6766095851583137,115,MODIS >=90%; CHIRPS >=99%,descriptive association; not causal; no significance testing
