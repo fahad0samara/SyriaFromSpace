@@ -8,9 +8,6 @@ import json
 from pathlib import Path
 
 import geopandas as gpd
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import rasterio
@@ -162,6 +159,9 @@ def aggregate_governorates(slope_path, change_path, count_path):
 
 
 def make_map(source_path, output_path, title, cmap, vmin, vmax, label):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
     with rasterio.open(source_path) as src:
         dst_crs="EPSG:4326"
         transform,width,height=calculate_default_transform(src.crs,dst_crs,src.width,src.height,*src.bounds,resolution=0.01)
