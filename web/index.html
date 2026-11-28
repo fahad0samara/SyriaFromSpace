@@ -35,7 +35,7 @@ footer{background:var(--dark);color:#d7e0d6;padding:36px max(24px,calc((100vw - 
 <div class="panel"><div class="controlbar"><label for="season-select">Winter season</label><select id="season-select" aria-label="Choose winter season" disabled><option>Loading seasons…</option></select><span class="small" id="season-rank"></span></div>
 <div class="seasonfacts" aria-live="polite"><div class="fact"><b id="fact-ndvi">—</b><span>Mean NDVI</span></div><div class="fact"><b id="fact-rain">—</b><span>CHIRPS rainfall · mm</span></div><div class="fact"><b id="fact-anomaly">—</b><span>Rainfall anomaly · mm</span></div></div>
 <p class="small" id="season-context">Season details will appear when the metrics load.</p></div>
-<div class="sectionhead" style="margin-top:24px"><div><div class="eyebrow">Across the 24 winters</div><h2>Rainfall context and vegetation response</h2></div></div><div class="panel"><div id="scatter" class="chart" role="img" aria-label="Scatter plot of seasonal rainfall and mean NDVI"></div><p class="small">Each point is one winter season. The association is descriptive at national scale; it does not establish that rainfall caused the observed vegetation signal.</p></div></section>
+<div class="sectionhead" style="margin-top:24px"><div><div class="eyebrow">Across the 24 winters</div><h2>Rainfall context and vegetation response</h2></div></div><div class="panel"><div id="scatter" class="chart" role="img" aria-label="Scatter plot of seasonal rainfall and mean NDVI"></div><p class="small">Each point is one winter season. The association is descriptive at national scale; it does not establish that rainfall caused the observed vegetation signal.</p><p class="small" id="association-note" aria-live="polite">Across 24 paired winters, Pearson r = 0.659 and Spearman rho = 0.528. Descriptive association only; not causal.</p></div></section>
 <section id="atlas"><div class="sectionhead"><div><div class="eyebrow">03 / Spatial story</div><h2>From national signal to local pattern</h2></div><div class="small">Maps are clipped to a generalized national boundary.</div></div>
 <div class="panel"><img src="assets/syria_green_watch_atlas.png" alt="Syria Green Watch atlas showing seasonal vegetation patterns"></div>
 <div class="panel" style="margin-top:14px"><img src="assets/syria_chirps_anomaly_2024_2025.png" alt="CHIRPS rainfall total and anomaly map for winter 2024 to 2025"><p class="small">CHIRPS v3: October&ndash;April 2024&ndash;2025 rainfall total and anomaly relative to the 2001&ndash;2025 median.</p></div>
@@ -57,16 +57,21 @@ footer{background:var(--dark);color:#d7e0d6;padding:36px max(24px,calc((100vw - 
   const ndvi=rows.map(x=>Number(x.ndvi_mean)).filter(Number.isFinite),rain=rows.map(x=>Number(x.chirps_mean_oct_apr_mm)).filter(Number.isFinite),valid=rows.map(x=>Number(x.valid_pixel_pct)).filter(Number.isFinite);
   const stats=[[rows.length,'Winter seasons'],[ndvi.length?fmt(ndvi.reduce((a,b)=>a+b,0)/ndvi.length):'N/A','Mean NDVI'],[rain.length?Math.min(...rain).toFixed(0)+'–'+Math.max(...rain).toFixed(0):'N/A','Rainfall range (mm)'],[valid.length?fmt(valid.reduce((a,b)=>a+b,0)/valid.length,1)+'%':'N/A','Mean valid-pixel share']];
   document.getElementById('stats').innerHTML=stats.map(x=>'<div class="stat"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('');
-  if(!window.Plotly)throw new Error('Chart library did not load.');
-  select.innerHTML=rows.map((x,i)=>'<option value="'+i+'">'+x.season+'</option>').join('');select.disabled=false;select.value=String(rows.length-1);
+    select.innerHTML=rows.map((x,i)=>'<option value="'+i+'">'+x.season+'</option>').join('');select.disabled=false;select.value=String(rows.length-1);
+  const chartsAvailable=!!window.Plotly;
+  if(chartsAvailable){
   const common={paper_bgcolor:'white',plot_bgcolor:'white',font:{family:'Arial',color:'#17231d'},xaxis:{gridcolor:'#edf0ea'},yaxis:{gridcolor:'#edf0ea'},margin:{l:55,r:55,t:30,b:75},legend:{orientation:'h',y:1.13}};
   Plotly.newPlot('timeseries',[
    {x:rows.map(x=>x.season),y:rows.map(x=>x.ndvi_mean),name:'Mean winter NDVI',type:'scatter',mode:'lines+markers',line:{color:'#286344',width:3},marker:{size:7}},
    {x:rows.map(x=>x.season),y:rows.map(x=>x.chirps_mean_oct_apr_mm),name:'CHIRPS Oct–Apr (mm)',type:'bar',yaxis:'y2',opacity:.27,marker:{color:'#9eb7c6'}}
   ],{...common,height:410,xaxis:{...common.xaxis,tickangle:-45},yaxis:{...common.yaxis,title:'Mean NDVI'},yaxis2:{title:'Rainfall (mm)',overlaying:'y',side:'right',showgrid:false},barmode:'overlay'},{responsive:true,displayModeBar:false});
   Plotly.newPlot('scatter',[{x:rows.map(x=>x.chirps_mean_oct_apr_mm),y:rows.map(x=>x.ndvi_mean),text:rows.map(x=>x.season),customdata:rows.map((x,i)=>i),type:'scatter',mode:'markers',marker:{size:11,color:'#286344',opacity:.78,line:{color:'#fff',width:1}},hovertemplate:'%{text}<br>Rainfall: %{x:.1f} mm<br>Mean NDVI: %{y:.3f}<extra></extra>'}],{...common,height:390,showlegend:false,xaxis:{...common.xaxis,title:'CHIRPS October–April rainfall (mm)'},yaxis:{...common.yaxis,title:'Mean winter NDVI'}},{responsive:true,displayModeBar:false});
+  } else {
+   document.getElementById('timeseries').textContent='Time-series chart unavailable: chart library could not be loaded.';
+   document.getElementById('scatter').textContent='Scatter chart unavailable: chart library could not be loaded.';
+  }
   const r=.6594,rho=.5278;
-  document.getElementById('season-context').textContent='Across all 24 winters, Pearson r = '+r.toFixed(3)+' and Spearman ρ = '+rho.toFixed(3)+'. These are descriptive national-scale associations, not causal estimates.';
+  document.getElementById('association-note').textContent='Across all 24 paired winters, Pearson r = '+r.toFixed(3)+' and Spearman rho = '+rho.toFixed(3)+'. Descriptive national-scale association only; not causal.';
   function choose(i){
    const x=rows[i],rank=[...rows].sort((a,b)=>b.ndvi_mean-a.ndvi_mean).findIndex(y=>y.season===x.season)+1;
    document.getElementById('fact-ndvi').textContent=fmt(x.ndvi_mean);
@@ -74,13 +79,15 @@ footer{background:var(--dark);color:#d7e0d6;padding:36px max(24px,calc((100vw - 
    document.getElementById('fact-anomaly').textContent=(Number(x.chirps_anomaly_mm)>0?'+':'')+fmt(x.chirps_anomaly_mm,1);
    document.getElementById('season-rank').textContent='NDVI rank: '+rank+' of '+rows.length+' (1 = highest)';
    document.getElementById('season-context').textContent=x.season+' · NDVI median '+fmt(x.ndvi_median)+' · 10th–90th percentile '+fmt(x.ndvi_p10)+'–'+fmt(x.ndvi_p90)+'. Valid-pixel share: '+fmt(x.valid_pixel_pct,2)+'% of the processing mask.';
-   Plotly.restyle('scatter',{selectedpoints:[[Number(i)]],marker:{size:11,color:'#286344',opacity:.42,line:{color:'#fff',width:1}}});
-   Plotly.restyle('scatter',{selected:{marker:{color:'#b6a64b',size:15}},unselected:{marker:{opacity:.38}}});
+   if(chartsAvailable){
+    Plotly.restyle('scatter',{selectedpoints:[[Number(i)]],marker:{size:11,color:'#286344',opacity:.42,line:{color:'#fff',width:1}}});
+    Plotly.restyle('scatter',{selected:{marker:{color:'#b6a64b',size:15}},unselected:{marker:{opacity:.38}}});
+   }
   }
   select.addEventListener('change',()=>choose(Number(select.value)));
-  document.getElementById('scatter').on('plotly_click',ev=>{const i=ev.points[0].customdata;select.value=String(i);choose(i);});
+  if(chartsAvailable)document.getElementById('scatter').on('plotly_click',ev=>{const i=ev.points[0].customdata;select.value=String(i);choose(i);});
   choose(rows.length-1);
-  status.textContent='Loaded '+rows.length+' winter seasons. Select a season below or click a point in the rainfall–NDVI scatter plot.';
+  status.textContent=chartsAvailable?'Loaded '+rows.length+' winter seasons. Select a season below or click a point in the rainfall-NDVI scatter plot.':'Loaded '+rows.length+' winter seasons. Charts are unavailable because the chart library did not load; the season selector and summary values remain available.';
  }catch(error){status.textContent='Seasonal explorer unavailable: '+error.message;document.getElementById('season-context').textContent='The interactive data view could not be loaded.';}
 })();
 </script>
