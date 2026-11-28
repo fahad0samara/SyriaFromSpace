@@ -74,6 +74,9 @@ OLS slopes are also provided in the trend output; method agreement/disagreement 
 - `outputs/figures/modis_lst/lst_governorate_spatial_atlas.png`
 - `outputs/figures/modis_lst/lst_strict_qa_acceptance_maps.png`
 - `docs/MODIS_LST_SPATIAL_ATLAS.md`
+- `outputs/reports/modis_lst_climate_association_sensitivity.csv`
+- `outputs/figures/modis_lst/lst_climate_vegetation_correlation_maps.png`
+- `docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md`
 
 ## Audit disposition
 **FULL SERIES PROCESSING: COMPLETE.** **ANALYSIS: COMPUTED; QA-QUALIFIED.** Trend sensitivity has been assessed by excluding the incomplete 2022–23 season; governorate spatial maps and strict-QA acceptance maps have been generated and visually reviewed. The public LST page includes these figures with the relevant qualifications. The manuscript remains untouched.
@@ -106,3 +109,13 @@ These remain descriptive averages of governorate-specific correlations, not pool
 - `outputs/figures/modis_lst/lst_trend_sensitivity.png` — visual comparison of daytime/nighttime Strict-QA Theil–Sen slopes.
 
 **Disposition:** Trend estimates are method-consistent within each sample, but daytime Strict-QA sensitivity for Rural Damascus and the magnitude changes elsewhere must be disclosed. Nighttime Strict-QA directions are more stable to omission of the incomplete season. These remain descriptive results without p-values or causal interpretation.
+
+
+## Climate-association mapping extension (2026-11-28)
+- Created governorate maps of Pearson associations between daytime/nighttime Strict-QA LST and winter NDVI/mean monthly precipitation (n=24 seasons per governorate).
+- Daytime LST–NDVI Pearson r is negative in 13/14 governorates; daytime LST–precipitation is negative in 13/14.
+- Nighttime LST–NDVI is positive in 14/14; nighttime LST–precipitation is positive in 13/14.
+- Recalculation excluding 2022–23 preserves the broad sign patterns: daytime LST–NDVI negative in 12/14, daytime LST–precipitation negative in 13/14, nighttime LST–NDVI positive in 14/14, nighttime LST–precipitation positive in 13/14.
+- Simple mean governorate Pearson coefficients (24 winters): day–NDVI -0.255; day–precipitation -0.224; night–NDVI +0.466; night–precipitation +0.164. These are not pooled or inferential estimates.
+- Damascus low strict-QA acceptance, shared seasonality, land cover, elevation, terrain, irrigation, urbanisation and clear-sky sampling are important limitations. No causal interpretation is justified.
+- Public page includes the correlation maps and a separate association note.

@@ -13,6 +13,7 @@ on:
       - 'docs/LANDCOVER_SEASONAL_RESPONSE.md'
       - 'docs/MODIS_LST_FULL_PERIOD_AUDIT.md'
       - 'docs/MODIS_LST_SPATIAL_ATLAS.md'
+      - 'docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -41,6 +42,7 @@ jobs:
           cp -R web/assets/. site/assets/
           cp docs/MODIS_LST_FULL_PERIOD_AUDIT.md site/MODIS_LST_FULL_PERIOD_AUDIT.md
           cp docs/MODIS_LST_SPATIAL_ATLAS.md site/MODIS_LST_SPATIAL_ATLAS.md
+          cp docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md site/MODIS_LST_CLIMATE_ASSOCIATIONS.md
           cp docs/MODIS_LST_8DAY_PROCESSING_METHOD.md site/MODIS_LST_8DAY_PROCESSING_METHOD.md
           cp outputs/figures/syria_green_watch_atlas.png site/assets/
           cp outputs/figures/syria_chirps_anomaly_2024_2025.png site/assets/
