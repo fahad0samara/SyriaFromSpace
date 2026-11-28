@@ -108,3 +108,7 @@ Project code and documentation are released under the MIT License. Third-party d
 
 See [seasonal NDVI response by land-cover class](docs/LANDCOVER_SEASONAL_RESPONSE.md) and the reproducible analysis in src/analyze_landcover_seasonal_response.py.
 
+
+### Temporal lag analysis
+
+- [Lagged response data-readiness assessment](docs/LAGGED_RESPONSE_READINESS.md)
