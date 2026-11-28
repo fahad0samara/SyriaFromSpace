@@ -33,6 +33,8 @@ jobs:
           mkdir -p site/assets
           cp web/index.html site/index.html
           cp web/governorates.html site/governorates.html
+          cp web/monthly-analysis.html site/monthly-analysis.html
+          cp -R web/assets/. site/assets/
           cp outputs/figures/syria_green_watch_atlas.png site/assets/
           cp outputs/figures/syria_chirps_anomaly_2024_2025.png site/assets/
           cp outputs/figures/syria_green_pulse_2001_2025.gif site/assets/
