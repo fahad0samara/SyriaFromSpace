@@ -8,6 +8,7 @@ on:
       - 'outputs/reports/national_winter_metrics.*'
       - 'outputs/reports/governorate_*'
       - 'docs/GOVERNORATE_ROBUSTNESS.md'
+      - 'docs/SPATIAL_NDVI_TRENDS.md'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -35,6 +36,10 @@ jobs:
           cp outputs/figures/syria_green_pulse_2001_2025.gif site/assets/
           cp outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png site/assets/
           cp outputs/figures/syria_governorate_ndvi_trends.png site/assets/
+          cp outputs/figures/syria_pixelwise_ndvi_trend_per_decade.png site/assets/
+          cp outputs/figures/syria_pixelwise_ndvi_late5_vs_early5.png site/assets/
+          cp outputs/reports/governorate_spatial_trend_summary.csv site/assets/
+          cp docs/SPATIAL_NDVI_TRENDS.md site/SPATIAL_NDVI_TRENDS.md
           cp outputs/reports/national_winter_metrics.json site/assets/
           cp outputs/reports/national_winter_metrics.csv site/assets/
           cp outputs/reports/governorate_winter_metrics.json site/assets/
