@@ -61,6 +61,10 @@ For each governorate, the workflow calculates ordinary least-squares slopes for 
 
 Governorate averages are ecological aggregates. They can conceal substantial within-governorate variation, and NDVI is affected by crop calendars, irrigation, soil background, terrain, phenology, land cover, and other factors.
 
+## Trend robustness follow-up
+
+A separate sensitivity analysis is provided in `docs/GOVERNORATE_ROBUSTNESS.md`. It compares OLS with Theil-Sen slopes, calculates Kendall tau-a, measures leave-one-season-out direction agreement, reports first-half versus second-half slopes, and provides lag-1 autocorrelation diagnostics. It deliberately reports no p-values or significance claims. Run `python src/analyze_governorate_robustness.py` to reproduce the 28-row table at `outputs/reports/governorate_trend_robustness.csv`.
+
 ## Outputs
 
 - `outputs/reports/governorate_winter_metrics.csv/json`: 14 governorates × 24 winters.

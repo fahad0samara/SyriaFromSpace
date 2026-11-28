@@ -55,6 +55,7 @@ See [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for detailed acquisition 
 - `outputs/reports/Syria_Green_Watch_Report.pdf` â€” concise research report.
 - `outputs/reports/national_winter_metrics.csv` â€” national seasonal indicators.
 - `outputs/reports/governorate_winter_metrics.csv` and `governorate_trends.csv` - governorate seasonal indicators and descriptive trends.
+- `outputs/reports/governorate_trend_robustness.csv` and `docs/GOVERNORATE_ROBUSTNESS.md` - robust slope and temporal-sensitivity diagnostics.
 - `outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png` - latest-season governorate map.
 - `docs/RESULTS.md` â€” concise results snapshot.
 - `web/index.html` â€” static portfolio website.
