@@ -7,6 +7,7 @@ on:
       - 'outputs/figures/**'
       - 'outputs/reports/national_winter_metrics.*'
       - 'outputs/reports/governorate_*'
+      - 'docs/GOVERNORATE_ROBUSTNESS.md'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -40,6 +41,8 @@ jobs:
           cp outputs/reports/governorate_winter_metrics.csv site/assets/
           cp outputs/reports/governorate_trends.json site/assets/
           cp outputs/reports/governorate_trends.csv site/assets/
+          cp outputs/reports/governorate_trend_robustness.csv site/assets/
+          cp docs/GOVERNORATE_ROBUSTNESS.md site/GOVERNORATE_ROBUSTNESS.md
           cp outputs/reports/Syria_Green_Watch_Report.pdf site/assets/
       - uses: actions/upload-pages-artifact@v3
         with:
