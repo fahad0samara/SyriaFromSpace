@@ -1,0 +1,21 @@
+winter,collection,count,cloud_mean,cloud_median,cloud_lt20,cloud_lt10,platforms
+2015-2016,landsat-c2-l2,380,8.7,3.0,313,256,"{'landsat-7': 198, 'landsat-8': 182}"
+2015-2016,sentinel-2-l2a,504,8.64,2.49,412,343,{'Sentinel-2A': 504}
+2016-2017,landsat-c2-l2,404,8.48,2.83,326,275,"{'landsat-8': 201, 'landsat-7': 203}"
+2016-2017,sentinel-2-l2a,771,8.01,1.71,641,552,{'Sentinel-2A': 771}
+2017-2018,landsat-c2-l2,387,7.96,2.0,328,270,"{'landsat-7': 195, 'landsat-8': 192}"
+2017-2018,sentinel-2-l2a,1482,6.92,1.26,1274,1117,"{'Sentinel-2A': 772, 'Sentinel-2B': 710}"
+2018-2019,landsat-c2-l2,322,12.31,7.97,237,173,"{'landsat-7': 174, 'landsat-8': 148}"
+2018-2019,sentinel-2-l2a,1401,10.19,4.16,1074,870,"{'Sentinel-2B': 733, 'Sentinel-2A': 668}"
+2019-2020,landsat-c2-l2,345,9.8,5.0,271,215,"{'landsat-7': 176, 'landsat-8': 169}"
+2019-2020,sentinel-2-l2a,1590,8.96,2.83,1290,1071,"{'Sentinel-2B': 745, 'Sentinel-2A': 845}"
+2020-2021,landsat-c2-l2,401,8.53,2.64,335,280,"{'landsat-8': 194, 'landsat-7': 207}"
+2020-2021,sentinel-2-l2a,1709,7.15,1.28,1451,1277,"{'Sentinel-2A': 824, 'Sentinel-2B': 885}"
+2021-2022,landsat-c2-l2,389,9.38,3.87,308,260,"{'landsat-8': 157, 'landsat-9': 124, 'landsat-7': 108}"
+2021-2022,sentinel-2-l2a,1767,9.78,3.27,1382,1146,"{'Sentinel-2B': 913, 'Sentinel-2A': 854}"
+2022-2023,landsat-c2-l2,401,9.76,3.94,317,246,"{'landsat-9': 171, 'landsat-7': 70, 'landsat-8': 160}"
+2022-2023,sentinel-2-l2a,2427,8.23,1.81,1964,1698,"{'Sentinel-2A': 1301, 'Sentinel-2B': 1126}"
+2023-2024,landsat-c2-l2,405,9.4,4.64,326,266,"{'landsat-9': 182, 'landsat-8': 181, 'landsat-7': 42}"
+2023-2024,sentinel-2-l2a,1802,9.15,3.4,1462,1190,"{'Sentinel-2B': 923, 'Sentinel-2A': 879}"
+2024-2025,landsat-c2-l2,396,7.33,2.76,349,297,"{'landsat-9': 187, 'landsat-8': 209}"
+2024-2025,sentinel-2-l2a,1901,7.53,0.79,1587,1371,"{'Sentinel-2C': 381, 'Sentinel-2A': 641, 'Sentinel-2B': 879}"

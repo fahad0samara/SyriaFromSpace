@@ -1,0 +1,49 @@
+﻿# Reproducibility guide
+
+## Environment (Windows PowerShell)
+
+```powershell
+cd C:\Users\<user>\Developer\SyriaFromSpace
+py -3.13 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+## Acquisition and processing
+
+The public STAC catalogue and CHIRPS COG archive are accessed without personal Earthdata or Google Earth Engine credentials. Planetary Computer COG links are signed programmatically with short-lived SAS tokens by the official client.
+
+```powershell
+python src\fetch_boundary.py
+python src\stac_feasibility_scan.py
+python src\winter_inventory.py
+python src\inventory_summary.py
+python src\spatial_coverage_audit.py
+python src\build_modis_winter_composites.py
+python src\build_modis_early_composites.py
+python src\build_chirps_winter.py
+python src\build_chirps_early_winter.py
+python src\build_chirps_anomaly.py
+python src\build_national_products.py
+python src\render_atlas.py
+python src\build_report.py
+```
+
+The long-record workflow covers winters 2001â€“2002 through 2024â€“2025. The MODIS composites use the MOD13Q1.061 Terra NDVI and DetailedQA assets; CHIRPS v3 monthly COGs are summed for Octoberâ€“April.
+
+## Dashboard
+
+```powershell
+streamlit run web\app.py
+```
+
+## Data and storage policy
+
+- Raw and processed rasters are excluded from Git by design.
+- Derived maps, summary tables, report, scripts and documentation are release artifacts.
+- All data downloads should be reproducible from the source links and scripts.
+- Never commit credentials, SAS query strings, tokens, or private account files.
+- Catalogue scene counts and bounding-box coverage must not be presented as valid pixel coverage.
+
+
+For the complete ordered workflow on Windows, run `.\run_pipeline.ps1` from the project root after creating the virtual environment. Individual scripts can also be run separately when only one stage needs rebuilding.

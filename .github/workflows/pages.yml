@@ -1,0 +1,39 @@
+name: Deploy portfolio site
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - 'web/**'
+      - 'outputs/figures/**'
+      - 'outputs/reports/national_winter_metrics.*'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Assemble site
+        run: |
+          mkdir -p site/assets
+          cp web/index.html site/index.html
+          cp outputs/figures/syria_green_watch_atlas.png site/assets/
+          cp outputs/figures/syria_chirps_anomaly_2024_2025.png site/assets/
+          cp outputs/figures/syria_green_pulse_2001_2025.gif site/assets/
+          cp outputs/reports/national_winter_metrics.json site/assets/
+          cp outputs/reports/national_winter_metrics.csv site/assets/
+          cp outputs/reports/Syria_Green_Watch_Report.pdf site/assets/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4

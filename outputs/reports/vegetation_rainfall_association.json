@@ -1,0 +1,6 @@
+{
+  "n_seasons": 24,
+  "pearson_r": 0.6594114546953774,
+  "spearman_rho": 0.5278260869565218,
+  "interpretation": "Descriptive seasonal association only; not causal."
+}

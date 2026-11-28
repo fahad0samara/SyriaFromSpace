@@ -1,0 +1,112 @@
+[
+  {
+    "season": "2015-2016",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 217.4797276053754,
+    "area_weighted_mean_oct_apr_mm": 217.4797276053754,
+    "median_oct_apr_mm_where_7_months": 167.77500915527344,
+    "min_mm": 80.26461791992188,
+    "max_mm": 1207.28759765625,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2015-2016.tif"
+  },
+  {
+    "season": "2016-2017",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 203.58831730260252,
+    "area_weighted_mean_oct_apr_mm": 203.58831730260252,
+    "median_oct_apr_mm_where_7_months": 148.60321044921875,
+    "min_mm": 57.90953063964844,
+    "max_mm": 1622.7730712890625,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2016-2017.tif"
+  },
+  {
+    "season": "2017-2018",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 311.2793615627043,
+    "area_weighted_mean_oct_apr_mm": 311.2793615627043,
+    "median_oct_apr_mm_where_7_months": 239.6634063720703,
+    "min_mm": 138.66612243652344,
+    "max_mm": 2026.381591796875,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2017-2018.tif"
+  },
+  {
+    "season": "2018-2019",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 437.6926793776524,
+    "area_weighted_mean_oct_apr_mm": 437.6926793776524,
+    "median_oct_apr_mm_where_7_months": 341.6980285644531,
+    "min_mm": 125.83456420898438,
+    "max_mm": 2931.6552734375,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2018-2019.tif"
+  },
+  {
+    "season": "2019-2020",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 221.8849539500623,
+    "area_weighted_mean_oct_apr_mm": 221.8849539500623,
+    "median_oct_apr_mm_where_7_months": 134.45535278320312,
+    "min_mm": 36.985382080078125,
+    "max_mm": 2056.742919921875,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2019-2020.tif"
+  },
+  {
+    "season": "2020-2021",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 180.50097089469529,
+    "area_weighted_mean_oct_apr_mm": 180.50097089469529,
+    "median_oct_apr_mm_where_7_months": 115.28954315185547,
+    "min_mm": 36.146114349365234,
+    "max_mm": 1441.1456298828125,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2020-2021.tif"
+  },
+  {
+    "season": "2021-2022",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 215.84277588691256,
+    "area_weighted_mean_oct_apr_mm": 215.84277588691256,
+    "median_oct_apr_mm_where_7_months": 148.26095581054688,
+    "min_mm": 73.2350845336914,
+    "max_mm": 1980.4376220703125,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2021-2022.tif"
+  },
+  {
+    "season": "2022-2023",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 202.74390741690988,
+    "area_weighted_mean_oct_apr_mm": 202.74390741690988,
+    "median_oct_apr_mm_where_7_months": 153.841796875,
+    "min_mm": 83.55844116210938,
+    "max_mm": 1690.345458984375,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2022-2023.tif"
+  },
+  {
+    "season": "2023-2024",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 261.6723869234493,
+    "area_weighted_mean_oct_apr_mm": 261.6723869234493,
+    "median_oct_apr_mm_where_7_months": 194.52362060546875,
+    "min_mm": 64.2728271484375,
+    "max_mm": 2044.326416015625,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2023-2024.tif"
+  },
+  {
+    "season": "2024-2025",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 139.58810366839938,
+    "area_weighted_mean_oct_apr_mm": 139.58810366839938,
+    "median_oct_apr_mm_where_7_months": 102.51261138916016,
+    "min_mm": 15.3049955368042,
+    "max_mm": 1380.253173828125,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2024-2025.tif"
+  }
+]

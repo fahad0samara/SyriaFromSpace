@@ -1,0 +1,156 @@
+[
+  {
+    "season": "2001-2002",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 267.3060179672791,
+    "area_weighted_mean_oct_apr_mm": 267.3060179672791,
+    "median_oct_apr_mm_where_7_months": 195.87603759765625,
+    "min_mm": 49.4307975769043,
+    "max_mm": 2031.7122802734375,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2001-2002.tif"
+  },
+  {
+    "season": "2002-2003",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 306.02112864671943,
+    "area_weighted_mean_oct_apr_mm": 306.02112864671943,
+    "median_oct_apr_mm_where_7_months": 193.64419555664062,
+    "min_mm": 74.01957702636719,
+    "max_mm": 2908.861328125,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2002-2003.tif"
+  },
+  {
+    "season": "2003-2004",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 334.0842034364363,
+    "area_weighted_mean_oct_apr_mm": 334.0842034364363,
+    "median_oct_apr_mm_where_7_months": 267.400146484375,
+    "min_mm": 125.4280014038086,
+    "max_mm": 2003.4776611328125,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2003-2004.tif"
+  },
+  {
+    "season": "2004-2005",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 254.11742808491206,
+    "area_weighted_mean_oct_apr_mm": 254.11742808491206,
+    "median_oct_apr_mm_where_7_months": 197.16525268554688,
+    "min_mm": 99.24467468261719,
+    "max_mm": 1487.408935546875,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2004-2005.tif"
+  },
+  {
+    "season": "2005-2006",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 254.80214783933363,
+    "area_weighted_mean_oct_apr_mm": 254.80214783933363,
+    "median_oct_apr_mm_where_7_months": 198.26040649414062,
+    "min_mm": 74.96192932128906,
+    "max_mm": 1468.599365234375,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2005-2006.tif"
+  },
+  {
+    "season": "2006-2007",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 237.66066288041156,
+    "area_weighted_mean_oct_apr_mm": 237.66066288041156,
+    "median_oct_apr_mm_where_7_months": 182.036865234375,
+    "min_mm": 64.8908462524414,
+    "max_mm": 1560.27978515625,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2006-2007.tif"
+  },
+  {
+    "season": "2007-2008",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 143.0670002411195,
+    "area_weighted_mean_oct_apr_mm": 143.0670002411195,
+    "median_oct_apr_mm_where_7_months": 84.84967041015625,
+    "min_mm": 29.921247482299805,
+    "max_mm": 1280.1962890625,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2007-2008.tif"
+  },
+  {
+    "season": "2008-2009",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 202.3690698410253,
+    "area_weighted_mean_oct_apr_mm": 202.3690698410253,
+    "median_oct_apr_mm_where_7_months": 125.26998138427734,
+    "min_mm": 62.2237434387207,
+    "max_mm": 1778.9427490234375,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2008-2009.tif"
+  },
+  {
+    "season": "2009-2010",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 329.54221422037244,
+    "area_weighted_mean_oct_apr_mm": 329.54221422037244,
+    "median_oct_apr_mm_where_7_months": 258.216064453125,
+    "min_mm": 130.32647705078125,
+    "max_mm": 1924.06494140625,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2009-2010.tif"
+  },
+  {
+    "season": "2010-2011",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 216.4236302887633,
+    "area_weighted_mean_oct_apr_mm": 216.4236302887633,
+    "median_oct_apr_mm_where_7_months": 148.37615966796875,
+    "min_mm": 33.713504791259766,
+    "max_mm": 1996.94921875,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2010-2011.tif"
+  },
+  {
+    "season": "2011-2012",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 195.49569422297898,
+    "area_weighted_mean_oct_apr_mm": 195.49569422297898,
+    "median_oct_apr_mm_where_7_months": 129.27452087402344,
+    "min_mm": 44.09260559082031,
+    "max_mm": 1743.0806884765625,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2011-2012.tif"
+  },
+  {
+    "season": "2012-2013",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 305.8840220754577,
+    "area_weighted_mean_oct_apr_mm": 305.8840220754577,
+    "median_oct_apr_mm_where_7_months": 203.46376037597656,
+    "min_mm": 65.27702331542969,
+    "max_mm": 2444.27880859375,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2012-2013.tif"
+  },
+  {
+    "season": "2013-2014",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 188.80281644336222,
+    "area_weighted_mean_oct_apr_mm": 188.80281644336222,
+    "median_oct_apr_mm_where_7_months": 156.1062469482422,
+    "min_mm": 59.97095489501953,
+    "max_mm": 834.6614379882812,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2013-2014.tif"
+  },
+  {
+    "season": "2014-2015",
+    "months_opened": 7,
+    "mean_oct_apr_mm_where_7_months": 222.22271105041668,
+    "area_weighted_mean_oct_apr_mm": 222.22271105041668,
+    "median_oct_apr_mm_where_7_months": 142.0205078125,
+    "min_mm": 45.243560791015625,
+    "max_mm": 2015.1982421875,
+    "valid_pixels": 7349,
+    "output": "data\\processed\\chirps_winter\\CHIRPSv3_PPT_OctApr_2014-2015.tif"
+  }
+]

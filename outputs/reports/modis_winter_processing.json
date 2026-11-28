@@ -1,0 +1,202 @@
+[
+  {
+    "season": "2015-2016",
+    "tile": "h20v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 28.86,
+    "median_valid_observations": 12.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2015-2016_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2015-2016_h20v5.tif"
+  },
+  {
+    "season": "2015-2016",
+    "tile": "h21v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 70.28,
+    "median_valid_observations": 13.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2015-2016_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2015-2016_h21v5.tif"
+  },
+  {
+    "season": "2016-2017",
+    "tile": "h20v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 28.86,
+    "median_valid_observations": 12.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2016-2017_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2016-2017_h20v5.tif"
+  },
+  {
+    "season": "2016-2017",
+    "tile": "h21v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 70.3,
+    "median_valid_observations": 13.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2016-2017_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2016-2017_h21v5.tif"
+  },
+  {
+    "season": "2017-2018",
+    "tile": "h20v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 28.86,
+    "median_valid_observations": 11.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2017-2018_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2017-2018_h20v5.tif"
+  },
+  {
+    "season": "2017-2018",
+    "tile": "h21v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 70.3,
+    "median_valid_observations": 13.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2017-2018_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2017-2018_h21v5.tif"
+  },
+  {
+    "season": "2018-2019",
+    "tile": "h20v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 28.86,
+    "median_valid_observations": 10.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2018-2019_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2018-2019_h20v5.tif"
+  },
+  {
+    "season": "2018-2019",
+    "tile": "h21v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 70.3,
+    "median_valid_observations": 13.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2018-2019_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2018-2019_h21v5.tif"
+  },
+  {
+    "season": "2019-2020",
+    "tile": "h20v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 28.83,
+    "median_valid_observations": 10.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2019-2020_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2019-2020_h20v5.tif"
+  },
+  {
+    "season": "2019-2020",
+    "tile": "h21v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 70.31,
+    "median_valid_observations": 13.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2019-2020_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2019-2020_h21v5.tif"
+  },
+  {
+    "season": "2020-2021",
+    "tile": "h20v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 28.85,
+    "median_valid_observations": 11.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2020-2021_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2020-2021_h20v5.tif"
+  },
+  {
+    "season": "2020-2021",
+    "tile": "h21v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 70.29,
+    "median_valid_observations": 13.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2020-2021_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2020-2021_h21v5.tif"
+  },
+  {
+    "season": "2021-2022",
+    "tile": "h20v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 28.85,
+    "median_valid_observations": 11.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2021-2022_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2021-2022_h20v5.tif"
+  },
+  {
+    "season": "2021-2022",
+    "tile": "h21v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 70.26,
+    "median_valid_observations": 13.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2021-2022_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2021-2022_h21v5.tif"
+  },
+  {
+    "season": "2022-2023",
+    "tile": "h20v5",
+    "n_acquisitions": 12,
+    "n_processed": 12,
+    "valid_pixel_pct": 28.85,
+    "median_valid_observations": 9.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2022-2023_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2022-2023_h20v5.tif"
+  },
+  {
+    "season": "2022-2023",
+    "tile": "h21v5",
+    "n_acquisitions": 12,
+    "n_processed": 12,
+    "valid_pixel_pct": 70.28,
+    "median_valid_observations": 11.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2022-2023_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2022-2023_h21v5.tif"
+  },
+  {
+    "season": "2023-2024",
+    "tile": "h20v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 28.85,
+    "median_valid_observations": 11.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2023-2024_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2023-2024_h20v5.tif"
+  },
+  {
+    "season": "2023-2024",
+    "tile": "h21v5",
+    "n_acquisitions": 13,
+    "n_processed": 13,
+    "valid_pixel_pct": 70.29,
+    "median_valid_observations": 13.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2023-2024_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2023-2024_h21v5.tif"
+  },
+  {
+    "season": "2024-2025",
+    "tile": "h20v5",
+    "n_acquisitions": 12,
+    "n_processed": 12,
+    "valid_pixel_pct": 28.85,
+    "median_valid_observations": 11.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2024-2025_h20v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2024-2025_h20v5.tif"
+  },
+  {
+    "season": "2024-2025",
+    "tile": "h21v5",
+    "n_acquisitions": 12,
+    "n_processed": 12,
+    "valid_pixel_pct": 70.27,
+    "median_valid_observations": 12.0,
+    "ndvi_file": "data\\processed\\modis_winter\\NDVI_2024-2025_h21v5.tif",
+    "count_file": "data\\processed\\modis_winter\\VALID_COUNT_2024-2025_h21v5.tif"
+  }
+]

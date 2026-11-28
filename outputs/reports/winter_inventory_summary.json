@@ -1,0 +1,264 @@
+[
+  {
+    "winter": "2015-2016",
+    "collection": "landsat-c2-l2",
+    "count": 380,
+    "cloud_mean": 8.7,
+    "cloud_median": 3.0,
+    "cloud_lt20": 313,
+    "cloud_lt10": 256,
+    "platforms": {
+      "landsat-7": 198,
+      "landsat-8": 182
+    }
+  },
+  {
+    "winter": "2015-2016",
+    "collection": "sentinel-2-l2a",
+    "count": 504,
+    "cloud_mean": 8.64,
+    "cloud_median": 2.49,
+    "cloud_lt20": 412,
+    "cloud_lt10": 343,
+    "platforms": {
+      "Sentinel-2A": 504
+    }
+  },
+  {
+    "winter": "2016-2017",
+    "collection": "landsat-c2-l2",
+    "count": 404,
+    "cloud_mean": 8.48,
+    "cloud_median": 2.83,
+    "cloud_lt20": 326,
+    "cloud_lt10": 275,
+    "platforms": {
+      "landsat-8": 201,
+      "landsat-7": 203
+    }
+  },
+  {
+    "winter": "2016-2017",
+    "collection": "sentinel-2-l2a",
+    "count": 771,
+    "cloud_mean": 8.01,
+    "cloud_median": 1.71,
+    "cloud_lt20": 641,
+    "cloud_lt10": 552,
+    "platforms": {
+      "Sentinel-2A": 771
+    }
+  },
+  {
+    "winter": "2017-2018",
+    "collection": "landsat-c2-l2",
+    "count": 387,
+    "cloud_mean": 7.96,
+    "cloud_median": 2.0,
+    "cloud_lt20": 328,
+    "cloud_lt10": 270,
+    "platforms": {
+      "landsat-7": 195,
+      "landsat-8": 192
+    }
+  },
+  {
+    "winter": "2017-2018",
+    "collection": "sentinel-2-l2a",
+    "count": 1482,
+    "cloud_mean": 6.92,
+    "cloud_median": 1.26,
+    "cloud_lt20": 1274,
+    "cloud_lt10": 1117,
+    "platforms": {
+      "Sentinel-2A": 772,
+      "Sentinel-2B": 710
+    }
+  },
+  {
+    "winter": "2018-2019",
+    "collection": "landsat-c2-l2",
+    "count": 322,
+    "cloud_mean": 12.31,
+    "cloud_median": 7.97,
+    "cloud_lt20": 237,
+    "cloud_lt10": 173,
+    "platforms": {
+      "landsat-7": 174,
+      "landsat-8": 148
+    }
+  },
+  {
+    "winter": "2018-2019",
+    "collection": "sentinel-2-l2a",
+    "count": 1401,
+    "cloud_mean": 10.19,
+    "cloud_median": 4.16,
+    "cloud_lt20": 1074,
+    "cloud_lt10": 870,
+    "platforms": {
+      "Sentinel-2B": 733,
+      "Sentinel-2A": 668
+    }
+  },
+  {
+    "winter": "2019-2020",
+    "collection": "landsat-c2-l2",
+    "count": 345,
+    "cloud_mean": 9.8,
+    "cloud_median": 5.0,
+    "cloud_lt20": 271,
+    "cloud_lt10": 215,
+    "platforms": {
+      "landsat-7": 176,
+      "landsat-8": 169
+    }
+  },
+  {
+    "winter": "2019-2020",
+    "collection": "sentinel-2-l2a",
+    "count": 1590,
+    "cloud_mean": 8.96,
+    "cloud_median": 2.83,
+    "cloud_lt20": 1290,
+    "cloud_lt10": 1071,
+    "platforms": {
+      "Sentinel-2B": 745,
+      "Sentinel-2A": 845
+    }
+  },
+  {
+    "winter": "2020-2021",
+    "collection": "landsat-c2-l2",
+    "count": 401,
+    "cloud_mean": 8.53,
+    "cloud_median": 2.64,
+    "cloud_lt20": 335,
+    "cloud_lt10": 280,
+    "platforms": {
+      "landsat-8": 194,
+      "landsat-7": 207
+    }
+  },
+  {
+    "winter": "2020-2021",
+    "collection": "sentinel-2-l2a",
+    "count": 1709,
+    "cloud_mean": 7.15,
+    "cloud_median": 1.28,
+    "cloud_lt20": 1451,
+    "cloud_lt10": 1277,
+    "platforms": {
+      "Sentinel-2A": 824,
+      "Sentinel-2B": 885
+    }
+  },
+  {
+    "winter": "2021-2022",
+    "collection": "landsat-c2-l2",
+    "count": 389,
+    "cloud_mean": 9.38,
+    "cloud_median": 3.87,
+    "cloud_lt20": 308,
+    "cloud_lt10": 260,
+    "platforms": {
+      "landsat-8": 157,
+      "landsat-9": 124,
+      "landsat-7": 108
+    }
+  },
+  {
+    "winter": "2021-2022",
+    "collection": "sentinel-2-l2a",
+    "count": 1767,
+    "cloud_mean": 9.78,
+    "cloud_median": 3.27,
+    "cloud_lt20": 1382,
+    "cloud_lt10": 1146,
+    "platforms": {
+      "Sentinel-2B": 913,
+      "Sentinel-2A": 854
+    }
+  },
+  {
+    "winter": "2022-2023",
+    "collection": "landsat-c2-l2",
+    "count": 401,
+    "cloud_mean": 9.76,
+    "cloud_median": 3.94,
+    "cloud_lt20": 317,
+    "cloud_lt10": 246,
+    "platforms": {
+      "landsat-9": 171,
+      "landsat-7": 70,
+      "landsat-8": 160
+    }
+  },
+  {
+    "winter": "2022-2023",
+    "collection": "sentinel-2-l2a",
+    "count": 2427,
+    "cloud_mean": 8.23,
+    "cloud_median": 1.81,
+    "cloud_lt20": 1964,
+    "cloud_lt10": 1698,
+    "platforms": {
+      "Sentinel-2A": 1301,
+      "Sentinel-2B": 1126
+    }
+  },
+  {
+    "winter": "2023-2024",
+    "collection": "landsat-c2-l2",
+    "count": 405,
+    "cloud_mean": 9.4,
+    "cloud_median": 4.64,
+    "cloud_lt20": 326,
+    "cloud_lt10": 266,
+    "platforms": {
+      "landsat-9": 182,
+      "landsat-8": 181,
+      "landsat-7": 42
+    }
+  },
+  {
+    "winter": "2023-2024",
+    "collection": "sentinel-2-l2a",
+    "count": 1802,
+    "cloud_mean": 9.15,
+    "cloud_median": 3.4,
+    "cloud_lt20": 1462,
+    "cloud_lt10": 1190,
+    "platforms": {
+      "Sentinel-2B": 923,
+      "Sentinel-2A": 879
+    }
+  },
+  {
+    "winter": "2024-2025",
+    "collection": "landsat-c2-l2",
+    "count": 396,
+    "cloud_mean": 7.33,
+    "cloud_median": 2.76,
+    "cloud_lt20": 349,
+    "cloud_lt10": 297,
+    "platforms": {
+      "landsat-9": 187,
+      "landsat-8": 209
+    }
+  },
+  {
+    "winter": "2024-2025",
+    "collection": "sentinel-2-l2a",
+    "count": 1901,
+    "cloud_mean": 7.53,
+    "cloud_median": 0.79,
+    "cloud_lt20": 1587,
+    "cloud_lt10": 1371,
+    "platforms": {
+      "Sentinel-2C": 381,
+      "Sentinel-2A": 641,
+      "Sentinel-2B": 879
+    }
+  }
+]

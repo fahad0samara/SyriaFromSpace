@@ -1,0 +1,146 @@
+{
+  "aoi_area_km2": 185939.6036524885,
+  "inventory_rows": 19184,
+  "coverage": [
+    {
+      "winter": "2015-2016",
+      "collection": "landsat-c2-l2",
+      "scene_records": 380,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.05
+    },
+    {
+      "winter": "2015-2016",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 504,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.03
+    },
+    {
+      "winter": "2016-2017",
+      "collection": "landsat-c2-l2",
+      "scene_records": 404,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.05
+    },
+    {
+      "winter": "2016-2017",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 771,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.04
+    },
+    {
+      "winter": "2017-2018",
+      "collection": "landsat-c2-l2",
+      "scene_records": 387,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.06
+    },
+    {
+      "winter": "2017-2018",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 1482,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.04
+    },
+    {
+      "winter": "2018-2019",
+      "collection": "landsat-c2-l2",
+      "scene_records": 322,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.06
+    },
+    {
+      "winter": "2018-2019",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 1401,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.04
+    },
+    {
+      "winter": "2019-2020",
+      "collection": "landsat-c2-l2",
+      "scene_records": 345,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.06
+    },
+    {
+      "winter": "2019-2020",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 1590,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.04
+    },
+    {
+      "winter": "2020-2021",
+      "collection": "landsat-c2-l2",
+      "scene_records": 401,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.06
+    },
+    {
+      "winter": "2020-2021",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 1709,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.04
+    },
+    {
+      "winter": "2021-2022",
+      "collection": "landsat-c2-l2",
+      "scene_records": 389,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.06
+    },
+    {
+      "winter": "2021-2022",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 1767,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.04
+    },
+    {
+      "winter": "2022-2023",
+      "collection": "landsat-c2-l2",
+      "scene_records": 401,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.07
+    },
+    {
+      "winter": "2022-2023",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 2427,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.04
+    },
+    {
+      "winter": "2023-2024",
+      "collection": "landsat-c2-l2",
+      "scene_records": 405,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.06
+    },
+    {
+      "winter": "2023-2024",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 1802,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.04
+    },
+    {
+      "winter": "2024-2025",
+      "collection": "landsat-c2-l2",
+      "scene_records": 396,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.05
+    },
+    {
+      "winter": "2024-2025",
+      "collection": "sentinel-2-l2a",
+      "scene_records": 1901,
+      "bbox_union_coverage_pct": 100.0,
+      "overlap_excess_km2": 0.04
+    }
+  ]
+}

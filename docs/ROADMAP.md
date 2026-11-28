@@ -10,15 +10,18 @@
 - [x] Candidate dataset shortlist.
 - [x] Obtain generalized Syria boundary for AOI prototyping.
 - [x] Confirm catalogue availability in sample date windows.
-- [ ] Complete paginated, polygon-based scene inventory.
-- [ ] Evaluate cloud-free seasonal coverage and regional gaps.
-- [ ] Record license/attribution requirements and choose baseline period.
+- [x] Complete paginated, polygon-based winter scene inventory.
+- [x] Evaluate scene metadata cloud summaries and bounding-box footprint coverage.
+- [x] Record dataset sources and preliminary attribution.
+- [ ] Finalize release-specific boundary attribution note.
 
 ## Phase 2 — Data acquisition and processing
-- [ ] Build reproducible acquisition workflow.
-- [ ] Create AOI spatial masks.
-- [ ] Build QA and missing-data checks.
-- [ ] Create seasonal baseline products.
+- [x] Build reproducible MODIS and CHIRPS acquisition workflows.
+- [x] Create AOI spatial masks.
+- [x] Build QA and missing-data checks.
+- [ ] Complete MODIS seasonal composites and valid-observation counts.
+- [ ] Extend baseline to 2001–2025.
+- [ ] Validate seasonal pixel coverage and output rasters.
 
 ## Phase 3 — Analysis
 - [ ] Seasonal metrics and annual summaries.
@@ -28,11 +31,12 @@
 
 ## Phase 4 — Visual storytelling
 - [ ] Design publication-quality map series.
-- [ ] Create matched-season comparisons.
+- [ ] Create matched-season comparisons and animation.
 - [ ] Create concise report and infographic.
+- [ ] Complete interactive dashboard.
 
 ## Phase 5 — Public release
 - [ ] Repository cleanup and documentation.
-- [ ] Interactive web map/dashboard.
 - [ ] Reproducibility and QA review.
-- [ ] Publish GitHub release and LinkedIn launch.
+- [ ] Publish GitHub repository and Pages site.
+- [ ] Prepare LinkedIn launch package.

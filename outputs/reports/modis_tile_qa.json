@@ -1,0 +1,997 @@
+{
+  "n_tile_composites": 48,
+  "n_valid": 48,
+  "n_invalid_range": 0,
+  "seasons": [
+    "2001-2002",
+    "2002-2003",
+    "2003-2004",
+    "2004-2005",
+    "2005-2006",
+    "2006-2007",
+    "2007-2008",
+    "2008-2009",
+    "2009-2010",
+    "2010-2011",
+    "2011-2012",
+    "2012-2013",
+    "2013-2014",
+    "2014-2015",
+    "2015-2016",
+    "2016-2017",
+    "2017-2018",
+    "2018-2019",
+    "2019-2020",
+    "2020-2021",
+    "2021-2022",
+    "2022-2023",
+    "2023-2024",
+    "2024-2025"
+  ],
+  "tiles": [
+    "h20v5",
+    "h21v5"
+  ],
+  "records": [
+    {
+      "file": "NDVI_2001-2002_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327774,
+      "min": -0.19509999454021454,
+      "max": 0.8459999561309814,
+      "mean": 0.39348986744880676,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327774
+    },
+    {
+      "file": "NDVI_2001-2002_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118392,
+      "min": -0.1995999962091446,
+      "max": 0.8251999616622925,
+      "mean": 0.15427710115909576,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118392
+    },
+    {
+      "file": "NDVI_2002-2003_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327776,
+      "min": -0.1930999904870987,
+      "max": 0.8215999603271484,
+      "mean": 0.3886450529098511,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327776
+    },
+    {
+      "file": "NDVI_2002-2003_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118902,
+      "min": -0.1987999975681305,
+      "max": 0.9023999571800232,
+      "mean": 0.1715020090341568,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118902
+    },
+    {
+      "file": "NDVI_2003-2004_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327798,
+      "min": -0.19539999961853027,
+      "max": 0.8360999822616577,
+      "mean": 0.40700313448905945,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327798
+    },
+    {
+      "file": "NDVI_2003-2004_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3119501,
+      "min": -0.19939999282360077,
+      "max": 0.8194999694824219,
+      "mean": 0.19518201053142548,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3119501
+    },
+    {
+      "file": "NDVI_2004-2005_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327847,
+      "min": -0.1876000016927719,
+      "max": 0.8003000020980835,
+      "mean": 0.35617995262145996,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327847
+    },
+    {
+      "file": "NDVI_2004-2005_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3119219,
+      "min": -0.19939999282360077,
+      "max": 0.8420999646186829,
+      "mean": 0.16279719769954681,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3119219
+    },
+    {
+      "file": "NDVI_2005-2006_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327823,
+      "min": -0.18719999492168427,
+      "max": 0.9075999855995178,
+      "mean": 0.41512158513069153,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327823
+    },
+    {
+      "file": "NDVI_2005-2006_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118036,
+      "min": -0.19849999248981476,
+      "max": 0.8999999761581421,
+      "mean": 0.14823108911514282,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118036
+    },
+    {
+      "file": "NDVI_2006-2007_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327813,
+      "min": -0.19039998948574066,
+      "max": 0.8637999892234802,
+      "mean": 0.36576607823371887,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327813
+    },
+    {
+      "file": "NDVI_2006-2007_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118318,
+      "min": -0.1996999979019165,
+      "max": 0.9110999703407288,
+      "mean": 0.14424468576908112,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118318
+    },
+    {
+      "file": "NDVI_2007-2008_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327839,
+      "min": -0.19609999656677246,
+      "max": 0.7993999719619751,
+      "mean": 0.3371197581291199,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327839
+    },
+    {
+      "file": "NDVI_2007-2008_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118900,
+      "min": -0.1996999979019165,
+      "max": 0.6809999942779541,
+      "mean": 0.12661097943782806,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118900
+    },
+    {
+      "file": "NDVI_2008-2009_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327844,
+      "min": -0.1768999993801117,
+      "max": 0.9068999886512756,
+      "mean": 0.3824174404144287,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327844
+    },
+    {
+      "file": "NDVI_2008-2009_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118409,
+      "min": -0.19909998774528503,
+      "max": 0.8119999766349792,
+      "mean": 0.12954838573932648,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118409
+    },
+    {
+      "file": "NDVI_2009-2010_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327763,
+      "min": -0.13410000503063202,
+      "max": 0.8605999946594238,
+      "mean": 0.45559215545654297,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327763
+    },
+    {
+      "file": "NDVI_2009-2010_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118180,
+      "min": -0.19909998774528503,
+      "max": 0.8181999921798706,
+      "mean": 0.17259685695171356,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118180
+    },
+    {
+      "file": "NDVI_2010-2011_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327762,
+      "min": -0.17339999973773956,
+      "max": 0.8307999968528748,
+      "mean": 0.3757733404636383,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327762
+    },
+    {
+      "file": "NDVI_2010-2011_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3119237,
+      "min": -0.19900000095367432,
+      "max": 0.755899965763092,
+      "mean": 0.1381257027387619,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3119237
+    },
+    {
+      "file": "NDVI_2011-2012_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327737,
+      "min": -0.19599999487400055,
+      "max": 0.892799973487854,
+      "mean": 0.40538477897644043,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327737
+    },
+    {
+      "file": "NDVI_2011-2012_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118516,
+      "min": -0.1996999979019165,
+      "max": 0.9199999570846558,
+      "mean": 0.14646826684474945,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118516
+    },
+    {
+      "file": "NDVI_2012-2013_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327681,
+      "min": -0.19789999723434448,
+      "max": 0.887999951839447,
+      "mean": 0.47649332880973816,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327681
+    },
+    {
+      "file": "NDVI_2012-2013_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118605,
+      "min": -0.19939999282360077,
+      "max": 0.904699981212616,
+      "mean": 0.1788627654314041,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118605
+    },
+    {
+      "file": "NDVI_2013-2014_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327756,
+      "min": -0.19179999828338623,
+      "max": 0.8447999954223633,
+      "mean": 0.36552488803863525,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327756
+    },
+    {
+      "file": "NDVI_2013-2014_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3119054,
+      "min": -0.1996999979019165,
+      "max": 0.9353999495506287,
+      "mean": 0.15036243200302124,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3119054
+    },
+    {
+      "file": "NDVI_2014-2015_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327688,
+      "min": -0.19099999964237213,
+      "max": 0.8565999865531921,
+      "mean": 0.4648467004299164,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327688
+    },
+    {
+      "file": "NDVI_2014-2015_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3119139,
+      "min": -0.1979999989271164,
+      "max": 0.8222500085830688,
+      "mean": 0.1897527277469635,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3119139
+    },
+    {
+      "file": "NDVI_2015-2016_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327691,
+      "min": -0.19189999997615814,
+      "max": 0.8828499913215637,
+      "mean": 0.3769870698451996,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327691
+    },
+    {
+      "file": "NDVI_2015-2016_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3117990,
+      "min": -0.19820000231266022,
+      "max": 0.8932999968528748,
+      "mean": 0.14769285917282104,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3117990
+    },
+    {
+      "file": "NDVI_2016-2017_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327795,
+      "min": -0.19460000097751617,
+      "max": 0.9103999733924866,
+      "mean": 0.3447054624557495,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327795
+    },
+    {
+      "file": "NDVI_2016-2017_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3119090,
+      "min": -0.19949999451637268,
+      "max": 0.8399999737739563,
+      "mean": 0.136740580201149,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3119090
+    },
+    {
+      "file": "NDVI_2017-2018_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327794,
+      "min": -0.1281999945640564,
+      "max": 0.9735999703407288,
+      "mean": 0.41279059648513794,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327794
+    },
+    {
+      "file": "NDVI_2017-2018_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118906,
+      "min": -0.1995999962091446,
+      "max": 0.9229999780654907,
+      "mean": 0.12971681356430054,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118906
+    },
+    {
+      "file": "NDVI_2018-2019_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327773,
+      "min": -0.1899999976158142,
+      "max": 0.8378999829292297,
+      "mean": 0.4724591076374054,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327773
+    },
+    {
+      "file": "NDVI_2018-2019_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3119019,
+      "min": -0.19939999282360077,
+      "max": 0.9666000008583069,
+      "mean": 0.26508113741874695,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3119019
+    },
+    {
+      "file": "NDVI_2019-2020_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327457,
+      "min": -0.17639999091625214,
+      "max": 0.9533999562263489,
+      "mean": 0.4254324436187744,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327457
+    },
+    {
+      "file": "NDVI_2019-2020_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3119332,
+      "min": -0.19829998910427094,
+      "max": 0.9343999624252319,
+      "mean": 0.19600436091423035,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3119332
+    },
+    {
+      "file": "NDVI_2020-2021_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327640,
+      "min": -0.1842999905347824,
+      "max": 0.8718999624252319,
+      "mean": 0.4368985891342163,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327640
+    },
+    {
+      "file": "NDVI_2020-2021_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118719,
+      "min": -0.19939999282360077,
+      "max": 0.9375,
+      "mean": 0.17381471395492554,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118719
+    },
+    {
+      "file": "NDVI_2021-2022_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327610,
+      "min": -0.1964999884366989,
+      "max": 0.9267999529838562,
+      "mean": 0.352687805891037,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327610
+    },
+    {
+      "file": "NDVI_2021-2022_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3117338,
+      "min": -0.19949999451637268,
+      "max": 0.9614999890327454,
+      "mean": 0.13342519104480743,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3117338
+    },
+    {
+      "file": "NDVI_2022-2023_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327662,
+      "min": -0.19689999520778656,
+      "max": 0.952299952507019,
+      "mean": 0.43805214762687683,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 12,
+      "count_nonzero": 327662
+    },
+    {
+      "file": "NDVI_2022-2023_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118276,
+      "min": -0.19849999248981476,
+      "max": 0.8845999836921692,
+      "mean": 0.18469835817813873,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 12,
+      "count_nonzero": 3118276
+    },
+    {
+      "file": "NDVI_2023-2024_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327654,
+      "min": -0.17270000278949738,
+      "max": 0.8601999878883362,
+      "mean": 0.4586557149887085,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 327654
+    },
+    {
+      "file": "NDVI_2023-2024_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3118701,
+      "min": -0.19929999113082886,
+      "max": 0.9116999506950378,
+      "mean": 0.20149891078472137,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 13,
+      "count_nonzero": 3118701
+    },
+    {
+      "file": "NDVI_2024-2025_h20v5.tif",
+      "width": 472,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 327681,
+      "min": -0.19929999113082886,
+      "max": 0.81659996509552,
+      "mean": 0.3773458003997803,
+      "bounds": [
+        3226509.7578994115,
+        3592990.1166729936,
+        3335851.559,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 12,
+      "count_nonzero": 327681
+    },
+    {
+      "file": "NDVI_2024-2025_h21v5.tif",
+      "width": 1844,
+      "height": 2406,
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "nodata": -9999.0,
+      "valid_pixels": 3117813,
+      "min": -0.1995999962091446,
+      "max": 0.8859999775886536,
+      "mean": 0.13733717799186707,
+      "bounds": [
+        3335851.559,
+        3592990.1166729936,
+        3763025.883638739,
+        4150355.3146560774
+      ],
+      "count_shape_match": true,
+      "count_max": 12,
+      "count_nonzero": 3117813
+    }
+  ]
+}

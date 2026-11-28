@@ -1,37 +1,96 @@
 # SYRIA FROM SPACE
+### Syria Green Watch â€” Open Earth Observation Initiative
 
-**An Open Earth Observation Initiative**  
-Satellite data. Geographic evidence. Stories of change.
+**A reproducible satellite-based view of Syria's winter vegetation signal and rainfall context, 2001â€“2025.**
 
-An independent, reproducible project using open satellite and environmental datasets to investigate vegetation dynamics and land-surface change across Syria. This project will not rely on commercial imagery, private field data, paid datasets, or sensitive user-supplied information.
+Syria Green Watch combines MODIS Terra vegetation indices and CHIRPS precipitation to describe seasonal vegetation dynamics across Syria. It is designed as a transparent, open-data geospatial research and portfolio project.
 
-## First release: Syria Green Watch
+## What the project delivers
 
-- National vegetation-change baseline using open satellite observations.
-- Seasonal and annual vegetation indicators, with uncertainty and data-quality reporting.
-- Rainfall context using openly available precipitation data.
-- Regionally focused visual stories and a reproducible workflow.
-- A public web map / dashboard and a concise report.
+- 24 winter seasons of pixel-QA-screened MODIS Terra MOD13Q1.061 NDVI composites (Octoberâ€“April).
+- Per-pixel valid-observation counts and long-term baseline.
+- Per-pixel seasonal NDVI anomalies and linear trend estimates (NDVI per decade).
+- CHIRPS v3 Octoberâ€“April rainfall totals and national seasonal summaries.
+- Landsat and Sentinel-2 candidate scene inventory for higher-resolution follow-up.
+- Publication-quality atlas, 24-frame seasonal animation, PDF report, and interactive dashboard.
+- Reproducible scripts, dataset inventory, data citations, QA notes, and automated tests.
 
-## Data principles
+## Primary data
 
-- Open/public datasets only; review and record each dataset's license and attribution.
-- No commercial imagery, no paid APIs, no account-gated data as a dependency.
-- Avoid exposing sensitive locations or making unsupported causal claims.
-- Clearly distinguish observed change from interpretation.
-- Reproducibility, source citations, and limitations are mandatory.
+| Dataset | Role | Resolution | Period |
+|---|---|---:|---|
+| MODIS Terra MOD13Q1.061 | Primary vegetation time series | 250 m nominal, 16-day | 2001â€“2025 winters |
+| CHIRPS v3 monthly | Rainfall context | 0.05Â° | 2001â€“2025 winters |
+| Sentinel-2 L2A | Higher-resolution scene inventory / follow-up | 10 m visible/NIR | 2015â€“2025 |
+| Landsat Collection 2 Level-2 | Independent scene inventory / follow-up | 30 m | 2015â€“2025 |
+| Natural Earth Admin 0 | Generalized country AOI | 1:10m generalized | Current source release |
 
-## Planned outputs
+No commercial imagery, paid APIs, private field data, or Google Earth Engine account is required by the current workflow. Microsoft Planetary Computer STAC is accessed anonymously; short-lived asset URLs are signed programmatically.
 
-1. Syria vegetation baseline maps.
-2. Annual and seasonal time-series charts.
-3. Regional case studies.
-4. Public-facing interactive map.
-5. Methods and data inventory.
-6. GitHub-ready repository and publication package.
+## Quick start
 
-## Status
+Windows PowerShell:
 
-**Phase 0 — Workspace and project charter created.** Dataset inventory and feasibility verification are next.
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+.\run_pipeline.ps1
+```
 
-See docs/PROJECT_CHARTER.md, docs/DATA_POLICY.md, and docs/ROADMAP.md.
+Run the interactive dashboard:
+
+```powershell
+streamlit run web\app.py
+```
+
+See [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for detailed acquisition and processing instructions.
+
+## Key outputs
+
+- `outputs/figures/syria_green_watch_atlas.png` â€” six-panel spatial atlas.
+- `outputs/figures/syria_green_pulse_2001_2025.gif` â€” seasonal NDVI animation.
+- `outputs/reports/Syria_Green_Watch_Report.pdf` â€” concise research report.
+- `outputs/reports/national_winter_metrics.csv` â€” national seasonal indicators.
+- `docs/RESULTS.md` â€” concise results snapshot.
+- `web/index.html` â€” static portfolio website.
+- `web/app.py` â€” interactive Streamlit dashboard.
+
+## Method and quality control
+
+MOD13Q1 NDVI is scaled by 0.0001. The current conservative DetailedQA screen retains VI quality class 0, land/coast pixel classes, and excludes snow/ice and shadow flags. Valid 16-day observations are composited into pixel-wise Octoberâ€“April medians. The project retains a per-pixel valid-observation count and only estimates long-term trends where at least 12 winter seasons are valid.
+
+CHIRPS v3 monthly precipitation grids are summed over Octoberâ€“April. Rainfall and NDVI have different spatial resolutions and are compared only as national seasonal context; no pixel-scale equivalence or causal attribution is claimed.
+
+## Limitations
+
+- NDVI is a spectral vegetation indicator, not crop yield, biomass, soil moisture, or a direct land-degradation measurement.
+- Soil background, crop calendars, irrigation, terrain, phenology, and land-cover changes can influence NDVI.
+- CHIRPS is a blended gridded rainfall product, not a substitute for local gauge observations.
+- Catalogue scene counts and scene cloud percentages do not equal cloud-free pixel coverage.
+- Natural Earth country boundaries are generalized and not suitable for legal, cadastral, or fine-scale applications.
+- Landsat and Sentinel-2 inventories are candidate-scene audits; their pixel-level cross-validation is a separate follow-up task.
+
+## Repository structure
+
+- `src/` â€” acquisition, processing, analysis and report scripts.
+- `data/external/` â€” generalized Syria boundary and supporting external inputs.
+- `data/raw/` â€” local raw downloads (git-ignored).
+- `data/processed/` â€” local rasters (git-ignored).
+- `outputs/figures/` â€” release maps and animation.
+- `outputs/reports/` â€” release tables and PDF.
+- `docs/` â€” methods, policy, attribution, QA and status.
+- `web/` â€” static site and Streamlit dashboard.
+- `tests/` â€” automated project QA.
+
+## Attribution
+
+- MODIS Terra MOD13Q1.061: Didan (2021), NASA LP DAAC, [DOI](https://doi.org/10.5067/MODIS/MOD13Q1.061).
+- CHIRPS v3: Funk et al. (2026), *Scientific Data*, 13, 718, [DOI](https://doi.org/10.1038/s41597-026-07096-4).
+- See [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for full source and attribution notes.
+
+## License
+
+Project code and documentation are released under the MIT License. Third-party datasets retain their own terms and attribution requirements.
+
+

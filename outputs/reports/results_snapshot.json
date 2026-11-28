@@ -1,0 +1,16 @@
+{
+  "seasons": 24,
+  "greenest": {
+    "season": "2018-2019",
+    "ndvi": 0.28480175137519836
+  },
+  "lowest_ndvi": {
+    "season": "2007-2008",
+    "ndvi": 0.14663368463516235
+  },
+  "rainfall_vegetation_association": {
+    "n": 24,
+    "pearson": 0.6594114546953774,
+    "spearman": 0.5278260869565218
+  }
+}
