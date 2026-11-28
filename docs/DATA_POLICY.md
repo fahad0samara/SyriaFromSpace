@@ -10,7 +10,7 @@ Potential sources for evaluation (not yet acquired or validated):
 - MODIS vegetation products (NASA): consistent time-series products at coarser spatial resolution.
 - CHIRPS precipitation: rainfall context.
 - ERA5-Land: climate context where suitable.
-- ESA WorldCover: land-cover reference/context, not treated as ground truth.
+- ESA WorldCover 2021 v200: acquired and used as a fixed 2021 land-cover reference for stratifying MODIS NDVI; not a historical transition series.
 - Copernicus DEM or other openly licensed elevation data if terrain context is needed.
 - Open administrative boundaries, with source and license reviewed.
 

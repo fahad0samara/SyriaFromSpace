@@ -9,6 +9,7 @@ on:
       - 'outputs/reports/governorate_*'
       - 'docs/GOVERNORATE_ROBUSTNESS.md'
       - 'docs/SPATIAL_NDVI_TRENDS.md'
+      - 'docs/WORLDCOVER_STRATIFIED_NDVI.md'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -40,6 +41,11 @@ jobs:
           cp outputs/figures/syria_pixelwise_ndvi_late5_vs_early5.png site/assets/
           cp outputs/reports/governorate_spatial_trend_summary.csv site/assets/
           cp docs/SPATIAL_NDVI_TRENDS.md site/SPATIAL_NDVI_TRENDS.md
+          cp outputs/figures/syria_worldcover2021_landcover_modis_grid.png site/assets/
+          cp outputs/figures/ndvi_trend_by_worldcover_class.png site/assets/
+          cp outputs/reports/landcover_stratified_ndvi_summary.csv site/assets/
+          cp outputs/reports/syria_landcover_class_summary.csv site/assets/
+          cp docs/WORLDCOVER_STRATIFIED_NDVI.md site/WORLDCOVER_STRATIFIED_NDVI.md
           cp outputs/reports/national_winter_metrics.json site/assets/
           cp outputs/reports/national_winter_metrics.csv site/assets/
           cp outputs/reports/governorate_winter_metrics.json site/assets/

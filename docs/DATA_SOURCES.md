@@ -53,3 +53,13 @@
 - Local files and metadata: `data/external/hdx_cod_ab_syr/`.
 - Re-acquisition: `python src/fetch_governorate_boundaries.py`.
 - Processing: `python src/build_governorate_analysis.py`; see `docs/GOVERNORATE_ANALYSIS.md` for topology, zonal-statistics, and comparability caveats.
+
+## ESA WorldCover 2021
+- Producer: European Space Agency (ESA) WorldCover project.
+- Product: WorldCover 2021 v200, 10 m global land-cover map.
+- Access: Microsoft Planetary Computer STAC collection `esa-worldcover`; public Cloud Optimized GeoTIFF tiles.
+- DOI: https://doi.org/10.5281/zenodo.7254221
+- Licence: CC BY 4.0; retain ESA WorldCover attribution.
+- Use: fixed 2021 reference classes for stratifying the MODIS winter NDVI time series; not a historical land-cover transition record.
+- Processing: modal categorical aggregation from 10 m to the native MODIS sinusoidal grid; see `docs/WORLDCOVER_STRATIFIED_NDVI.md`.
+- Access date: 2026-11-28.

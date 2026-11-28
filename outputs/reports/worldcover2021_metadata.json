@@ -1,0 +1,39 @@
+{
+  "source": "ESA WorldCover 2021 v200",
+  "collection": "esa-worldcover",
+  "source_resolution_m": 10,
+  "target_grid": "MODIS sinusoidal grid matching Syria COD-AB MOD13Q1 composites",
+  "resampling": "modal categorical aggregation (Resampling.mode)",
+  "reference_year": 2021,
+  "tile_ids": [
+    "ESA_WorldCover_10m_2021_v200_N36E042",
+    "ESA_WorldCover_10m_2021_v200_N36E039",
+    "ESA_WorldCover_10m_2021_v200_N36E036",
+    "ESA_WorldCover_10m_2021_v200_N36E033",
+    "ESA_WorldCover_10m_2021_v200_N33E042",
+    "ESA_WorldCover_10m_2021_v200_N33E039",
+    "ESA_WorldCover_10m_2021_v200_N33E036",
+    "ESA_WorldCover_10m_2021_v200_N33E033",
+    "ESA_WorldCover_10m_2021_v200_N30E042",
+    "ESA_WorldCover_10m_2021_v200_N30E039",
+    "ESA_WorldCover_10m_2021_v200_N30E036",
+    "ESA_WorldCover_10m_2021_v200_N30E033"
+  ],
+  "output": "data\\processed\\worldcover2021_modis_grid\\ESA_WorldCover_2021_v200_modal_on_MODIS_grid.tif",
+  "class_codes": {
+    "10": "Tree cover",
+    "20": "Shrubland",
+    "30": "Grassland",
+    "40": "Cropland",
+    "50": "Built-up",
+    "60": "Bare / sparse vegetation",
+    "70": "Snow and ice",
+    "80": "Permanent water",
+    "90": "Herbaceous wetland",
+    "95": "Mangroves",
+    "100": "Moss and lichen"
+  },
+  "license": "CC BY 4.0",
+  "doi": "10.5281/zenodo.7254221",
+  "access_date": "2026-11-28"
+}
