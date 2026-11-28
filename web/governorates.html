@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Governorate-level winter NDVI and CHIRPS rainfall explorer for Syria.">
+<meta name="theme-color" content="#13241d">
+<title>Syria Governorate Explorer | Syria From Space</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+:root{--ink:#17231d;--muted:#68776d;--paper:#f5f6ef;--card:#fff;--green:#286344;--lime:#b6d66a;--line:#dce3d8;--dark:#13241d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+header{background:var(--dark);color:#f7f8ef;padding:22px max(22px,calc((100vw - 1120px)/2));display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+.brand{font:12px monospace;letter-spacing:.16em;color:#c6d7c8;text-transform:uppercase}header a{color:#e4edda;font-size:13px}
+main{max-width:1120px;margin:auto;padding:46px 22px 75px}.eyebrow{font:11px monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+h1{font-size:clamp(36px,6vw,66px);line-height:1;letter-spacing:-.055em;margin:14px 0 16px}h2{font-size:25px;letter-spacing:-.035em;margin:0 0 14px}
+.lede{font-size:17px;line-height:1.65;color:#536359;max-width:820px}.small{font-size:12px;color:var(--muted);line-height:1.7}
+.panel,.stat{background:var(--card);border:1px solid var(--line);border-radius:14px}.panel{padding:18px;margin-top:18px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.stat{padding:17px}.stat b{display:block;font-size:25px}.stat span{display:block;font:10px/1.6 monospace;color:var(--muted);text-transform:uppercase;margin-top:5px}
+.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0 14px}.controls label{font:11px monospace;text-transform:uppercase;color:var(--muted)}
+select{font:14px Arial;padding:11px 38px 11px 12px;border:1px solid var(--line);border-radius:8px;background:white;min-width:230px;color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.chart{min-height:350px}.map{width:100%;height:auto;display:block;border-radius:8px}
+a{color:var(--green)}.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px;min-width:700px}th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}th:nth-child(1),td:nth-child(1),th:nth-child(2),td:nth-child(2){text-align:left}thead th{font:10px monospace;text-transform:uppercase;color:var(--muted)}tbody tr:hover{background:#f7f9f5}.note{border-left:3px solid var(--lime);padding:12px 15px;background:#edf2e6;color:#46564a;line-height:1.65;font-size:13px;margin-top:18px}
+footer{background:var(--dark);color:#d7e0d6;padding:30px max(22px,calc((100vw - 1120px)/2));font-size:12px;line-height:1.8}
+@media(max-width:760px){main{padding-top:34px}.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.chart{min-height:310px}h2{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div class="brand">SYRIA FROM SPACE / GOVERNORATE EXPLORER</div><a href="index.html">← Back to Syria Green Watch</a></header>
+<main>
+<div class="eyebrow">Subnational analysis / ADM1</div>
+<h1>Fourteen governorates.<br><span style="color:var(--green)">Twenty-four winters.</span></h1>
+<p class="lede">Explore seasonal MODIS Terra vegetation signals and CHIRPS rainfall summaries by governorate from winter 2001–2002 to 2024–2025.</p>
+<div class="note">Boundary reference: HDX / OCHA Syria / UNCS COD-AB v02, CC BY 3.0 IGO (valid on 17 December 2020). These are administrative aggregation zones, not cadastral boundaries. This analysis uses a different country boundary source from the original national dashboard; do not directly compare the two sets of area-based summaries.</div>
+<div class="stats" id="summary-stats" aria-live="polite"><div class="stat"><b>14</b><span>Governorates</span></div><div class="stat"><b>24</b><span>Winter seasons</span></div><div class="stat"><b>—</b><span>Mean NDVI</span></div><div class="stat"><b>—</b><span>Mean rainfall</span></div></div>
+<section class="panel">
+<div class="eyebrow">Select a governorate</div>
+<div class="controls"><label for="governorate-select">Governorate</label><select id="governorate-select" disabled><option>Loading data…</option></select><span id="status" class="small" aria-live="polite">Loading the 24-season panel…</span></div>
+<div class="stats" id="governorate-stats"><div class="stat"><b>—</b><span>Mean NDVI · 24 winters</span></div><div class="stat"><b>—</b><span>Mean CHIRPS · mm</span></div><div class="stat"><b>—</b><span>NDVI trend · decade</span></div><div class="stat"><b>—</b><span>Rainfall–NDVI r</span></div></div>
+</section>
+<div class="grid">
+<section class="panel"><h2>Seasonal vegetation and rainfall</h2><div id="timeseries" class="chart" role="img" aria-label="Governorate seasonal mean NDVI and rainfall chart"></div><p class="small">MODIS mean NDVI is averaged over valid pixel centres inside the governorate. Rainfall is a cosine-latitude-weighted CHIRPS mean over cells with all seven monthly values.</p></section>
+<section class="panel"><h2>Rainfall and vegetation relationship</h2><div id="scatter" class="chart" role="img" aria-label="Scatter plot of governorate seasonal rainfall and NDVI"></div><p class="small">The correlation is descriptive, ecological and non-causal. It does not isolate rainfall effects from irrigation, crop calendars, land cover, soil background or other factors.</p></section>
+</div>
+<section class="panel"><h2>Latest winter: 2024–2025</h2><img class="map" src="assets/syria_governorate_ndvi_rainfall_2024_2025.png" alt="Two maps showing mean winter NDVI and CHIRPS October to April rainfall across Syria's 14 governorates"><p class="small">Governorate summaries of the latest winter. NDVI is a spectral vegetation indicator, not crop yield or biomass. CHIRPS is a blended gridded rainfall product.</p></section>
+<section class="panel"><h2>Latest winter governorate comparison</h2><div class="table-wrap"><table><thead><tr><th>Rank</th><th>Governorate</th><th>Mean NDVI</th><th>CHIRPS (mm)</th><th>MODIS valid pixels</th><th>CHIRPS 7/7 cells</th></tr></thead><tbody id="latest-table-body"></tbody></table></div><p class="small">Sorted by 2024-2025 mean NDVI. Pixel/cell shares describe valid raster-cell centres within each governorate mask, not geographic land-area coverage.</p></section>
+<section class="panel"><h2>Long-term governorate NDVI trends</h2><img class="map" src="assets/syria_governorate_ndvi_trends.png" alt="Horizontal bar chart of descriptive linear NDVI trends by governorate from 2001 to 2025"><p class="small">Ordinary least-squares slopes from 24 seasonal governorate means, expressed as NDVI change per decade. These are descriptive trends, not causal estimates.</p><div class="links"><a href="assets/governorate_winter_metrics.csv">Download 336-row seasonal metrics (CSV)</a><a href="assets/governorate_trends.csv">Download governorate trends (CSV)</a><a href="assets/governorate_winter_metrics.json">Download seasonal metrics (JSON)</a></div></section>
+</main>
+<footer><div class="brand">SYRIA FROM SPACE</div><p><a href="index.html">Syria Green Watch</a> | <a href="https://data.humdata.org/dataset/cod-ab-syr">HDX/OCHA COD-AB source</a> | <a href="https://github.com/fahad0samara/SyriaFromSpace/blob/main/docs/GOVERNORATE_ANALYSIS.md">Methods and limitations</a> · <a href="https://github.com/fahad0samara/SyriaFromSpace">Source repository</a></p><p>Data and methods are documented in the repository. Administrative boundaries retain the source provider's attribution and licence.</p></footer>
+<script>
+(async function(){
+ const status=document.getElementById('status'),select=document.getElementById('governorate-select');
+ const fmt=(v,n=3)=>Number.isFinite(Number(v))?Number(v).toFixed(n):'N/A';
+ const card=(value,label)=>'<div class="stat"><b>'+value+'</b><span>'+label+'</span></div>';
+ try{
+  const [mr,tr]=await Promise.all([fetch('assets/governorate_winter_metrics.json'),fetch('assets/governorate_trends.json')]);
+  if(!mr.ok||!tr.ok)throw new Error('Could not load governorate data assets.');
+  const rows=await mr.json(),trends=await tr.json();
+  if(!Array.isArray(rows)||rows.length!==336)throw new Error('Expected 336 governorate-season records.');
+  const names=[...new Set(rows.map(x=>x.adm1_name))].sort((a,b)=>a.localeCompare(b));
+  const meanNDVI=rows.reduce((s,x)=>s+Number(x.ndvi_mean),0)/rows.length;
+  const meanRain=rows.reduce((s,x)=>s+Number(x.chirps_area_weighted_mean_mm),0)/rows.length;
+  document.getElementById('summary-stats').innerHTML=[
+   card(names.length,'Governorates'),card(new Set(rows.map(x=>x.season)).size,'Winter seasons'),
+   card(fmt(meanNDVI),'Mean NDVI · all zones/seasons'),card(fmt(meanRain,1)+' mm','Mean rainfall · all zones/seasons')
+  ].join('');
+  select.replaceChildren();
+  names.forEach(name=>{
+   const r=rows.find(x=>x.adm1_name===name);
+   const option=document.createElement('option');
+   option.value=name;
+   option.textContent=name+' / '+(r.adm1_name_ar||'');
+   select.appendChild(option);
+  });
+  select.disabled=false;
+  const latestRows=rows.filter(x=>x.season==='2024-2025').sort((a,b)=>Number(b.ndvi_mean)-Number(a.ndvi_mean));
+  const tableBody=document.getElementById('latest-table-body');
+  latestRows.forEach((r,i)=>{
+   const tr=document.createElement('tr');
+   [String(i+1),r.adm1_name+' / '+(r.adm1_name_ar||''),fmt(r.ndvi_mean),fmt(r.chirps_area_weighted_mean_mm,1),fmt(r.modis_valid_pixel_share_pct,1)+'%',fmt(r.chirps_valid_cell_share_pct,1)+'%'].forEach(value=>{
+    const td=document.createElement('td');td.textContent=value;tr.appendChild(td);
+   });
+   tableBody.appendChild(tr);
+  });
+  const charts=!!window.Plotly;
+  function choose(name){
+   const data=rows.filter(x=>x.adm1_name===name).sort((a,b)=>a.season.localeCompare(b.season));
+   const t=trends.find(x=>x.adm1_name===name)||{};
+   const ndviMean=data.reduce((s,x)=>s+Number(x.ndvi_mean),0)/data.length;
+   const rainMean=data.reduce((s,x)=>s+Number(x.chirps_area_weighted_mean_mm),0)/data.length;
+   document.getElementById('governorate-stats').innerHTML=[
+    card(fmt(ndviMean),'Mean NDVI · 24 winters'),
+    card(fmt(rainMean,1)+' mm','Mean CHIRPS · 24 winters'),
+    card(fmt(t.ndvi_trend_per_decade,4),'NDVI trend · per decade'),
+    card(fmt(t.pearson_r_ndvi_chirps,3),'Rainfall–NDVI Pearson r')
+   ].join('');
+   if(charts){
+    const common={paper_bgcolor:'white',plot_bgcolor:'white',font:{family:'Arial',color:'#17231d'},margin:{l:55,r:55,t:28,b:65},xaxis:{gridcolor:'#edf0ea'},yaxis:{gridcolor:'#edf0ea'}};
+    Plotly.react('timeseries',[
+     {x:data.map(x=>x.season),y:data.map(x=>x.ndvi_mean),name:'Mean NDVI',type:'scatter',mode:'lines+markers',line:{color:'#286344',width:3},marker:{size:6}},
+     {x:data.map(x=>x.season),y:data.map(x=>x.chirps_area_weighted_mean_mm),name:'CHIRPS (mm)',type:'bar',yaxis:'y2',opacity:.28,marker:{color:'#9eb7c6'}}
+    ],{...common,height:350,legend:{orientation:'h',y:1.15},xaxis:{...common.xaxis,tickangle:-45},yaxis:{...common.yaxis,title:'Mean NDVI'},yaxis2:{title:'Rainfall (mm)',overlaying:'y',side:'right',showgrid:false},barmode:'overlay'},{responsive:true,displayModeBar:false});
+    Plotly.react('scatter',[{x:data.map(x=>x.chirps_area_weighted_mean_mm),y:data.map(x=>x.ndvi_mean),text:data.map(x=>x.season),type:'scatter',mode:'markers',marker:{size:10,color:'#286344',opacity:.75,line:{color:'#fff',width:1}},hovertemplate:'%{text}<br>Rainfall: %{x:.1f} mm<br>Mean NDVI: %{y:.3f}<extra></extra>'}],{...common,height:350,showlegend:false,xaxis:{...common.xaxis,title:'CHIRPS rainfall (mm)'},yaxis:{...common.yaxis,title:'Mean NDVI'}},{responsive:true,displayModeBar:false});
+   }
+   status.textContent=name+' · '+(data[0].adm1_name_ar||'')+' · '+data.length+' seasons loaded'+(charts?'':' · charts unavailable; summary remains available');
+  }
+  select.addEventListener('change',()=>choose(select.value));
+  if(!charts){
+   document.getElementById('timeseries').textContent='Charts unavailable because the chart library did not load.';
+   document.getElementById('scatter').textContent='Charts unavailable because the chart library did not load.';
+  }
+  choose(names[0]);
+ }catch(error){status.textContent='Governorate explorer unavailable: '+error.message;}
+})();
+</script>
+</body>
+</html>

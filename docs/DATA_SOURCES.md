@@ -42,3 +42,14 @@
 
 ## Access date
 - Catalogue and raster assets for the initial processing release were accessed on 2026-11-27.
+
+## Syrian administrative boundaries (COD-AB)
+- Source: Humanitarian Data Exchange (HDX), [Syrian Arab Republic – Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-syr).
+- Source contributors: OCHA Syria, United Nations Cartographic Section (UNCS), and partners.
+- Dataset version: v02; source-file valid-on date: 2020-12-17.
+- Levels in the source package: ADM0 (1), ADM1 (14 governorates), ADM2 (62 districts), ADM3 (272 sub-districts).
+- Licence: Creative Commons Attribution 3.0 IGO (CC BY 3.0 IGO); retain attribution to OCHA/UNCS and HDX.
+- Use: separate governorate-level aggregation track. It does not replace the Natural Earth Admin 0 outline used in the initial national release.
+- Local files and metadata: `data/external/hdx_cod_ab_syr/`.
+- Re-acquisition: `python src/fetch_governorate_boundaries.py`.
+- Processing: `python src/build_governorate_analysis.py`; see `docs/GOVERNORATE_ANALYSIS.md` for topology, zonal-statistics, and comparability caveats.

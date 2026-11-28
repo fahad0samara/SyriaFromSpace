@@ -6,6 +6,7 @@ on:
       - 'web/**'
       - 'outputs/figures/**'
       - 'outputs/reports/national_winter_metrics.*'
+      - 'outputs/reports/governorate_*'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -27,11 +28,18 @@ jobs:
         run: |
           mkdir -p site/assets
           cp web/index.html site/index.html
+          cp web/governorates.html site/governorates.html
           cp outputs/figures/syria_green_watch_atlas.png site/assets/
           cp outputs/figures/syria_chirps_anomaly_2024_2025.png site/assets/
           cp outputs/figures/syria_green_pulse_2001_2025.gif site/assets/
+          cp outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png site/assets/
+          cp outputs/figures/syria_governorate_ndvi_trends.png site/assets/
           cp outputs/reports/national_winter_metrics.json site/assets/
           cp outputs/reports/national_winter_metrics.csv site/assets/
+          cp outputs/reports/governorate_winter_metrics.json site/assets/
+          cp outputs/reports/governorate_winter_metrics.csv site/assets/
+          cp outputs/reports/governorate_trends.json site/assets/
+          cp outputs/reports/governorate_trends.csv site/assets/
           cp outputs/reports/Syria_Green_Watch_Report.pdf site/assets/
       - uses: actions/upload-pages-artifact@v3
         with:

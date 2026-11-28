@@ -47,3 +47,16 @@ streamlit run web\app.py
 
 
 For the complete ordered workflow on Windows, run `.\run_pipeline.ps1` from the project root after creating the virtual environment. Individual scripts can also be run separately when only one stage needs rebuilding.
+
+## Governorate-level analysis (separate COD-AB boundary track)
+
+After the MODIS tile composites and national baseline products are available, acquire the HDX/OCHA administrative boundary package and run the subnational workflow:
+
+```powershell
+python src\fetch_governorate_boundaries.py
+python src\build_modis_codab_winter.py
+python src\build_governorate_analysis.py
+python -m unittest discover -s tests -v
+```
+
+This workflow uses COD-AB ADM0/ADM1 v02 boundaries, not the Natural Earth outline used in the original national release. It rebuilds the 24 MODIS seasonal tile composites from original NDVI and DetailedQA COG acquisitions using COD-AB ADM0 clipping, then re-reads CHIRPS v3 monthly COG windows clipped to COD-AB ADM0. Successfully built CHIRPS seasonal rasters are cached under `data/processed/chirps_codab_winter/`. Read `docs/GOVERNORATE_ANALYSIS.md` before interpreting or comparing the subnational outputs.
