@@ -14,6 +14,7 @@ on:
       - 'docs/MODIS_LST_FULL_PERIOD_AUDIT.md'
       - 'docs/MODIS_LST_SPATIAL_ATLAS.md'
       - 'docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md'
+      - 'src/build_climate_intelligence_data.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -39,6 +40,7 @@ jobs:
           cp web/monthly-analysis.html site/monthly-analysis.html
           cp web/anomalies.html site/anomalies.html
           cp web/lst-analysis.html site/lst-analysis.html
+          cp web/climate-intelligence.html site/climate-intelligence.html
           cp -R web/assets/. site/assets/
           cp docs/MODIS_LST_FULL_PERIOD_AUDIT.md site/MODIS_LST_FULL_PERIOD_AUDIT.md
           cp docs/MODIS_LST_SPATIAL_ATLAS.md site/MODIS_LST_SPATIAL_ATLAS.md

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Interactive governorate-scale climate and Earth observation dashboard for Syria, combining MODIS vegetation, CHIRPS precipitation and MODIS land-surface temperature.">
+<meta name="theme-color" content="#13241d"><title>Syria Climate Intelligence | Syria From Space</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+:root{--ink:#17231d;--muted:#68776d;--paper:#f5f6ef;--card:#fff;--green:#286344;--lime:#b6d66a;--line:#dce3d8;--dark:#13241d;--blue:#6e9db2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Arial,Helvetica,sans-serif}
+header,footer{background:var(--dark);color:#f7f8ef;padding:25px max(22px,calc((100vw - 1200px)/2))}
+.brand,.eyebrow{font:11px monospace;letter-spacing:.16em;text-transform:uppercase}.brand{color:#c6d7c8}
+nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:14px;font-size:12px}nav a,footer a{color:#d9e9c4;text-decoration:none}
+main{max-width:1200px;margin:auto;padding:48px 22px 80px}h1{font-size:clamp(38px,6vw,70px);line-height:1;letter-spacing:-.055em;margin:18px 0}h2{font-size:25px;letter-spacing:-.035em;margin:0 0 8px}.lede{font-size:18px;color:#536359;max-width:820px}
+.meta,.small{font-size:12px;color:var(--muted);line-height:1.7}.meta{font-family:monospace;margin-top:20px}
+section{margin-top:42px}.panel,.stat{background:var(--card);border:1px solid var(--line);border-radius:15px}.panel{padding:18px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.stat{padding:18px}.stat b{display:block;font-size:27px;overflow-wrap:anywhere}.stat span{display:block;font:10px/1.5 monospace;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.controls{display:grid;grid-template-columns:repeat(3,minmax(160px,1fr));gap:12px;margin-bottom:15px}.controls label{font:11px monospace;text-transform:uppercase;color:var(--muted)}select{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);font:14px Arial}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.chart{min-height:390px}.note{background:#edf2e6;border-left:3px solid var(--lime);padding:13px 16px;color:#46564a;font-size:13px;margin:14px 0}.warning{background:#f8eee3;border-left:3px solid #c58b4c;padding:13px 16px;color:#634b31;font-size:13px;margin:14px 0}
+.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:9px;border-bottom:1px solid var(--line);text-align:left}th{font:10px monospace;text-transform:uppercase;color:var(--muted)}
+a{color:var(--green)}footer{font-size:12px;line-height:1.8}
+@media(max-width:760px){main{padding-top:34px}.stats{grid-template-columns:1fr 1fr}.controls,.grid{grid-template-columns:1fr}.chart{min-height:320px}h2{font-size:22px}}
+</style></head><body>
+<header><div class="brand">SYRIA FROM SPACE — AN OPEN EARTH OBSERVATION INITIATIVE</div><nav><a href="index.html">Main project</a><a href="governorates.html">Governorates</a><a href="monthly-analysis.html">Monthly analysis</a><a href="anomalies.html">Anomalies</a><a href="lst-analysis.html">Surface temperature</a><a href="#explorer">Climate intelligence</a><a href="#methods">Methods &amp; limitations</a></nav></header>
+<main>
+<div class="eyebrow">Integrated research dashboard / 01</div><h1>Syria Climate<br><span style="color:var(--green)">Intelligence.</span></h1>
+<p class="lede">Explore how winter vegetation, precipitation and land-surface temperature vary across Syria's 14 governorates. Choose a season and indicator, inspect the map, then follow one governorate through the 24-winter record.</p>
+<div class="meta">2001–02 TO 2024–25 / MODIS TERRA MOD13Q1 &amp; MOD11A2 / CHIRPS V3 / COD-AB ADM1 V02</div>
+<div class="stats"><div class="stat"><b>24</b><span>Winter seasons</span></div><div class="stat"><b>14</b><span>Governorates</span></div><div class="stat"><b>3</b><span>Earth observation signals</span></div><div class="stat"><b>336</b><span>Governorate-season records</span></div></div>
+<div class="note"><b>How to use:</b> Select a season and indicator to update the map. Click a governorate on the map or use the governorate selector to update its time series and quality profile.</div>
+<section id="explorer"><div class="eyebrow">01 / Interactive map explorer</div><h2>Where does the signal change?</h2>
+<div class="panel"><div class="controls">
+<label>Winter season<select id="season"><option>Loading…</option></select></label>
+<label>Indicator<select id="metric">
+<option value="ndvi_winter_mean">Winter NDVI</option>
+<option value="precipitation_monthly_mean_mm">Mean monthly precipitation</option>
+<option value="day_lst_strict_mean_c">Daytime surface temperature · Strict QA</option>
+<option value="night_lst_strict_mean_c">Nighttime surface temperature · Strict QA</option>
+<option value="day_strict_qa_pct_of_valid">Daytime Strict-QA acceptance</option>
+<option value="night_strict_qa_pct_of_valid">Nighttime Strict-QA acceptance</option>
+</select></label>
+<label>Governorate<select id="governorate"><option>Loading…</option></select></label>
+</div><div id="map" class="chart" role="img" aria-label="Interactive choropleth map of Syria's governorates"></div><p id="map-status" class="small" role="status" aria-live="polite">Loading governorate data…</p></div>
+</section>
+<section><div class="eyebrow">02 / Governorate profile</div><h2>One governorate, multiple signals</h2><div class="grid">
+<div class="panel"><h2 id="profile-title" style="font-size:19px">Selected governorate</h2><div id="series" class="chart" role="img" aria-label="Selected governorate indicator time series"></div><p class="small">The selected indicator is plotted across the 24 winter seasons. Missing or incomplete observations are not interpolated.</p></div>
+<div class="panel"><h2 style="font-size:19px">Observation quality and seasonal completeness</h2><div id="quality" class="chart" role="img" aria-label="Day and night strict quality assurance acceptance across seasons"></div><p class="small">Strict-QA acceptance is the share of valid LST retrieval observations passing the strict filter. Detailed-review values are a separate, more permissive pathway and are not substituted here.</p></div>
+</div></section>
+<section><div class="eyebrow">03 / Selected season summary</div><h2>Governorate comparison</h2><div class="panel tablewrap"><table><thead><tr><th>Governorate</th><th>NDVI</th><th>Precip. mm/month</th><th>Day LST °C</th><th>Night LST °C</th><th>Day QA %</th><th>Night QA %</th><th>Data</th></tr></thead><tbody id="summary"><tr><td colspan="8">Loading…</td></tr></tbody></table><p class="small">Precipitation is the mean monthly amount across October–April, not the seasonal total. LST is land-surface skin temperature, not 2-m air temperature.</p></div></section>
+<section id="methods"><div class="eyebrow">04 / Methods, coverage and limitations</div><h2>Read every signal with its quality context.</h2>
+<div class="warning"><b>Important LST limitation — Damascus:</b> strict-QA acceptance averages approximately 4.1% by day and 4.2% by night across the full period. Its Strict-QA temperature estimates and correlations require particular caution. This dashboard does not replace them with detailed-review values.</div>
+<div class="warning"><b>Incomplete winter:</b> 2022–23 contains one missing MODIS composite date (2022-10-16). All 14 governorate-season LST records remain flagged INCOMPLETE. No interpolation or replacement has been applied.</div>
+<div class="note"><b>Data definitions:</b> NDVI is a vegetation spectral index, not crop yield. CHIRPS is gridded precipitation and not a substitute for local rain gauges. MOD11A2 LST is surface skin temperature, not air temperature. MODIS 8-day QA does not guarantee every daily input independently passed the same QA criteria.</div>
+<div class="panel"><p><b>Vegetation:</b> MODIS Terra MOD13Q1.061, 16-day NDVI at 250 m nominal resolution; seasonal mean is derived from the monthly governorate winter summaries.</p><p><b>Precipitation:</b> CHIRPS v3, monthly gridded precipitation at 0.05°; displayed as mean monthly precipitation during October–April.</p><p><b>Land-surface temperature:</b> MODIS Terra MOD11A2.061, 8-day nominal 1 km day/night LST. Strict QA and detailed review remain separate pathways. The 2022-10-16 date is missing for both tiles.</p><p><b>Boundaries:</b> HDX/OCHA COD-AB Syria ADM1 v02. Analytical reference boundaries only; not a legal boundary determination.</p><p><b>Statistics:</b> Governorate and seasonal summaries are descriptive. No causal inference, significance testing or calibrated predictive model is presented.</p><p class="small">Download the combined data: <a href="assets/climate_intelligence/climate_intelligence.json">336 governorate-season records + boundaries (JSON)</a>. Full methods: <a href="MODIS_LST_FULL_PERIOD_AUDIT.md">LST full-period audit</a> · <a href="MODIS_LST_SPATIAL_ATLAS.md">Spatial atlas</a> · <a href="MODIS_LST_CLIMATE_ASSOCIATIONS.md">Climate association analysis</a> · <a href="https://github.com/fahad0samara/SyriaFromSpace">Source code</a></p></div>
+</section>
+</main><footer><div class="brand">SYRIA FROM SPACE</div><p>Independent open Earth-observation initiative. Interpret each map with its temporal coverage, quality filters and measurement limitations.</p></footer>
+<script>
+(async()=>{
+ const status=document.getElementById('map-status'),seasonSel=document.getElementById('season'),metricSel=document.getElementById('metric'),govSel=document.getElementById('governorate');
+ const fmt=(v,n=3)=>Number.isFinite(Number(v))?Number(v).toFixed(n):'—';
+ const metrics={
+  ndvi_winter_mean:{label:'Winter NDVI',unit:'NDVI',digits:3,scale:'YlGn',range:[0,0.65]},
+  precipitation_monthly_mean_mm:{label:'Mean monthly precipitation',unit:'mm/month',digits:1,scale:'Blues'},
+  day_lst_strict_mean_c:{label:'Daytime surface temperature · Strict QA',unit:'°C',digits:1,scale:'Inferno'},
+  night_lst_strict_mean_c:{label:'Nighttime surface temperature · Strict QA',unit:'°C',digits:1,scale:'Viridis'},
+  day_strict_qa_pct_of_valid:{label:'Daytime Strict-QA acceptance',unit:'%',digits:1,scale:'Blues',range:[0,100]},
+  night_strict_qa_pct_of_valid:{label:'Nighttime Strict-QA acceptance',unit:'%',digits:1,scale:'Blues',range:[0,100]}
+ };
+ try{
+  const res=await fetch('assets/climate_intelligence/climate_intelligence.json');
+  if(!res.ok)throw new Error('Data file HTTP '+res.status);
+  const data=await res.json(),rows=data.records,geo=data.geojson;
+  if(rows.length!==336||geo.features.length!==14)throw new Error('Unexpected record or boundary count.');
+  const seasons=[...new Set(rows.map(r=>r.winter_season))].sort();
+  const governors=[...geo.features].map(f=>({name:f.properties.adm1_name,code:f.properties.adm1_pcode})).sort((a,b)=>a.name.localeCompare(b.name));
+  seasonSel.innerHTML=seasons.map(s=>'<option>'+s+'</option>').join('');seasonSel.value='2024-25';
+  govSel.innerHTML=governors.map(g=>'<option value="'+g.code+'">'+g.name+'</option>').join('');govSel.value='SY08';
+  function current(){return rows.filter(r=>r.winter_season===seasonSel.value)}
+  function val(r,k){const x=r[k];return x===null||x===undefined?null:Number(x)}
+  function drawMap(){
+   const m=metrics[metricSel.value],rs=current(),z=rs.map(r=>val(r,metricSel.value));
+   const trace={type:'choropleth',geojson:geo,featureidkey:'properties.adm1_pcode',locations:rs.map(r=>r.adm1_pcode),z,zmin:m.range?.[0],zmax:m.range?.[1],colorscale:m.scale,marker:{line:{color:'#ffffff',width:1}},colorbar:{title:m.unit},customdata:rs.map(r=>[r.adm1_name,r.season_data_status,r.valid_months,r.day_strict_qa_pct_of_valid,r.night_strict_qa_pct_of_valid]),hovertemplate:'<b>%{customdata[0]}</b><br>'+m.label+': %{z:.2f} '+m.unit+'<br>Season status: %{customdata[1]}<br>Valid NDVI-rain months: %{customdata[2]}/7<br>Day QA: %{customdata[3]:.1f}% · Night QA: %{customdata[4]:.1f}%<extra></extra>'};
+   Plotly.react('map',[trace],{paper_bgcolor:'white',plot_bgcolor:'white',margin:{l:0,r:0,t:8,b:0},geo:{fitbounds:'locations',visible:false,showland:true,landcolor:'#f6f7f2',bgcolor:'white',showframe:false},height:500},{responsive:true,displayModeBar:false});
+   document.getElementById('map').on('plotly_click',ev=>{const code=ev.points[0].location;govSel.value=code;drawProfile();});
+   const valid=z.filter(Number.isFinite).length;
+   status.textContent=m.label+' · '+seasonSel.value+' · '+valid+'/14 governorates have values. '+(seasonSel.value==='2022-23'?'All LST records for this season are incomplete because one composite date is missing.':'');
+  }
+  function drawProfile(){
+   const gov=governors.find(g=>g.code===govSel.value),series=rows.filter(r=>r.adm1_pcode===gov.code).sort((a,b)=>a.winter_season.localeCompare(b.winter_season)),m=metrics[metricSel.value];
+   document.getElementById('profile-title').textContent=gov.name+' · '+m.label;
+   const trace={x:series.map(r=>r.winter_season),y:series.map(r=>val(r,metricSel.value)),type:'scatter',mode:'lines+markers',connectgaps:false,line:{color:'#286344',width:2.5},marker:{size:7,color:series.map(r=>r.season_data_status==='INCOMPLETE'?'#c58b4c':'#286344')},customdata:series.map(r=>[r.season_data_status,r.missing_dates]),hovertemplate:'%{x}<br>'+m.label+': %{y:.2f} '+m.unit+'<br>Status: %{customdata[0]}<br>Missing dates: %{customdata[1]}<extra></extra>'};
+   Plotly.react('series',[trace],{paper_bgcolor:'white',plot_bgcolor:'white',height:390,margin:{l:55,r:20,t:15,b:65},xaxis:{tickangle:-45,gridcolor:'#edf0ea'},yaxis:{title:m.unit,gridcolor:'#edf0ea'}},{responsive:true,displayModeBar:false});
+   const q=[{x:series.map(r=>r.winter_season),y:series.map(r=>val(r,'day_strict_qa_pct_of_valid')),name:'Day Strict QA',type:'scatter',mode:'lines+markers',line:{color:'#286344'},connectgaps:false},{x:series.map(r=>r.winter_season),y:series.map(r=>val(r,'night_strict_qa_pct_of_valid')),name:'Night Strict QA',type:'scatter',mode:'lines+markers',line:{color:'#6e9db2'},connectgaps:false}];
+   Plotly.react('quality',q,{paper_bgcolor:'white',plot_bgcolor:'white',height:390,margin:{l:55,r:20,t:15,b:65},legend:{orientation:'h',y:1.15},xaxis:{tickangle:-45,gridcolor:'#edf0ea'},yaxis:{title:'Strict-QA acceptance (%)',range:[0,100],gridcolor:'#edf0ea'}},{responsive:true,displayModeBar:false});
+  }
+  function drawTable(){
+   const rs=current().sort((a,b)=>a.adm1_name.localeCompare(b.adm1_name));
+   document.getElementById('summary').innerHTML=rs.map(r=>'<tr><td>'+r.adm1_name+'</td><td>'+fmt(r.ndvi_winter_mean)+'</td><td>'+fmt(r.precipitation_monthly_mean_mm,1)+'</td><td>'+fmt(r.day_lst_strict_mean_c,1)+'</td><td>'+fmt(r.night_lst_strict_mean_c,1)+'</td><td>'+fmt(r.day_strict_qa_pct_of_valid,1)+'</td><td>'+fmt(r.night_strict_qa_pct_of_valid,1)+'</td><td>'+(r.season_data_status==='INCOMPLETE'?'INCOMPLETE':'Complete')+'</td></tr>').join('');
+  }
+  function update(){drawMap();drawTable();drawProfile();}
+  seasonSel.addEventListener('change',update);metricSel.addEventListener('change',()=>{drawMap();drawProfile();});govSel.addEventListener('change',drawProfile);
+  update();
+  status.textContent='Loaded 336 governorate-season records and 14 COD-AB governorate geometries. Select a season and indicator to explore.';
+ }catch(e){status.textContent='Dashboard unavailable: '+e.message;}
+})();
+</script></body></html>
