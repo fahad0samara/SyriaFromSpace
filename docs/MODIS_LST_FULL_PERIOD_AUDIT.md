@@ -1,0 +1,73 @@
+# MOD11A2.061 Full-period Governorate LST Analysis — QA and Results Audit
+
+## Processing status
+- Product: Terra MODIS MOD11A2.061, 8-day LST composites.
+- Period: 24 winters, 2001–02 through 2024–25 (648 nominal composite dates).
+- COD-AB governorates: 14.
+- Expected and produced rows: 9,072 (648 dates × 14 governorates).
+- 647 dates have both tiles; one archive gap (2022-10-16) has both tiles missing, represented explicitly for all 14 governorsates.
+- Source statuses: COMPLETE=9,058 rows; MISSING_BOTH_TILES=14.
+- No duplicate date × governorate keys; each date group has exactly 14 rows.
+- All 14 governorate-season records for winter 2022–23 are marked INCOMPLETE due to the missing composite. Other 322 seasonal records are COMPLETE.
+- No interpolation or replacement of missing archive data was performed.
+
+## QA pathways
+**Strict QA:** mandatory QA bits 00, data quality 00, emissivity error <=01, LST error <=01.
+**Detailed-review sensitivity pathway:** mandatory QA bits 00 or 01, data quality 00, emissivity <=01, LST error <=01. This is not interchangeable with strict QA and is reported separately.
+- QA values read raw; QA zero is not treated as nodata.
+- LST raw values >=7500 were treated as valid retrievals; scale factor 0.02 K converted to Celsius.
+- Clear-sky flag zero is treated as fill/not a valid count; these flags indicate clear-sky conditions with valid LST retrievals, not independent cloud counts.
+- 8-day QC reflects a composite and does not guarantee all daily inputs were independently screened under the composite QC criteria.
+
+## Strict-QA acceptance, averaged across winters (percentage of valid LST observations)
+| Governorate | Day strict % | Night strict % |
+|---|---:|---:|
+| Damascus | 4.1 | 4.2 |
+| As-Sweida | 32.0 | 33.6 |
+| Aleppo | 35.2 | 44.6 |
+| Dar'a | 37.1 | 43.3 |
+| Idleb | 46.6 | 60.4 |
+| Hama | 48.4 | 57.2 |
+| Lattakia | 60.9 | 67.4 |
+| Ar-Raqqa | 61.8 | 77.4 |
+| Al-Hasakeh | 64.9 | 82.4 |
+| Tartous | 67.7 | 71.4 |
+| Quneitra | 73.5 | 80.9 |
+| Rural Damascus | 78.0 | 83.8 |
+| Homs | 80.3 | 86.9 |
+| Deir-ez-Zor | 81.2 | 92.9 |
+
+Damascus strict acceptance is persistently very low and should be treated as a major quality limitation. The detailed-review pathway recovers many observations but should not be used to erase this strict-QA limitation. No cause is assigned.
+
+## Descriptive seasonal trend results
+Theil–Sen slopes per decade (seasonal means; descriptive, no p-values):
+- Day strict LST: governorate range -0.219 to +0.711 °C/decade.
+- Night strict LST: +0.500 to +0.921 °C/decade across governorates.
+OLS slopes are also provided in the trend output; method agreement/disagreement should be assessed governorate-by-governorate rather than selecting one estimator.
+
+## Descriptive climate–vegetation associations
+- The seasonal merge was reconciled to the Oct–Apr season labels; 336 of 336 governorate-season rows matched.
+- Per-governorate Pearson and Spearman coefficients are computed across 24 seasons, without p-values or causal inference.
+- Averaging the per-governorate Pearson coefficients for daytime strict LST yielded approximately -0.255 with winter NDVI and -0.224 with mean monthly precipitation. These are simple averages of governorate coefficients, not pooled estimates and not inferential statistics. They are exploratory and must not be interpreted as causal or as evidence of a uniform national relationship.
+
+## Interpretation limitations
+- MOD11A2 measures land-surface skin temperature, not 2-m air temperature.
+- The series has one missing composite date (2022-10-16); the associated 2022–23 governorate-season records are flagged incomplete.
+- Strict QA rates vary markedly between governorates; Damascus is especially low.
+- MOD11A2's 8-day compositing/QA design and clear-sky sampling can introduce sampling effects.
+- Trends and anomalies are descriptive; no significance tests or causal claims.
+- The climate/NDVI associations are descriptive and may reflect land cover, elevation, seasonality, sampling, and other confounding influences.
+- No public website, manuscript, atlas, Git commit, or deployment has been updated by this audit.
+
+## Output files
+- `outputs/reports/modis_lst_8day_governorate_metrics.csv`
+- `outputs/reports/modis_lst_8day_governorate_metrics_cache.csv`
+- `outputs/reports/modis_lst_governorate_winter_summary.csv`
+- `outputs/reports/modis_lst_governorate_trends.csv`
+- `outputs/reports/modis_lst_governorate_winter_anomalies.csv`
+- `outputs/reports/modis_lst_climate_vegetation_merged.csv`
+- `outputs/reports/modis_lst_ndvi_precip_correlations.csv`
+- `outputs/reports/modis_lst_analysis_manifest.json`
+
+## Audit disposition
+**FULL SERIES PROCESSING: COMPLETE.** **ANALYSIS: COMPUTED; QA-QUALIFIED; NOT YET PUBLISHED.** A next-stage figure/map design and independent review of trend sensitivity, QA pathways, missing date handling, and anomalous low strict-QA areas are recommended before website integration.

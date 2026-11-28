@@ -1,0 +1,16 @@
+{
+  "input_rows": 9072,
+  "seasons": 24,
+  "governorates": 14,
+  "seasonal_rows": 336,
+  "expected_seasonal_rows": 336,
+  "missing_source_dates": 1,
+  "incomplete_season_governorate_rows": 14,
+  "outputs": [
+    "C:\\Users\\fahad\\Developer\\SyriaFromSpace\\outputs\\reports\\modis_lst_governorate_winter_summary.csv",
+    "C:\\Users\\fahad\\Developer\\SyriaFromSpace\\outputs\\reports\\modis_lst_governorate_trends.csv",
+    "C:\\Users\\fahad\\Developer\\SyriaFromSpace\\outputs\\reports\\modis_lst_governorate_winter_anomalies.csv",
+    "C:\\Users\\fahad\\Developer\\SyriaFromSpace\\outputs\\reports\\modis_lst_climate_vegetation_merged.csv",
+    "C:\\Users\\fahad\\Developer\\SyriaFromSpace\\outputs\\reports\\modis_lst_ndvi_precip_correlations.csv"
+  ]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Twenty-four winters of MODIS Terra land-surface temperature across 14 Syrian governorates, with explicit QA pathways and archive coverage.">
+<title>Land Surface Temperature | Syria From Space</title>
+<style>
+:root{--ink:#17231d;--muted:#68776d;--paper:#f5f6ef;--card:#fff;--green:#286344;--line:#dce3d8;--dark:#13241d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 Arial,Helvetica,sans-serif}
+header,footer{background:var(--dark);color:#f7f8ef;padding:24px max(22px,calc((100vw - 1120px)/2))}
+.brand,.eyebrow{font:11px monospace;letter-spacing:.16em;text-transform:uppercase}.brand{color:#c6d7c8}
+nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:14px;font-size:13px}nav a,footer a{color:#d9e9c4}
+main{max-width:1120px;margin:auto;padding:48px 22px 80px}h1{font-size:clamp(38px,6vw,68px);line-height:1.02;letter-spacing:-.05em;margin:18px 0}h2{font-size:25px;letter-spacing:-.03em;margin:0 0 10px}
+.lede{font-size:18px;color:#536359;max-width:850px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:34px 0}
+.stat,.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}.stat b{display:block;font-size:30px}.stat span,.small{font-size:12px;color:var(--muted)}
+section{margin-top:46px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.panel img{width:100%;height:auto;display:block;border-radius:8px}
+.note{background:#edf2e6;border-left:3px solid #b6d66a;padding:14px 17px;margin:18px 0;color:#46564a}
+.warning{background:#f6eee2;border-left:3px solid #bd8c42;padding:14px 17px;margin:18px 0;color:#59472f}
+a{color:var(--green)}table{border-collapse:collapse;width:100%;font-size:13px}td,th{text-align:left;padding:9px;border-bottom:1px solid var(--line)}th{font:11px monospace;text-transform:uppercase;color:var(--muted)}
+.downloads{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:720px){.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}main{padding-top:32px}}
+</style>
+</head>
+<body>
+<header><div class="brand">SYRIA FROM SPACE — AN OPEN EARTH OBSERVATION INITIATIVE</div><nav><a href="index.html">Main project</a><a href="governorates.html">Governorates</a><a href="monthly-analysis.html">Monthly climate & vegetation</a><a href="anomalies.html">Anomalies</a><a href="#methods">Methods & QA</a><a href="#data">Data</a></nav></header>
+<main>
+<div class="eyebrow">Research track 03 / MODIS Terra MOD11A2.061</div>
+<h1>Reading Syria’s<br><span style="color:var(--green)">surface heat signature.</span></h1>
+<p class="lede">An eight-day land-surface temperature record across 14 Syrian governorates and 24 winter seasons, from 2001–02 through 2024–25. Daytime and nighttime retrievals are assessed separately, with strict and detailed-review quality pathways reported side by side.</p>
+<div class="stats">
+<div class="stat"><b>24</b><span>Winter seasons</span></div><div class="stat"><b>14</b><span>COD-AB governorates</span></div><div class="stat"><b>9,072</b><span>Governorate-date records</span></div><div class="stat"><b>647/648</b><span>Dates with both tiles</span></div>
+</div>
+<div class="warning"><b>Coverage qualification.</b> Both LAADS tiles are missing for 16 October 2022. The date is explicitly retained as missing for all 14 governorates; the 2022–23 seasonal summaries are marked incomplete. No interpolation or gap filling was applied.</div>
+<section><div class="eyebrow">01 / Seasonal trend</div><h2>Day and night trends by governorate</h2><div class="panel"><img src="assets/lst/lst_theil_sen_trends_governorates.png" alt="Theil-Sen seasonal land-surface temperature trend slopes for daytime and nighttime by Syrian governorate"><p class="small">Theil–Sen slopes in °C per decade, based on seasonal Strict-QA means. Daytime slopes range from −0.219 to +0.711 °C/decade; nighttime slopes range from +0.500 to +0.921 °C/decade. These are descriptive estimates, not significance-tested trends.</p></div></section>
+<section><div class="eyebrow">02 / Seasonal variability</div><h2>When did surface temperature depart from its own baseline?</h2><div class="panel"><img src="assets/lst/lst_day_anomaly_heatmap.png" alt="Heatmap of standardized daytime land-surface temperature anomalies by governorate and winter season"><p class="small">Daytime anomaly z-scores are standardized within each governorate across the study period. They are relative to this study-period distribution, not an independent WMO climate normal.</p></div></section>
+<section><div class="eyebrow">03 / Observation quality</div><h2>Strict QA and detailed review are not interchangeable</h2><div class="panel"><img src="assets/lst/lst_qa_acceptance_governorates.png" alt="Comparison of strict and detailed-review MODIS LST QA acceptance percentages by governorate"><p class="small">Acceptance percentages are averaged across winter seasons and shown separately for day/night and strict/detailed-review pathways. The detailed-review pathway admits mandatory QA class 01 under additional detailed-QA constraints; it is a sensitivity pathway, not a replacement for strict QA.</p></div>
+<div class="warning"><b>Damascus has a persistent strict-QA limitation.</b> Mean strict acceptance is about 4.1% by day and 4.2% by night, despite high LST availability. The detailed-review pathway recovers many observations, but this does not remove the strict-QA limitation. No cause is assigned.</div></section>
+<section><div class="eyebrow">04 / Interpretation</div><h2>What the surface temperature signal can — and cannot — tell us</h2><div class="grid">
+<div class="panel"><h2>What is measured</h2><p class="small">MOD11A2 measures land-surface skin temperature, not 2-m air temperature. It describes the radiometric temperature of the surface under clear-sky retrieval conditions and is affected by land cover, emissivity, view geometry, terrain and sampling.</p></div>
+<div class="panel"><h2>What is not inferred</h2><p class="small">These results do not directly measure heat stress, drought impact, soil moisture, evapotranspiration, crop yield or causal vegetation response. No causal attribution or statistical significance claims are made.</p></div></div></section>
+<section id="methods"><div class="eyebrow">05 / Methods and QA</div><h2>Transparent processing rules</h2><div class="panel">
+<p><b>Source:</b> Terra MODIS MOD11A2 Collection 6.1, 8-day composites, LAADS DAAC archive. Product DOI <a href="https://doi.org/10.5067/MODIS/MOD11A2.061">10.5067/MODIS/MOD11A2.061</a>.</p>
+<p><b>Strict QA:</b> mandatory QA=00; data quality=00; emissivity error bits ≤01; LST error bits ≤01.</p>
+<p><b>Detailed-review sensitivity:</b> mandatory QA=00 or 01, while retaining data quality=00, emissivity error ≤01 and LST error ≤01. Results are never merged with strict QA.</p>
+<p><b>Scaling:</b> LST raw values ≥7500, scale factor 0.02 K/unit, converted to °C. Raw QA zero is a valid best-quality flag, not nodata. Clear-sky flag zero is a fill value, not a zero-day count.</p>
+<p><b>Composite limitation:</b> MOD11A2 is an 8-day composite. Its QA reflects the composite process and does not guarantee that every daily input was independently screened to the same standard.</p>
+<p><b>Administrative units:</b> HDX/OCHA COD-AB Syria ADM1 v02, 14 governorates. Analytical reference boundaries, not a legal boundary determination.</p>
+<p><b>Seasonal status:</b> 322 governorate-season records are complete and 14 are incomplete because of the single missing 2022-10-16 composite. No missing values are interpolated.</p>
+</div></section>
+<section id="data"><div class="eyebrow">06 / Reproducibility</div><h2>Data and analysis files</h2><div class="panel"><div class="downloads">
+<a href="assets/lst/modis_lst_governorate_winter_summary.csv">Seasonal governorate summary (CSV)</a>
+<a href="assets/lst/modis_lst_governorate_trends.csv">Trend estimates (CSV)</a>
+<a href="assets/lst/modis_lst_governorate_winter_anomalies.csv">Seasonal anomalies (CSV)</a>
+<a href="assets/lst/modis_lst_ndvi_precip_correlations.csv">LST–NDVI–rainfall correlations (CSV)</a>
+<a href="MODIS_LST_FULL_PERIOD_AUDIT.md">Full-period audit note</a>
+<a href="MODIS_LST_8DAY_PROCESSING_METHOD.md">Processing method</a>
+<a href="https://github.com/fahad0samara/SyriaFromSpace">Source repository</a>
+</div><p class="small">The raw HDF archive is not bundled with the public site. Reproducible acquisition and processing scripts are maintained in the repository; access credentials are stored locally and are not published.</p></div></section>
+</main>
+<footer><div class="brand">SYRIA FROM SPACE</div><p>Independent open Earth-observation initiative. MODIS data retain NASA/LP DAAC and LAADS attribution; consult source-product terms and documentation.</p><p><a href="https://github.com/fahad0samara/SyriaFromSpace">GitHub repository</a></p></footer>
+</body></html>

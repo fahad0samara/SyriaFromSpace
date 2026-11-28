@@ -1,0 +1,31 @@
+{
+  "product": "MOD11A2.061",
+  "source": "NASA LAADS DAAC API-V2 archive search plus direct archive fallback",
+  "winter_seasons": "2001-02 through 2024-25",
+  "expected_dates": 648,
+  "expected_tile_granules": 1296,
+  "http_200_dates": 648,
+  "http_failed_dates": 0,
+  "dates_with_both_tiles": 647,
+  "dates_missing_any_tile": 1,
+  "granules_found": 1294,
+  "missing_tile_records": 2,
+  "remaining_duplicate_tile_groups": 0,
+  "remaining_duplicate_extra_files": 0,
+  "missing_records": [
+    {
+      "season": "2022-23",
+      "date": "2022-10-16",
+      "tile": "h20v05",
+      "error": ""
+    },
+    {
+      "season": "2022-23",
+      "date": "2022-10-16",
+      "tile": "h21v05",
+      "error": ""
+    }
+  ],
+  "csv": "outputs\\reports\\mod11a2_laads_inventory_2001_2025.csv",
+  "cache": "outputs\\reports\\mod11a2_laads_inventory_cache.jsonl"
+}

@@ -12,3 +12,5 @@ streamlit
 plotly
 folium
 reportlab
+pyhdf==0.11.7
+scipy
