@@ -37,6 +37,7 @@
   const governors=[...new Set(qualified.map(x=>x.adm1_name))].sort((a,b)=>a.localeCompare(b));
   const seasons=[...new Set(qualified.map(x=>x.season_label))].sort();
   governors.forEach(name=>govSelect.add(new Option(name,name)));
+  govSelect.value=governors[0];
   seasons.forEach(season=>seasonSelect.add(new Option(season,season)));
   govSelect.disabled=false;seasonSelect.disabled=false;
   seasonSelect.value=seasons[seasons.length-1];
