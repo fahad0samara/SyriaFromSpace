@@ -1,0 +1,15 @@
+macro_region,adm1_name,n_cells,n_ever_ge500,share_ever_ge500
+Northern and northeastern interior,Al-Hasakeh,933,0,0.0
+Northern and northeastern interior,Aleppo,800,0,0.0
+Northern and northeastern interior,Ar-Raqqa,699,0,0.0
+Northern and northeastern interior,Deir-ez-Zor,998,0,0.0
+Southern highlands and Damascus basin,As-Sweida,247,0,0.0
+Southern highlands and Damascus basin,Damascus,5,0,0.0
+Southern highlands and Damascus basin,Dar'a,146,0,0.0
+Southern highlands and Damascus basin,Quneitra,65,0,0.0
+Southern highlands and Damascus basin,Rural Damascus,1023,0,0.0
+Western coastal and upland belt,Hama,441,51,0.11564625850340136
+Western coastal and upland belt,Homs,1689,2,0.0011841326228537595
+Western coastal and upland belt,Idleb,215,11,0.05116279069767442
+Western coastal and upland belt,Lattakia,94,85,0.9042553191489362
+Western coastal and upland belt,Tartous,73,57,0.7808219178082192

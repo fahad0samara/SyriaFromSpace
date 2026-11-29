@@ -584,3 +584,75 @@ This strengthens the interpretation that the southern 2018?19 CHIRPS/IMERG rever
 - Leave-one-month-out analysis: `src/analyze_terrain_macroregion_leave_one_month_out.py`
 - Full omission-level results: `outputs/reports/terrain_macroregion_event_period_leave_one_month_out.csv`
 - Episode/region/pair summary: `outputs/reports/terrain_macroregion_event_period_leave_one_month_out_summary.csv`
+
+
+## Full-Syria CHIRPS?IMERG regional comparison: all 7,428 grid cells
+
+### Scope and spatial assignment
+
+The earlier three-product regional comparison used 76 common CHIRPS/NASA POWER locations. This extension uses the full CHIRPS grid represented in the 15-month CHIRPS?IMERG event-panel: **7,428 unique Syrian CHIRPS cell centres and 111,420 cell-month records**. IMERG Final V07B monthly mean precipitation rate was extracted at the nearest IMERG grid centre to each CHIRPS cell centre and converted to monthly accumulation using the exact calendar-month hours. The 15 months are the same selected windows as before: October 2002?April 2003, December 2012, and October 2018?April 2019.
+
+Each CHIRPS cell centre was assigned once to an OCHA/HDX COD-AB ADM1 polygon using point-in-polygon. All 7,428 centres were assigned exactly once. The three macroregions are the same exploratory administrative groupings used for the 76-site analysis; they are not official geomorphic or climate regions. Counts are west/coastal-upland 2,512, north/northeast 3,430, and south/Damascus 1,486. Grid-cell centre assignment is not fractional polygon-area clipping. Approximate area weighting uses cos(latitude); both equal-cell and area-weighted medians are reported to show that the weighting choice has little effect on the main median ratios.
+
+This is a CHIRPS?IMERG full-grid comparison only. MERRA-2 remains a coarser common-location comparator and is not upsampled or represented as a native 0.1-degree grid.
+
+### Pooled 15-month regional comparison
+
+| Macroregion | Cells | Median cell CHIRPS/IMERG ratio | Area-weighted median ratio | Median cell difference (mm) | Ratio of area-weighted mean precipitation |
+|---|---:|---:|---:|---:|---:|
+| West / coastal-upland | 2,512 | 0.778 | 0.778 | ?10.45 | 0.845 |
+| North / northeast | 3,430 | 0.858 | 0.857 | ?7.81 | 0.823 |
+| South / Damascus | 1,486 | 0.952 | 0.953 | ?1.25 | 0.868 |
+
+The median cell ratio is below 1 in all three regions over the selected 15-month set, and the ratio of area-weighted mean precipitation is also below 1 in all three. These are different estimands: a median across cell-level ratios describes the typical grid cell, while the ratio of spatially averaged precipitation is sensitive to the upper tail of the rainfall distribution. Median monthly spatial Pearson correlations between the two products were 0.827 in the west, 0.821 in the north/northeast, and 0.759 in the south/Damascus (monthly ranges 0.324?0.940, 0.492?0.961, and 0.200?0.884 respectively). Spatial correlation describes pattern correspondence, not agreement in rainfall magnitude.
+
+### Contrasts across the three selected episodes
+
+| Macroregion | 2002?03 (7 months) | December 2012 (1 month) | 2018?19 (7 months) |
+|---|---:|---:|---:|
+| West / coastal-upland | 0.683 | 0.468 | 0.943 |
+| North / northeast | 0.926 | 0.553 | 0.838 |
+| South / Damascus | 0.831 | 0.514 | 1.185 |
+
+Values are the median across cells of each cell's median monthly CHIRPS/IMERG ratio within the episode. The southern 2018?19 window is the only region-episode with a median cell ratio above 1. This is consistent in direction with the earlier 76-site result, but the full-grid median (1.185) is not numerically identical to the sparse-site estimate (1.193).
+
+A notable distributional contrast occurs in the western region in December 2012: the median cell ratio is **0.468**, but the ratio of area-weighted mean precipitation is **1.062**. A small number of very wet CHIRPS cells can dominate the regional mean even while the typical cell has a lower CHIRPS estimate than IMERG. Therefore, neither a single ratio nor a single summary statistic adequately describes the event's spatial distribution.
+
+### Spatial-block sensitivity
+
+The table below gives 1-degree occupied-block resampling results. Each block contributes one median of its cell-level episode ratios; 10,000 bootstrap replicates resample occupied blocks. This is a spatial heterogeneity/sensitivity diagnostic, not a formal population confidence interval. The point estimate in this table is the median of block medians, which is deliberately distinguished from the median across all cells in the episode table above.
+
+| Macroregion | Episode | Occupied 1? blocks | Median of block medians | Block-bootstrap 95% sensitivity range |
+|---|---|---:|---:|---:|
+| West / coastal-upland | 2002?03 | 16 | 0.798 | 0.705?0.902 |
+| North / northeast | 2002?03 | 19 | 0.978 | 0.812?1.019 |
+| South / Damascus | 2002?03 | 10 | 0.766 | 0.691?1.169 |
+| West / coastal-upland | Dec 2012 | 16 | 0.437 | 0.177?0.918 |
+| North / northeast | Dec 2012 | 19 | 0.656 | 0.340?0.890 |
+| South / Damascus | Dec 2012 | 10 | 0.738 | 0.353?0.975 |
+| West / coastal-upland | 2018?19 | 16 | 0.967 | 0.918?1.152 |
+| North / northeast | 2018?19 | 19 | 0.865 | 0.786?0.966 |
+| South / Damascus | 2018?19 | 10 | 1.186 | 0.994?1.356 |
+
+At 1-degree blocks, the December 2012 ranges are below 1 in all three regions; the 2018?19 north/northeast range is also below 1. The western 2018?19 and southern 2018?19 ranges cross or touch 1, so the corresponding point estimates should not be read as spatially uniform contrasts. Coarser 2-degree analyses contain only 4?8 occupied blocks per region and produce much wider ranges; fine-grid cell counts do not substitute for independent spatial clusters.
+
+### High-CHIRPS recurrence cells and their location
+
+The flag `ever_chirps_ge500` was computed from the full 168-month CHIRPS monthly raster series, not just the 15 selected months. All **206 cells** that reached at least 500 mm in one or more available months lie within the western coastal/upland macroregion: 85 in Lattakia, 57 in Tartous, 51 in Hama, 11 in Idleb, and 2 in Homs. This spatial concentration is consistent with the earlier pixel/terrain investigation, but the CHIRPS?IMERG event-window comparison is not independent validation and does not establish which product is closer to observed rainfall.
+
+### Limitations
+
+The 15 months were selected around CHIRPS extremes; they are not a random or climatologically representative sample. December 2012 is a single month, not a seasonal composite. IMERG is sampled by nearest neighbour at CHIRPS cell centres; grid geometry and retrieval algorithms differ. Approximate area weights use cos(latitude), and administrative assignment uses cell centres rather than fractional intersections. CHIRPS and IMERG are satellite/reanalysis-informed products, not gauge truth. No in-situ gauge validation, error attribution, or universal correction factor is established.
+
+### Reproducibility outputs
+
+- Full-grid regional analysis: `src/analyze_chirps_imerg_full_syria_macroregions.py`
+- Spatial-block sensitivity: `src/bootstrap_chirps_imerg_full_syria_macroregions.py`
+- Regional cell assignments and metrics: `outputs/reports/chirps_imerg_full_syria_regional_cell_summary.csv`
+- Regional episode summary: `outputs/reports/chirps_imerg_full_syria_regional_episode_summary.csv`
+- Monthly spatial correlations: `outputs/reports/chirps_imerg_full_syria_regional_monthly_metrics.csv`
+- ADM1 counts: `outputs/reports/chirps_imerg_full_syria_regional_adm1_counts.csv`
+- Spatial-block sensitivity: `outputs/reports/chirps_imerg_full_syria_regional_spatial_block_sensitivity.csv`
+- Episode cell-level table used by the bootstrap: `outputs/reports/chirps_imerg_full_syria_regional_episode_cells.csv`
+- Cell-ratio map: `outputs/figures/chirps_imerg_full_syria_regional_cell_ratio_map.png`
+- Episode comparison figure: `outputs/figures/chirps_imerg_full_syria_regional_episode_ratios.png`
