@@ -563,3 +563,24 @@ The most defensible cross-episode pattern is that IMERG is higher than MERRA-2 a
 - Cross-episode consistency table: `outputs/reports/terrain_macroregion_three_product_event_period_consistency.csv`
 - Episode block sensitivity: `outputs/reports/terrain_macroregion_event_period_spatial_block_sensitivity.csv`
 - Figure: `outputs/figures/terrain_macroregion_event_period_stability.png`
+
+
+## Leave-one-month-out sensitivity within the seven-month episodes
+
+To check whether an individual month drives the seven-month episode contrasts, the 2002?03 and 2018?19 windows were each recalculated seven times, omitting one month at a time. For each omission, monthly ratios were first reduced to one median ratio per site across the remaining six months, then summarized as the median across sites. This is a month-influence diagnostic, not a new independent sample. December 2012 was not eligible because it contains only one selected month.
+
+### Findings
+
+- The 2002?03 direction was unchanged under all seven omissions for all three product pairs in all three macroregions. For example, CHIRPS/IMERG remained below 1 in the west (0.616?0.831), north/northeast (0.830?0.975), and south/Damascus (0.630?0.896); CHIRPS/MERRA-2 and IMERG/MERRA-2 remained above 1 in each grouping.
+- In 2018?19, the southern CHIRPS/IMERG reversal is robust to every single-month omission: the full-window median ratio was 1.193 and the seven leave-one-out estimates ranged 1.079?1.259, all above 1.
+- In the north/northeast, 2018?19 CHIRPS/MERRA-2 is month-sensitive: the full-window ratio was 0.882, but leave-one-out estimates ranged 0.804?1.021; three of seven omissions produced a ratio above 1.
+- In the west, 2018?19 CHIRPS/MERRA-2 was also borderline: full-window ratio 1.138, leave-one-out range 0.989?1.277, with six of seven estimates above 1.
+- IMERG/MERRA-2 remained above 1 under every omission in both seven-month episodes and all three macroregions.
+
+This strengthens the interpretation that the southern 2018?19 CHIRPS/IMERG reversal is not caused by a single month, while some CHIRPS/MERRA-2 episode contrasts depend on which month is included. It does not remove the selection bias from choosing the episodes around CHIRPS extremes, nor the limitations of the 76-site sample and the absence of gauge validation.
+
+### Reproducibility outputs
+
+- Leave-one-month-out analysis: `src/analyze_terrain_macroregion_leave_one_month_out.py`
+- Full omission-level results: `outputs/reports/terrain_macroregion_event_period_leave_one_month_out.csv`
+- Episode/region/pair summary: `outputs/reports/terrain_macroregion_event_period_leave_one_month_out_summary.csv`
