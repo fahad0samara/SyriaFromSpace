@@ -48,6 +48,10 @@ jobs:
           cp web/atlas-interactive.html site/atlas-interactive.html
           cp web/winter-story.html site/winter-story.html
           cp web/drought-watch.html site/drought-watch.html
+          cp web/monthly-events.html site/monthly-events.html
+          cp outputs/reports/monthly_joint_drought_events.csv site/assets/monthly_joint_drought_events.csv
+          cp outputs/reports/monthly_joint_drought_events_sensitivity.csv site/assets/monthly_joint_drought_events_sensitivity.csv
+          cp outputs/reports/monthly_joint_drought_summary.csv site/assets/monthly_joint_drought_summary.csv
           cp outputs/reports/drought_joint_events.csv site/assets/drought_joint_events.csv
           mkdir -p site/assets/atlas
           cp outputs/atlas/Syria_Climate_Atlas_2001-2025.pdf site/assets/atlas/
