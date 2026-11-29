@@ -39,6 +39,7 @@ jobs:
         run: |
           mkdir -p site/assets
           cp web/index.html site/index.html
+          cp web/favicon.ico site/favicon.ico
           cp web/governorates.html site/governorates.html
           cp web/monthly-analysis.html site/monthly-analysis.html
           cp web/anomalies.html site/anomalies.html
