@@ -38,7 +38,7 @@
    const bar={type:'bar',x:sorted.map(x=>x.r.adm1_name),y:sorted.map(x=>isJoint?1:x.z),marker:{color:isJoint?sorted.map(x=>['#7f2525','#c58b4c','#d9b66a','#b6d66a'][x.z]||'#d9ded8'):undefined},customdata:sorted.map(x=>[x.r.valid_months,x.r.ndvi_seasonal_zscore,x.r.precipitation_seasonal_zscore,isJoint?(classLabels[classOrder.indexOf(x.r.combined_signal)]||'Insufficient data'):'']),hovertemplate:'<b>%{x}</b><br>'+(isJoint?'Signal: %{customdata[3]}':'Z-score: %{y:.2f}')+'<br>Valid months: %{customdata[0]}/7<br>NDVI z: %{customdata[1]:.2f}<br>Rainfall z: %{customdata[2]:.2f}<extra></extra>',type:'bar'};
    Plotly.react('bar',[bar],{height:Math.max(330,$('bar').clientHeight),margin:{b:105,l:55,r:15,t:15},xaxis:{tickangle:-35,automargin:true},yaxis:isJoint?{visible:false,range:[0,1.15]}:{title:'Seasonal z-score',zeroline:true},paper_bgcolor:'white',plot_bgcolor:'white',font:{family:'Arial,sans-serif',color:'#17231d'}},{responsive:true,displayModeBar:false});
    const valid=current.filter(r=>Number.isFinite(r.ndvi_seasonal_zscore)&&Number.isFinite(r.precipitation_seasonal_zscore)).length;
-   $('status').textContent=(current.length!==14?'Incomplete season - ':'')+season+' - '+valid+'/14 paired anomaly records; missing values shown without interpolation.';
+   $('status').textContent=(current.length!==14?'Incomplete season - ':'')+season+' - '+valid+'/14 paired anomaly records; gray polygons mark insufficient paired data (no interpolation).';
   }
   seasonInput.addEventListener('input',draw);metricInput.addEventListener('change',draw);
   window.addEventListener('resize',()=>{if(window.Plotly){Plotly.Plots.resize('map');Plotly.Plots.resize('bar')}});
