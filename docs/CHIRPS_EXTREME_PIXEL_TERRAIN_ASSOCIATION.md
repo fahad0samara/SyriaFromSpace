@@ -714,3 +714,14 @@ For maximum CHIRPS monthly precipitation, the paired median difference was 78.2 
 The matching analysis is exploratory: its greedy selection algorithm, eligibility thresholds, spatial clustering, and few occupied coarse blocks constrain interpretation. The DEM-derived slope metric uses a geographic-grid approximation, and neither the CHIRPS extreme flag nor the terrain contrast establishes physical causation or gauge-observed rainfall.
 
 Reproducibility: src/analyze_chirps_spatial_matched_controls.py; bootstrap script src/analyze_chirps_extreme_matched_pair_bootstrap.py; outputs outputs/reports/chirps_extreme_spatial_matched_controls.csv, outputs/reports/chirps_extreme_matched_pair_bootstrap_summary.csv, and outputs/reports/chirps_extreme_matched_pair_spatial_block_bootstrap.csv.
+
+
+## Threshold robustness of the terrain association (terrain-available grid subset)
+
+Threshold sensitivity was assessed using the terrain-available cell table (377 cells; not the complete Syria precipitation grid), classifying each cell by its maximum monthly CHIRPS value in the analysis record. Event counts in this subset were 377, 294, 206, 131 and 82 for 300, 400, 500, 600 and 700 mm, respectively. The subset count at 300 mm differs from the broader precipitation-only catalogue because this analysis requires terrain data at the cell.
+
+Median slope in event cells rose from 7.47 degrees at 300 mm to 10.17, 12.66, 14.98 and 16.08 degrees at 400, 500, 600 and 700 mm. Median slopes of the respective non-event cells were 1.72, 1.77, 2.07, 2.37 and 2.50 degrees. Thus the descriptive slope contrast increases across the threshold series in this subset. Median elevation differences were not monotonic: event minus non-event median elevations were −117.3 m, −101.8 m, −31.0 m, +109.4 m and +261.9 m, respectively.
+
+Spatial block resampling of the slope contrast yielded positive ranges at all thresholds for 0.25-, 0.5- and 1-degree block widths. However, coarse aggregation has very few occupied blocks (as few as 2–4 per group at 1 degree), and this bootstrap is not a formal spatial population inference. The terrain-available sample, threshold selection, CHIRPS-only event classification, and block-count limitations remain. The finding is an association within this subset, not evidence of orographic causation, nor independent precipitation validation.
+
+Reproducibility: src/analyze_chirps_threshold_terrain_sensitivity.py and src/bootstrap_chirps_threshold_terrain_sensitivity.py; outputs outputs/reports/chirps_threshold_terrain_summary.csv and outputs/reports/chirps_threshold_terrain_spatial_block_sensitivity.csv.
