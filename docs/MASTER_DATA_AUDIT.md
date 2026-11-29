@@ -1,6 +1,6 @@
 # Master Data Audit — Syria From Space
 
-Generated: 2026-11-29 13:20 UTC
+Generated: 2026-11-29 13:28 UTC
 
 ## Scope and interpretation
 
@@ -11,20 +11,20 @@ Files larger than 512 MiB are listed but not hashed by this run; smaller files h
 
 | Area | Files | Size (MiB) |
 |---|---:|---:|
-| data/ | 1632 | 3013.56 |
-| outputs/ | 176 | 119.42 |
+| data/ | 1647 | 3019.11 |
+| outputs/ | 177 | 121.54 |
 | docs/ | 37 | 0.15 |
 | src/ | 82 | 0.42 |
 | tests/ | 12 | 0.02 |
 | web/ | 65 | 28.18 |
 
-Total inventoried files: **2004**
+Total inventoried files: **2020**
 
 Detailed inventory: outputs/reports/master_data_inventory.csv
 
 ## Repository state at audit time
 
-Git status entries: **30**. Existing modified/untracked files are preserved and are not altered by this inventory.
+Git status entries: **24**. Existing modified/untracked files are preserved and are not altered by this inventory.
 
 ## Scientific readiness boundaries
 
@@ -45,7 +45,7 @@ This check verifies file readability and metadata structure only; it does not re
 
 ## Pixel-value screening
 
-A full-band screening scan covered 1,546 GeoTIFFs under data/processed/ and approximately 2.344 billion valid pixels. Its CSV/JSON outputs are retained as a pre-MODIS-correction baseline. A dedicated post-rebuild MODIS temporal-weight audit subsequently checked all 336 VALID_DAYS rasters: maximum 31.0 days, zero over-month pixels, and no missing or unexpected month/tile pairs. See outputs/reports/modis_monthly_temporal_weight_audit.csv and its summary JSON. The full-band screening flagged unusually high local CHIRPS v3 monthly/seasonal values in western coastal and mountainous Syria. A source COG check matched the local clipped pixel, while nearby CERRA, ERA5, ECMWF IFS, NASA POWER MERRA-2, and targeted GPM IMERG Final V07B estimates were substantially lower; this is an unresolved cross-product discrepancy, not a finding of corruption. GPM comparison and CHC station-source diagnostics are now documented. The station-use lists indicate sparse local support around the three sampled maxima; independent local gauge validation remains open. See docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md and docs/RASTER_PIXEL_VALUE_AUDIT.md.
+A full-band screening scan covered 1,546 GeoTIFFs under data/processed/ and approximately 2.344 billion valid pixels. Its CSV/JSON outputs are retained as a pre-MODIS-correction baseline. A dedicated post-rebuild MODIS temporal-weight audit subsequently checked all 336 VALID_DAYS rasters: maximum 31.0 days, zero over-month pixels, and no missing or unexpected month/tile pairs. See outputs/reports/modis_monthly_temporal_weight_audit.csv and its summary JSON. The full-band screening flagged unusually high local CHIRPS v3 monthly/seasonal values in western coastal and mountainous Syria. A source COG check matched the local clipped pixel, while nearby CERRA, ERA5, ECMWF IFS, NASA POWER MERRA-2, and targeted GPM IMERG Final V07B estimates were substantially lower; this is an unresolved cross-product discrepancy, not a finding of corruption. GPM comparison is now documented; CHIRPS station-source diagnostics and local gauge validation remain open. See docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md and docs/RASTER_PIXEL_VALUE_AUDIT.md.
 
 ## Required next audit layers
 
@@ -62,4 +62,4 @@ The GitHub Pages assembly workflow was reproduced locally after the monthly asse
 
 ## Automated test status
 
-The repository unittest suite passed: **47 tests, 0 failures** (Python unittest discovery on 2026-11-29). Python dependency health check: **no broken requirements**. Git whitespace check (`git diff --check`): clean. These checks establish software-level consistency only; they do not establish geophysical accuracy or field validation.
+The repository unittest suite passed: **44 tests, 0 failures** (Python unittest discovery on 2026-11-29). Python dependency health check: **no broken requirements**. Git whitespace check (`git diff --check`): clean. These checks establish software-level consistency only; they do not establish geophysical accuracy or field validation.

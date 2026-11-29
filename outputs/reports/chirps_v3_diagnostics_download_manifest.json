@@ -1,5 +1,5 @@
 {
-  "dataset": "CHIRPS v3.0 diagnostics: monthly station density and stations used",
+  "dataset": "CHIRPS v3.0 diagnostics: monthly station density, stations used, country maps, and QC maps",
   "producer": "Climate Hazards Center, UC Santa Barbara",
   "retrieval_date": "2026-11-29",
   "periods": [
@@ -30,13 +30,118 @@
     "country_name",
     "station_name"
   ],
-  "files_downloaded_or_cached": 61,
+  "files_downloaded_or_cached": 76,
   "files": [
     {
       "path": "data/external/chirps_v3_diagnostics/country_counts/Syria.231.station.count.CHIRPS-v3.0.png",
       "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/stations-perMonth-byCountry/Syria.231.station.count.CHIRPS-v3.0.png",
       "size_bytes": 251094,
       "sha256": "b9a036c443788b45ab871c7a2ce534171257c79784405c9bc5bcb6732c39bb76",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2002.10.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2002.10.png",
+      "size_bytes": 438509,
+      "sha256": "8f7f1e692bb16fd3758c2577dc1fa7de92a71b2462583901d569afbac7e5db6f",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2002.11.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2002.11.png",
+      "size_bytes": 443445,
+      "sha256": "a95823cecbc4d682e2d8934260ce8f5a33b852e8d807da3a92158095f4035a71",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2002.12.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2002.12.png",
+      "size_bytes": 383215,
+      "sha256": "ab6f649ec4034d2ba88c4d501a0414cb211b705a8b0bc43c2a63e41a91e46ea8",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2003.01.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2003.01.png",
+      "size_bytes": 359836,
+      "sha256": "4fa0306237e9009653c8a96f03e8c6df3b12a7bf0ee17be42a62cd72d5775e61",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2003.02.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2003.02.png",
+      "size_bytes": 345962,
+      "sha256": "c07146c418227d0e9e1b2b28a40bba5368003032cea38f1b7487e6400916e82c",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2003.03.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2003.03.png",
+      "size_bytes": 335139,
+      "sha256": "b1c9f5e93f29edbad7d309b236a6c48c101a359b73f9377f254526564a1eb24a",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2003.04.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2003.04.png",
+      "size_bytes": 402264,
+      "sha256": "da44c8b9adfbff7b51977fa34fa3ee339a9fee6e9c1b6e8d9829812b73307e87",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2012.12.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2012.12.png",
+      "size_bytes": 332830,
+      "sha256": "e688670ee5df1d65f0e6c34103c310aea261b59e02226c701790cf7bd3db778f",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2018.10.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2018.10.png",
+      "size_bytes": 407158,
+      "sha256": "892ac91d43a54c151510cfed0275eff0670bd44cfbc8ac16a330171b25ee13e0",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2018.11.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2018.11.png",
+      "size_bytes": 472605,
+      "sha256": "8865da0b29a8e3ce0e898f24f490ad34cbf4e2c7030e3db9047b75bb28175ac9",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2018.12.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2018.12.png",
+      "size_bytes": 389519,
+      "sha256": "9d5b3c035bb6b85ec01d6b2a62a5e251834aa42f31b846ac6c2b0fb0addba6ba",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2019.01.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2019.01.png",
+      "size_bytes": 370247,
+      "sha256": "50f117bac7f7745edfc34d95bf17de83c43c6f7d5a60535d1c5dade43d33eecf",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2019.02.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2019.02.png",
+      "size_bytes": 338562,
+      "sha256": "196569d5f0c4b5d8569ff8e6f61bedf73777cff3582e39650b87b629a2d01b7f",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2019.03.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2019.03.png",
+      "size_bytes": 393307,
+      "sha256": "e0a294545b6148655652563054fbbe2a733f6e794f4ef4e8eab069c9a29bd200",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2019.04.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/Syria.2019.04.png",
+      "size_bytes": 413980,
+      "sha256": "907af31da6ff304452241c829bbc61b51dd5545ac0913c653286078a658ffff4",
       "status": "cached"
     },
     {

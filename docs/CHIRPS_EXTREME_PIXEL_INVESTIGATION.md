@@ -81,9 +81,9 @@ CHC notes that station density varies in time and recommends its Early Warning E
 
 ## CHIRPS v3 station-support diagnostics
 
-CHC's monthly station-use lists and station-density grids were downloaded for all 15 months in the three comparison periods (December 2012; October 2002–April 2003; October 2018–April 2019). Both 0.05° and 0.25° station-density grids were retained. The downloaded files are checksummed in `outputs/reports/chirps_v3_diagnostics_download_manifest.json`; raw files are preserved under `data/external/chirps_v3_diagnostics/`.
+CHC's monthly station-use lists, station-density grids, Syria country maps, and extreme-value QC maps were downloaded for all 15 months in the three comparison periods (December 2012; October 2002–April 2003; October 2018–April 2019). Both 0.05° and 0.25° station-density grids were retained. The downloaded files are checksummed in `outputs/reports/chirps_v3_diagnostics_download_manifest.json`; raw files are preserved under `data/external/chirps_v3_diagnostics/`.
 
-The station-use lists were parsed with a repair for unquoted commas in station names and deduplicated by station coordinates and name before counting. Counts below refer to CHC's station-use diagnostic list, not to an independent census of all operating gauges.
+The CHIRPS v3-specific documentation states that `global.stationsUsed.v3.YYYY.MM.csv` lists the stations entering the v3 final product. The separate `extra.stationsUsed` naming convention belongs to the older v2 diagnostics; it is not present in the v3 monthly directory and was not added to this analysis. The station-use lists were parsed with a repair for unquoted commas in station names and deduplicated by station coordinates and name before counting. Counts below refer to CHC's v3 station-use diagnostic list, not to an independent census of all operating gauges.
 
 | Extreme-pixel period | Months | Stations listed for Syria (monthly range) | Stations within 50 km of maximum (monthly range) | Mean nearest-station distance |
 |---|---:|---:|---:|---:|
@@ -91,7 +91,7 @@ The station-use lists were parsed with a repair for unquoted commas in station n
 | Winter 2002–03 | 7 | 14–16 | 0–2 | 32.0 km |
 | Winter 2018–19 | 7 | 2–7 | 0–1 | 33.6 km |
 
-At the December 2012 maximum pixel (36.225003° E, 35.324999° N), the nearest listed station was Basel Assad International Airport in Syria, approximately 27.8 km away. Only one station was within 50 km and three within 150 km (one each in Syria, Lebanon, and Turkey). For winter 2002–03, the mean number of listed stations within 150 km was 8.6 per month; for winter 2018–19 it was 4.3. These are small local samples for a complex coastal and mountain rainfall gradient.
+At the December 2012 maximum pixel (36.225003° E, 35.324999° N), the nearest listed station was Basel Assad International Airport in Syria, approximately 27.8 km away. Only one station was within 50 km and three within 150 km (one each in Syria, Lebanon, and Turkey). For winter 2002–03, the mean number of listed stations within 150 km was 8.6 per month; for winter 2018–19 it was 4.3. The independent CHC country-map graphics cross-check the within-country counts: two stations in Syria in December 2012, two in October 2018, and six in November 2018, matching the parsed monthly list for those spot-check months. These are small local samples for a complex coastal and mountain rainfall gradient.
 
 The station-density rasters report zero stations in the exact 0.05° cell containing each sampled maximum. In the 25 × 25-cell neighbourhood around the 2002–03 maximum, the mean sum of the 0.05° density grid was 3.7; for 2018–19 it was 2.7. The December 2012 25 × 25 neighbourhood sum was 1.0. The 0.25° grids show similarly sparse nearby station support. These grid sums describe the CHC diagnostic density field; they are not a count of all gauges in the surrounding region and should not be interpreted as independent validation.
 
@@ -102,7 +102,8 @@ Supporting outputs:
 - `outputs/reports/chirps_v3_station_support_monthly.csv` — month-by-month counts and station-density neighbourhood statistics.
 - `outputs/reports/chirps_v3_nearest_stations.csv` — ten nearest listed stations for each month and sampled maximum.
 - `src/download_chirps_v3_diagnostics.py` and `src/analyze_chirps_v3_station_support.py` — reproducible retrieval and analysis.
-- `outputs/figures/chirps_v3_stn_gt5xchirp_qc_montage.png` — CHC monthly station-versus-CHIRP quality-control maps for the 15 investigated months. These are diagnostic context, not validation maps.
+- `outputs/figures/chirps_v3_stn_gt5xchirp_qc_montage.png` — CHC monthly extreme-value QC maps for the 15 investigated months; the flags identify station reports exceeding the documented extreme-value criteria. These are screening diagnostics, not validation maps.
+- `outputs/figures/chirps_v3_syria_station_maps_montage.png` — montage of the 15 official CHC Syria station maps; the original maps display the number of stations within Syria and the surrounding frame for each month.
 
 ## Next verification steps
 
@@ -119,6 +120,7 @@ Supporting outputs:
 - [Monthly station-density GeoTIFFs at 0.25°](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/)
 - [Monthly list of stations used](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/)
 - [Monthly CHIRPS station-count charts by country](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/stations-perMonth-byCountry/)
+- [Monthly CHIRPS station maps by country](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/chirps-n-stations_byCountry/Syria/)
 - [Legates–Willmott monthly correction grids](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/legates-willmott_corrections/)
 - [Open-Meteo Historical Weather API documentation](https://open-meteo.com/en/docs/historical-weather-api) — CERRA, ERA5, and ECMWF IFS resolutions and daily precipitation variables.
 - [NASA POWER Daily API documentation](https://power.larc.nasa.gov/docs/services/api/temporal/daily/) and [NASA POWER data-service notes](https://power.larc.nasa.gov/docs/services/) — daily data and native meteorological grid resolution.

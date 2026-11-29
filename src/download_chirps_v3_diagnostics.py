@@ -99,6 +99,11 @@ def main():
                 f"qc_maps/stn.gt.5xchirp.{ym}.png",
                 50_000,
             ),
+            (
+                f"{BASE}/chirps-n-stations_byCountry/Syria/Syria.{ym}.png",
+                f"country_maps/Syria.{ym}.png",
+                50_000,
+            ),
         ])
     jobs.append((COUNTRY_CHART, "country_counts/Syria.231.station.count.CHIRPS-v3.0.png", 50_000))
 
@@ -112,7 +117,7 @@ def main():
 
     results.sort(key=lambda x: x["path"])
     manifest = {
-        "dataset": "CHIRPS v3.0 diagnostics: monthly station density and stations used",
+        "dataset": "CHIRPS v3.0 diagnostics: monthly station density, stations used, country maps, and QC maps",
         "producer": "Climate Hazards Center, UC Santa Barbara",
         "retrieval_date": dt.date.today().isoformat(),
         "periods": [f"{y}-{m:02d}" for y, m in MONTHS],

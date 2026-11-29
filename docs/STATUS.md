@@ -13,10 +13,10 @@ The public site is live at https://fahad0samara.github.io/SyriaFromSpace/. The c
 
 The filesystem inventory generated on 29 November 2026 recorded:
 
-- 2,004 files across data, outputs, documentation, source code, tests, and web assets.
-- 1,632 files / approximately 2.95 GiB under data/ (includes the locally retained CHIRPS v3 diagnostic source files).
-- 176 output files / approximately 119.42 MiB (the inventory CSV, summary, and generated audit document are excluded from their own inventory).
-- SHA-256 checksums were calculated for all 2,004 inventoried files in that run; no files exceeded the 512 MiB hashing threshold.
+- 2,020 files across data, outputs, documentation, source code, tests, and web assets.
+- 1,647 files / approximately 2.95 GiB under data/ (includes the locally retained CHIRPS v3 diagnostic source files).
+- 177 output files / approximately 121.54 MiB (the inventory CSV, summary, and generated audit document are excluded from their own inventory).
+- SHA-256 checksums were calculated for all 2,020 inventoried files in that run; no files exceeded the 512 MiB hashing threshold.
 - A structural raster scan opened 1,546/1,546 GeoTIFFs; no unreadable files or basic metadata warnings were found, with per-product grid families documented.
 - Detailed manifest: outputs/reports/master_data_inventory.csv.
 - Summary: outputs/reports/master_data_inventory_summary.json.
@@ -27,7 +27,7 @@ This inventory is a file/provenance baseline, not a scientific accuracy certific
 ## Completed analysis and products
 
 - CHIRPS v3 and MODIS Terra MOD13Q1.061 winter series covering 24 winters, 2001–02 through 2024–25.
-- Targeted CHIRPS extreme-pixel investigation: source COG integrity check plus CERRA/ERA5/MERRA-2/ECMWF IFS and GPM IMERG Final V07B comparisons; 15 IMERG monthly HDF5 inputs, checksums, reproducible analysis, and a comparison figure are documented. CHC monthly station-use lists and 0.05°/0.25° station-density diagnostics were also inspected for all 15 months; results indicate sparse local station support around the three sampled maxima. Raw diagnostics, checksums, station-distance tables, QC montage, and reproducible scripts are retained locally; see docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md.
+- Targeted CHIRPS extreme-pixel investigation: source COG integrity check plus CERRA/ERA5/MERRA-2/ECMWF IFS and GPM IMERG Final V07B comparisons; 15 IMERG monthly HDF5 inputs, checksums, reproducible analysis, and a comparison figure are documented. CHC monthly station-use lists and 0.05°/0.25° station-density diagnostics were also inspected for all 15 months; results indicate sparse local station support around the three sampled maxima. Raw diagnostics (76 checksummed source files, including 15 official Syria station maps), station-distance tables, two QC/map montages, and reproducible scripts are retained locally; see docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md.
 - National winter rainfall and vegetation summaries and spatial products.
 - Governorate analysis across 14 Syrian ADM1 units using HDX/OCHA COD-AB v02, with separate boundary provenance from the original Natural Earth national AOI.
 - Monthly climate/vegetation analysis covering 168 months, October 2001–April 2025; MOD13Q1 temporal interval handling corrected for inclusive STAC end timestamps, duplicate processing versions, and overlapping year-boundary composites. All 23 affected January months were selectively rebuilt; the post-rebuild audit passed for all 336 monthly weight rasters (maximum 31 days, zero over-month pixels). Monthly tables, lag correlations, winter summaries, maps, and local web assets were regenerated.
