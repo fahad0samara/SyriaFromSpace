@@ -41,4 +41,19 @@ class TestFullGridRegionalChirpsImerg(unittest.TestCase):
  def test_approximate_area_weighting_does_not_change_main_medians_much(self):
   d=pd.read_csv(R/'chirps_imerg_full_syria_regional_summary.csv')
   self.assertTrue(((d.median_cell_15month_ratio-d.area_weighted_median_cell_15month_ratio).abs()<0.01).all())
+
+ def test_recurrent_extreme_cells_drive_western_chirps_contribution(self):
+  d=pd.read_csv(R/'chirps_imerg_full_syria_extreme_cell_contribution.csv')
+  z=d[(d.macro_region=='Western coastal and upland belt')&(d.ever_ge500_full168m==True)]
+  self.assertEqual(len(z),3)
+  self.assertTrue((z.n_cells==206).all())
+  self.assertTrue((z.chirps_area_weighted_fraction_of_region_total>z.imerg_area_weighted_fraction_of_region_total).all())
+  dec=z[z.event_period=='December 2012 event'].iloc[0]
+  self.assertAlmostEqual(dec.chirps_area_weighted_fraction_of_region_total,0.425820,places=5)
+  self.assertAlmostEqual(dec.imerg_area_weighted_fraction_of_region_total,0.252658,places=5)
+ def test_extreme_recurrence_group_is_absent_outside_west(self):
+  d=pd.read_csv(R/'chirps_imerg_full_syria_extreme_cell_contribution.csv')
+  z=d[d.ever_ge500_full168m==True]
+  self.assertEqual(set(z.macro_region),{'Western coastal and upland belt'})
+  self.assertEqual(len(z),3)
 if __name__=='__main__': unittest.main()

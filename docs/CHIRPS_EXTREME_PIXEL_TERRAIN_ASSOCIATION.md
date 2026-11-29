@@ -656,3 +656,23 @@ The 15 months were selected around CHIRPS extremes; they are not a random or cli
 - Episode cell-level table used by the bootstrap: `outputs/reports/chirps_imerg_full_syria_regional_episode_cells.csv`
 - Cell-ratio map: `outputs/figures/chirps_imerg_full_syria_regional_cell_ratio_map.png`
 - Episode comparison figure: `outputs/figures/chirps_imerg_full_syria_regional_episode_ratios.png`
+
+
+## Contribution of recurrent high-CHIRPS cells to western regional totals
+
+The full-grid regional comparison showed a striking contrast in the western region during December 2012: the median cell-level CHIRPS/IMERG ratio was 0.468, while the ratio of area-weighted mean precipitation was 1.062. To test whether recurrent high-CHIRPS cells explain this divergence, the 206 cells flagged as having reached at least 500 mm in one or more months of the full 168-month CHIRPS record were separated from the other western cells. The flag is defined from the full CHIRPS series, not from the selected 15 comparison months.
+
+| Episode | Cell group | Cells | Median cell-month ratio | CHIRPS share of western total | IMERG share of western total | Ratio of area-weighted means within group |
+|---|---|---:|---:|---:|---:|---:|
+| 2002?03 | Recurrent high-CHIRPS | 206 | 1.639 | 34.8% | 17.8% | 1.652 |
+| 2002?03 | Other western cells | 2,306 | 0.715 | 65.2% | 82.2% | 0.673 |
+| December 2012 | Recurrent high-CHIRPS | 206 | 1.808 | 42.6% | 25.3% | 1.789 |
+| December 2012 | Other western cells | 2,306 | 0.430 | 57.4% | 74.7% | 0.816 |
+| 2018?19 | Recurrent high-CHIRPS | 206 | 1.640 | 30.4% | 18.5% | 1.599 |
+| 2018?19 | Other western cells | 2,306 | 0.916 | 69.6% | 81.5% | 0.830 |
+
+The recurrent high-CHIRPS group is only 8.2% of western cells but contributes a disproportionately large share of the CHIRPS regional total in all three selected episodes. In December 2012, those cells contribute 42.6% of the CHIRPS spatial total versus 25.3% of IMERG. The remaining 91.8% of western cells have a median cell-month ratio of 0.430 and a ratio of area-weighted means of 0.816. The aggregate western ratio of area-weighted means nevertheless rises above 1 because the high-CHIRPS subset contributes so strongly to the numerator total.
+
+This directly supports a distributional explanation for the mean/median reversal; it does not establish whether CHIRPS is correct or IMERG is biased. The extreme-cell group is selected using CHIRPS itself and therefore is not an independent validation class. Spatial clustering, product algorithm differences, selected event windows, and lack of gauge observations remain important limitations.
+
+Reproducibility: `src/analyze_chirps_imerg_extreme_cell_contribution.py`; output `outputs/reports/chirps_imerg_full_syria_extreme_cell_contribution.csv`.
