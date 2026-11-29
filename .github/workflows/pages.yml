@@ -46,6 +46,7 @@ jobs:
           cp web/climate-intelligence.html site/climate-intelligence.html
           cp web/atlas.html site/atlas.html
           cp web/atlas-interactive.html site/atlas-interactive.html
+          cp web/winter-story.html site/winter-story.html
           mkdir -p site/assets/atlas
           cp outputs/atlas/Syria_Climate_Atlas_2001-2025.pdf site/assets/atlas/
           cp outputs/atlas/Syria_Climate_Atlas_Governorate_Profiles.pdf site/assets/atlas/
