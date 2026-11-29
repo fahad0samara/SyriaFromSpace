@@ -1,6 +1,6 @@
 # Master Data Audit — Syria From Space
 
-Generated: 2026-11-29 12:11 UTC
+Generated: 2026-11-29 12:14 UTC
 
 ## Scope and interpretation
 
@@ -14,17 +14,17 @@ Files larger than 512 MiB are listed but not hashed by this run; smaller files h
 | data/ | 1556 | 2707.36 |
 | outputs/ | 166 | 118.72 |
 | docs/ | 36 | 0.13 |
-| src/ | 76 | 0.39 |
+| src/ | 77 | 0.39 |
 | tests/ | 10 | 0.02 |
 | web/ | 65 | 28.18 |
 
-Total inventoried files: **1909**
+Total inventoried files: **1910**
 
 Detailed inventory: outputs/reports/master_data_inventory.csv
 
 ## Repository state at audit time
 
-Git status entries: **51**. Existing modified/untracked files are preserved and are not altered by this inventory.
+Git status entries: **22**. Existing modified/untracked files are preserved and are not altered by this inventory.
 
 ## Scientific readiness boundaries
 

@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from build_monthly_climate_vegetation import (
+from modis_temporal import (
     item_interval, overlap_days, deduplicate_items, effective_item_intervals,
 )
 
