@@ -435,6 +435,12 @@ Within-region rank associations used one site-level response per location (n=25,
 
 The regional grouping therefore reveals spatial heterogeneity in the magnitude and direction of the product comparison, but does **not** establish that terrain explains that heterogeneity. It also does not resolve the prior window-width sensitivity: the macroregions contain broad administrative groupings, while local terrain–precipitation relationships may vary within each grouping.
 
+### Spatial-block sensitivity of the regional contrast
+
+The regional median comparison was also tested by resampling occupied geographic blocks, retaining all sites within each sampled block. The block grid was anchored at 35°E, 32°N; 10,000 replicates were generated for each macroregion and block width (0.5°, 1°, 1.5°, and 2°). At 1° width, the bootstrap interval for the regional median of site-level median ratios was **1.009–1.554** in the western coastal/upland belt (10 occupied blocks), **0.929–1.355** in the northern/northeastern interior (14 blocks), and **1.074–1.814** in the southern highlands/Damascus basin (8 blocks). At 2° width, the corresponding intervals were **1.031–1.695** (4 blocks), **0.939–1.591** (6 blocks), and **1.155–1.814** (5 blocks). Thus the sampled western and southern groupings remain above 1 in these block-resampling distributions, whereas the northern/northeastern grouping remains compatible with values below and above 1.
+
+This is a useful sensitivity check, not a formal population confidence interval. At 2° there are only four to six occupied blocks per macroregion, so the distribution is coarse and highly dependent on the particular lattice and block origin. The block bootstrap does not resolve the non-random site design or the absence of gauge validation. Absolute-difference intervals are also less stable; the northern/northeastern interval crosses zero at both 1° and 2°.
+
 ### Uncertainty and limitations
 
 For regional median summaries, 10,000 ordinary site-resampling bootstrap replicates (seed 20261129) were generated within each macroregion. These intervals quantify sensitivity to which lattice sites are represented under independent resampling; they are **not spatial-block confidence intervals** and may be too narrow where neighbouring sites are correlated. They should be read alongside the uneven regional sample sizes, sparse coastal coverage, and the fact that the 0.5° regular lattice is not an area-weighted sample. The regional seasonal series retains all 24 seasons, but those seasons are temporally dependent and not treated as independent replications for inferential claims.
@@ -450,4 +456,6 @@ CHIRPS and NASA POWER/MERRA-2 are gridded precipitation products with different 
 - Regional season-by-season comparison: `outputs/reports/terrain_precipitation_region_seasonal.csv`
 - Within-region terrain associations: `outputs/reports/terrain_precipitation_region_associations.csv`
 - Governorate sample counts by macroregion: `outputs/reports/terrain_precipitation_region_admin1_counts.csv`
+- Regional spatial-block bootstrap (0.5°–2°): `outputs/reports/terrain_precipitation_region_spatial_block_bootstrap.csv`
+- Spatial-block bootstrap implementation: `src/bootstrap_terrain_macroregion_spatial_blocks.py`
 - Macroregion and sample-site map: `outputs/figures/terrain_precipitation_macroregions.png`
