@@ -1,0 +1,2 @@
+sample_locations,covered_locations,uncovered_locations,coverage_pct,available_dem_tiles,dem_tile_names,interpretation
+76,6,70,7.894736842105263,4,Copernicus_DSM_COG_10_N34_00_E035_00_DEM.tif; Copernicus_DSM_COG_10_N34_00_E036_00_DEM.tif; Copernicus_DSM_COG_10_N35_00_E035_00_DEM.tif; Copernicus_DSM_COG_10_N35_00_E036_00_DEM.tif,Coverage is insufficient for sample-wide elevation stratification; no elevation association analysis was conducted.
