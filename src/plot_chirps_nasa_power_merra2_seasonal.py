@@ -1,0 +1,11 @@
+import pandas as pd, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+M=pd.read_csv("outputs/reports/chirps_merra2_wet_season_metrics.csv")
+fig,axs=plt.subplots(2,1,figsize=(11,8),sharex=True)
+axs[0].plot(M.season_year,M.pearson_r,marker="o",label="Pearson r")
+axs[0].plot(M.season_year,M.spearman_r,marker="s",label="Spearman rho")
+axs[0].set_ylabel("Spatial correlation")
+axs[0].set_ylim(0,1); axs[0].legend(); axs[0].set_title("CHIRPS?MERRA-2 wet-season spatial agreement across 76 locations")
+axs[1].plot(M.season_year,M.median_ratio,marker="o",label="Median seasonal ratio")
+axs[1].axhline(1,linestyle="--"); axs[1].set_ylabel("CHIRPS / MERRA-2 ratio")
+axs[1].set_xlabel("Wet season ending year (Oct?Apr)"); axs[1].legend()
+fig.tight_layout(); fig.savefig("outputs/figures/chirps_merra2_wet_season_diagnostics.png",dpi=300); plt.close(fig)
