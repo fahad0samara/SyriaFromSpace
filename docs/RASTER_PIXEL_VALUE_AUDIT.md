@@ -29,7 +29,11 @@ The 168 cached monthly CHIRPS rasters contain unusually high local monthly value
 
 The same coastal/mountainous western Syria area contains seasonal totals above 2,000 mm in several years. For example, the 2018–2019 seasonal raster reaches approximately 2,931.7 mm; 202 valid pixels in that raster exceed 1,500 mm. The 2002–2003 raster reaches approximately 2,908.9 mm, with 152 pixels above 1,500 mm. These values are geographically clustered rather than isolated single-pixel noise.
 
-This is a source-data or upstream-product anomaly candidate, not yet a proven corrupt-data diagnosis. It requires comparison with the exact CHIRPS v3 monthly source COG values, neighboring cells, an independent precipitation product, and provider documentation. Do not clip, replace, or silently exclude these values. Until resolved, use caution with local maxima and precipitation maps in the affected region; retain explicit caveats in derived summaries.
+A source-level check confirmed that the December 2012 maximum (36.225003° E, 35.324999° N) is approximately 1,027.5 mm in the original CHIRPS v3 monthly COG and in the local clipped raster; the source has no scale/offset adjustment, and a 5 × 5 neighborhood ranges from approximately 421.7 to 1,027.5 mm. The value is therefore not introduced by clipping or resampling. Independent nearby reanalysis estimates are much lower: CERRA 323.9 mm, ERA5 185.5 mm, and NASA POWER MERRA-2 287.7 mm for December 2012. Seasonal comparisons are also lower: for 2002–2003, CHIRPS 2,908.9 mm versus CERRA 1,337.7 and ERA5 995.2 mm; for 2018–2019, CHIRPS 2,931.7 mm versus CERRA 1,350.5 and ERA5 1,100.6 mm. These are not exact pixel matches: CERRA is approximately 5 km, ERA5 0.25°, and NASA POWER meteorology is much coarser.
+
+CHIRPS v3 documentation describes a revised satellite algorithm designed to capture a wider range of rainfall values and a transition to gauge-undercatch-corrected station observations. The December Legates–Willmott correction grid is 1.08 at the corresponding 0.5° cell; this climatological diagnostic does not validate the monthly pixel and does not by itself explain the cross-product difference. CHC recommends using Early Warning Explorer reality checks to inspect time-varying station coverage. No local gauge validation is available in this project.
+
+This is now a documented **large cross-product discrepancy**, not a proven corrupt-data diagnosis. Reanalysis products are not ground truth, and complex coastal orography may be under-represented at coarser resolutions. Do not clip, replace, or silently exclude these values. See docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md and outputs/reports/chirps_extreme_pixel_cross_product_comparison.csv for the source URLs, point comparisons, and limitations.
 
 ### MODIS monthly temporal weights
 
@@ -52,11 +56,11 @@ The scan found no zero-valid-pixel rasters in the processed raster set. The firs
 
 ## Required next actions
 
-1. Trace the CHIRPS high-value pixels into the exact source monthly COGs and compare them with neighboring cells, an independent rainfall product, and provider documentation before any data exclusion or correction.
-2. Add synthetic-raster tests for NoData handling and validity-mask edge cases; the temporal-overlap regression tests are already in place.
-3. Preserve the original full-band raster scan as a pre-correction baseline and use the dedicated MODIS temporal-weight audit for post-rebuild verification.
-4. Retain explicit caveats for CHIRPS coastal/mountainous maxima until their source-level investigation is complete.
+1. Obtain CHIRPS v3 station-source / station-density diagnostics for Syria and the relevant months; use CHC Early Warning Explorer reality checks where available.
+2. Compare the same locations with NASA GPM IMERG Final V07 monthly or pentadal accumulations at its native grid, documenting temporal aggregation and spatial matching.
+3. Add synthetic-raster tests for NoData handling and validity-mask edge cases; the temporal-overlap regression tests are already in place.
+4. Preserve the original full-band raster scan as a pre-correction baseline and retain explicit caveats until station or other independent observations can resolve the CHIRPS discrepancy.
 
 ## Release status
 
-**MODIS temporal-weight correction verified; overall raster audit remains investigative / not release-cleared.** The 23 January rebuilds, monthly governorate tables, winter summaries, lag correlations, maps, and local static-site assets have been regenerated. The static-site HTML and assets are updated locally but have not been deployed. The manuscript was not changed. The original full-band raster audit remains a pre-correction baseline; the dedicated MODIS temporal-weight audit is the post-rebuild verification. The separate CHIRPS high-value investigation remains open.
+**MODIS temporal-weight correction verified; overall raster audit remains investigative / not release-cleared because CHIRPS high values are not independently validated.** The 23 January rebuilds, monthly governorate tables, winter summaries, lag correlations, maps, and static-site assets were regenerated and deployed in commit 01cfc70; the public monthly-analysis page was verified. The follow-up CI-only commit 7bbfea7 also passed. The manuscript was not changed. The original full-band raster audit remains a pre-correction baseline; the dedicated MODIS temporal-weight audit is the post-rebuild verification. The CHIRPS source-level and cross-product investigation is documented, but station diagnostics and GPM IMERG comparison remain open.

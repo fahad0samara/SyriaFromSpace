@@ -13,10 +13,10 @@ The public site is live at https://fahad0samara.github.io/SyriaFromSpace/. The c
 
 The filesystem inventory generated on 29 November 2026 recorded:
 
-- 1,910 files across data, outputs, documentation, source code, tests, and web assets.
+- 1,912 files across data, outputs, documentation, source code, tests, and web assets.
 - 1,556 files / approximately 2.64 GiB under data/.
-- 166 non-self-referential output files / approximately 118.72 MiB (the manifest and its summary are excluded from their own inventory).
-- SHA-256 checksums were calculated for all 1,910 inventoried files in that run; no files exceeded the 512 MiB hashing threshold.
+- 167 non-self-referential output files / approximately 118.72 MiB (the manifest and its summary are excluded from their own inventory).
+- SHA-256 checksums were calculated for all 1,912 inventoried files in that run; no files exceeded the 512 MiB hashing threshold.
 - A structural raster scan opened 1,546/1,546 GeoTIFFs; no unreadable files or basic metadata warnings were found, with per-product grid families documented.
 - Detailed manifest: outputs/reports/master_data_inventory.csv.
 - Summary: outputs/reports/master_data_inventory_summary.json.
@@ -51,7 +51,7 @@ Software tests and browser checks establish implementation consistency only. The
 - No sufficiently complete local station network is available in the project to independently validate all precipitation and temperature products.
 - NDVI is a vegetation greenness proxy, not crop yield, biomass, or measured agricultural loss.
 - MODIS LST is land-surface skin temperature, not 2 m air temperature.
-- CHIRPS is a gridded precipitation estimate, not a substitute for local gauge observations. A separate source-level investigation remains open for extreme local CHIRPS v3 monthly/seasonal values in coastal and mountainous western Syria; these values have not been clipped, replaced, or declared corrupt.
+- CHIRPS is a gridded precipitation estimate, not a substitute for local gauge observations. The December 2012 extreme pixel was traced to the original source COG and matched the local clip; nearby CERRA, ERA5, and NASA POWER MERRA-2 values are substantially lower, and seasonal comparisons show the same discrepancy. This remains unresolved rather than being labeled corrupt: reanalysis is not ground truth, station coverage is unknown at the pixel, and no local gauge validation is available. No high values have been clipped or replaced. Station-source diagnostics and GPM IMERG comparison remain open; see docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md.
 - The MODIS LST record has a missing composite date on 2022-10-16 for both tiles; no interpolation was applied.
 - Strict-QA acceptance for Damascus is exceptionally low; strict and detailed-review metrics must not be conflated.
 - Seasonal anomaly classes and monthly joint episodes are exploratory screening outputs, not official drought declarations, significance tests, or causal explanations.
@@ -62,8 +62,8 @@ Software tests and browser checks establish implementation consistency only. The
 
 1. Complete source/product/version/license/access-date metadata and trace each published metric to its source files and scripts.
 2. Continue the systematic raster QA across product families: CRS, grid alignment, dimensions, nodata, scale/offset, date continuity, valid-pixel coverage, and QA policy. The MODIS monthly weighted-day sub-check is complete and passed (336/336 rasters; no over-month values).
-3. Run table-level checks for schema, units, duplicate keys, missing values, physical bounds, and aggregation logic.
-4. Reconcile all status, roadmap, README, methods notes, dashboard labels, and downloadable tables. The monthly analysis page and its downloadable CSV assets were refreshed locally; browser regression and deployment verification remain pending.
+3. Continue table-level checks for schema, units, duplicate keys, missing values, physical bounds, and aggregation logic. The refreshed monthly dataset passed its focused checks: 2,352 unique governorate-month keys, 14 governorates across 168 months, 336 winter records, and 14 lag-summary rows.
+4. Reconcile all status, roadmap, README, methods notes, dashboard labels, and downloadable tables. The corrected monthly-analysis page and downloadable CSV assets were deployed in commit 01cfc70 and verified publicly; broader cross-page headline/count reconciliation remains open.
 5. Complete cross-page and mobile browser QA, including anomaly, monthly-event, drought-watch, and climate-intelligence interfaces.
 6. Test the documented workflow from a clean environment without relying on hidden local state.
 7. Finalize attribution/license review, release notes, repository tags, and public reproducibility package.

@@ -22,6 +22,7 @@
 - [x] Trend robustness and land-cover-stratified analysis.
 - [x] Seasonal anomaly z-score centering correction and regression tests (29 Nov 2026).
 - [x] Monthly rainfall–NDVI lag analysis, winter summaries, and local static-site assets regenerated from corrected MODIS monthly metrics.
+- [x] Targeted CHIRPS extreme-pixel source-COG check and exploratory CERRA/ERA5/MERRA-2 comparisons documented; this is a discrepancy investigation, not validation or a correction.
 - [x] Explicit LST quality and missing-date caveats.
 - [ ] Independent cross-product comparisons with clearly matched variables, periods, grids, and units.
 - [ ] Quantify uncertainty and sensitivity for key published indicators.
@@ -32,7 +33,7 @@
 - [x] Interactive climate intelligence, anomaly, drought, monthly-event, governorate, and atlas experiences.
 - [x] Atlas PDFs, interactive atlas, winter story, and downloadable products.
 - [x] Previous multi-page asset and responsive-layout QA.
-- [x] Monthly-analysis browser regression after the MODIS correction: 14 governorates, 24 winter options, 14 refreshed lag rows, Plotly chart, maps, no JavaScript errors, and no horizontal overflow at 390 px / 768 px.
+- [x] Monthly-analysis browser regression after the MODIS correction: 14 governorates, 24 winter options, 14 refreshed lag rows, Plotly chart, maps, no JavaScript errors, and no horizontal overflow at 390 px / 768 px; deployed public page verified HTTP 200.
 - [ ] Complete regression QA for all interactive filters, maps, charts, downloads, and missing-data states.
 - [ ] Check keyboard accessibility, semantic labels, color contrast, and map legends.
 - [ ] Reconcile every static headline/count with the current generated source tables.

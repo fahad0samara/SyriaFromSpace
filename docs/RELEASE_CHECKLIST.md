@@ -11,6 +11,7 @@
 - [x] Core CHIRPS/MODIS processing has documented QA and missing-data rules.
 - [x] Governorate seasonal anomaly z-score centering corrected and regression-tested.
 - [x] MODIS monthly temporal-weight correction verified: 336/336 rasters, maximum 31.0 days, zero over-month pixels.
+- [x] CHIRPS extreme-pixel source COG check and exploratory CERRA/ERA5/MERRA-2 comparisons documented; no values were clipped or replaced, and the discrepancy remains unresolved pending station diagnostics and GPM IMERG comparison.
 - [ ] Raster CRS/grid/nodata/scale/offset/coverage audit complete.
 - [ ] Tabular schema, key, null, duplicate, units, and physical-range audit complete.
 - [ ] Independent comparison and uncertainty/sensitivity results documented.
@@ -33,7 +34,7 @@
 - [ ] Release manifest and changelog generated.
 - [ ] Git diff reviewed; only intended files staged and committed.
 - [ ] Version tag created and verified.
-- [ ] GitHub Pages deployment verified after release commit.
+- [x] Corrected monthly-analysis page deployed and publicly verified (HTTP 200) after commit 01cfc70; final release-1.0 deployment remains pending.
 
 ## Release decision
 - [ ] All mandatory gates passed or remaining limitations explicitly accepted.
