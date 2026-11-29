@@ -1,0 +1,15 @@
+governorate,admin1_code,sample_locations,share_of_76_pct,monthly_records_at_15_months,coverage_status
+Homs,SY04,16,21.05,240,represented_5_plus
+Deir-ez-Zor,SY09,11,14.47,165,represented_5_plus
+Rural Damascus,SY03,11,14.47,165,represented_5_plus
+Aleppo,SY02,9,11.84,135,represented_5_plus
+Al-Hasakeh,SY08,8,10.53,120,represented_5_plus
+Ar-Raqqa,SY11,7,9.21,105,represented_5_plus
+Hama,SY05,4,5.26,60,sparse_3_4
+As-Sweida,SY13,3,3.95,45,sparse_3_4
+Idleb,SY07,3,3.95,45,sparse_3_4
+Dar'a,SY12,2,2.63,30,very_sparse_1_2
+Lattakia,SY06,1,1.32,15,very_sparse_1_2
+Tartous,SY10,1,1.32,15,very_sparse_1_2
+Damascus,SY01,0,0.0,0,no_sample
+Quneitra,SY14,0,0.0,0,no_sample
