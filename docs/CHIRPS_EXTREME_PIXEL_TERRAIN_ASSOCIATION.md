@@ -110,3 +110,26 @@ The consistent sign across months and block widths supports the descriptive find
 
 New reproducible scripts: `src/analyze_chirps_imerg_spatial_block_robustness.py`, `src/analyze_chirps_imerg_block_size_sensitivity.py`, and `src/plot_chirps_imerg_robustness.py`. Tables: `outputs/reports/chirps_imerg_monthly_contrast_full_syria.csv`, `outputs/reports/chirps_imerg_spatial_block_contrast_full_syria.csv`, `outputs/reports/chirps_imerg_spatial_block_bootstrap_summary.csv`, and `outputs/reports/chirps_imerg_spatial_block_size_sensitivity.csv`. Figures: `outputs/figures/chirps_imerg_monthly_ratio_gap.png` and `outputs/figures/chirps_imerg_block_size_sensitivity.png`.
 
+## Extended temporal comparison with NASA POWER MERRA-2 (168 months)
+
+Because acquiring additional IMERG monthly files from the archive mirror was unreliable, a separate full-period comparison was added using NASA POWER's monthly point API and its `PRECTOTCORR` parameter. The API response identifies **MERRA-2** as the source and reports the parameter in mm/day. Values were converted to monthly accumulations by multiplying by the number of calendar days in each month. Source endpoint: `https://power.larc.nasa.gov/api/temporal/monthly/point` (request parameters: `PRECTOTCORR`, `community=AG`, 2001–2025). The downloaded point responses are retained locally for reproducibility but are not committed to the repository.
+
+A regular 0.5-degree latitude/longitude sampling lattice was intersected with the CHIRPS raster footprint, yielding **76 sample locations**. At those locations, CHIRPS was sampled for all **168 months from October 2001 through April 2025**, producing **12,768 matched point-month pairs**. The comparison uses point samples, not a complete area-weighted national average; the sampling lattice is coarse relative to the CHIRPS grid, and POWER/MERRA-2 is a different, coarser gridded meteorological product.
+
+Across the 168 months, the median of the monthly cross-location Pearson correlations was **0.697** and the median Spearman correlation was **0.649**. The median point-month CHIRPS/MERRA-2 ratio was **1.197**, and the median monthly cross-location ratio was above 1 in **61.3% of months**. These are descriptive summaries; the repeated point-month pairs are spatially and temporally dependent, so no p-values are interpreted.
+
+The 15 previously selected extreme-period months were compared with the other 153 months at the same 76 locations:
+
+| Period | Point-month pairs | Median CHIRPS (mm) | Median MERRA-2 (mm) | Median CHIRPS/MERRA-2 ratio | Median difference (mm) | CHIRPS higher share |
+|---|---:|---:|---:|---:|---:|---:|
+| 15 selected extreme-period months | 1,140 | 38.93 | 35.10 | 1.241 | +7.03 | 63.0% |
+| Other 153 months | 11,628 | 22.84 | 18.98 | 1.195 | +3.13 | 57.4% |
+
+The difference between these two period-level median ratios is modest (1.241 versus 1.195). This suggests that CHIRPS being somewhat higher than MERRA-2 at the sampled locations is not confined to the 15 previously selected extreme-period months. It does not validate the specific extreme CHIRPS pixels.
+
+As a broader spatial sensitivity check, the 16 locations in the top 20% of sampled points ranked by their 168-month median CHIRPS precipitation had a median climatological CHIRPS/MERRA-2 ratio of **1.492**, compared with **1.162** for the other 60 locations. This grouping is defined from CHIRPS itself and is descriptive, not an independent event classification. Only two of the 76 coarse sample locations crossed 500 mm in any CHIRPS month; this illustrates why the coarse point lattice cannot represent the full population of 206 high-resolution extreme CHIRPS cells identified in the raster recurrence analysis.
+
+**Interpretation:** this adds a second, temporally complete gridded comparison to the IMERG analysis. It shows moderate month-by-month spatial co-variation and a modest overall CHIRPS-high tendency at the sampled locations, with a larger ratio in the wetter CHIRPS climatological sample. MERRA-2 is not ground truth, and neither this comparison nor the IMERG comparison establishes which product is more accurate. Independent gauge observations and a broader, spatially representative validation design remain necessary.
+
+Reproducible scripts: `src/download_nasa_power_merra2_syria_grid.py`, `src/compare_chirps_nasa_power_merra2_monthly.py`, `src/analyze_chirps_nasa_power_merra2_temporal_robustness.py`, and `src/plot_chirps_nasa_power_merra2.py`. Tables: `outputs/reports/nasa_power_merra2_monthly_syria_grid.csv`, `outputs/reports/chirps_nasa_power_merra2_point_month_comparison.csv`, `outputs/reports/chirps_nasa_power_merra2_monthly_group_summary.csv`, `outputs/reports/chirps_nasa_power_merra2_point_climatology.csv`, and `outputs/reports/chirps_nasa_power_merra2_monthly_metrics.csv`. Figures: `outputs/figures/chirps_nasa_power_merra2_spatial_scatter.png` and `outputs/figures/chirps_nasa_power_merra2_monthly_series.png`.
+
