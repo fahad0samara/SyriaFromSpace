@@ -1,0 +1,13 @@
+criteria,connectivity,components,largest_component_cells,cell_total,component_sizes
+500_once,4,1,206,206,206
+500_once,8,1,206,206,206
+700_once,4,1,82,82,82
+700_once,8,1,82,82,82
+500_2plus,4,2,118,122,118;4
+500_2plus,8,1,122,122,122
+500_3plus,4,2,80,82,80;2
+500_3plus,8,2,80,82,80;2
+500_5plus,4,2,40,48,40;8
+500_5plus,8,2,40,48,40;8
+700_2plus,4,4,3,8,3;2;2;1
+700_2plus,8,4,3,8,3;2;2;1
