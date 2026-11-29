@@ -13,10 +13,10 @@ The public site is live at https://fahad0samara.github.io/SyriaFromSpace/. The c
 
 The filesystem inventory generated on 29 November 2026 recorded:
 
-- 1,912 files across data, outputs, documentation, source code, tests, and web assets.
-- 1,556 files / approximately 2.64 GiB under data/.
-- 167 non-self-referential output files / approximately 118.72 MiB (the manifest and its summary are excluded from their own inventory).
-- SHA-256 checksums were calculated for all 1,912 inventoried files in that run; no files exceeded the 512 MiB hashing threshold.
+- 1,935 files across data, outputs, documentation, source code, tests, and web assets.
+- 1,571 files / approximately 2.90 GiB under data/.
+- 171 non-self-referential output files / approximately 118.92 MiB (the manifest and its summary are excluded from their own inventory).
+- SHA-256 checksums were calculated for all 1,935 inventoried files in that run; no files exceeded the 512 MiB hashing threshold.
 - A structural raster scan opened 1,546/1,546 GeoTIFFs; no unreadable files or basic metadata warnings were found, with per-product grid families documented.
 - Detailed manifest: outputs/reports/master_data_inventory.csv.
 - Summary: outputs/reports/master_data_inventory_summary.json.
@@ -27,6 +27,7 @@ This inventory is a file/provenance baseline, not a scientific accuracy certific
 ## Completed analysis and products
 
 - CHIRPS v3 and MODIS Terra MOD13Q1.061 winter series covering 24 winters, 2001–02 through 2024–25.
+- Targeted CHIRPS extreme-pixel investigation: source COG integrity check plus CERRA/ERA5/MERRA-2/ECMWF IFS and GPM IMERG Final V07B comparisons; 15 IMERG monthly HDF5 inputs, checksums, reproducible analysis, and a comparison figure are documented.
 - National winter rainfall and vegetation summaries and spatial products.
 - Governorate analysis across 14 Syrian ADM1 units using HDX/OCHA COD-AB v02, with separate boundary provenance from the original Natural Earth national AOI.
 - Monthly climate/vegetation analysis covering 168 months, October 2001–April 2025; MOD13Q1 temporal interval handling corrected for inclusive STAC end timestamps, duplicate processing versions, and overlapping year-boundary composites. All 23 affected January months were selectively rebuilt; the post-rebuild audit passed for all 336 monthly weight rasters (maximum 31 days, zero over-month pixels). Monthly tables, lag correlations, winter summaries, maps, and local web assets were regenerated.
@@ -39,7 +40,7 @@ This inventory is a file/provenance baseline, not a scientific accuracy certific
 
 ## Software quality checks
 
-- Python unittest suite: **41 tests passed** on 29 November 2026 after adding MODIS temporal interval and year-boundary overlap regression coverage.
+- Python unittest suite: **44 tests passed** on 29 November 2026 after adding MODIS temporal interval/year-boundary and IMERG monthly-rate conversion regression coverage.
 - Python dependency check: no broken requirements.
 - Git whitespace check: clean at the latest check.
 - Local browser checks: anomaly page shows four records and all three map images load; monthly event explorer loads four baseline events and responds to filters; Drought Watch loads all 19 event rows and responds to metric/season controls; refreshed monthly analysis loads 306 qualifying records, 14 governorates, 24 winters, 14 lag rows, all map images, and Plotly charts. No JavaScript errors were detected in the monthly-analysis run. The monthly-analysis page fits 390 px and 768 px viewports without horizontal document overflow. The GitHub Pages assembly was reproduced locally after the monthly asset refresh: 11 pages, 137 local references, zero missing files.
@@ -51,7 +52,7 @@ Software tests and browser checks establish implementation consistency only. The
 - No sufficiently complete local station network is available in the project to independently validate all precipitation and temperature products.
 - NDVI is a vegetation greenness proxy, not crop yield, biomass, or measured agricultural loss.
 - MODIS LST is land-surface skin temperature, not 2 m air temperature.
-- CHIRPS is a gridded precipitation estimate, not a substitute for local gauge observations. The December 2012 extreme pixel was traced to the original source COG and matched the local clip; nearby CERRA, ERA5, and NASA POWER MERRA-2 values are substantially lower, and a 2018–19 seasonal comparison with ECMWF IFS (9 km) shows the same discrepancy. This remains unresolved rather than being labeled corrupt: reanalysis is not ground truth, station coverage is unknown at the pixel, and no local gauge validation is available. No high values have been clipped or replaced. Station-source diagnostics and GPM IMERG comparison remain open; see docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md.
+- CHIRPS is a gridded precipitation estimate, not a substitute for local gauge observations. The December 2012 extreme pixel was traced to the original source COG and matched the local clip. Targeted comparisons with CERRA, ERA5, NASA POWER MERRA-2, ECMWF IFS, and 15 GPM IMERG Final V07B monthly files found persistent large differences; CHIRPS was 2.66–2.91 times the nearest IMERG cell at the three tested maxima. IMERG Final is itself satellite–gauge merged and has a different grid, so this is not validation or proof of corruption. Station-source diagnostics and local gauge validation remain open. No high values have been clipped or replaced; see docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md.
 - The MODIS LST record has a missing composite date on 2022-10-16 for both tiles; no interpolation was applied.
 - Strict-QA acceptance for Damascus is exceptionally low; strict and detailed-review metrics must not be conflated.
 - Seasonal anomaly classes and monthly joint episodes are exploratory screening outputs, not official drought declarations, significance tests, or causal explanations.

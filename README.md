@@ -42,6 +42,7 @@ Syria From Space is an open-data geospatial research platform. It combines satel
 |---|---|---|---|
 | MODIS Terra MOD13Q1.061 | Vegetation index (NDVI) | 250 m / 16-day | QA-screened vegetation greenness, not crop yield |
 | CHIRPS v3 monthly | Precipitation | 0.05° / monthly | Gridded estimate, not local gauge observations |
+| GPM IMERG Final V07B | Targeted CHIRPS cross-product check | 0.1° / monthly | 15-month sample at three extreme-pixel locations; merged satellite–gauge estimate, not ground truth |
 | MODIS Terra MOD11A2.061 | Day/night land-surface temperature | 1 km / 8-day | Surface skin temperature, not 2 m air temperature |
 | ESA WorldCover 2021 v200 | Land-cover stratification | 10 m / reference year 2021 | Fixed reference classes, not a historical transition series |
 | HDX/OCHA COD-AB v02 | Governorate boundaries | ADM0–ADM3 | Analytical boundary source, not a legal boundary assertion |
@@ -63,7 +64,8 @@ The project uses publicly accessible sources and does not require Google Earth E
 
 - No complete independent in-country station dataset is available for validation of all precipitation and temperature estimates.
 - NDVI measures spectral vegetation greenness; it is not crop yield, biomass, soil moisture, or direct agricultural loss.
-- CHIRPS is a gridded precipitation estimate and may differ from local conditions.
+- CHIRPS is a gridded precipitation estimate and may differ from local conditions. An extreme-pixel investigation found a large discrepancy against CERRA, ERA5, NASA POWER MERRA-2, ECMWF IFS, and targeted GPM IMERG Final V07B samples; this is not proof of corruption or a validated error diagnosis. No CHIRPS values were clipped or replaced. See [the investigation](docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md).
+- GPM IMERG Final V07B is used only as a targeted satellite–gauge cross-product comparison at three extreme-pixel locations; it is not a station-based validation dataset.
 - MODIS LST is land-surface skin temperature, not near-surface air temperature.
 - MODIS LST has a missing composite date on 2022-10-16 for both processed tiles; no interpolation was applied.
 - Strict-QA acceptance in Damascus is exceptionally low; strict and detailed-review metrics are reported separately.
@@ -105,6 +107,7 @@ Software tests verify processing and interface assumptions; they do not prove ge
 
 - MODIS Terra MOD13Q1.061: Didan (2021), NASA LP DAAC, [DOI](https://doi.org/10.5067/MODIS/MOD13Q1.061).
 - CHIRPS v3: Funk et al. (2026), *Scientific Data*, 13, 718, [DOI](https://doi.org/10.1038/s41597-026-07096-4).
+- GPM IMERG Final monthly V07B (targeted cross-product sample): NASA GPM, [DOI](https://doi.org/10.5067/GPM/IMERG/3B-MONTH/07); archived sample files from NSF NCAR GDEX, [DOI](https://doi.org/10.5065/KRNV-Y644).
 - ESA WorldCover 2021 v200: [DOI](https://doi.org/10.5281/zenodo.7254221).
 - HDX/OCHA COD-AB Syria v02: see the [HDX dataset record](https://data.humdata.org/dataset/cod-ab-syr).
 

@@ -30,6 +30,19 @@
 - Official licence statement: https://www.chc.ucsb.edu/data/chirps3
 - Citation: Funk, C., Peterson, P., Harrison, L., et al. (2026). The Climate Hazards Center Infrared Precipitation with Stations, Version 3. Scientific Data, 13, 718. https://doi.org/10.1038/s41597-026-07096-4
 
+## GPM IMERG Final monthly V07B (targeted cross-product investigation)
+- Producer: NASA Goddard Space Flight Center / GPM science team; data distributed through NASA GES DISC.
+- Product: GPM IMERG Final Precipitation L3, one-month, 0.1° × 0.1°, Version 07B (`GPM_3IMERGM.07`).
+- NASA dataset DOI: https://doi.org/10.5067/GPM/IMERG/3B-MONTH/07.
+- Archive used: NSF NCAR Geoscience Data Exchange (GDEX), dataset d736000; archive DOI: https://doi.org/10.5065/KRNV-Y644.
+- Access: Open Science Data Federation HTTPS; 15 monthly HDF5 files for December 2012 and October 2002–April 2003 / October 2018–April 2019. Retrieved 2026-11-29.
+- Variables used: `Grid/precipitation` (monthly mean rate, mm/hr), `gaugeRelativeWeighting` (%), `precipitationQualityIndex` (monthly random-error-equivalent gauges per 2.5° × 2.5° box; not a station count and does not describe bias), and `randomError` (mm/hr).
+- Processing: monthly accumulation = monthly mean rate × exact calendar-month hours; seven monthly accumulations summed for October–April seasons. Nearest 0.1° cell used, with a 3 × 3 neighborhood as context; not a pixel-equivalent match to 0.05° CHIRPS.
+- Interpretation: Final IMERG is a merged satellite–gauge estimate, not a ground-truth reference. Gauge-relative weighting is the relative weight of gauge precipitation in the merge; the quality index is a relative product metric, not local station count or coverage.
+- Local files: `data/external/gpm_imerg_final_v07b/` (HDF5 files are excluded from Git); checksums and source URLs: `outputs/reports/imerg_v07b_download_manifest.json`.
+- Reproduction: `python src/analyze_imerg_extreme_pixel_comparison.py`; unit conversion tests: `python -m unittest tests.test_imerg_monthly_accumulation -v`.
+- Analysis and limitations: `docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md`.
+
 ## Sentinel-2 L2A
 - Producer: ESA / Copernicus.
 - Access candidate catalogue: Microsoft Planetary Computer STAC collection sentinel-2-l2a.
@@ -81,3 +94,4 @@
 - CHIRPS and MODIS NDVI catalogue/raster assets for the initial processing release were accessed on 2026-11-27.
 - ESA WorldCover 2021 assets were accessed on 2026-11-28.
 - MODIS Terra MOD11A2.061 LAADS archive inventory was completed on 2026-11-28.
+- GPM IMERG Final monthly V07B sample files were accessed from NSF NCAR GDEX via OSDF on 2026-11-29; 15 source files are checksum-documented in outputs/reports/imerg_v07b_download_manifest.json.

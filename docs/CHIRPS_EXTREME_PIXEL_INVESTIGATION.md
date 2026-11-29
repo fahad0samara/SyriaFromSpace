@@ -43,6 +43,26 @@ A four-point local comparison around the December 2012 cluster also found CHIRPS
 
 The structured values and source endpoints are recorded in `outputs/reports/chirps_extreme_pixel_cross_product_comparison.csv`.
 
+## GPM IMERG Final V07B comparison
+
+A second, satellite–gauge precipitation product was added to test whether the CHIRPS discrepancy persists when compared with GPM IMERG Final monthly V07B. Fifteen monthly HDF5 files were obtained from the NSF NCAR GDEX archive (dataset d736000) through the Open Science Data Federation: December 2012 and all seven October–April months for winters 2002–03 and 2018–19. The original NASA product DOI is 10.5067/GPM/IMERG/3B-MONTH/07; the GDEX archive DOI is 10.5065/KRNV-Y644. Each local file is recorded with byte size and SHA-256 in `outputs/reports/imerg_v07b_download_manifest.json`.
+
+The IMERG `Grid/precipitation` field is a monthly mean precipitation rate in mm/hr. Monthly depth was calculated as that mean rate multiplied by the exact number of hours in the Gregorian calendar month; seasonal depths are the sum of the seven monthly depths. This avoids comparing a rate directly with a monthly or seasonal accumulation. CHIRPS monthly sums at the seasonal maximum coordinates were checked against the corresponding seasonal rasters and agree within 0.15 mm.
+
+| CHIRPS maximum location / period | CHIRPS | IMERG nearest 0.1° cell | CHIRPS / IMERG | IMERG 3 × 3 range |
+|---|---:|---:|---:|---:|
+| 36.225003° E, 35.324999° N — Dec 2012 | 1,027.5 mm | 366.8 mm | 2.80× | 331.1–383.9 mm |
+| 36.225003° E, 35.324999° N — winter 2002–03 | 2,908.9 mm | 1,000.2 mm | 2.91× | 922.2–1,059.1 mm |
+| 36.225003° E, 35.274999° N — winter 2018–19 | 2,931.7 mm | 1,100.3 mm | 2.66× | 989.5–1,198.0 mm |
+
+![CHIRPS and IMERG Final V07B extreme-pixel comparison](../outputs/figures/imerg_chirps_extreme_pixel_comparison.png)
+
+The nearest IMERG cell centre is approximately 3.59 km from each CHIRPS maximum. The 3 × 3 neighborhood is included as a local spatial-context check, not as a pixel-matched comparison. Across the seven monthly pairs, CHIRPS/IMERG ratios ranged from 2.09 to 4.70 in winter 2002–03 and from 2.18 to 3.93 in winter 2018–19; CHIRPS was higher in every month of both seasons.
+
+IMERG is not a pure satellite-only reference: its Final product merges microwave, infrared, and gauge information. At the sampled cells, the calendar-hour-weighted mean gauge-relative weighting was 71.0% for December 2012, 82.6% for winter 2002–03, and 72.0% for winter 2018–19. The corresponding calendar-hour-weighted mean monthly precipitation quality index was 13.31, 20.97, and 13.05 equivalent gauges per 2.5° × 2.5° box, respectively. NASA defines this monthly index as the approximate number of gauges required to produce the estimated random error; it does not address bias. It is therefore a product-level error-equivalent metric, **not** an actual gauge count in the sampled 0.1° cell or proof of local station coverage. The IMERG comparison therefore adds a useful, gauge-adjusted gridded product, but still does not replace local gauge validation.
+
+The detailed summary and monthly pairs are in `outputs/reports/imerg_chirps_extreme_pixel_comparison.csv` and `outputs/reports/imerg_chirps_monthly_details.csv`; file provenance and checksums are in `outputs/reports/imerg_v07b_download_manifest.json`. The reproducible extraction and aggregation are implemented in `src/analyze_imerg_extreme_pixel_comparison.py`, with month-length conversion tests in `tests/test_imerg_monthly_accumulation.py`.
+
 ## CHIRPS v3 product context
 
 The Climate Hazards Center describes CHIRPS v3 as a 0.05° product blending satellite-based CHIRP estimates with in-situ station observations. Its documentation notes that CHIRPS v3 uses gauge-undercatch-corrected station observations and a revised satellite algorithm designed to represent a wider range of precipitation values, including high-rainfall events. Those changes can make CHIRPS v3 wetter than older products, but they do not independently validate the values at this location.
@@ -61,9 +81,8 @@ CHC notes that station density varies in time and recommends its Early Warning E
 
 ## Next verification steps
 
-- Obtain and inspect CHIRPS v3 station-source / station-density diagnostics for Syria and the relevant months; use EWX reality checks where available.
-- Compare the same locations with NASA GPM IMERG Final V07 monthly or pentadal accumulations at its native grid, with temporal aggregation and spatial matching documented.
-- If suitable station observations become available, compare them only after reconciling gauge undercatch correction and observation windows.
+- Obtain and inspect CHIRPS v3 station-source / station-density diagnostics for Syria and the relevant months; use CHC Early Warning Explorer reality checks where available.
+- If suitable station observations become available, compare them only after reconciling gauge undercatch correction, observation windows, and the differing gauge inputs used by CHIRPS and IMERG.
 - Preserve this cross-product discrepancy as an explicit limitation until independent evidence resolves it.
 
 ## Sources
@@ -73,5 +92,7 @@ CHC notes that station density varies in time and recommends its Early Warning E
 - [Legates–Willmott monthly correction grids](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/legates-willmott_corrections/)
 - [Open-Meteo Historical Weather API documentation](https://open-meteo.com/en/docs/historical-weather-api) — CERRA, ERA5, and ECMWF IFS resolutions and daily precipitation variables.
 - [NASA POWER Daily API documentation](https://power.larc.nasa.gov/docs/services/api/temporal/daily/) and [NASA POWER data-service notes](https://power.larc.nasa.gov/docs/services/) — daily data and native meteorological grid resolution.
+- [NASA GPM IMERG product documentation](https://gpm.nasa.gov/data/imerg) and [IMERG V07 technical documentation](https://gpm.nasa.gov/sites/default/files/2023-07/IMERG_TechnicalDocumentation_final_230713.pdf) — monthly product periods, gauge-relative weighting, and quality-index definitions.
+- [NASA GPM IMERG V07 dataset DOI](https://doi.org/10.5067/GPM/IMERG/3B-MONTH/07) and [NSF NCAR GDEX dataset d736000](https://gdex.ucar.edu/datasets/d736000/) — source data and archive provenance.
 
-**Retrieval note:** Independent API values were retrieved on 29 November 2026. CERRA/ERA5 comparisons use the API's default land-cell selection and elevation downscaling; they are contextual reanalysis comparisons, not collocated ground-truth observations.
+**Retrieval note:** Independent API values and the 15 IMERG monthly files were retrieved on 29 November 2026. CERRA/ERA5 comparisons use the API's default land-cell selection and elevation downscaling; they are contextual reanalysis comparisons, not collocated ground-truth observations. IMERG files were obtained from the NSF NCAR GDEX archive via OSDF; the original NASA product version and DOI are preserved in the download manifest.

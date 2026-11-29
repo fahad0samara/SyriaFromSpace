@@ -22,7 +22,7 @@
 - [x] Trend robustness and land-cover-stratified analysis.
 - [x] Seasonal anomaly z-score centering correction and regression tests (29 Nov 2026).
 - [x] Monthly rainfall–NDVI lag analysis, winter summaries, and local static-site assets regenerated from corrected MODIS monthly metrics.
-- [x] Targeted CHIRPS extreme-pixel source-COG check and exploratory CERRA/ERA5/MERRA-2 comparisons documented; this is a discrepancy investigation, not validation or a correction.
+- [x] Targeted CHIRPS extreme-pixel source-COG check and comparisons with CERRA/ERA5/MERRA-2/ECMWF IFS and GPM IMERG Final V07B documented with matched periods, explicit unit conversion, nearest-cell offsets, and neighborhood context; this is a discrepancy investigation, not validation or a correction.
 - [x] Explicit LST quality and missing-date caveats.
 - [ ] Independent cross-product comparisons with clearly matched variables, periods, grids, and units.
 - [ ] Quantify uncertainty and sensitivity for key published indicators.

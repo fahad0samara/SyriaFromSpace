@@ -1,5 +1,6 @@
 data/raw/*
 data/processed/*
+data/external/gpm_imerg_final_v07b/*.HDF5
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 outputs/*

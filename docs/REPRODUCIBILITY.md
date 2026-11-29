@@ -31,6 +31,20 @@ python src\build_report.py
 
 The long-record workflow covers winters 2001â€“2002 through 2024â€“2025. The MODIS composites use the MOD13Q1.061 Terra NDVI and DetailedQA assets; CHIRPS v3 monthly COGs are summed for Octoberâ€“April.
 
+## Targeted CHIRPS–IMERG extreme-pixel comparison
+
+The targeted GPM IMERG Final monthly V07B sample files are stored locally under `data/external/gpm_imerg_final_v07b/` and excluded from Git. They were obtained from NSF NCAR GDEX dataset d736000 through OSDF; the source URLs, file sizes, and SHA-256 checksums are recorded in `outputs/reports/imerg_v07b_download_manifest.json`. This sample contains December 2012 and the seven October–April months for winters 2002–03 and 2018–19; it is not a complete Syria-wide IMERG archive.
+
+After the 15 HDF5 files are present, reproduce the comparison and monthly detail tables with:
+
+```powershell
+python src\analyze_imerg_extreme_pixel_comparison.py
+python src\plot_imerg_chirps_comparison.py
+python -m unittest tests.test_imerg_monthly_accumulation -v
+```
+
+The script converts the monthly mean rate in mm/hr to depth using exact calendar-month hours, then compares the nearest 0.1° cell and its 3 × 3 neighborhood with CHIRPS at the selected maximum-pixel coordinates. Read `docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md` before interpreting the results; IMERG Final is a merged satellite–gauge estimate, not ground truth.
+
 ## Dashboard
 
 ```powershell
