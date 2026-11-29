@@ -85,3 +85,28 @@ This national-grid result supersedes the 712-cell local-footprint analysis as th
 
 Outputs: `outputs/reports/chirps_imerg_spatial_comparison_15months_full_syria.csv` (cell-month table), `outputs/reports/chirps_imerg_monthly_group_summary_full_syria.csv`, and `outputs/reports/chirps_imerg_per_cell_summary_full_syria.csv`. Figures: `outputs/figures/chirps_imerg_syriawide_15months.png` and `outputs/figures/chirps_imerg_syriawide_ratio_groups.png`. Reproducible scripts: `src/compare_chirps_imerg_full_syria_15months.py` and `src/plot_chirps_imerg_syriawide.py`.
 
+## Spatial-dependence and month-level robustness checks
+
+The 111,420 cell-month pairs are not independent observations. Adjacent CHIRPS cells share spatial structure, and each grid cell is observed repeatedly. To avoid treating the raw pair count as an inferential sample size, the comparison was additionally summarized by month and by spatial blocks.
+
+### Month-level consistency
+
+For each of the 15 selected months, the median CHIRPS/IMERG ratio was calculated separately for cells that had ever exceeded 500 mm in the full 168-month CHIRPS record and for all other cells. The extreme-cell group's median ratio was higher in **15/15 months**. The median month-specific gap between the two group medians was 0.952 ratio units. The median month-specific gap in CHIRPS-minus-IMERG differences was +73.8 mm. These 15 months are the temporal units available here, but they are selected extreme-period months and are not a random or independent climatological sample.
+
+### Spatial block bootstrap and scale sensitivity
+
+Grid-cell observations were aggregated into geographic blocks, and the distribution of block-level median ratios was compared between the two groups. A reproducible 10,000-replicate bootstrap resampled spatial blocks within each group (seed 20261129). The estimated difference in median block-level ratio (extreme minus non-extreme) remained positive across four block widths:
+
+| Block width | Blocks containing extreme cells | Blocks containing non-extreme cells | Blocks containing both groups | Difference in median block ratio | 95% spatial-block bootstrap interval |
+|---:|---:|---:|---:|---:|---:|
+| 0.10° | 67 | 1,882 | 20 | 0.750 | 0.638 to 0.809 |
+| 0.25° | 17 | 338 | 11 | 0.722 | 0.545 to 0.901 |
+| 0.50° | 6 | 100 | 6 | 0.686 | 0.495 to 0.867 |
+| 1.00° | 4 | 34 | 4 | 0.676 | 0.504 to 0.850 |
+
+The block bootstrap is a spatial heterogeneity/sensitivity diagnostic, not a formal confidence interval for the wider climate or product population. Block sizes are approximate geographic degrees, not equal-area projected cells. At 0.5° and 1.0°, only six and four blocks respectively contain extreme cells, so those coarser results are especially sensitive to a small number of spatial clusters. The bootstrap does not remove the selected-month limitation, product algorithm differences, nearest 0.1° IMERG-cell matching, or possible systematic errors in either product. No p-values or claims of statistical validation are made.
+
+The consistent sign across months and block widths supports the descriptive finding that CHIRPS/IMERG disagreement is concentrated in the subset of cells with recurrent high CHIRPS totals. It still cannot establish which rainfall product is more accurate. An independently selected time sample and independent gauge observations are needed for that.
+
+New reproducible scripts: `src/analyze_chirps_imerg_spatial_block_robustness.py`, `src/analyze_chirps_imerg_block_size_sensitivity.py`, and `src/plot_chirps_imerg_robustness.py`. Tables: `outputs/reports/chirps_imerg_monthly_contrast_full_syria.csv`, `outputs/reports/chirps_imerg_spatial_block_contrast_full_syria.csv`, `outputs/reports/chirps_imerg_spatial_block_bootstrap_summary.csv`, and `outputs/reports/chirps_imerg_spatial_block_size_sensitivity.csv`. Figures: `outputs/figures/chirps_imerg_monthly_ratio_gap.png` and `outputs/figures/chirps_imerg_block_size_sensitivity.png`.
+

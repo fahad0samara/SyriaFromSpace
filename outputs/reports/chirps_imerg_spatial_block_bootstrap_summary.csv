@@ -1,0 +1,2 @@
+months,cells,blocks_total,blocks_extreme,blocks_nonextreme,blocks_with_both_groups,months_extreme_ratio_higher,median_monthly_ratio_gap,median_monthly_diff_gap_mm,block_median_ratio_extreme,block_median_ratio_nonextreme,block_median_ratio_gap,spatial_block_bootstrap_95pct_low,spatial_block_bootstrap_95pct_high,bootstrap_reps,block_size_degrees,seed
+15,7428,344,17,338,11,15,0.9521823583003521,73.78805536031723,1.5793824313128542,0.8576647000689852,0.721717731243869,0.5459926701954014,0.9013893070548397,10000,0.25,20261129

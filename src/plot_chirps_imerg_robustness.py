@@ -1,0 +1,5 @@
+﻿import pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+m=pd.read_csv('outputs/reports/chirps_imerg_monthly_contrast_full_syria.csv')
+s=pd.read_csv('outputs/reports/chirps_imerg_spatial_block_size_sensitivity.csv')
+fig,ax=plt.subplots(figsize=(10,5)); ax.bar(m.month,m.ratio_gap); ax.axhline(0,linewidth=1); ax.set_ylabel('Difference in median CHIRPS / IMERG ratio'); ax.set_title('Monthly contrast: CHIRPS-extreme vs other Syrian grid cells'); ax.tick_params(axis='x',rotation=55); fig.tight_layout(); fig.savefig('outputs/figures/chirps_imerg_monthly_ratio_gap.png',dpi=300); plt.close(fig)
+fig,ax=plt.subplots(figsize=(8,5)); ax.errorbar(s.block_degrees,s.gap,yerr=[s.gap-s.ci_low,s.ci_high-s.gap],fmt='o-',capsize=4); ax.axhline(0,linewidth=1); ax.set_xlabel('Spatial block width (degrees)'); ax.set_ylabel('Difference in median block-level ratio'); ax.set_title('Spatial block-size sensitivity\n95% spatial-block bootstrap intervals'); fig.tight_layout(); fig.savefig('outputs/figures/chirps_imerg_block_size_sensitivity.png',dpi=300); plt.close(fig)
