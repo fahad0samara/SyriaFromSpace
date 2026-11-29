@@ -1,0 +1,10 @@
+﻿import pandas as pd, numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+p='outputs/reports/chirps_imerg_spatial_comparison_15months_full_syria.csv'; d=pd.read_csv(p)
+g=d.groupby(['lon','lat','ever_chirps_ge500']).agg(median_ratio=('ratio','median'),median_difference=('difference_mm','median'),median_chirps=('chirps_mm','median'),median_imerg=('imerg_mm','median'),months=('month','nunique')).reset_index()
+g.to_csv('outputs/reports/chirps_imerg_per_cell_summary_full_syria.csv',index=False)
+fig,axs=plt.subplots(1,2,figsize=(13,5.5))
+sc=axs[0].scatter(g.lon,g.lat,c=g.median_ratio,s=11,alpha=.85); axs[0].set_title('Median CHIRPS / IMERG ratio'); axs[0].set_xlabel('Longitude'); axs[0].set_ylabel('Latitude'); fig.colorbar(sc,ax=axs[0],label='Ratio')
+sc=axs[1].scatter(g.lon,g.lat,c=g.median_difference,s=11,alpha=.85); axs[1].set_title('Median CHIRPS − IMERG (mm)'); axs[1].set_xlabel('Longitude'); axs[1].set_ylabel('Latitude'); fig.colorbar(sc,ax=axs[1],label='mm')
+fig.suptitle('Syria-wide CHIRPS v3 vs GPM IMERG Final V07B\n15 selected extreme-period months; 7,428 CHIRPS grid cells'); fig.tight_layout(); fig.savefig('outputs/figures/chirps_imerg_syriawide_15months.png',dpi=300); plt.close(fig)
+fig,ax=plt.subplots(figsize=(8,5)); data=[d.loc[~d.ever_chirps_ge500,'ratio'].dropna(),d.loc[d.ever_chirps_ge500,'ratio'].dropna()]; ax.boxplot(data,tick_labels=['Never >=500 mm','Ever >=500 mm'],showfliers=False); ax.axhline(1,linestyle='--'); ax.set_ylabel('CHIRPS / IMERG monthly ratio'); ax.set_title('Syria-wide monthly ratio distributions\n15 selected months; boxes omit outlier points'); fig.tight_layout(); fig.savefig('outputs/figures/chirps_imerg_syriawide_ratio_groups.png',dpi=300); plt.close(fig)
+print('per-cell',len(g),'extreme cells',int(g.ever_chirps_ge500.sum()),'figure complete')

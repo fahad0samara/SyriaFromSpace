@@ -1,4 +1,4 @@
-﻿# Terrain association of CHIRPS monthly extreme pixels
+# Terrain association of CHIRPS monthly extreme pixels
 
 A focused terrain analysis sampled Copernicus DEM GLO-30 (public 30 m DSM tiles) at the location of CHIRPS cells that crossed 500 mm monthly precipitation in the 168-month series. Four 1-degree tiles were downloaded (N34/N35 x E035/E036), with SHA-256 manifest; raw tiles remain local and are not committed. This expanded coverage to all 206 threshold-crossing cells.
 
@@ -69,3 +69,19 @@ The monthly medians vary by month, so the aggregate contrast should not be read 
 To reduce the visual dominance of the 10,680 cell-month observations, the ratio contrast was also summarized separately for each calendar month. The median CHIRPS/IMERG ratio in the cells that had ever crossed 500 mm was higher than the median in the other cells in **all 15 of 15 selected months**. The median across-month difference between these two group medians was 0.843 ratio units. This consistency is useful descriptive evidence that the group contrast is not driven by just one extreme month. It is still conditional on the deliberately selected 15-month episode set; the months are not a random independent sample, and this does not establish which product is closer to truth.
 
 Monthly group summaries: `outputs/reports/chirps_imerg_monthly_group_summary.csv`; figure: `outputs/figures/chirps_imerg_monthly_group_ratios.png`.
+
+## Syria-wide CHIRPS–IMERG comparison across the selected extreme episodes
+
+The earlier 712-cell comparison was limited to the local footprint of the four Copernicus DEM tiles. To avoid that geographic restriction, the same 15 already-downloaded IMERG months were re-evaluated across the complete valid CHIRPS Syria grid. The national grid contains 7,428 valid CHIRPS cell centres, including all 206 cells that crossed 500 mm in at least one of the 168 monthly CHIRPS rasters. Each CHIRPS centre was paired with its nearest 0.1-degree IMERG cell. The result is **111,420 cell-month pairs** (7,428 cells × 15 months).
+
+| Cell group | Cells | Cell-month pairs | Median CHIRPS (mm) | Median IMERG (mm) | Median ratio | Median difference (mm) | Positive-difference share |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Never >=500 mm in 168-month CHIRPS record | 7,222 | 108,330 | 38.1 | 49.7 | 0.859 | -6.9 | 37.5% |
+| At least one month >=500 mm | 206 | 3,090 | 240.2 | 174.1 | 1.650 | +75.3 | 94.3% |
+
+Across all 111,420 pairs, Pearson r=0.790 and Spearman rho=0.721. The median CHIRPS/IMERG ratio was 0.859 in the non-threshold group and 1.650 in the threshold group. The threshold-group median ratio exceeded the non-threshold-group median in **15 of 15 months**; the median month-specific difference between the two group medians was 0.952 ratio units. Median IMERG gauge-relative weighting was 73% in the threshold group and 64% in the non-threshold group. This metadata does not constitute a validation score or station-density measure.
+
+This national-grid result supersedes the 712-cell local-footprint analysis as the broader spatial comparison for these same selected months. It confirms that the contrast is not merely an artefact of restricting the sample to the DEM tile footprint. However, the time window remains deliberately selected around known CHIRPS extremes, so this is still not an independent temporal validation. Cell-months are spatially and temporally dependent; no p-values are used. The products differ in native resolution and algorithms, and nearest-cell matching is approximate. The result identifies a strong product disagreement concentrated in cells with recurrent CHIRPS extremes; it does **not** determine which product is closer to observed rainfall.
+
+Outputs: `outputs/reports/chirps_imerg_spatial_comparison_15months_full_syria.csv` (cell-month table), `outputs/reports/chirps_imerg_monthly_group_summary_full_syria.csv`, and `outputs/reports/chirps_imerg_per_cell_summary_full_syria.csv`. Figures: `outputs/figures/chirps_imerg_syriawide_15months.png` and `outputs/figures/chirps_imerg_syriawide_ratio_groups.png`. Reproducible scripts: `src/compare_chirps_imerg_full_syria_15months.py` and `src/plot_chirps_imerg_syriawide.py`.
+
