@@ -19,7 +19,7 @@
 (async function(){
  const status=document.getElementById('monthly-explorer-status'),govSelect=document.getElementById('monthly-governorate'),seasonSelect=document.getElementById('monthly-season');
  const stats=document.getElementById('monthly-explorer-stats');
- const fmt=(v,n=3)=>Number.isFinite(Number(v))?Number(v).toFixed(n):'N/A';
+ const fmt=(v,n=3)=>v===null||v===undefined||v===''||!Number.isFinite(Number(v))?'N/A':Number(v).toFixed(n);
  const card=(v,l)=>'<div class="stat"><b>'+v+'</b><span>'+l+'</span></div>';
  try{
   const response=await fetch('assets/monthly_analysis/monthly_governorate_winter_seasons.csv');

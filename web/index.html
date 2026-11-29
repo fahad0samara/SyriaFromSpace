@@ -48,7 +48,7 @@ footer{background:var(--dark);color:#d7e0d6;padding:36px max(24px,calc((100vw - 
 <script>
 (async function(){
  const status=document.getElementById('chart-status'),select=document.getElementById('season-select');
- const fmt=(v,n=3)=>Number.isFinite(Number(v))?Number(v).toFixed(n):'N/A';
+ const fmt=(v,n=3)=>v===null||v===undefined||v===''||!Number.isFinite(Number(v))?'N/A':Number(v).toFixed(n);
  try{
   const response=await fetch('assets/national_winter_metrics.json');
   if(!response.ok)throw new Error('Metrics file returned HTTP '+response.status);

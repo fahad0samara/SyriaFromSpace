@@ -53,7 +53,7 @@ footer{background:var(--dark);color:#d7e0d6;padding:30px max(22px,calc((100vw - 
 <script>
 (async function(){
  const status=document.getElementById('status'),select=document.getElementById('governorate-select');
- const fmt=(v,n=3)=>Number.isFinite(Number(v))?Number(v).toFixed(n):'N/A';
+ const fmt=(v,n=3)=>v===null||v===undefined||v===''||!Number.isFinite(Number(v))?'N/A':Number(v).toFixed(n);
  const card=(value,label)=>'<div class="stat"><b>'+value+'</b><span>'+label+'</span></div>';
  try{
   const [mr,tr]=await Promise.all([fetch('assets/governorate_winter_metrics.json'),fetch('assets/governorate_trends.json')]);

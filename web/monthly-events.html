@@ -9,7 +9,7 @@
   if(!Array.isArray(d.events)||!Array.isArray(d.sensitivity)) throw new Error('Unexpected event data format');
   [...new Set(d.sensitivity.map(x=>x.governorate))].sort().forEach(g=>govSel.add(new Option(g,g)));
   const esc=v=>String(v??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[c]));
-  const fmt=v=>Number.isFinite(Number(v))?Number(v).toFixed(2):'N/A';
+  const fmt=v=>v===null||v===undefined||v===''||!Number.isFinite(Number(v))?'N/A':Number(v).toFixed(2);
   function tableRows(rs){return rs.length?'<div style="overflow-x:auto"><table><thead><tr><th>Governorate</th><th>Start</th><th>End</th><th>Duration</th><th>Mean NDVI z</th><th>Mean rainfall z</th><th>Severity</th></tr></thead><tbody>'+rs.map(x=>'<tr><td>'+esc(x.governorate)+'</td><td>'+esc(x.start)+'</td><td>'+esc(x.end)+'</td><td>'+esc(x.duration_months)+'</td><td>'+fmt(x.ndvi_z_mean)+'</td><td>'+fmt(x.rain_z_mean)+'</td><td>'+fmt(x.joint_severity)+'</td></tr>').join('')+'</tbody></table></div>':'<p>No episodes match these filters.</p>'}
   function draw(){
    const governorate=govSel.value,threshold=Number(thrSel.value),duration=Number(durSel.value);
