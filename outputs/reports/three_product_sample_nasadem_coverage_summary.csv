@@ -1,0 +1,2 @@
+sample_locations,covered_locations,coverage_pct,unique_tiles,elevation_min_m,elevation_median_m,elevation_max_m,source,collection,stac_api,access_date,sampling,vertical_datum_note
+76,76,100.0,26,164.0,437.0,2100.0,NASADEM HGT v001 via Microsoft Planetary Computer STAC,nasadem,https://planetarycomputer.microsoft.com/api/stac/v1,2026-11-29,one native 1-arcsecond pixel containing each point; no interpolation,NASADEM merged heights are referenced to EGM96; Copernicus DEM GLO-30 is referenced to EGM2008. No vertical datum transformation applied.

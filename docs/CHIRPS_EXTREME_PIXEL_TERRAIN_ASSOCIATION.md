@@ -194,10 +194,83 @@ The nearest-neighbour spacing among the 76 sample coordinates is approximately 4
 
 Coverage table: `outputs/reports/three_product_sample_governorate_coverage.csv`; point spacing table: `outputs/reports/three_product_sample_location_spacing.csv`; map: `outputs/figures/three_product_sample_governorate_coverage.png`. Reproducible script: `src/analyze_three_product_sample_coverage.py`. Boundaries are the project COD-AB v02 ADM1 analytical polygons; they are used here for spatial assignment and do not imply a legal sovereignty claim.
 
-## Copernicus DEM coverage limitation for the 76-location comparison
+## Initial local-archive DEM coverage audit (superseded by the cloud-catalog extension)
 
-A proposed elevation-stratified sensitivity analysis was screened against the Copernicus GLO-30 files currently retained in the project. The local archive contains four DSM tiles (N34/E035, N34/E036, N35/E035, and N35/E036). Only **6 of the 76** fixed 0.5-degree CHIRPS/MERRA-2 sample locations fall within those tile footprints (**7.9%**); the remaining 70 locations are not covered by the available DEM files. This is a coverage audit, not an elevation analysis.
+The initial local-only coverage audit screened a proposed elevation-stratified sensitivity analysis against the Copernicus GLO-30 files then retained in the project. The local archive contains four DSM tiles (N34/E035, N34/E036, N35/E035, and N35/E036). Only **6 of the 76** fixed 0.5-degree CHIRPS/MERRA-2 sample locations fall within those tile footprints (**7.9%**); the remaining 70 locations are not covered by the available DEM files. This was a coverage audit, not an elevation analysis; it describes the four-tile local archive at that stage, not the subsequently expanded cloud-accessible coverage.
 
 Because the DEM subset is geographically incomplete and the six covered points cannot represent the full sampling lattice, no elevation quartiles, elevation–precipitation correlations, or terrain-stratified product comparisons were calculated. The Copernicus DSM also represents a surface model and may include vegetation and built structures rather than bare-earth elevation. Expanding the DEM archive to cover all 76 locations (or selecting a consistently available independent terrain product) would be required before such an analysis could be considered. No missing elevations were inferred or interpolated.
 
 Coverage table: `outputs/reports/three_product_sample_dem_tile_coverage.csv`; summary: `outputs/reports/three_product_sample_dem_coverage_summary.csv`. Reproducible audit: `src/audit_three_product_dem_coverage.py`.
+
+
+## Full-sample Copernicus DEM GLO-30 coverage and elevation sensitivity
+
+### Data access and sampling
+
+The initial local-file audit above was superseded by a complete STAC search of the Microsoft Planetary Computer `cop-dem-glo-30` collection. The collection search returned all 26 one-degree Copernicus DEM GLO-30 tiles required by the fixed 76-location, 0.5-degree CHIRPS/MERRA-2 sampling lattice. Values were read from cloud-optimised GeoTIFF assets using signed, byte-range requests; no full raw tiles were downloaded or committed. The resulting elevation table covers **76/76 locations (100%)**.
+
+Each location was assigned the value of the native 1-arcsecond (~30 m) DSM pixel containing its coordinate. No spatial interpolation, void filling, or elevation imputation was applied. Elevations range from **161.6 to 2,098.9 m**, with a median of **437.7 m**. The six locations that overlap the four previously retained local tiles were independently sampled from the cloud collection and matched their local raster values exactly (maximum absolute difference **0.0 m**). This is a pixel-value consistency check for those six overlaps, not independent validation of the DEM itself.
+
+Copernicus DEM GLO-30 is a digital surface model (DSM), not a bare-earth digital terrain model; vegetation and built structures may affect the reported surface height. The product is based on TanDEM-X observations and is distributed in 1-arcsecond tiles. Product documentation and access conditions should be consulted for any reuse or redistribution.
+
+### Exploratory elevation association
+
+The elevation values were joined to the existing 24 wet-season point panels (2001–02 through 2024–25), yielding 1,824 point-season records. To avoid treating 24 repeated seasonal observations at a location as 24 independent spatial sites, the primary association analysis first reduced each location to its 24-season median CHIRPS/MERRA-2 ratio and median precipitation difference, then compared those 76 location summaries with DSM elevation.
+
+The location-level Spearman association was close to zero for both the median ratio (**rho = 0.040**) and median difference (**rho = 0.088**). Excluding the single highest-elevation sample point (36.5°E, 34.0°N; 2,098.9 m) did not materially change these values (rho = **0.036** for median ratio; **0.063** for median difference). The Theil–Sen descriptive slopes were approximately **+0.009 ratio units per 100 m** and **+1.68 mm in median difference per 100 m**; these are descriptive slopes, not causal effects.
+
+For a simple grouped view, the 76 locations were divided into four equal-count elevation groups (19 locations each). Median CHIRPS/MERRA-2 ratios were **1.186**, **1.141**, **1.158**, and **1.304** from the lowest to highest elevation quartile, respectively. This is not a monotonic gradient. The median seasonal Spearman coefficient across the 24 individual wet seasons was **0.031**, ranging from **-0.350 to +0.376**; 14 seasons were positive and 10 negative. The sign and strength varied between seasons rather than showing a stable elevation relationship.
+
+The appropriate interpretation is therefore **no clear monotonic elevation association in this 76-location sample**. The slightly higher median ratio in the highest quartile is not sufficient evidence of an orographic product bias: the quartile includes the highest-elevation site, the sample is a coarse regular lattice rather than an area-weighted national sample, nearby sites and seasons are spatially/temporally dependent, and MERRA-2 is a reanalysis comparator rather than ground truth. These analyses do not validate either precipitation product, establish a causal terrain effect, or replace gauge-based evaluation.
+
+### Reproducibility outputs
+
+- Builder: `src/build_three_product_sample_copdem_elevation.py` (requires `planetary-computer`, `requests`, and `rasterio`; queries STAC and reads COG byte ranges without bulk tile downloads)
+- Analysis: `src/analyze_chirps_merra2_elevation_association.py`
+- Point elevations and tile/pixel provenance: `outputs/reports/three_product_sample_copdem_glo30_elevation.csv`
+- Coverage and source summary: `outputs/reports/three_product_sample_copdem_glo30_coverage_summary.csv`
+- Location-level 24-season medians: `outputs/reports/chirps_merra2_location_median_by_elevation.csv`
+- Elevation quartile summary: `outputs/reports/chirps_merra2_elevation_quartile_summary.csv`
+- Season-specific associations: `outputs/reports/chirps_merra2_elevation_seasonal_association.csv`
+- Overall association and sensitivity summary: `outputs/reports/chirps_merra2_elevation_association_summary.csv`
+- Cloud/local pixel consistency check: `outputs/reports/three_product_sample_copdem_local_overlap_check.csv`
+- Spatial sample map: `outputs/figures/copdem_glo30_common_sample_elevation_map.png`
+- Location-level association plot: `outputs/figures/chirps_merra2_elevation_ratio_by_location.png`
+- Season-to-season association plot: `outputs/figures/chirps_merra2_elevation_seasonal_association.png`
+
+### Data references
+
+- European Space Agency / Copernicus, *Copernicus DEM – Global and European Digital Elevation Model*, product overview and access conditions: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+- Copernicus DEM product DOI: https://doi.org/10.5270/ESA-c5d3d65
+- Microsoft Planetary Computer STAC collection: https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30
+- Access date for the STAC catalogue and assets: 2026-11-29.
+
+
+## Alternative elevation product cross-check with NASADEM
+
+To test whether the elevation pattern depends on the selected Copernicus DEM product, the same 76 sample coordinates were extracted from NASADEM HGT v001 through the Microsoft Planetary Computer `nasadem` STAC collection. The alternative product also covers **76/76 locations (100%)**, using 26 one-degree tiles and one native 1-arcsecond pixel per coordinate, with no interpolation or bulk tile downloads.
+
+Across the 76 paired sites, Copernicus DEM GLO-30 and NASADEM elevations have a Spearman rank correlation of **0.9998** and Pearson correlation of **0.99996**. All **76 of 76** locations remain in the same equal-count elevation quartile under both products. The median absolute numeric difference is **1.22 m** (maximum **11.44 m**); the median signed NASADEM-minus-Copernicus difference is **-0.29 m**.
+
+The numeric height differences must not be interpreted as a direct accuracy test: NASADEM merged elevations are referenced to the **EGM96** geoid, whereas Copernicus DEM GLO-30 uses **EGM2008**. No vertical datum transformation was applied. The very high rank agreement and identical quartile membership support the robustness of the sample's relative elevation ordering, not the absolute accuracy of either dataset.
+
+Using NASADEM elevation instead of Copernicus DEM also leaves the exploratory precipitation-product association close to zero: Spearman rho is **0.042** for NASADEM elevation versus each location's 24-season median CHIRPS/MERRA-2 ratio, compared with **0.040** using Copernicus DEM. The corresponding elevation-versus-median-difference coefficient is **0.088** with NASADEM and **0.088** with Copernicus DEM. Thus, the finding of no clear monotonic elevation association is insensitive to this alternative elevation surface for the current 76-site sample.
+
+NASADEM is a reprocessing of SRTM and incorporates auxiliary data and void fills from other elevation products, including ASTER and PRISM. Copernicus DEM also uses auxiliary elevation sources to fill some gaps. Shared source dependencies may therefore exist; NASADEM is an alternative-product consistency check, not fully independent ground validation. Neither product substitutes for surveyed elevations or ground-control measurements.
+
+Reproducibility outputs:
+
+- NASADEM sampler: `src/build_three_product_sample_nasadem_elevation.py`
+- Cross-product analysis: `src/analyze_copdem_nasadem_elevation_crosscheck.py`
+- NASADEM point elevations and tile provenance: `outputs/reports/three_product_sample_nasadem_elevation.csv`
+- NASADEM coverage and source summary: `outputs/reports/three_product_sample_nasadem_coverage_summary.csv`
+- Paired Copernicus/NASADEM point table: `outputs/reports/copdem_nasadem_elevation_crosscheck_points.csv`
+- Cross-check summary: `outputs/reports/copdem_nasadem_elevation_crosscheck_summary.csv`
+- Cross-product elevation plot: `outputs/figures/copdem_nasadem_elevation_crosscheck.png`
+
+Data references:
+
+- NASA/USGS LP DAAC, *NASADEM User Guide*, January 2025: https://lpdaac.usgs.gov/documents/2237/NASADEM_User_Guide_V13.pdf
+- NASADEM HGT v001 product DOI: https://doi.org/10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001
+- NASADEM collection hosted by Microsoft Planetary Computer: https://planetarycomputer.microsoft.com/api/stac/v1/collections/nasadem
+- Access date for the STAC catalogue and assets: 2026-11-29.
