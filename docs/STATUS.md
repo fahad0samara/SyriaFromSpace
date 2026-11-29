@@ -76,3 +76,4 @@ Raw and processed raster data are not to be committed unless the relevant terms 
 ## Next gate
 
 Do not declare version 1.0 until the active release blockers are closed or explicitly documented as accepted limitations, the complete test suite passes, and the final release artifacts are frozen and traceable.
+\n- Targeted CHIRPS v3 monthly ERA5-fill-mask overlap audit (15 months, 7,428 Syria grid pixels per month) found zero nonzero mask cells in the Syria grid or the sampled maximum neighborhoods. The ERA5 gap-fill mechanism is therefore less likely to directly explain these sampled maxima, but this is not product validation. Details and output: docs/CHIRPS_FILLMAP_OVERLAP_AUDIT.md and outputs/reports/chirps_v3_fillmap_overlap_monthly.csv.
