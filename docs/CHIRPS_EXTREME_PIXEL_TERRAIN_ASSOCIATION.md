@@ -676,3 +676,28 @@ The recurrent high-CHIRPS group is only 8.2% of western cells but contributes a 
 This directly supports a distributional explanation for the mean/median reversal; it does not establish whether CHIRPS is correct or IMERG is biased. The extreme-cell group is selected using CHIRPS itself and therefore is not an independent validation class. Spatial clustering, product algorithm differences, selected event windows, and lack of gauge observations remain important limitations.
 
 Reproducibility: `src/analyze_chirps_imerg_extreme_cell_contribution.py`; output `outputs/reports/chirps_imerg_full_syria_extreme_cell_contribution.csv`.
+
+
+## Full-grid IMERG interpolation-method sensitivity
+
+The 7,428-cell ? 15-month panel was re-extracted from the original IMERG Final V07B monthly HDF5 arrays using two spatial sampling methods at the CHIRPS cell centres: nearest native IMERG grid centre (which reproduces the original nearest-neighbour values) and bilinear interpolation on the IMERG native lon/lat grid. This is a sensitivity check, not a validation or a preference claim.
+
+Bilinear values differed from the legacy nearest extraction by a median absolute **1.02 mm/month** across the 111,420 cell-month pairs (monthly median absolute differences ranged 0.19?1.58 mm). Bilinear sampling did not materially change the regional episode median ratios or regional ratios of spatially weighted means:
+
+| Macroregion | Episode | Median cell ratio (nearest) | Median cell ratio (bilinear) | Ratio weighted means (nearest) | Ratio weighted means (bilinear) |
+|---|---|---:|---:|---:|---:|
+| Northern and northeastern interior | 2002-03 wet-season episode | 0.935 | 0.935 | 0.830 | 0.830 |
+| Northern and northeastern interior | 2018-19 wet-season episode | 0.856 | 0.855 | 0.799 | 0.799 |
+| Northern and northeastern interior | December 2012 event | 0.553 | 0.552 | 0.668 | 0.668 |
+| Southern highlands and Damascus basin | 2002-03 wet-season episode | 0.812 | 0.810 | 0.712 | 0.712 |
+| Southern highlands and Damascus basin | 2018-19 wet-season episode | 1.173 | 1.174 | 1.038 | 1.038 |
+| Southern highlands and Damascus basin | December 2012 event | 0.514 | 0.515 | 0.594 | 0.594 |
+| Western coastal and upland belt | 2002-03 wet-season episode | 0.767 | 0.767 | 0.847 | 0.847 |
+| Western coastal and upland belt | 2018-19 wet-season episode | 0.953 | 0.953 | 0.972 | 0.972 |
+| Western coastal and upland belt | December 2012 event | 0.468 | 0.464 | 1.062 | 1.062 |
+
+Across all nine region?episode combinations, bilinear changes in median cell ratios were at most 0.004 and in the ratio of area-weighted means at most 0.0004 (rounded values; the regional pattern is effectively unchanged). The western December 2012 ratio of area-weighted means remains approximately 1.062 under both methods, whereas the median cell ratio remains approximately 0.468 nearest and 0.464 bilinear. The distributional reversal and episode-specific pattern are therefore not an artifact of this interpolation choice.
+
+The median of monthly regional spatial Pearson correlations changes slightly under bilinear sampling (typically within about 0.01 of nearest extraction). These statistics describe spatial pattern similarity, not precipitation agreement or ground truth.
+
+Reproducibility: `src/analyze_chirps_imerg_full_syria_interpolation_sensitivity.py`; panel `outputs/reports/chirps_imerg_full_syria_interpolation_sensitivity_panel.csv`; summary `outputs/reports/chirps_imerg_full_syria_interpolation_sensitivity_summary.csv`.
