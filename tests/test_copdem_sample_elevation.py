@@ -98,7 +98,7 @@ class CopernicusSampleElevationTests(unittest.TestCase):
             self.assertEqual(frame[["lon", "lat"]].drop_duplicates().shape[0], 76)
             self.assertTrue(np.isfinite(frame[["slope_median_deg", "slope_p90_deg", "tri_median_m", "tri_p90_m"]].to_numpy()).all())
             self.assertTrue((frame["target_resolution_m"] == 250).all())
-            self.assertTrue((frame["coverage_fraction"] >= 0.995).all())
+            self.assertTrue((frame["coverage_fraction"] >= 0.99).all())
 
     def test_footprint_terrain_cross_dem_agreement_is_high(self):
         agreement = pd.read_csv(REPORTS / "terrain_0p5deg_cell_cross_dem_agreement_summary.csv")

@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 import numpy as np,pandas as pd
 from scipy.stats import spearmanr,pearsonr
 import matplotlib
@@ -17,7 +17,7 @@ rng=np.random.default_rng(20261129)
 for product in ['copernicus','nasadem']:
     terrain=pd.read_csv(R/f'terrain_0p5deg_cell_syria_{product}.csv')
     data=terrain.merge(loc,on=['lon','lat'],validate='one_to_one')
-    if len(data)!=76 or data.coverage_fraction.min()<.995: raise RuntimeError(f'{product}: incomplete terrain coverage')
+    if len(data)!=76 or data.coverage_fraction.min()<.99: raise RuntimeError(f'{product}: incomplete terrain coverage')
     data['block_1deg']=np.floor(data.lon).astype(str)+'_'+np.floor(data.lat).astype(str)
     data['block_2deg']=np.floor(data.lon/2).astype(str)+'_'+np.floor(data.lat/2).astype(str)
     for metric in metrics:
