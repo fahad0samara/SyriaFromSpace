@@ -79,16 +79,46 @@ CHC notes that station density varies in time and recommends its Early Warning E
 4. Do not use these maxima to calibrate or validate the rainfall product.
 5. Do not infer local flood, runoff, or agricultural impacts from these pixel values.
 
+## CHIRPS v3 station-support diagnostics
+
+CHC's monthly station-use lists and station-density grids were downloaded for all 15 months in the three comparison periods (December 2012; October 2002–April 2003; October 2018–April 2019). Both 0.05° and 0.25° station-density grids were retained. The downloaded files are checksummed in `outputs/reports/chirps_v3_diagnostics_download_manifest.json`; raw files are preserved under `data/external/chirps_v3_diagnostics/`.
+
+The station-use lists were parsed with a repair for unquoted commas in station names and deduplicated by station coordinates and name before counting. Counts below refer to CHC's station-use diagnostic list, not to an independent census of all operating gauges.
+
+| Extreme-pixel period | Months | Stations listed for Syria (monthly range) | Stations within 50 km of maximum (monthly range) | Mean nearest-station distance |
+|---|---:|---:|---:|---:|
+| December 2012 | 1 | 2 | 1 | 27.8 km |
+| Winter 2002–03 | 7 | 14–16 | 0–2 | 32.0 km |
+| Winter 2018–19 | 7 | 2–7 | 0–1 | 33.6 km |
+
+At the December 2012 maximum pixel (36.225003° E, 35.324999° N), the nearest listed station was Basel Assad International Airport in Syria, approximately 27.8 km away. Only one station was within 50 km and three within 150 km (one each in Syria, Lebanon, and Turkey). For winter 2002–03, the mean number of listed stations within 150 km was 8.6 per month; for winter 2018–19 it was 4.3. These are small local samples for a complex coastal and mountain rainfall gradient.
+
+The station-density rasters report zero stations in the exact 0.05° cell containing each sampled maximum. In the 25 × 25-cell neighbourhood around the 2002–03 maximum, the mean sum of the 0.05° density grid was 3.7; for 2018–19 it was 2.7. The December 2012 25 × 25 neighbourhood sum was 1.0. The 0.25° grids show similarly sparse nearby station support. These grid sums describe the CHC diagnostic density field; they are not a count of all gauges in the surrounding region and should not be interpreted as independent validation.
+
+The result is consistent with **limited local station support** at the sampled extreme pixels, particularly in 2018–19 and December 2012. It is a plausible contributor to uncertainty in a mountainous coastal area, but it does not identify the cause of the CHIRPS–IMERG discrepancy or prove the CHIRPS estimates are erroneous. CHIRPS and IMERG both incorporate gauge information through different processing pathways, so their agreement or disagreement is not independent ground truth.
+
+Supporting outputs:
+- `outputs/reports/chirps_v3_station_support_summary.csv` — three-period summary.
+- `outputs/reports/chirps_v3_station_support_monthly.csv` — month-by-month counts and station-density neighbourhood statistics.
+- `outputs/reports/chirps_v3_nearest_stations.csv` — ten nearest listed stations for each month and sampled maximum.
+- `src/download_chirps_v3_diagnostics.py` and `src/analyze_chirps_v3_station_support.py` — reproducible retrieval and analysis.
+- `outputs/figures/chirps_v3_stn_gt5xchirp_qc_montage.png` — CHC monthly station-versus-CHIRP quality-control maps for the 15 investigated months. These are diagnostic context, not validation maps.
+
 ## Next verification steps
 
-- Obtain and inspect CHIRPS v3 station-source / station-density diagnostics for Syria and the relevant months; use CHC Early Warning Explorer reality checks where available.
-- If suitable station observations become available, compare them only after reconciling gauge undercatch correction, observation windows, and the differing gauge inputs used by CHIRPS and IMERG.
-- Preserve this cross-product discrepancy as an explicit limitation until independent evidence resolves it.
+- Preserve the station-support results as a limitation; do not use them to adjust, mask, or calibrate CHIRPS.
+- If independently quality-controlled gauge observations become available, compare them only after reconciling gauge undercatch correction, observation windows, station metadata, and the differing gauge inputs used by CHIRPS and IMERG.
+- Preserve this cross-product discrepancy as unresolved until independent evidence resolves it.
 
 ## Sources
 
 - [CHIRPS v3 product documentation and data citation](https://chc.ucsb.edu/data/chirps3) — product construction, temporal products, gauge-undercatch correction, and wider precipitation range.
 - [CHIRPS v3 data repository](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/)
+- [CHIRPS v3 diagnostics directory](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/) — station density, station-use lists, and monthly QC products.
+- [Monthly station-density GeoTIFFs at 0.05°](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/)
+- [Monthly station-density GeoTIFFs at 0.25°](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/)
+- [Monthly list of stations used](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/)
+- [Monthly CHIRPS station-count charts by country](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/stations-perMonth-byCountry/)
 - [Legates–Willmott monthly correction grids](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/legates-willmott_corrections/)
 - [Open-Meteo Historical Weather API documentation](https://open-meteo.com/en/docs/historical-weather-api) — CERRA, ERA5, and ECMWF IFS resolutions and daily precipitation variables.
 - [NASA POWER Daily API documentation](https://power.larc.nasa.gov/docs/services/api/temporal/daily/) and [NASA POWER data-service notes](https://power.larc.nasa.gov/docs/services/) — daily data and native meteorological grid resolution.

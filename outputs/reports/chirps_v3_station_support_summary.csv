@@ -1,0 +1,4 @@
+case_id,period,months,mean_stations_used_in_syria,min_stations_used_in_syria,max_stations_used_in_syria,mean_stations_within_50km,min_stations_within_50km,max_stations_within_50km,mean_stations_within_150km,min_stations_within_150km,max_stations_within_150km,mean_nearest_station_km,mean_p05_1x1_count,mean_p05_25x25_sum,mean_p25_1x1_count,mean_p25_5x5_sum
+dec2012_monthly_max,2012-12,1,2.0,2,2,1.0,1,1,3.0,3,3,27.761200163016948,0.0,1.0,0.0,1.0
+winter_2002_2003_max,2002-10 to 2003-04,7,15.428571428571429,14,16,1.7142857142857142,0,2,8.571428571428571,7,9,31.953060476518026,0.0,3.7142857142857144,0.0,2.7142857142857144
+winter_2018_2019_max,2018-10 to 2019-04,7,4.714285714285714,2,7,0.8571428571428571,0,1,4.285714285714286,3,6,33.60494883511802,0.0,2.7142857142857144,0.0,1.8571428571428572

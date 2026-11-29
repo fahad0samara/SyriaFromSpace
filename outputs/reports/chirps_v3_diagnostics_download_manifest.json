@@ -1,0 +1,463 @@
+{
+  "dataset": "CHIRPS v3.0 diagnostics: monthly station density and stations used",
+  "producer": "Climate Hazards Center, UC Santa Barbara",
+  "retrieval_date": "2026-11-29",
+  "periods": [
+    "2012-12",
+    "2002-10",
+    "2002-11",
+    "2002-12",
+    "2003-01",
+    "2003-02",
+    "2003-03",
+    "2003-04",
+    "2018-10",
+    "2018-11",
+    "2018-12",
+    "2019-01",
+    "2019-02",
+    "2019-03",
+    "2019-04"
+  ],
+  "resolutions": [
+    "0.05 degree",
+    "0.25 degree"
+  ],
+  "station_list_fields": [
+    "latitude",
+    "longitude",
+    "country_seqnum",
+    "country_name",
+    "station_name"
+  ],
+  "files_downloaded_or_cached": 61,
+  "files": [
+    {
+      "path": "data/external/chirps_v3_diagnostics/country_counts/Syria.231.station.count.CHIRPS-v3.0.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/stations-perMonth-byCountry/Syria.231.station.count.CHIRPS-v3.0.png",
+      "size_bytes": 251094,
+      "sha256": "b9a036c443788b45ab871c7a2ce534171257c79784405c9bc5bcb6732c39bb76",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2002.10.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2002.10.png",
+      "size_bytes": 424487,
+      "sha256": "4a5577930db09c66ca5497daa902934f5c3ed4aa88775467e0bbc5373af038e4",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2002.11.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2002.11.png",
+      "size_bytes": 424357,
+      "sha256": "5d94b576aef3fa27910f7306f1e526809063851f6315bcf78ba8022ec5d91cd9",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2002.12.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2002.12.png",
+      "size_bytes": 426325,
+      "sha256": "bb7ab222c61ea8aa9ec1a30d1308253141673fed92f4f42d1fd7da0ac38a3480",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2003.01.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2003.01.png",
+      "size_bytes": 425715,
+      "sha256": "8cca1a4ba6d9fc94234c4eb28e8a2269fd16bf79ce3f7ba023bda38d8722eac1",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2003.02.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2003.02.png",
+      "size_bytes": 428398,
+      "sha256": "83d8d0ef6ab297eed65b9f8c2a8e6407def8932fe3e0f270cb5a36397b3a07f7",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2003.03.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2003.03.png",
+      "size_bytes": 426125,
+      "sha256": "923537f8b004a8125542693266949c83d19be055dce722c0489efd1a57832975",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2003.04.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2003.04.png",
+      "size_bytes": 427428,
+      "sha256": "a055ef60a04b1133cb915df0a5e202bb0f85ca65af639c4575aae9a0c673b0d9",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2012.12.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2012.12.png",
+      "size_bytes": 423541,
+      "sha256": "29c01c38aa6b2837d2fb20a4aec0d90038c48c6c7bab6f343e73fb5416dfb848",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2018.10.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2018.10.png",
+      "size_bytes": 427648,
+      "sha256": "2690dde339fe96e7ac3b2dc1fe198d00a48734ec144411f6ea96afa06082cf27",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2018.11.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2018.11.png",
+      "size_bytes": 423452,
+      "sha256": "da39b056855df3bbe6c37ad75c3494626a1d9089266d2df28fe023d244f20dad",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2018.12.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2018.12.png",
+      "size_bytes": 429726,
+      "sha256": "907ea3a386792554031fdf1cf170d57829edb82c92607aac7439beefb7049312",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2019.01.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2019.01.png",
+      "size_bytes": 429953,
+      "sha256": "15707b3db87f0ad898b57f86dbd32cb51b630e6d8b901052eacc9c4d324cacab",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2019.02.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2019.02.png",
+      "size_bytes": 422641,
+      "sha256": "8a74cb40ab029d63d22128269b7f8e173f707f67063e06fb96bdc2a82750c603",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2019.03.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2019.03.png",
+      "size_bytes": 427834,
+      "sha256": "b8935c51e8624b726a6a9fb74060e9933d780514093794e6b864a54fbcb9a37d",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2019.04.png",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_qc_pngs/stn.gt.5xchirp.2019.04.png",
+      "size_bytes": 428368,
+      "sha256": "e71af557e2fca43a6d839e93a11fc8bf221336640012c7ac2c640610495e2304",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2002.10.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2002.10.tif",
+      "size_bytes": 750978,
+      "sha256": "6f5e82d46f4c861fa50659b645cea5167bf0a067ac3b644cb0046b617b17ff7c",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2002.11.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2002.11.tif",
+      "size_bytes": 750522,
+      "sha256": "6a9031e0078914a2fe6b9c38b37b3f8b3e7d41266f15a6463de90288676b5a7a",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2002.12.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2002.12.tif",
+      "size_bytes": 750032,
+      "sha256": "72c7dfec7b37412a1c3894ea223de997320916bc927a9d444e92f3b49ee7c05d",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.01.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2003.01.tif",
+      "size_bytes": 750868,
+      "sha256": "432ca5a2527aac9029ddb71f6a4357d35c850cebe2912aefdf65938f96e0644a",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.02.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2003.02.tif",
+      "size_bytes": 749510,
+      "sha256": "665a5bec4fdc37e94c5a9ae3cb4d601438c4da81bc48c6e1868a28a9861fa8cc",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.03.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2003.03.tif",
+      "size_bytes": 750442,
+      "sha256": "8bc25ccaf7631755fb5548cac267fe18f79c62c89e036b1ecab3ee75eec1cd00",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.04.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2003.04.tif",
+      "size_bytes": 750204,
+      "sha256": "2595805b77c379d361666910070cd62cbdc7db3858dfee040e1cf17e782dfdd7",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2012.12.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2012.12.tif",
+      "size_bytes": 742388,
+      "sha256": "f5442ea3f084722d94e21d0cbd8920ea6e74f69790b5cfdf20623dc782c610a7",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2018.10.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2018.10.tif",
+      "size_bytes": 734726,
+      "sha256": "7af9b608819f2e8c190f7421e99674c696ea8ac670acff118adde36b1168cf36",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2018.11.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2018.11.tif",
+      "size_bytes": 732946,
+      "sha256": "fd14afb1f10451553b66cfc8747b7b9f0c264a0ffcdee7143061c5b2616cb9cf",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2018.12.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2018.12.tif",
+      "size_bytes": 734514,
+      "sha256": "0a85c3df01c3578643e2c0255288e92ea43e74875ccf083b74b9bc91abd1a33b",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.01.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2019.01.tif",
+      "size_bytes": 734488,
+      "sha256": "92e75c076d245f899730a8589460edd218e5fadd0f4867a7fa38d7d45204f52d",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.02.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2019.02.tif",
+      "size_bytes": 733668,
+      "sha256": "f01c5960a6375865ed946c7e137132e812d41221694108d00fd12774b5e02f8c",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.03.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2019.03.tif",
+      "size_bytes": 733642,
+      "sha256": "6f76eb0a57768e49b740a81a15e557fdbcabfa171c7e5ae27f37eb342906bd36",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.04.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p05/v3.stn_density.2019.04.tif",
+      "size_bytes": 732878,
+      "sha256": "40d78885a8f8171f0ce1463984f47e48d662ae5c60aa0a3e642f3cf12fb8184d",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2002.10.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2002.10.tif",
+      "size_bytes": 99396,
+      "sha256": "b3c3cadf8deb0fe9b8961e53e36ae36c14c6ccb07b868719ca6e2752dbea8c33",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2002.11.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2002.11.tif",
+      "size_bytes": 99042,
+      "sha256": "05d43427991c5c5ace1482434bf6e153e5b80655bbbac017331ab0b12f209070",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2002.12.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2002.12.tif",
+      "size_bytes": 98842,
+      "sha256": "ed9f95f45ef75c52afe4c86e5d1e7b284c509e5fe7ba76ed83c85a2561ebaa9b",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.01.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2003.01.tif",
+      "size_bytes": 99368,
+      "sha256": "3a974175a5ced83243d3ca615fdc8f8c05d0dabe227377161a3e712867539a07",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.02.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2003.02.tif",
+      "size_bytes": 98634,
+      "sha256": "2715bfd652a90606d716716bde59681cef761ee1936002d44987c02f4e46fb02",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.03.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2003.03.tif",
+      "size_bytes": 99188,
+      "sha256": "4953d6dfb646a510ef9a5868711c54ee0be08895adbc3ce472b776f1263f3e2f",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.04.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2003.04.tif",
+      "size_bytes": 98990,
+      "sha256": "39d205ee8fe9859f4cde0cf36f702f37b9f112c650d36cb609527f3c0e9f9fbf",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2012.12.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2012.12.tif",
+      "size_bytes": 95890,
+      "sha256": "f0358e44d3720b5875ecc732f642e71ea490326aee6ed89e2b78e8a24b239397",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2018.10.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2018.10.tif",
+      "size_bytes": 91768,
+      "sha256": "5c34036b4732e7dd99ec354e8150ba9e9da7abca95bd4e425c94b9203bde619b",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2018.11.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2018.11.tif",
+      "size_bytes": 90946,
+      "sha256": "1d446c78b1cd7600146d589dd9390eb9b12aa4fbdda884392ee92c5f87d2539f",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2018.12.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2018.12.tif",
+      "size_bytes": 91784,
+      "sha256": "246efee792787a97dd8f12dadc03c88e75d24bc362b22b828ba471fdd5372f0f",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.01.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2019.01.tif",
+      "size_bytes": 91858,
+      "sha256": "210b8d0d5f58b715b3caec7f5fb43e215bb649738b5ea5318b49a2886cf90a91",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.02.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2019.02.tif",
+      "size_bytes": 91384,
+      "sha256": "aa84eff43a501499438956f0aa2e08367d363495b3999a0db21a8facc7e09988",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.03.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2019.03.tif",
+      "size_bytes": 91412,
+      "sha256": "41797c09df584d45ff2568280e87232054fd58c0f52b425d046a67d19078a37b",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.04.tif",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/global_monthly_station_density/tifs/p25/v3.stn_density.2019.04.tif",
+      "size_bytes": 90920,
+      "sha256": "c8a08261c2ee72ea69a390bae29e1b8fcfb377ae4341c0424560b05a58c0d4a7",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2002.10.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2002.10.csv",
+      "size_bytes": 1879885,
+      "sha256": "19c8b098f9b1e6241e25823b5d41d6e1ffe005f45473a8ed4c62639ec1cdf9a9",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2002.11.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2002.11.csv",
+      "size_bytes": 1871283,
+      "sha256": "18449c8cba04672b60ad731fb4df2724663b3425ec0b7fe0a480f6a55a31626b",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2002.12.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2002.12.csv",
+      "size_bytes": 1856609,
+      "sha256": "841920ee4a1d9cfeb94be0f438df8f84d60ed25fa41267df229485a88e4a9bab",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2003.01.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2003.01.csv",
+      "size_bytes": 1873156,
+      "sha256": "5a849551682ca27ce5f0e5157f77047258c8c86c953982587da4cedf4285fe79",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2003.02.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2003.02.csv",
+      "size_bytes": 1842763,
+      "sha256": "ea03124273aa8785795c7af46be16e129ea306c488521d9f55deb38af3d61f9b",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2003.03.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2003.03.csv",
+      "size_bytes": 1863195,
+      "sha256": "5b9ade4f70e2aad924b72fafeda72718ddcf3616f6fddeccc13d26c36ca39d58",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2003.04.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2003.04.csv",
+      "size_bytes": 1860645,
+      "sha256": "c744496ad5320c80d00669a78d22f520938114f4f2e0fb49d2706c32802ba062",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2012.12.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2012.12.csv",
+      "size_bytes": 1742503,
+      "sha256": "5e9bc7591a9be71751339c78d4aa68d4484023d75e76864c68b30634d9d74f0e",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2018.10.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2018.10.csv",
+      "size_bytes": 1554788,
+      "sha256": "53a2ec58ab86ce6a5d0ea919dd164c6742a3958013a72bc21c9ca482ea640269",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2018.11.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2018.11.csv",
+      "size_bytes": 1517704,
+      "sha256": "f29a2d15ce1e1d69837dc5dd5d206de8b44ee168d2c7e4d1e3cc633859b3b87d",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2018.12.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2018.12.csv",
+      "size_bytes": 1552594,
+      "sha256": "bb12612b65b48fbf40a979f075d5523cc438bcc70d06fb130b4e02fbb02d8248",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2019.01.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2019.01.csv",
+      "size_bytes": 1551647,
+      "sha256": "cc8d48ccd09dde7a8a1741dd86c93d70f45ba550ef858597dab15f652f271363",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2019.02.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2019.02.csv",
+      "size_bytes": 1529084,
+      "sha256": "822ad4cbe45cfd4025795d98e5c2b4b0191f759026869354a7b856934d48b503",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2019.03.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2019.03.csv",
+      "size_bytes": 1529948,
+      "sha256": "7ecb9fcf9427c6333f64b75aa86de1eacc3f8e9a5d320825d3a8609938485a71",
+      "status": "cached"
+    },
+    {
+      "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2019.04.csv",
+      "source_url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/list_of_stations_used/monthly/global.stationsUsed.v3.2019.04.csv",
+      "size_bytes": 1508692,
+      "sha256": "ee327277f73dc053a98b418d20a048a0a0e115c33d3168daba02241c6bd0aff8",
+      "status": "cached"
+    }
+  ]
+}
