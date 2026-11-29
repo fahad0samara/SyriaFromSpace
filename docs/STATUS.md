@@ -13,10 +13,10 @@ The public site is live at https://fahad0samara.github.io/SyriaFromSpace/. The c
 
 The filesystem inventory generated on 29 November 2026 recorded:
 
-- 1,903 files across data, outputs, documentation, source code, tests, and web assets.
+- 1,900 files across data, outputs, documentation, source code, tests, and web assets.
 - 1,556 files / approximately 2.67 GiB under data/.
-- 164 output files / approximately 118.05 MiB.
-- SHA-256 checksums were calculated for all 1,903 inventoried files in that run.
+- 162 non-self-referential output files / approximately 117.70 MiB (the manifest and its summary are excluded from their own inventory).
+- SHA-256 checksums were calculated for all 1,900 inventoried files in that run.
 - A structural raster scan opened 1,546/1,546 GeoTIFFs; no unreadable files or basic metadata warnings were found, with per-product grid families documented.
 - Detailed manifest: outputs/reports/master_data_inventory.csv.
 - Summary: outputs/reports/master_data_inventory_summary.json.

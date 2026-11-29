@@ -15,6 +15,8 @@ for line in status:
         status_map[line[3:].replace("\\", "/")] = line[:2].strip() or "tracked"
 roots = ["data", "outputs", "docs", "src", "tests", "web"]
 records = []
+# Exclude the three self-referential audit outputs from their own checksum manifest.
+self_outputs = {'outputs/reports/master_data_inventory.csv', 'outputs/reports/master_data_inventory_summary.json', 'docs/MASTER_DATA_AUDIT.md'}
 for folder in roots:
     base = ROOT / folder
     if not base.exists():
@@ -23,6 +25,8 @@ for folder in roots:
         if not p.is_file() or any(part in {".git", ".venv", "__pycache__", ".pytest_cache"} for part in p.parts):
             continue
         rel = p.relative_to(ROOT).as_posix()
+        if rel in self_outputs:
+            continue
         size = p.stat().st_size
         digest = ""
         hash_state = "not_hashed_large_file"
@@ -42,7 +46,7 @@ with csv_path.open("w", newline="", encoding="utf-8-sig") as f:
 groups = defaultdict(list)
 for r in records:
     groups[r["category"]].append(r)
-lines = ["# Master Data Audit — Syria From Space", "", f"Generated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}", "", "## Scope and interpretation", "", "This is a filesystem and repository inventory, not a scientific validation certificate. File presence, checksums, and passing software tests do not establish geophysical accuracy or field validity.", "Files larger than 512 MiB are listed but not hashed by this run; smaller files have SHA-256 checksums. The inventory includes files under data/, outputs/, docs/, src/, tests/, and web/.", "", "## Inventory summary", "", "| Area | Files | Size (MiB) |", "|---|---:|---:|"]
+lines = ["# Master Data Audit — Syria From Space", "", f"Generated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}", "", "## Scope and interpretation", "", "This is a filesystem and repository inventory, not a scientific validation certificate. File presence, checksums, and passing software tests do not establish geophysical accuracy or field validity.", "Files larger than 512 MiB are listed but not hashed by this run; smaller files have SHA-256 checksums. The inventory includes files under data/, outputs/, docs/, src/, tests/, and web/. The inventory CSV, its summary JSON, and this generated audit document are excluded to avoid self-referential checksums.", "", "## Inventory summary", "", "| Area | Files | Size (MiB) |", "|---|---:|---:|"]
 for folder in roots:
     arr = groups.get(folder, [])
     lines.append(f"| {folder}/ | {len(arr)} | {sum(x['size_bytes'] for x in arr)/1024**2:.2f} |")

@@ -1,30 +1,30 @@
 # Master Data Audit — Syria From Space
 
-Generated: 2026-11-29 09:58 UTC
+Generated: 2026-11-29 10:01 UTC
 
 ## Scope and interpretation
 
 This is a filesystem and repository inventory, not a scientific validation certificate. File presence, checksums, and passing software tests do not establish geophysical accuracy or field validity.
-Files larger than 512 MiB are listed but not hashed by this run; smaller files have SHA-256 checksums. The inventory includes files under data/, outputs/, docs/, src/, tests/, and web/.
+Files larger than 512 MiB are listed but not hashed by this run; smaller files have SHA-256 checksums. The inventory includes files under data/, outputs/, docs/, src/, tests/, and web/. The inventory CSV, its summary JSON, and this generated audit document are excluded to avoid self-referential checksums.
 
 ## Inventory summary
 
 | Area | Files | Size (MiB) |
 |---|---:|---:|
 | data/ | 1556 | 2732.47 |
-| outputs/ | 164 | 118.06 |
-| docs/ | 36 | 0.12 |
+| outputs/ | 162 | 117.70 |
+| docs/ | 35 | 0.12 |
 | src/ | 73 | 0.38 |
 | tests/ | 9 | 0.02 |
 | web/ | 65 | 28.17 |
 
-Total inventoried files: **1903**
+Total inventoried files: **1900**
 
 Detailed inventory: outputs/reports/master_data_inventory.csv
 
 ## Repository state at audit time
 
-Git status entries: **40**. Existing modified/untracked files are preserved and are not altered by this inventory.
+Git status entries: **20**. Existing modified/untracked files are preserved and are not altered by this inventory.
 
 ## Scientific readiness boundaries
 
