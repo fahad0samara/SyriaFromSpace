@@ -1,0 +1,5 @@
+metric,n_cells,partial_spearman_rho,controls,spatial_block_CI
+max_difference_mm,712,0.11197782392444165,"rank elevation, longitude, latitude",not estimated
+max_ratio,712,0.08821938884722565,"rank elevation, longitude, latitude",not estimated
+median_difference_mm,712,-0.013551794558215601,"rank elevation, longitude, latitude",not estimated
+median_ratio,712,-0.038246779858625984,"rank elevation, longitude, latitude",not estimated
