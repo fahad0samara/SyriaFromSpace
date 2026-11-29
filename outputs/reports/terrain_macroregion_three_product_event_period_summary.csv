@@ -1,0 +1,28 @@
+event_period,macro_region,n_sites,n_months_in_period,pair,median_of_site_period_median_ratios,median_of_site_period_median_differences_mm,share_sites_ratio_above_1
+2002-03 wet-season episode,Northern and northeastern interior,35,7,CHIRPS/IMERG,0.9176717681669669,-4.495515882968903,0.2571428571428571
+2002-03 wet-season episode,Northern and northeastern interior,35,7,CHIRPS/MERRA-2,1.3484899372073775,9.735711135864257,0.9428571428571428
+2002-03 wet-season episode,Northern and northeastern interior,35,7,IMERG/MERRA-2,1.6000000330118032,16.140000343322754,1.0
+2002-03 wet-season episode,Southern highlands and Damascus basin,16,7,CHIRPS/IMERG,0.7920281919303738,-7.474268615245819,0.25
+2002-03 wet-season episode,Southern highlands and Damascus basin,16,7,CHIRPS/MERRA-2,1.258697723507174,6.68257671356201,0.875
+2002-03 wet-season episode,Southern highlands and Damascus basin,16,7,IMERG/MERRA-2,1.5666667467508562,9.327001218795777,0.8125
+2002-03 wet-season episode,Western coastal and upland belt,25,7,CHIRPS/IMERG,0.7389669090202662,-10.810561120510101,0.16
+2002-03 wet-season episode,Western coastal and upland belt,25,7,CHIRPS/MERRA-2,1.4273513612293063,6.880999069213867,0.92
+2002-03 wet-season episode,Western coastal and upland belt,25,7,IMERG/MERRA-2,2.094545472751964,20.580000686645505,1.0
+2018-19 wet-season episode,Northern and northeastern interior,35,7,CHIRPS/IMERG,0.833505472971429,-9.715016961097717,0.05714285714285714
+2018-19 wet-season episode,Northern and northeastern interior,35,7,CHIRPS/MERRA-2,0.8818437387277415,-6.638555908203124,0.42857142857142855
+2018-19 wet-season episode,Northern and northeastern interior,35,7,IMERG/MERRA-2,1.154098452114668,8.008001642227171,0.7142857142857143
+2018-19 wet-season episode,Southern highlands and Damascus basin,16,7,CHIRPS/IMERG,1.1927985686602343,5.1101566553115845,0.6875
+2018-19 wet-season episode,Southern highlands and Damascus basin,16,7,CHIRPS/MERRA-2,1.3136397179170887,8.760283241271974,0.875
+2018-19 wet-season episode,Southern highlands and Damascus basin,16,7,IMERG/MERRA-2,1.2993939646652768,5.4360017108917225,0.75
+2018-19 wet-season episode,Western coastal and upland belt,25,7,CHIRPS/IMERG,0.9384810260268319,-3.1856507062911987,0.36
+2018-19 wet-season episode,Western coastal and upland belt,25,7,CHIRPS/MERRA-2,1.1376673062174238,5.874349594116211,0.76
+2018-19 wet-season episode,Western coastal and upland belt,25,7,IMERG/MERRA-2,1.3552941294277416,16.50000171661377,0.96
+December 2012 event,Northern and northeastern interior,35,1,CHIRPS/IMERG,0.5081602388060981,-46.2766255736351,0.11428571428571428
+December 2012 event,Northern and northeastern interior,35,1,CHIRPS/MERRA-2,0.8706207499126535,-6.176565399169924,0.4
+December 2012 event,Northern and northeastern interior,35,1,IMERG/MERRA-2,1.7086420530154383,41.66400239467622,0.9714285714285714
+December 2012 event,Southern highlands and Damascus basin,16,1,CHIRPS/IMERG,0.520001718122574,-14.967776656150818,0.0625
+December 2012 event,Southern highlands and Damascus basin,16,1,CHIRPS/MERRA-2,0.6715781913631569,-5.525411367416381,0.375
+December 2012 event,Southern highlands and Damascus basin,16,1,IMERG/MERRA-2,1.4303054994550244,7.00600278824568,0.8125
+December 2012 event,Western coastal and upland belt,25,1,CHIRPS/IMERG,0.4569759324038064,-22.028739154338837,0.2
+December 2012 event,Western coastal and upland belt,25,1,CHIRPS/MERRA-2,0.6323011240102178,-6.12473648071289,0.36
+December 2012 event,Western coastal and upland belt,25,1,IMERG/MERRA-2,1.5071090928751145,20.212001862525938,0.84

@@ -1,0 +1,10 @@
+macro_region,pair,ratio_2002-03 wet-season episode,ratio_2018-19 wet-season episode,ratio_December 2012 event,periods_ratio_above_1,periods_total,direction_consistent_all_periods
+Northern and northeastern interior,CHIRPS/IMERG,0.9176717681669669,0.833505472971429,0.5081602388060981,0,3,True
+Northern and northeastern interior,CHIRPS/MERRA-2,1.3484899372073775,0.8818437387277415,0.8706207499126535,1,3,False
+Northern and northeastern interior,IMERG/MERRA-2,1.6000000330118032,1.154098452114668,1.7086420530154383,3,3,True
+Southern highlands and Damascus basin,CHIRPS/IMERG,0.7920281919303738,1.1927985686602343,0.520001718122574,1,3,False
+Southern highlands and Damascus basin,CHIRPS/MERRA-2,1.258697723507174,1.3136397179170887,0.6715781913631569,2,3,False
+Southern highlands and Damascus basin,IMERG/MERRA-2,1.5666667467508562,1.2993939646652768,1.4303054994550244,3,3,True
+Western coastal and upland belt,CHIRPS/IMERG,0.7389669090202662,0.9384810260268319,0.4569759324038064,0,3,True
+Western coastal and upland belt,CHIRPS/MERRA-2,1.4273513612293063,1.1376673062174238,0.6323011240102178,2,3,False
+Western coastal and upland belt,IMERG/MERRA-2,2.094545472751964,1.3552941294277416,1.5071090928751145,3,3,True

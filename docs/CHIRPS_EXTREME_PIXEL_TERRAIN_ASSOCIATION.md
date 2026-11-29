@@ -508,3 +508,58 @@ These are block-resampling sensitivity intervals for the selected site lattice, 
 - IMERG interpolation sensitivity: `outputs/reports/terrain_macroregion_imerg_interpolation_sensitivity.csv`
 - 1-degree spatial-block sensitivity: `outputs/reports/terrain_macroregion_three_product_spatial_block_sensitivity.csv`
 - Figure: `outputs/figures/terrain_macroregion_three_product_comparison.png`
+
+
+## Stability across the three selected rainfall episodes
+
+### Episode design
+
+The 15-month matched three-product panel was partitioned into the three original CHIRPS-extreme windows: October 2002?April 2003 (seven months), December 2012 (one month), and October 2018?April 2019 (seven months). This partition asks whether the regional product contrasts are consistent across the selected episodes. It does not make the periods independent or representative of all Syrian rainfall regimes. December 2012 is a single-month event and must not be interpreted as a seasonal or multi-month composite.
+
+For each location and episode, the monthly product ratios and differences were first reduced to a site-level median; regional values are the median across sites. This avoids treating repeated monthly observations at the same location as independent spatial replicates. The 76 locations remain the same non-area-weighted 0.5-degree sample: west/coastal-upland 25, north/northeast 35, and south/Damascus 16.
+
+### Regional episode contrasts
+
+| Macroregion | Episode | CHIRPS/IMERG | CHIRPS/MERRA-2 | IMERG/MERRA-2 |
+|---|---|---:|---:|---:|
+| West / coastal-upland | 2002?03 (7 months) | 0.739 | 1.427 | 2.095 |
+| West / coastal-upland | Dec 2012 (1 month) | 0.457 | 0.632 | 1.507 |
+| West / coastal-upland | 2018?19 (7 months) | 0.938 | 1.138 | 1.355 |
+| North / northeast | 2002?03 (7 months) | 0.918 | 1.348 | 1.600 |
+| North / northeast | Dec 2012 (1 month) | 0.508 | 0.871 | 1.709 |
+| North / northeast | 2018?19 (7 months) | 0.834 | 0.882 | 1.154 |
+| South / Damascus | 2002?03 (7 months) | 0.792 | 1.259 | 1.567 |
+| South / Damascus | Dec 2012 (1 month) | 0.520 | 0.672 | 1.430 |
+| South / Damascus | 2018?19 (7 months) | 1.193 | 1.314 | 1.299 |
+
+The CHIRPS/IMERG ratio is below 1 in all three selected episodes in the west and north/northeast; the south/Damascus grouping changes from below 1 in 2002?03 and December 2012 to above 1 in 2018?19. Thus the pooled 15-month result conceals a real episode dependence, particularly in the southern grouping. CHIRPS/MERRA-2 also changes direction by episode: it is above 1 in both seven-month windows across most groupings, but below 1 in December 2012 across all three. IMERG/MERRA-2 is above 1 in every region and episode in the point estimates, although its magnitude varies substantially.
+
+The regional median monthly spatial Pearson correlations also vary by episode. In 2018?19, CHIRPS/MERRA-2 median correlations were 0.779 west, 0.473 north/northeast, and 0.577 south/Damascus; the north/northeast monthly range extended to -0.384. This shows that a positive median association does not imply stable month-specific spatial agreement. December 2012 has only one month per region, so its correlation is a single-month statistic, not a temporal summary.
+
+### Episode-specific spatial-block sensitivity
+
+A 1-degree occupied-block bootstrap (10,000 replicates; seed 20261129) was applied to site-level episode median ratios. Selected CHIRPS/IMERG 95% sensitivity intervals were:
+
+| Macroregion | 2002?03 | December 2012 | 2018?19 |
+|---|---:|---:|---:|
+| West / coastal-upland | 0.584?0.996 (10 blocks) | 0.263?1.259 (10) | 0.848?1.051 (10) |
+| North / northeast | 0.817?0.984 (14) | 0.289?0.773 (14) | 0.702?0.904 (14) |
+| South / Damascus | 0.621?0.879 (8) | 0.251?0.758 (8) | 0.997?1.450 (8) |
+
+The December western interval is wide and crosses 1 despite a point estimate well below 1; it reflects the small number of occupied spatial blocks and heterogeneity. The 2018?19 southern interval also crosses 1. These are resampling sensitivity ranges for this particular site lattice, not formal population confidence intervals. The bootstrap does not resolve non-random site selection, shared product inputs, the CHIRPS-conditioned episode selection, or the lack of in-situ gauge validation.
+
+### Interpretation
+
+The most defensible cross-episode pattern is that IMERG is higher than MERRA-2 at the median site in each region/episode in this selected panel. The CHIRPS comparison is less stable: CHIRPS is generally lower than IMERG in the west and north/northeast, while the southern relationship reverses in 2018?19; CHIRPS relative to MERRA-2 reverses in December 2012. Consequently, no single product-pair ratio should be used as a universal regional or national correction factor. These are inter-product contrasts, not a determination of which estimate is closest to true precipitation.
+
+### Reproducibility outputs
+
+- Episode analysis: `src/analyze_terrain_macroregion_event_period_stability.py`
+- Episode spatial-block bootstrap: `src/bootstrap_terrain_macroregion_event_period_blocks.py`
+- Figure builder: `src/plot_terrain_macroregion_event_period_stability.py`
+- Site-level episode summaries: `outputs/reports/terrain_macroregion_three_product_event_period_site.csv`
+- Regional episode summary: `outputs/reports/terrain_macroregion_three_product_event_period_summary.csv`
+- Monthly spatial correlations: `outputs/reports/terrain_macroregion_three_product_event_period_monthly_correlations.csv`
+- Cross-episode consistency table: `outputs/reports/terrain_macroregion_three_product_event_period_consistency.csv`
+- Episode block sensitivity: `outputs/reports/terrain_macroregion_event_period_spatial_block_sensitivity.csv`
+- Figure: `outputs/figures/terrain_macroregion_event_period_stability.png`
