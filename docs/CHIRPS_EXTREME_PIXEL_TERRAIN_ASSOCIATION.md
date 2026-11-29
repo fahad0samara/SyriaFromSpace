@@ -459,3 +459,52 @@ CHIRPS and NASA POWER/MERRA-2 are gridded precipitation products with different 
 - Regional spatial-block bootstrap (0.5°–2°): `outputs/reports/terrain_precipitation_region_spatial_block_bootstrap.csv`
 - Spatial-block bootstrap implementation: `src/bootstrap_terrain_macroregion_spatial_blocks.py`
 - Macroregion and sample-site map: `outputs/figures/terrain_precipitation_macroregions.png`
+
+
+## Three-product precipitation comparison across the analytical macroregions
+
+### Matched panel and interpretation
+
+A three-product comparison was made at the same 76 locations used in the regional CHIRPS?NASA POWER/MERRA-2 analysis, for the same 15 selected months previously assembled for the CHIRPS?IMERG comparison. This yields 1,140 site-month records (76 locations ? 15 months) with CHIRPS, IMERG Final V07B, and NASA POWER/MERRA-2 values. The 15 months were selected around CHIRPS extreme-rainfall periods; they are not a random or climatologically representative sample of all months. The results must not be read as a 24-year regional climatology or independent validation.
+
+The macroregion assignments are the same administrative groupings used above: western coastal/upland belt (25 sites), northern/northeastern interior (35), and southern highlands/Damascus basin (16). For each site and product pair, a monthly ratio and difference were computed, then summarized by the median across the 15 selected months. The regional summary is the median across site-level medians, giving each lattice site equal weight. IMERG values in the primary comparison use the nearest IMERG value associated with the CHIRPS cell-centre extraction in the existing matched panel.
+
+| Macroregion | Sites | CHIRPS/IMERG median site ratio | CHIRPS/MERRA-2 median site ratio | IMERG/MERRA-2 median site ratio |
+|---|---:|---:|---:|---:|
+| Western coastal and upland belt | 25 | 0.784 | 1.206 | 1.762 |
+| Northern and northeastern interior | 35 | 0.858 | 1.210 | 1.482 |
+| Southern highlands and Damascus basin | 16 | 0.969 | 1.299 | 1.487 |
+
+Across this selected-month panel, CHIRPS is below IMERG at the median site in the west and north/northeast, while the southern/Damascus median is closer to parity. IMERG is above MERRA-2 in all three groupings by these site-level median ratios. CHIRPS is above MERRA-2 in all three groupings, although the size of the median ratio differs. These product orderings are not accuracy rankings: none of the three products is treated as ground truth, and the ratios are affected by each product's algorithm, spatial support, and sampling.
+
+The median monthly spatial Pearson correlation also differed by region. CHIRPS?IMERG median correlations were 0.905 (west), 0.838 (north/northeast), and 0.838 (south/Damascus); CHIRPS?MERRA-2 values were 0.858, 0.616, and 0.695; IMERG?MERRA-2 values were 0.909, 0.831, and 0.799, respectively. Monthly ranges were wide, including negative or near-zero months for some pairs, so these medians do not imply stable month-to-month agreement.
+
+### IMERG spatial-sampling sensitivity
+
+The CHIRPS/IMERG regional ratio was recalculated using three distinct IMERG sampling approaches: nearest 0.5-degree lattice, bilinear interpolation on that lattice, and nearest IMERG cell to each CHIRPS cell centre. The resulting regional medians were:
+
+| Macroregion | Nearest lattice | Bilinear lattice | Nearest CHIRPS cell |
+|---|---:|---:|---:|
+| Western coastal and upland belt | 0.816 | 0.786 | 0.784 |
+| Northern and northeastern interior | 0.887 | 0.864 | 0.858 |
+| Southern highlands and Damascus basin | 1.049 | 1.024 | 0.969 |
+
+The west and north/northeast remain below 1 across all three extraction choices. The southern/Damascus estimate is more sensitive and shifts from slightly above 1 under the lattice-based approaches to slightly below 1 under nearest-cell matching. This is a spatial-sampling sensitivity test, not evidence that one interpolation method is more accurate.
+
+### Spatial-block sensitivity and limits
+
+A 1-degree occupied-block bootstrap was applied separately within each macroregion to the site-level median ratio across the 15 selected months (10,000 replicates; seed 20261129). The intervals for CHIRPS/IMERG were 0.740?0.996 in the west (10 blocks), 0.794?0.919 in the north/northeast (14 blocks), and 0.891?1.144 in the south/Damascus grouping (8 blocks). For CHIRPS/MERRA-2, intervals were 1.134?1.459, 0.974?1.439, and 1.132?1.545; for IMERG/MERRA-2 they were 1.560?1.965, 1.271?1.674, and 1.436?1.625, respectively.
+
+These are block-resampling sensitivity intervals for the selected site lattice, not formal population confidence intervals. The bootstrap uses few occupied blocks, particularly in the south, and does not correct the non-random 0.5-degree sampling design or temporal selection of months. Repeated observations across months are first collapsed to one site-level median, avoiding treating the 1,140 rows as independent replicates. No significance or causal claims are made.
+
+### Reproducibility outputs
+
+- Analysis: `src/analyze_terrain_macroregion_three_product_comparison.py`
+- Plot: `src/plot_terrain_macroregion_three_product_comparison.py`
+- Matched 76-site ? 15-month panel: `outputs/reports/terrain_macroregion_three_product_15month_panel.csv`
+- Site-level pair summaries: `outputs/reports/terrain_macroregion_three_product_site_summary.csv`
+- Regional three-product summary: `outputs/reports/terrain_macroregion_three_product_summary.csv`
+- Regional monthly correlation metrics: `outputs/reports/terrain_macroregion_three_product_monthly_metrics.csv`
+- IMERG interpolation sensitivity: `outputs/reports/terrain_macroregion_imerg_interpolation_sensitivity.csv`
+- 1-degree spatial-block sensitivity: `outputs/reports/terrain_macroregion_three_product_spatial_block_sensitivity.csv`
+- Figure: `outputs/figures/terrain_macroregion_three_product_comparison.png`

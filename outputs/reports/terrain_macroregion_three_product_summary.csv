@@ -1,0 +1,10 @@
+macro_region,n_sites,pair,median_of_site_median_monthly_ratios,median_of_site_median_monthly_differences_mm,share_sites_median_ratio_above_1
+Northern and northeastern interior,35,CHIRPS/IMERG,0.8579564419658129,-9.255988955497742,0.11428571428571428
+Northern and northeastern interior,35,CHIRPS/MERRA-2,1.2099758211697806,6.205938262939451,0.7142857142857143
+Northern and northeastern interior,35,IMERG/MERRA-2,1.4823530526722177,12.540000504255294,1.0
+Southern highlands and Damascus basin,16,CHIRPS/IMERG,0.9687107884491822,-0.7750855684280396,0.3125
+Southern highlands and Damascus basin,16,CHIRPS/MERRA-2,1.2988503827277613,5.337221145629883,0.8125
+Southern highlands and Damascus basin,16,IMERG/MERRA-2,1.487261560330024,6.084000463485718,0.8125
+Western coastal and upland belt,25,CHIRPS/IMERG,0.7840754892157148,-8.648699402809143,0.2
+Western coastal and upland belt,25,CHIRPS/MERRA-2,1.2059940610613142,5.755376663208008,0.8
+Western coastal and upland belt,25,IMERG/MERRA-2,1.7617022737543635,17.69600248336792,1.0

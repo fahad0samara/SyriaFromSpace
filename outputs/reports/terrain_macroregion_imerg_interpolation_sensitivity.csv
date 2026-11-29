@@ -1,0 +1,10 @@
+macro_region,imerg_sampling,n_sites,median_of_site_median_monthly_ratios,median_of_site_median_monthly_differences_mm,share_sites_median_ratio_above_1
+Northern and northeastern interior,nearest_lattice,35,0.8868763801363172,-7.423738479614258,0.17142857142857143
+Northern and northeastern interior,bilinear_lattice,35,0.8642424184883168,-8.186140060424805,0.17142857142857143
+Northern and northeastern interior,nearest_chirps_cell,35,0.8579564419658129,-9.255988955497742,0.11428571428571428
+Southern highlands and Damascus basin,nearest_lattice,16,1.0491433683184344,1.2125068828463554,0.5625
+Southern highlands and Damascus basin,bilinear_lattice,16,1.0235941591734918,0.4172467328608036,0.5625
+Southern highlands and Damascus basin,nearest_chirps_cell,16,0.9687107884491822,-0.7750855684280396,0.3125
+Western coastal and upland belt,nearest_lattice,25,0.8158728344235028,-8.201041430234909,0.2
+Western coastal and upland belt,bilinear_lattice,25,0.7864606289598455,-8.322508156299591,0.2
+Western coastal and upland belt,nearest_chirps_cell,25,0.7840754892157148,-8.648699402809143,0.2
