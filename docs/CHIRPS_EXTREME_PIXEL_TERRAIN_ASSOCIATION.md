@@ -18,3 +18,18 @@ This pattern is consistent with the high-value cells clustering in mountainous/c
 Figure: `outputs/figures/chirps_extreme_pixels_terrain_overlay.png`. Data: `chirps_extreme_pixel_dem_samples.csv`, `chirps_extreme_pixel_top30_dem.csv`, `copernicus_dem_extreme_pixel_tile_manifest.csv`. Script: `src/analyze_chirps_extreme_pixel_dem.py`. Source tile data retained locally under `data/external/copernicus_dem_glo30_extremes/` and excluded from repository.
 
 Copernicus DEM documentation: https://doi.org/10.5270/esa-c5d3d65. Product is a digital surface model and GLO-30 public tile access is free under Copernicus terms.
+
+## Local grid-cell context and a necessary qualification
+
+To avoid interpreting only the 206 threshold-crossing cells, the analysis was expanded to every CHIRPS grid cell that could be sampled inside the four downloaded Copernicus tiles. This yielded 712 cells: 206 with at least one month >=500 mm and 506 without such a month. This is a local tile-coverage comparison, not a countrywide or basinwide sample.
+
+| Group | Cells | Mean elevation (m) | Median elevation (m) | Mean slope (degrees) | Median slope (degrees) |
+|---|---:|---:|---:|---:|---:|
+| At least one month >=500 mm | 206 | 471.3 | 414.0 | 14.9 | 12.7 |
+| No month >=500 mm | 506 | 551.4 | 445.0 | 4.1 | 2.1 |
+
+Within this restricted sample, the high-rainfall group had a lower mean elevation but substantially higher slope. Unadjusted two-sided Mann-Whitney tests gave p=0.0053 for elevation and p=7.26e-39 for slope. These p-values are descriptive only: nearby raster cells are spatially autocorrelated, the four-tile window is geographically restricted, and no spatially blocked inference or multiple-testing adjustment was performed.
+
+A key distinction emerged: across all 712 sampled cells, the maximum monthly CHIRPS value was negatively associated with elevation (Spearman rho=-0.354), while among the 206 cells already crossing 500 mm, recurrence frequency was positively associated with elevation (rho=0.566). Thus the data do not support a simplistic statement that higher elevation uniformly produces higher extreme monthly totals. Instead, the threshold-crossing cells are markedly steeper on average, and the subset with repeated threshold crossings tends to occur at higher elevations. Neither relationship establishes physical causation or product accuracy.
+
+The grid context table is `outputs/reports/chirps_terrain_all_grid_cells.csv`; the plot is `outputs/figures/chirps_terrain_grid_context.png`; script: `src/analyze_chirps_terrain_grid_context.py`.
