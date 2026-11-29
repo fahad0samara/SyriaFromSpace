@@ -274,3 +274,51 @@ Data references:
 - NASADEM HGT v001 product DOI: https://doi.org/10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001
 - NASADEM collection hosted by Microsoft Planetary Computer: https://planetarycomputer.microsoft.com/api/stac/v1/collections/nasadem
 - Access date for the STAC catalogue and assets: 2026-11-29.
+
+
+## Local slope and terrain-ruggedness sensitivity across the 76-site comparison lattice
+
+### Purpose and scale
+
+The 76 common CHIRPS–NASA POWER/MERRA-2 sample coordinates were used to extract local terrain metrics independently from Copernicus DEM GLO-30 and NASADEM HGT v001. For each coordinate, a **3 × 3 native 1-arcsecond neighbourhood** was assembled from the relevant cloud-optimised DEM tiles, including adjacent tiles at tile boundaries. No complete raw DEM tiles were downloaded for this analysis. The resulting terrain metrics describe the immediate neighbourhood around each sample coordinate; they are not 0.5-degree cell averages or summaries of the surrounding landscape.
+
+Slope was calculated in degrees with the Horn 3 × 3 finite-difference estimator, using latitude-adjusted east–west pixel spacing and north–south pixel spacing. Terrain ruggedness was calculated using the Riley et al. (1999) root-sum-square form: the square root of the sum of squared elevation differences between the centre cell and its eight neighbours. Two additional diagnostics were retained: population standard deviation across the 3 × 3 window and topographic position (centre elevation minus the mean of the eight surrounding cells). The Horn estimator follows Horn (1981); the Riley TRI expression follows the original paper's displayed equation. [Horn (1981), DOI: 10.1109/PROC.1981.11918](https://doi.org/10.1109/PROC.1981.11918); [Riley et al. (1999), original article](https://arc.lib.montana.edu/ojs/index.php/IJS/article/view/1794/1457).
+
+### Terrain values and cross-product agreement
+
+Both DEMs supplied complete 3 × 3 neighbourhoods for **76/76 locations**. Median local slope was **1.05°** (interquartile range 0.58–2.08°) in Copernicus DEM GLO-30 and **1.96°** (1.09–3.10°) in NASADEM. Median Riley TRI was **1.64 m** (0.95–2.69 m) and **3.46 m** (2.65–5.50 m), respectively. Median 3 × 3 elevation standard deviation was 0.50 m in Copernicus and 1.05 m in NASADEM.
+
+The local terrain metrics are **not interchangeable between these two elevation products**. Across the 76 sites, Copernicus-versus-NASADEM Spearman rank correlations were **0.436 for slope**, **0.331 for TRI**, **0.371 for local elevation standard deviation**, and **0.283 for TPI**. The corresponding Pearson correlations were higher for slope, TRI, and standard deviation (0.882, 0.850, and 0.893), indicating that broad numeric variation is more similar than the site ranking. Exact equal-count quartile agreement was only 36.8% for slope, 38.2% for TRI, 42.1% for standard deviation, and 32.9% for TPI. This contrasts with the near-identical elevation rank ordering reported in the preceding NASADEM cross-check. Local derivatives amplify differences in source surface, interpolation, quantisation, and pixel neighbourhood; Copernicus is a digital surface model, while NASADEM is a merged elevation product. The weak rank agreement is a warning against treating one product's 30-metre local slope or ruggedness ranking as verified by the other.
+
+### Association with the CHIRPS–MERRA-2 precipitation difference
+
+The 168-month point panel was aggregated into 24 complete October–April wet seasons (2002–2025), each containing seven months at each of the 76 locations: **1,824 location-season records**. The response variable was the location's median seasonal-total ratio (CHIRPS/MERRA-2) across the 24 seasons, with the median seasonal-total difference analysed separately. The newly reconstructed seasonal totals were cross-checked against the existing `chirps_merra2_wet_season_point_totals.csv`: all 1,824 coordinate-season records matched exactly for CHIRPS totals, MERRA-2 totals, ratios, and differences.
+
+Across locations, the Spearman correlation between local slope and the 24-season median CHIRPS/MERRA-2 ratio was weak: **−0.106** using Copernicus slope and **−0.059** using NASADEM slope. For Riley TRI, the corresponding correlations were **−0.071** and **+0.022**. For local elevation standard deviation, they were **−0.088** and **+0.010**. Correlations with the median precipitation difference were also close to zero (absolute Spearman values no greater than 0.090 for slope, TRI, or local standard deviation). TPI produced different signs between DEM products and is not a stable explanatory signal in this sample.
+
+Season-by-season checks did not reveal a stable slope relationship. Across the 24 seasons, the median across-site Spearman correlation between slope and the CHIRPS/MERRA-2 ratio was **−0.134** for Copernicus and **−0.096** for NASADEM. The Copernicus coefficient was negative in 18 seasons and positive in six; NASADEM was negative in 19 and positive in five. For the absolute seasonal difference in millimetres, median correlations were **+0.022** and **+0.001**, respectively. The direction and magnitude therefore vary by season and do not support a consistent local-slope explanation.
+
+### Spatial-block resampling sensitivity
+
+To avoid treating nearby sample points as independent observations, 5,000 spatial-block bootstrap replicates were generated from the 76 location-level median ratios (seed 20261129). At 1-degree block width, 26 occupied blocks were resampled; at 2-degree width, only nine blocks were available. For slope, the 1-degree block-bootstrap 95% percentile intervals were **−0.373 to +0.165** (Copernicus) and **−0.333 to +0.220** (NASADEM). At 2-degree width they were **−0.397 to +0.182** and **−0.378 to +0.277**. The intervals for TRI and local standard deviation also crossed zero at both block widths. These are spatial sensitivity intervals for this sample, not formal population confidence intervals; the small number of 2-degree blocks makes those results particularly coarse.
+
+### Interpretation and limitations
+
+Within this **76-point, 0.5-degree sampling lattice**, the immediate 3 × 3 terrain neighbourhood does not show a robust monotonic relationship with the spatial CHIRPS/MERRA-2 precipitation-product ratio or difference. The result is insensitive to which of the two DEMs is used for the broad conclusion, even though the local slope and ruggedness rankings themselves differ appreciably between DEM products.
+
+This is not evidence that terrain is unimportant to rainfall. A 3 × 3 native-pixel terrain derivative represents a neighbourhood of roughly tens of metres, whereas the precipitation comparison samples products on a much coarser 0.5-degree lattice. That support mismatch, sparse point coverage, spatial dependence, DEM surface/algorithm differences, and the absence of gauge-based precipitation validation limit the inference. A more appropriate next-scale test would aggregate terrain distributions (for example, median and upper-quantile slope/ruggedness) over the full precipitation grid-cell footprint, rather than interpreting the point-centred 3 × 3 metric as representative of a 0.5-degree area. No causal or product-accuracy claim is made.
+
+Reproducibility outputs:
+
+- Terrain metric extraction from both DEMs: `src/build_common_sample_terrain_metrics.py`
+- Terrain–precipitation association analysis: `src/analyze_terrain_precipitation_associations.py`
+- Spatial-block bootstrap: `src/analyze_terrain_spatial_block_bootstrap.py`
+- Copernicus terrain metrics (76 sites): `outputs/reports/three_product_sample_copernicus_terrain_metrics.csv`
+- NASADEM terrain metrics (76 sites): `outputs/reports/three_product_sample_nasadem_terrain_metrics.csv`
+- Paired terrain metrics: `outputs/reports/copdem_nasadem_terrain_metrics_paired.csv`
+- 76 × 24 point-season panel: `outputs/reports/chirps_merra2_point_season_terrain_panel.csv`
+- Terrain association summary: `outputs/reports/chirps_merra2_terrain_association_summary.csv`
+- DEM terrain-metric agreement: `outputs/reports/copdem_nasadem_terrain_metrics_agreement.csv`
+- Season-by-season associations: `outputs/reports/chirps_merra2_terrain_seasonal_associations.csv`
+- Spatial-block bootstrap: `outputs/reports/chirps_merra2_terrain_spatial_block_bootstrap.csv`
+- Figures: `outputs/figures/chirps_merra2_slope_vs_product_ratio.png`, `outputs/figures/chirps_merra2_slope_seasonal_correlations.png`, `outputs/figures/chirps_merra2_roughness_vs_product_ratio.png`, and `outputs/figures/copdem_nasadem_local_slope_agreement.png`.
