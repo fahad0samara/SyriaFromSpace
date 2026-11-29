@@ -13,10 +13,10 @@ The public site is live at https://fahad0samara.github.io/SyriaFromSpace/. The c
 
 The filesystem inventory generated on 29 November 2026 recorded:
 
-- 1,900 files across data, outputs, documentation, source code, tests, and web assets.
-- 1,556 files / approximately 2.67 GiB under data/.
-- 162 non-self-referential output files / approximately 117.70 MiB (the manifest and its summary are excluded from their own inventory).
-- SHA-256 checksums were calculated for all 1,900 inventoried files in that run.
+- 1,909 files across data, outputs, documentation, source code, tests, and web assets.
+- 1,556 files / approximately 2.64 GiB under data/.
+- 166 non-self-referential output files / approximately 118.72 MiB (the manifest and its summary are excluded from their own inventory).
+- SHA-256 checksums were calculated for all 1,909 inventoried files in that run; no files exceeded the 512 MiB hashing threshold.
 - A structural raster scan opened 1,546/1,546 GeoTIFFs; no unreadable files or basic metadata warnings were found, with per-product grid families documented.
 - Detailed manifest: outputs/reports/master_data_inventory.csv.
 - Summary: outputs/reports/master_data_inventory_summary.json.
@@ -29,7 +29,7 @@ This inventory is a file/provenance baseline, not a scientific accuracy certific
 - CHIRPS v3 and MODIS Terra MOD13Q1.061 winter series covering 24 winters, 2001–02 through 2024–25.
 - National winter rainfall and vegetation summaries and spatial products.
 - Governorate analysis across 14 Syrian ADM1 units using HDX/OCHA COD-AB v02, with separate boundary provenance from the original Natural Earth national AOI.
-- Monthly climate/vegetation analysis covering 168 months, October 2001–April 2025.
+- Monthly climate/vegetation analysis covering 168 months, October 2001–April 2025; MOD13Q1 temporal interval handling corrected for inclusive STAC end timestamps, duplicate processing versions, and overlapping year-boundary composites. All 23 affected January months were selectively rebuilt; the post-rebuild audit passed for all 336 monthly weight rasters (maximum 31 days, zero over-month pixels). Monthly tables, lag correlations, winter summaries, maps, and local web assets were regenerated.
 - Governorate anomaly analysis: 2,251 paired-valid monthly records, 336 governorate-season records, and 306 seasons meeting the six-of-seven-month paired-quality rule.
 - Seasonal anomaly standardization corrected on 29 November 2026 to center qualifying seasonal anomalies by the governorate-specific mean before dividing by sample standard deviation. This changed the strong opposite-direction screening count from five to four; dependent seasonal anomaly and drought-watch products were rebuilt.
 - MODIS Terra MOD11A2.061 8-day land-surface-temperature analysis, with explicit QA and missing-date caveats.
@@ -39,10 +39,10 @@ This inventory is a file/provenance baseline, not a scientific accuracy certific
 
 ## Software quality checks
 
-- Python unittest suite: **37 tests passed** on 29 November 2026.
+- Python unittest suite: **41 tests passed** on 29 November 2026 after adding MODIS temporal interval and year-boundary overlap regression coverage.
 - Python dependency check: no broken requirements.
 - Git whitespace check: clean at the latest check.
-- Local browser checks: anomaly page shows four records and all three map images load; monthly event explorer loads four baseline events and responds to filters; Drought Watch loads all 19 event rows, responds to metric/season controls, and has no JavaScript errors in the tested run. All three tested pages fit 390 px and 768 px viewports without horizontal document overflow. The GitHub Pages assembly was reproduced locally: 11 pages, 112 local references, zero missing files.
+- Local browser checks: anomaly page shows four records and all three map images load; monthly event explorer loads four baseline events and responds to filters; Drought Watch loads all 19 event rows and responds to metric/season controls; refreshed monthly analysis loads 306 qualifying records, 14 governorates, 24 winters, 14 lag rows, all map images, and Plotly charts. No JavaScript errors were detected in the monthly-analysis run. The monthly-analysis page fits 390 px and 768 px viewports without horizontal document overflow. The GitHub Pages assembly was reproduced locally after the monthly asset refresh: 11 pages, 137 local references, zero missing files.
 
 Software tests and browser checks establish implementation consistency only. They do not validate satellite measurements against field observations.
 
@@ -51,7 +51,7 @@ Software tests and browser checks establish implementation consistency only. The
 - No sufficiently complete local station network is available in the project to independently validate all precipitation and temperature products.
 - NDVI is a vegetation greenness proxy, not crop yield, biomass, or measured agricultural loss.
 - MODIS LST is land-surface skin temperature, not 2 m air temperature.
-- CHIRPS is a gridded precipitation estimate, not a substitute for local gauge observations.
+- CHIRPS is a gridded precipitation estimate, not a substitute for local gauge observations. A separate source-level investigation remains open for extreme local CHIRPS v3 monthly/seasonal values in coastal and mountainous western Syria; these values have not been clipped, replaced, or declared corrupt.
 - The MODIS LST record has a missing composite date on 2022-10-16 for both tiles; no interpolation was applied.
 - Strict-QA acceptance for Damascus is exceptionally low; strict and detailed-review metrics must not be conflated.
 - Seasonal anomaly classes and monthly joint episodes are exploratory screening outputs, not official drought declarations, significance tests, or causal explanations.
@@ -61,9 +61,9 @@ Software tests and browser checks establish implementation consistency only. The
 ## Active release blockers
 
 1. Complete source/product/version/license/access-date metadata and trace each published metric to its source files and scripts.
-2. Run systematic raster metadata and QA checks: CRS, grid alignment, dimensions, nodata, scale/offset, date continuity, valid-pixel coverage, and QA policy.
+2. Continue the systematic raster QA across product families: CRS, grid alignment, dimensions, nodata, scale/offset, date continuity, valid-pixel coverage, and QA policy. The MODIS monthly weighted-day sub-check is complete and passed (336/336 rasters; no over-month values).
 3. Run table-level checks for schema, units, duplicate keys, missing values, physical bounds, and aggregation logic.
-4. Reconcile all status, roadmap, README, methods notes, dashboard labels, and downloadable tables.
+4. Reconcile all status, roadmap, README, methods notes, dashboard labels, and downloadable tables. The monthly analysis page and its downloadable CSV assets were refreshed locally; browser regression and deployment verification remain pending.
 5. Complete cross-page and mobile browser QA, including anomaly, monthly-event, drought-watch, and climate-intelligence interfaces.
 6. Test the documented workflow from a clean environment without relying on hidden local state.
 7. Finalize attribution/license review, release notes, repository tags, and public reproducibility package.

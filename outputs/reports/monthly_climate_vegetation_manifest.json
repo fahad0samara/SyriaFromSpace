@@ -1,5 +1,1661 @@
 [
   {
+    "month": "2001-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 334193,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2001-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2001-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2001-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3141164,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2001-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2001-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2001-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2001-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2001-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 334114,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2001-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2001-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2001-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3139108,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2001-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2001-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2001-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2001-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2001-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 331280,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2001-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2001-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2001-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3137708,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2001-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2001-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2001-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2001-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2002-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 331661,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3112016,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2002-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2002-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 333013,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3136769,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2002-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2002-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 333166,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3142300,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2002-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2002-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 335050,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3141946,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2002-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2002-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 334262,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3141187,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2002-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2002-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 332741,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3142552,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2002-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2003-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 300991,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3069650,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2003-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2003-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 318282,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3085605,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2003-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2003-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 334653,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3144878,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2003-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2003-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 335045,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3144118,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2003-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2003-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 334554,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3139643,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2003-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2003-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 329737,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3128469,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2003-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2004-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 275707,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3091374,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2004-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2004-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 333537,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3136973,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2004-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2004-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 334964,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3146193,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2004-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2004-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 335121,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3146606,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2004-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2004-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 334213,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3141912,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2004-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2004-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 333377,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3139431,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2004-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2005-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 316181,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3076359,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2005-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2005-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 328052,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3120879,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2005-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2005-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 334855,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3145173,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2005-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2005-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 335103,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3143107,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2005-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2005-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 331426,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3126909,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2005-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2005-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 325330,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3110738,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2005-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2006-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 328851,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3110670,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2006-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2006-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 327577,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3105406,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2006-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2006-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 332635,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3144088,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2006-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2006-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 334785,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3142831,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2006-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2006-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 333416,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3127047,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2006-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2006-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 332809,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3134682,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2006-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2007-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 329240,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3067319,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2007-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2007-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 329222,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3111671,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2007-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2007-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 334896,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3144891,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2007-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2007-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 334783,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3142292,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2007-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2007-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 330769,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3139912,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2007-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2007-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 333912,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3135407,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2007-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2008-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 313491,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 2983550,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2008-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2008-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 329400,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3139354,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2008-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2008-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 334760,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3146141,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2008-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2008-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 335202,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3145729,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2008-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2008-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 332618,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3135759,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2008-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2008-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 333128,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3132491,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2008-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2009-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 303875,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 2930586,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2009-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2009-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 306331,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3097197,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2009-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2009-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 334274,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3144126,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2009-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2009-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 331220,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3142239,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2009-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2009-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 333713,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3133938,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2009-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2009-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 332481,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3124745,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2009-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2010-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 314163,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3084952,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2010-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2010-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 334972,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3143675,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2010-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2010-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 335343,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3145983,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2010-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2010-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 334831,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3144362,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2010-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2010-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 331569,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3142271,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2010-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2010-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 326663,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3142532,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2010-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2011-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 321664,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3046674,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2011-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2011-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 331985,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3136667,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2011-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2011-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 333489,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3143965,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2011-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2011-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 334244,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3142683,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2011-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2011-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 331243,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3124522,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2011-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2011-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 329372,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3120269,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2011-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2012-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 324946,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3075962,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2012-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2012-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 330848,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3131154,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2012-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2012-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 334370,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3143507,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2012-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2012-10",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 334796,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-10_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-10_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-10_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3144711,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-10_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-10_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-10_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2012-10.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2012-11",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 2,
+        "valid_pixels": 332394,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-11_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-11_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-11_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 2,
+        "valid_pixels": 3134239,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-11_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-11_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-11_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2012-11.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2012-12",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 301714,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-12_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-12_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-12_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3123759,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-12_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-12_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-12_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2012-12.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2013-02",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 330156,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-02_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-02_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-02_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3092821,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-02_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-02_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-02_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2013-02.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2013-03",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 333281,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-03_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-03_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-03_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3116836,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-03_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-03_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-03_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2013-03.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2013-04",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 333972,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-04_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-04_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-04_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3143612,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-04_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-04_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-04_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2013-04.tif",
+    "governorate_rows": 14
+  },
+  {
     "month": "2013-10",
     "modis": [
       {
@@ -27,16 +1683,16 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 334132,
+        "acquisitions": 2,
+        "valid_pixels": 298425,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-11_h20v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-11_h20v5.tif"
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3140567,
+        "acquisitions": 2,
+        "valid_pixels": 3111402,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-11_h21v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-11_h21v5.tif"
@@ -66,29 +1722,6 @@
       }
     ],
     "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2013-12.tif",
-    "governorate_rows": 14
-  },
-  {
-    "month": "2014-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 324386,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2014-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2014-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2014-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3104500,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2014-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2014-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2014-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2014-01.tif",
     "governorate_rows": 14
   },
   {
@@ -188,16 +1821,16 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 333723,
+        "acquisitions": 2,
+        "valid_pixels": 330550,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2014-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2014-11_h20v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2014-11_h20v5.tif"
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3142290,
+        "acquisitions": 2,
+        "valid_pixels": 3130095,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2014-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2014-11_h21v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2014-11_h21v5.tif"
@@ -227,29 +1860,6 @@
       }
     ],
     "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2014-12.tif",
-    "governorate_rows": 14
-  },
-  {
-    "month": "2015-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 330328,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2015-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2015-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2015-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3122152,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2015-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2015-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2015-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2015-01.tif",
     "governorate_rows": 14
   },
   {
@@ -349,16 +1959,16 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 333731,
+        "acquisitions": 2,
+        "valid_pixels": 331355,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2015-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2015-11_h20v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2015-11_h20v5.tif"
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3143660,
+        "acquisitions": 2,
+        "valid_pixels": 3134184,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2015-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2015-11_h21v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2015-11_h21v5.tif"
@@ -388,29 +1998,6 @@
       }
     ],
     "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2015-12.tif",
-    "governorate_rows": 14
-  },
-  {
-    "month": "2016-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 326482,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2016-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2016-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2016-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3082079,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2016-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2016-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2016-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2016-01.tif",
     "governorate_rows": 14
   },
   {
@@ -552,29 +2139,6 @@
     "governorate_rows": 14
   },
   {
-    "month": "2017-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 311327,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2017-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2017-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2017-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3082656,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2017-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2017-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2017-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2017-01.tif",
-    "governorate_rows": 14
-  },
-  {
     "month": "2017-02",
     "modis": [
       {
@@ -671,16 +2235,16 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 334640,
+        "acquisitions": 2,
+        "valid_pixels": 325769,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2017-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2017-11_h20v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2017-11_h20v5.tif"
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3140049,
+        "acquisitions": 2,
+        "valid_pixels": 3117806,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2017-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2017-11_h21v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2017-11_h21v5.tif"
@@ -710,29 +2274,6 @@
       }
     ],
     "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2017-12.tif",
-    "governorate_rows": 14
-  },
-  {
-    "month": "2018-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 321297,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2018-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2018-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2018-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3053716,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2018-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2018-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2018-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2018-01.tif",
     "governorate_rows": 14
   },
   {
@@ -832,16 +2373,16 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 332540,
+        "acquisitions": 2,
+        "valid_pixels": 315203,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2018-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2018-11_h20v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2018-11_h20v5.tif"
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3142716,
+        "acquisitions": 2,
+        "valid_pixels": 3115497,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2018-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2018-11_h21v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2018-11_h21v5.tif"
@@ -871,29 +2412,6 @@
       }
     ],
     "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2018-12.tif",
-    "governorate_rows": 14
-  },
-  {
-    "month": "2019-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 323388,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2019-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2019-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2019-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3126507,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2019-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2019-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2019-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2019-01.tif",
     "governorate_rows": 14
   },
   {
@@ -993,16 +2511,16 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 332142,
+        "acquisitions": 2,
+        "valid_pixels": 329088,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2019-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2019-11_h20v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2019-11_h20v5.tif"
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3140782,
+        "acquisitions": 2,
+        "valid_pixels": 3132097,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2019-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2019-11_h21v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2019-11_h21v5.tif"
@@ -1032,29 +2550,6 @@
       }
     ],
     "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2019-12.tif",
-    "governorate_rows": 14
-  },
-  {
-    "month": "2020-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 319006,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2020-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2020-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2020-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3129371,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2020-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2020-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2020-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2020-01.tif",
     "governorate_rows": 14
   },
   {
@@ -1196,29 +2691,6 @@
     "governorate_rows": 14
   },
   {
-    "month": "2021-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 331705,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2021-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2021-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2021-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3128037,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2021-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2021-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2021-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2021-01.tif",
-    "governorate_rows": 14
-  },
-  {
     "month": "2021-02",
     "modis": [
       {
@@ -1315,16 +2787,16 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 334561,
+        "acquisitions": 2,
+        "valid_pixels": 333679,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2021-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2021-11_h20v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2021-11_h20v5.tif"
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3144216,
+        "acquisitions": 2,
+        "valid_pixels": 3134170,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2021-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2021-11_h21v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2021-11_h21v5.tif"
@@ -1357,29 +2829,6 @@
     "governorate_rows": 14
   },
   {
-    "month": "2022-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 313990,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2022-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3057431,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2022-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2022-01.tif",
-    "governorate_rows": 14
-  },
-  {
     "month": "2022-02",
     "modis": [
       {
@@ -1407,7 +2856,7 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 4,
+        "acquisitions": 3,
         "valid_pixels": 313727,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-03_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-03_h20v5.tif",
@@ -1415,7 +2864,7 @@
       },
       {
         "tile": "h21v5",
-        "acquisitions": 4,
+        "acquisitions": 3,
         "valid_pixels": 3104464,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-03_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-03_h21v5.tif",
@@ -1430,7 +2879,7 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 4,
+        "acquisitions": 3,
         "valid_pixels": 332236,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-04_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-04_h20v5.tif",
@@ -1438,7 +2887,7 @@
       },
       {
         "tile": "h21v5",
-        "acquisitions": 4,
+        "acquisitions": 3,
         "valid_pixels": 3140416,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-04_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-04_h21v5.tif",
@@ -1476,16 +2925,16 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 333996,
+        "acquisitions": 2,
+        "valid_pixels": 332435,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-11_h20v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2022-11_h20v5.tif"
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3142195,
+        "acquisitions": 2,
+        "valid_pixels": 3137727,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-11_h21v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2022-11_h21v5.tif"
@@ -1515,29 +2964,6 @@
       }
     ],
     "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2022-12.tif",
-    "governorate_rows": 14
-  },
-  {
-    "month": "2023-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 316626,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2023-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2023-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2023-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3071617,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2023-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2023-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2023-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2023-01.tif",
     "governorate_rows": 14
   },
   {
@@ -1637,16 +3063,16 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 335076,
+        "acquisitions": 2,
+        "valid_pixels": 334046,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2023-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2023-11_h20v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2023-11_h20v5.tif"
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3145006,
+        "acquisitions": 2,
+        "valid_pixels": 3141808,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2023-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2023-11_h21v5.tif",
         "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2023-11_h21v5.tif"
@@ -1676,29 +3102,6 @@
       }
     ],
     "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2023-12.tif",
-    "governorate_rows": 14
-  },
-  {
-    "month": "2024-01",
-    "modis": [
-      {
-        "tile": "h20v5",
-        "acquisitions": 3,
-        "valid_pixels": 322732,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2024-01_h20v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2024-01_h20v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2024-01_h20v5.tif"
-      },
-      {
-        "tile": "h21v5",
-        "acquisitions": 3,
-        "valid_pixels": 3124162,
-        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2024-01_h21v5.tif",
-        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2024-01_h21v5.tif",
-        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2024-01_h21v5.tif"
-      }
-    ],
-    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2024-01.tif",
     "governorate_rows": 14
   },
   {
@@ -1798,7 +3201,7 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
+        "acquisitions": 2,
         "valid_pixels": 320795,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2024-11_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2024-11_h20v5.tif",
@@ -1806,7 +3209,7 @@
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
+        "acquisitions": 2,
         "valid_pixels": 3128690,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2024-11_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2024-11_h21v5.tif",
@@ -1821,7 +3224,7 @@
     "modis": [
       {
         "tile": "h20v5",
-        "acquisitions": 3,
+        "acquisitions": 2,
         "valid_pixels": 319886,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2024-12_h20v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2024-12_h20v5.tif",
@@ -1829,7 +3232,7 @@
       },
       {
         "tile": "h21v5",
-        "acquisitions": 3,
+        "acquisitions": 2,
         "valid_pixels": 3128268,
         "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2024-12_h21v5.tif",
         "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2024-12_h21v5.tif",
@@ -1929,6 +3332,535 @@
       }
     ],
     "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2025-04.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2002-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 331117,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3127853,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2002-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2002-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2002-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2002-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2003-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 314852,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3099915,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2003-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2003-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2003-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2003-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2004-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 248943,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3066566,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2004-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2004-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2004-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2004-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2005-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 325305,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3114745,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2005-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2005-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2005-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2005-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2006-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 314379,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3095848,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2006-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2006-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2006-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2006-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2007-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 331422,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3110819,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2007-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2007-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2007-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2007-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2008-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 324520,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3068069,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2008-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2008-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2008-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2008-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2009-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 324579,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3069481,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2009-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2009-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2009-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2009-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2010-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 322559,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3080795,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2010-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2010-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2010-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2010-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2011-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 311392,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3056648,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2011-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2011-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2011-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2011-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2012-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 327363,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3070910,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2012-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2012-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2012-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2012-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2013-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 317419,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3089668,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2013-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2013-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2013-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2013-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2014-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 324386,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2014-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2014-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2014-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3104500,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2014-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2014-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2014-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2014-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2015-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 330328,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2015-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2015-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2015-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3122152,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2015-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2015-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2015-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2015-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2016-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 326482,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2016-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2016-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2016-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3082079,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2016-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2016-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2016-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2016-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2017-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 311327,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2017-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2017-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2017-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3082656,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2017-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2017-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2017-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2017-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2018-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 321297,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2018-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2018-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2018-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3053716,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2018-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2018-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2018-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2018-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2019-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 323388,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2019-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2019-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2019-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3126507,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2019-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2019-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2019-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2019-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2020-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 319006,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2020-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2020-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2020-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3129371,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2020-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2020-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2020-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2020-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2021-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 331705,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2021-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2021-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2021-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3128037,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2021-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2021-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2021-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2021-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2022-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 313990,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2022-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3057431,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2022-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2022-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2022-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2022-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2023-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 316626,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2023-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2023-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2023-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3071617,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2023-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2023-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2023-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2023-01.tif",
+    "governorate_rows": 14
+  },
+  {
+    "month": "2024-01",
+    "modis": [
+      {
+        "tile": "h20v5",
+        "acquisitions": 3,
+        "valid_pixels": 322732,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2024-01_h20v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2024-01_h20v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2024-01_h20v5.tif"
+      },
+      {
+        "tile": "h21v5",
+        "acquisitions": 3,
+        "valid_pixels": 3124162,
+        "ndvi_file": "data\\processed\\modis_codab_monthly\\NDVI_2024-01_h21v5.tif",
+        "count_file": "data\\processed\\modis_codab_monthly\\COUNT_2024-01_h21v5.tif",
+        "valid_days_file": "data\\processed\\modis_codab_monthly\\VALID_DAYS_2024-01_h21v5.tif"
+      }
+    ],
+    "chirps_file": "data\\processed\\chirps_codab_monthly\\CHIRPS_2024-01.tif",
     "governorate_rows": 14
   }
 ]

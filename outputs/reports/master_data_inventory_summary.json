@@ -1,34 +1,34 @@
 {
-  "generated_utc": "2026-11-29T10:01:22.416402+00:00",
-  "inventory_files": 1900,
+  "generated_utc": "2026-11-29T12:11:32.333690+00:00",
+  "inventory_files": 1909,
   "by_area": {
     "data": {
       "files": 1556,
-      "bytes": 2865200966
+      "bytes": 2838873958
     },
     "outputs": {
-      "files": 162,
-      "bytes": 123412162
+      "files": 166,
+      "bytes": 124489517
     },
     "docs": {
-      "files": 35,
-      "bytes": 125409
+      "files": 36,
+      "bytes": 135749
     },
     "src": {
-      "files": 73,
-      "bytes": 393877
+      "files": 76,
+      "bytes": 409621
     },
     "tests": {
-      "files": 9,
-      "bytes": 17605
+      "files": 10,
+      "bytes": 21123
     },
     "web": {
       "files": 65,
-      "bytes": 29539190
+      "bytes": 29545206
     }
   },
-  "git_status_entries": 20,
-  "hashed_files": 1900,
+  "git_status_entries": 51,
+  "hashed_files": 1909,
   "large_unhashed_files": 0,
   "inventory_csv": "outputs\\reports\\master_data_inventory.csv",
   "audit_markdown": "docs/MASTER_DATA_AUDIT.md"

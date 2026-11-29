@@ -57,7 +57,9 @@ def item_interval(item):
     start = dt.datetime.fromisoformat(start.replace("Z", "+00:00"))
     end = props.get("end_datetime")
     if end:
-        end = dt.datetime.fromisoformat(end.replace("Z", "+00:00")) + dt.timedelta(days=1)
+        # STAC end_datetime is inclusive through 23:59:59; advance one second,
+        # not one day, to form a half-open interval and avoid a spurious extra day.
+        end = dt.datetime.fromisoformat(end.replace("Z", "+00:00")) + dt.timedelta(seconds=1)
     else:
         end = start + dt.timedelta(days=16)
     return start, end
@@ -67,6 +69,43 @@ def overlap_days(item, start, end):
     a, b = item_interval(item)
     left, right = max(a, start), min(b, end)
     return max(0.0, (right - left).total_seconds() / 86400.0)
+
+
+def effective_item_intervals(items):
+    """Split overlapping composite intervals at their shared midpoint.
+
+    MOD13Q1 intervals are usually contiguous, but year-boundary acquisitions can
+    overlap (for example, the 2001 day-353 and 2002 day-001 composites). Assigning
+    the overlap to both scenes double-counts calendar days. Midpoint partitioning
+    gives each covered instant to one scene while preserving non-overlapping gaps.
+    """
+    intervals = [[item, *item_interval(item)] for item in items]
+    intervals.sort(key=lambda row: row[1])
+    for index in range(len(intervals) - 1):
+        current_end = intervals[index][2]
+        next_start = intervals[index + 1][1]
+        if current_end > next_start:
+            boundary = next_start + (current_end - next_start) / 2
+            intervals[index][2] = boundary
+            intervals[index + 1][1] = boundary
+    return intervals
+
+
+def deduplicate_items(items):
+    """Keep the latest-created Terra item for each tile/acquisition start."""
+    latest_by_acquisition = {}
+    for item in items:
+        tile = (item.properties.get("modis:horizontal-tile"),
+                item.properties.get("modis:vertical-tile"))
+        start = item.properties.get("start_datetime") or item.properties.get("datetime")
+        key = (tile, start)
+        previous = latest_by_acquisition.get(key)
+        item_version = (item.properties.get("created") or "", item.id)
+        previous_version = ((previous.properties.get("created") or "", previous.id)
+                            if previous is not None else ("", ""))
+        if previous is None or item_version > previous_version:
+            latest_by_acquisition[key] = item
+    return list(latest_by_acquisition.values())
 
 
 def read_modis_scene(item, geom):
@@ -112,11 +151,17 @@ def build_modis_month(year, month, items, geom):
     start, end = month_bounds(year, month)
     label = f"{year}-{month:02d}"
     selected = []
-    for item in items:
-        tile = (item.properties.get("modis:horizontal-tile"),
-                item.properties.get("modis:vertical-tile"))
-        if tile in TILES and overlap_days(item, start, end) > 0:
-            selected.append((item, tile, overlap_days(item, start, end)))
+    for tile in sorted(TILES):
+        tile_items = [
+            item for item in items
+            if (item.properties.get("modis:horizontal-tile"),
+                item.properties.get("modis:vertical-tile")) == tile
+        ]
+        for item, effective_start, effective_end in effective_item_intervals(tile_items):
+            left, right = max(effective_start, start), min(effective_end, end)
+            days = max(0.0, (right - left).total_seconds() / 86400.0)
+            if days > 0:
+                selected.append((item, tile, days))
     outputs = []
     for tile in sorted(TILES):
         group = [(i, days) for i, t, days in selected if t == tile]
@@ -143,7 +188,7 @@ def build_modis_month(year, month, items, geom):
         monthly[valid] = (weighted_sum[valid] / weight_sum[valid]).astype("float32")
         tile_name = f"h{tile[0]}v{tile[1]}"
         common = {"product": "MOD13Q1.061", "month": label, "tile": tile_name,
-                  "temporal_rule": "16-day composite weighted by calendar-day overlap",
+                  "temporal_rule": "16-day composite weighted by calendar-day overlap; overlapping intervals split at midpoint",
                   "qa_rule": "DetailedQA MODLAND=0; land/coast; no snow/shadow; NDVI [-0.2,1.0]",
                   "boundary": "HDX/OCHA COD-AB Syria ADM0 v02"}
         nd_path = MODIS_OUT / f"NDVI_{label}_{tile_name}.tif"
@@ -247,8 +292,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--month", help="Process one YYYY-MM pilot month only")
     parser.add_argument("--rebuild", action="store_true", help="Rebuild cached monthly rasters")
+    parser.add_argument("--rebuild-modis-only", action="store_true", help="Rebuild only MODIS monthly rasters and recompute monthly metrics")
+    parser.add_argument("--rebuild-month", action="store_true", help="Rebuild one selected month while preserving all other monthly outputs")
     parser.add_argument("--metrics-only", action="store_true", help="Recompute zonal metrics from existing rasters without downloading")
     args = parser.parse_args()
+    if args.rebuild_month and not args.month:
+        parser.error("--rebuild-month requires --month YYYY-MM")
     months = MONTHS
     if args.month:
         y, m = map(int, args.month.split("-"))
@@ -279,16 +328,23 @@ def main():
     if args.rebuild:
         for p in list(MODIS_OUT.glob("*.tif")) + list(CHIRPS_OUT.glob("*.tif")):
             p.unlink()
+    elif args.rebuild_modis_only:
+        for p in MODIS_OUT.glob("*.tif"):
+            p.unlink()
     cat = Client.open("https://planetarycomputer.microsoft.com/api/stac/v1")
     first, last = month_bounds(months[0][0], months[0][1])[0] - dt.timedelta(days=16), month_bounds(months[-1][0], months[-1][1])[1]
     search = cat.search(collections=["modis-13Q1-061"],
                         bbox=[35.0, 32.0, 43.0, 38.0],
                         datetime=f"{first.date().isoformat()}/{(last-dt.timedelta(days=1)).date().isoformat()}",
                         limit=1000)
-    items = [i for i in search.items() if i.id.startswith("MOD13Q1.")]
-    print("STAC_ITEMS", len(items), "MONTHS", len(months), flush=True)
+    raw_items = [i for i in search.items() if i.id.startswith("MOD13Q1.")]
+    # Remove alternate processing versions before any temporal weighting.
+    items = deduplicate_items(raw_items)
+    print("STAC_ITEMS", len(items), "RAW_ITEMS", len(raw_items),
+          "DUPLICATE_VERSIONS_REMOVED", len(raw_items) - len(items),
+          "MONTHS", len(months), flush=True)
     all_records, manifest = [], []
-    if not args.rebuild and REPORT.exists():
+    if not args.rebuild and not args.rebuild_modis_only and REPORT.exists():
         try:
             prior = pd.read_csv(REPORT)
             for label, group in prior.groupby("month"):
@@ -296,6 +352,15 @@ def main():
                     all_records.extend(group.to_dict("records"))
         except Exception:
             all_records = []
+    if args.rebuild_month:
+        target_month = args.month
+        all_records = [r for r in all_records if str(r["month"]) != target_month]
+        if MANIFEST.exists():
+            try:
+                manifest = [entry for entry in json.loads(MANIFEST.read_text(encoding="utf-8"))
+                            if entry.get("month") != target_month]
+            except Exception:
+                manifest = []
     completed = {str(r["month"]) for r in all_records}
     for idx, (year, month) in enumerate(months, 1):
         label = f"{year}-{month:02d}"
@@ -313,8 +378,9 @@ def main():
         MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
         print("MONTH_COMPLETE", label, "rows", len(rows), flush=True)
     result = pd.DataFrame(all_records)
-    if len(result) != len(months) * 14:
-        raise RuntimeError(f"Expected {len(months)*14} rows, found {len(result)}")
+    expected_rows = len(MONTHS) * 14 if args.rebuild_month else len(months) * 14
+    if len(result) != expected_rows:
+        raise RuntimeError(f"Expected {expected_rows} rows, found {len(result)}")
     print("MONTHLY_TRACK_COMPLETE", json.dumps({"months": len(months), "rows": len(result),
           "governorates": int(result.adm1_pcode.nunique()), "report": str(REPORT.relative_to(ROOT))}),
           flush=True)

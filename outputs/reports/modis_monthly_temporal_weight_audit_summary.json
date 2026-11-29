@@ -1,0 +1,18 @@
+{
+  "valid_days_raster_count": 336,
+  "expected_valid_days_raster_count": 336,
+  "expected_month_count": 168,
+  "tile_count": 2,
+  "companion_raster_counts": {
+    "NDVI_": 336,
+    "COUNT_": 336,
+    "VALID_DAYS_": 336
+  },
+  "max_valid_days": 31.0,
+  "over_month_raster_count": 0,
+  "over_month_pixel_count": 0,
+  "negative_pixel_count": 0,
+  "nonfinite_pixel_count": 0,
+  "errors": [],
+  "status": "PASS"
+}

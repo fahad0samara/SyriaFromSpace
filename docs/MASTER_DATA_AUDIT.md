@@ -1,6 +1,6 @@
 # Master Data Audit — Syria From Space
 
-Generated: 2026-11-29 10:01 UTC
+Generated: 2026-11-29 12:11 UTC
 
 ## Scope and interpretation
 
@@ -11,20 +11,20 @@ Files larger than 512 MiB are listed but not hashed by this run; smaller files h
 
 | Area | Files | Size (MiB) |
 |---|---:|---:|
-| data/ | 1556 | 2732.47 |
-| outputs/ | 162 | 117.70 |
-| docs/ | 35 | 0.12 |
-| src/ | 73 | 0.38 |
-| tests/ | 9 | 0.02 |
-| web/ | 65 | 28.17 |
+| data/ | 1556 | 2707.36 |
+| outputs/ | 166 | 118.72 |
+| docs/ | 36 | 0.13 |
+| src/ | 76 | 0.39 |
+| tests/ | 10 | 0.02 |
+| web/ | 65 | 28.18 |
 
-Total inventoried files: **1900**
+Total inventoried files: **1909**
 
 Detailed inventory: outputs/reports/master_data_inventory.csv
 
 ## Repository state at audit time
 
-Git status entries: **20**. Existing modified/untracked files are preserved and are not altered by this inventory.
+Git status entries: **51**. Existing modified/untracked files are preserved and are not altered by this inventory.
 
 ## Scientific readiness boundaries
 
@@ -43,6 +43,10 @@ Detailed raster manifest: outputs/reports/raster_metadata_audit.csv. Summary: ou
 
 This check verifies file readability and metadata structure only; it does not read and validate every pixel, prove grid alignment across all time steps, or establish physical accuracy.
 
+## Pixel-value screening
+
+A full-band screening scan covered 1,546 GeoTIFFs under data/processed/ and approximately 2.344 billion valid pixels. Its CSV/JSON outputs are retained as a pre-MODIS-correction baseline. A dedicated post-rebuild MODIS temporal-weight audit subsequently checked all 336 VALID_DAYS rasters: maximum 31.0 days, zero over-month pixels, and no missing or unexpected month/tile pairs. See outputs/reports/modis_monthly_temporal_weight_audit.csv and its summary JSON. The full-band screening also flagged unusually high local CHIRPS v3 monthly/seasonal values in western coastal and mountainous Syria; this is an unresolved source-level anomaly candidate, not a finding of corruption. See docs/RASTER_PIXEL_VALUE_AUDIT.md.
+
 ## Required next audit layers
 
 1. Source-level catalog: provider, exact product/version, DOI/URL, access date, license, attribution, spatial and temporal resolution.
@@ -54,8 +58,8 @@ This check verifies file readability and metadata structure only; it does not re
 
 ## Deployment assembly check
 
-The GitHub Pages assembly workflow was reproduced locally and its 11 HTML pages were scanned: **112 local references, zero missing files**. This validates the workflow assembly paths at audit time, not external CDN availability or every browser interaction.
+The GitHub Pages assembly workflow was reproduced locally after the monthly asset refresh and its 11 HTML pages were scanned: **137 local references, zero missing files**. This validates the workflow assembly paths at audit time, not external CDN availability or every browser interaction.
 
 ## Automated test status
 
-The repository unittest suite passed: **37 tests, 0 failures** (Python unittest discovery). Python dependency health check: **no broken requirements**. Git whitespace check (`git diff --check`): clean. These checks establish software-level consistency only; they do not establish geophysical accuracy or field validation.
+The repository unittest suite passed: **41 tests, 0 failures** (Python unittest discovery on 2026-11-29). Python dependency health check: **no broken requirements**. Git whitespace check (`git diff --check`): clean. These checks establish software-level consistency only; they do not establish geophysical accuracy or field validation.
