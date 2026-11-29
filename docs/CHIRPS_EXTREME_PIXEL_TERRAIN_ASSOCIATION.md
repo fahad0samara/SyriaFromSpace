@@ -400,3 +400,54 @@ This does not show that orographic effects are absent. The sample is a regular 0
 - Scale-sensitivity site-level panel: `outputs/reports/terrain_scale_sensitivity_all_sites.csv`
 - Scale-sensitivity association, seasonal, rank-stability, and block-bootstrap tables: `outputs/reports/terrain_scale_sensitivity_associations.csv`, `outputs/reports/terrain_scale_sensitivity_seasonal.csv`, `outputs/reports/terrain_scale_sensitivity_rank_stability.csv`, and `outputs/reports/terrain_scale_sensitivity_spatial_block_bootstrap.csv`
 - Scale-sensitivity figures: `outputs/figures/terrain_scale_sensitivity_slope_median_deg.png`, `outputs/figures/terrain_scale_sensitivity_slope_p90_deg.png`, and `outputs/figures/terrain_scale_sensitivity_tri_median_m.png`
+
+## Regional terrain and precipitation-product contrasts across Syria
+
+### Purpose and regional grouping
+
+The 76-site, 0.5° CHIRPS–NASA POWER/MERRA-2 comparison lattice was assigned to the authoritative OCHA/HDX Syria ADM1 polygons (`syr_admin1.geojson`, EPSG:4326) using point-in-polygon membership. All 76 sites were assigned exactly once; none fell outside the 14 ADM1 polygons and no site intersected multiple polygons under the `within` predicate. The 24 October–April wet seasons at each site were retained (1,824 site-season records).
+
+To make a first-order regional contrast, ADM1 governorates were grouped into three **analytical macroregions**, not asserted to be official physiographic units:
+
+- **Western coastal and upland belt (25 sites):** Lattakia, Tartous, Idleb, Hama, and Homs.
+- **Northern and northeastern interior (35 sites):** Aleppo, Al-Hasakeh, Ar-Raqqa, and Deir-ez-Zor.
+- **Southern highlands and Damascus basin (16 sites):** As-Sweida, Dar'a, Quneitra, Damascus, and Rural Damascus.
+
+These groupings are intentionally broad and mix administrative areas with varied local relief and climate. The labels are geographic shorthand for the selected governorate groupings; they do not represent a geomorphological regionalization derived from terrain boundaries. Site counts are uneven, and some western coastal governorates have only one lattice site each. Consequently, the summaries characterize this sampling lattice rather than area-weighted regional climate.
+
+### Regional precipitation-product contrast
+
+For each site, the median of its 24 seasonal CHIRPS/MERRA-2 ratios was calculated. The regional statistic below is the median of those site-level medians, giving each sampled location equal weight. The ratio-of-medians is reported separately to avoid conflating it with the median of seasonal ratios.
+
+| Analytical macroregion | Sites | Median of site median ratios | Median of site ratios of seasonal medians | Median site-level seasonal difference (mm) |
+|---|---:|---:|---:|---:|
+| Western coastal and upland belt | 25 | 1.307 | 1.256 | +34.5 |
+| Northern and northeastern interior | 35 | 1.090 | 1.101 | +14.6 |
+| Southern highlands and Damascus basin | 16 | 1.490 | 1.423 | +38.8 |
+
+Across the 24 seasons, the median of each region's season-specific median site ratio was **1.298** in the western coastal/upland belt, **1.128** in the northern/northeastern interior, and **1.384** in the southern highlands/Damascus basin. The regional median ratio exceeded 1 in 17/24 seasons (70.8%), 14/24 seasons (58.3%), and 21/24 seasons (87.5%), respectively. These are descriptive summaries of the chosen sites and products; they do not show that CHIRPS is more accurate or that MERRA-2 is biased relative to observed rainfall.
+
+The 2024–25 season demonstrates why a multi-year regional median should not be interpreted as a fixed regional correction. Its regional median site ratios were **0.751** in the western coastal/upland belt, **0.754** in the northern/northeastern interior, and **1.205** in the southern highlands/Damascus basin. The ratio of regional median CHIRPS and MERRA-2 totals for that season was **0.656**, **0.627**, and **1.210**, respectively. Product ordering thus differed across regions in that season.
+
+### Terrain association within macroregions
+
+Within-region rank associations used one site-level response per location (n=25, 35, and 16), not the 1,824 repeated site-season rows. Copernicus-derived median local slope versus the median of site seasonal ratios gave Spearman coefficients of **−0.102** in the western coastal/upland belt, **−0.104** in the northern/northeastern interior, and **−0.194** in the southern highlands/Damascus basin. For the ratio of site median seasonal totals, coefficients were **−0.129**, **−0.179**, and **−0.438**, respectively. The last estimate is based on only 16 sites and is especially sensitive to site composition; none of these correlations removes spatial autocorrelation or confounding by precipitation magnitude, location, exposure, or product sampling.
+
+The regional grouping therefore reveals spatial heterogeneity in the magnitude and direction of the product comparison, but does **not** establish that terrain explains that heterogeneity. It also does not resolve the prior window-width sensitivity: the macroregions contain broad administrative groupings, while local terrain–precipitation relationships may vary within each grouping.
+
+### Uncertainty and limitations
+
+For regional median summaries, 10,000 ordinary site-resampling bootstrap replicates (seed 20261129) were generated within each macroregion. These intervals quantify sensitivity to which lattice sites are represented under independent resampling; they are **not spatial-block confidence intervals** and may be too narrow where neighbouring sites are correlated. They should be read alongside the uneven regional sample sizes, sparse coastal coverage, and the fact that the 0.5° regular lattice is not an area-weighted sample. The regional seasonal series retains all 24 seasons, but those seasons are temporally dependent and not treated as independent replications for inferential claims.
+
+CHIRPS and NASA POWER/MERRA-2 are gridded precipitation products with different algorithms, spatial supports, and error structures. NASA POWER/MERRA-2 is not ground truth. The study has no dense, quality-controlled gauge network across Syria for independent regional validation. The results are descriptive comparisons, not a validated rainfall climatology, causal orographic attribution, or evidence of hydrological impacts.
+
+### Reproducibility outputs
+
+- Region assignment and analysis: `src/analyze_terrain_precipitation_macroregions.py`
+- Site-to-governorate and macroregion assignment: `outputs/reports/terrain_precipitation_region_site_assignments.csv`
+- Site-level 24-season response and terrain metrics: `outputs/reports/terrain_precipitation_region_site_summary.csv`
+- Regional summaries and site-bootstrap intervals: `outputs/reports/terrain_precipitation_region_summary.csv`
+- Regional season-by-season comparison: `outputs/reports/terrain_precipitation_region_seasonal.csv`
+- Within-region terrain associations: `outputs/reports/terrain_precipitation_region_associations.csv`
+- Governorate sample counts by macroregion: `outputs/reports/terrain_precipitation_region_admin1_counts.csv`
+- Macroregion and sample-site map: `outputs/figures/terrain_precipitation_macroregions.png`
