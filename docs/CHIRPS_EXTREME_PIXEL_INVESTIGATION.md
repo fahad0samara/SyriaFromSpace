@@ -10,7 +10,7 @@
 
 The unusually high CHIRPS values are present in the original CHIRPS v3 monthly COGs, not introduced by the Syria clipping or monthly processing step. At the December 2012 maximum pixel, the source COG and the locally clipped raster return the same value (approximately **1,027.5 mm/month**). A 5 × 5 pixel neighborhood is also elevated (approximately 421.7–1,027.5 mm), so this is not a single isolated cell.
 
-Independent reanalysis products are substantially lower at nearby grid cells. For December 2012, the nearest CERRA cell returned approximately 323.9 mm, ERA5 approximately 185.5 mm, and NASA POWER MERRA-2 approximately 287.7 mm. At this location the CHIRPS value is about 3.2 times CERRA, 5.5 times ERA5, and 3.6 times MERRA-2. The seasonal comparisons are also lower in CERRA and ERA5.
+Independent reanalysis products are substantially lower at nearby grid cells. For December 2012, the nearest CERRA cell returned approximately 323.9 mm, ERA5 approximately 185.5 mm, and NASA POWER MERRA-2 approximately 287.7 mm. At this location the CHIRPS value is about 3.2 times CERRA, 5.5 times ERA5, and 3.6 times MERRA-2. The seasonal comparisons are also lower in CERRA, ERA5, and ECMWF IFS (9 km for the 2018–19 season).
 
 This establishes a **large product discrepancy**, not proof that CHIRPS is corrupt or that the reanalysis values are correct. CERRA and ERA5 are model reanalyses, NASA POWER uses a much coarser MERRA-2 grid, and none of these comparisons is a local gauge validation. The area is mountainous and orographic precipitation may be poorly represented by coarser products.
 
@@ -37,7 +37,7 @@ The source COG check rules out a clipping, reprojection, or scale/offset error a
 | Winter 2002–03, CHIRPS maximum near 36.225° E, 35.325° N | CHIRPS v3 | 2,908.9 mm | 0.05° | October–April seasonal raster maximum |
 | Winter 2002–03, nearby selected grid cells | CERRA / ERA5 | 1,337.7 / 995.2 mm | 5 km / 0.25° | Daily precipitation sums over October–April; not exact pixel matches |
 | Winter 2018–19, CHIRPS maximum near 36.225° E, 35.275° N | CHIRPS v3 | 2,931.7 mm | 0.05° | October–April seasonal raster maximum |
-| Winter 2018–19, nearby selected grid cells | CERRA / ERA5 | 1,350.5 / 1,100.6 mm | 5 km / 0.25° | Daily precipitation sums over October–April; not exact pixel matches |
+| Winter 2018–19, nearby selected grid cells | CERRA / ERA5 / ECMWF IFS | 1,350.5 / 1,100.6 / 1,452.9 mm | 5 km / 0.25° / 9 km | Daily precipitation sums over October–April; not exact pixel matches |
 
 A four-point local comparison around the December 2012 cluster also found CHIRPS/CERRA ratios of approximately 2.33, 2.54, 3.05, and 2.79. The CERRA cell centres and the corresponding nearest CHIRPS cells are close but not identical.
 
@@ -71,7 +71,7 @@ CHC notes that station density varies in time and recommends its Early Warning E
 - [CHIRPS v3 product documentation and data citation](https://chc.ucsb.edu/data/chirps3) — product construction, temporal products, gauge-undercatch correction, and wider precipitation range.
 - [CHIRPS v3 data repository](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/)
 - [Legates–Willmott monthly correction grids](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/diagnostics/legates-willmott_corrections/)
-- [Open-Meteo Historical Weather API documentation](https://open-meteo.com/en/docs/historical-weather-api) — CERRA and ERA5 resolutions and daily precipitation variables.
+- [Open-Meteo Historical Weather API documentation](https://open-meteo.com/en/docs/historical-weather-api) — CERRA, ERA5, and ECMWF IFS resolutions and daily precipitation variables.
 - [NASA POWER Daily API documentation](https://power.larc.nasa.gov/docs/services/api/temporal/daily/) and [NASA POWER data-service notes](https://power.larc.nasa.gov/docs/services/) — daily data and native meteorological grid resolution.
 
 **Retrieval note:** Independent API values were retrieved on 29 November 2026. CERRA/ERA5 comparisons use the API's default land-cell selection and elevation downscaling; they are contextual reanalysis comparisons, not collocated ground-truth observations.

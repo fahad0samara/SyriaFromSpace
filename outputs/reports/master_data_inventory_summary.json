@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T12:23:47.733542+00:00",
+  "generated_utc": "2026-11-29T12:26:05.331940+00:00",
   "inventory_files": 1912,
   "by_area": {
     "data": {
@@ -8,15 +8,15 @@
     },
     "outputs": {
       "files": 167,
-      "bytes": 124495468
+      "bytes": 124495875
     },
     "docs": {
       "files": 37,
-      "bytes": 145828
+      "bytes": 145967
     },
     "src": {
       "files": 77,
-      "bytes": 410447
+      "bytes": 410458
     },
     "tests": {
       "files": 10,
@@ -27,7 +27,7 @@
       "bytes": 29545206
     }
   },
-  "git_status_entries": 22,
+  "git_status_entries": 20,
   "hashed_files": 1912,
   "large_unhashed_files": 0,
   "inventory_csv": "outputs\\reports\\master_data_inventory.csv",

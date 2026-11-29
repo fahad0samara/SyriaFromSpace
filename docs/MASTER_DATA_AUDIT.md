@@ -1,6 +1,6 @@
 # Master Data Audit — Syria From Space
 
-Generated: 2026-11-29 12:23 UTC
+Generated: 2026-11-29 12:26 UTC
 
 ## Scope and interpretation
 
@@ -24,7 +24,7 @@ Detailed inventory: outputs/reports/master_data_inventory.csv
 
 ## Repository state at audit time
 
-Git status entries: **22**. Existing modified/untracked files are preserved and are not altered by this inventory.
+Git status entries: **20**. Existing modified/untracked files are preserved and are not altered by this inventory.
 
 ## Scientific readiness boundaries
 
@@ -45,7 +45,7 @@ This check verifies file readability and metadata structure only; it does not re
 
 ## Pixel-value screening
 
-A full-band screening scan covered 1,546 GeoTIFFs under data/processed/ and approximately 2.344 billion valid pixels. Its CSV/JSON outputs are retained as a pre-MODIS-correction baseline. A dedicated post-rebuild MODIS temporal-weight audit subsequently checked all 336 VALID_DAYS rasters: maximum 31.0 days, zero over-month pixels, and no missing or unexpected month/tile pairs. See outputs/reports/modis_monthly_temporal_weight_audit.csv and its summary JSON. The full-band screening flagged unusually high local CHIRPS v3 monthly/seasonal values in western coastal and mountainous Syria. A source COG check matched the local clipped pixel, while nearby CERRA, ERA5, and NASA POWER MERRA-2 estimates were substantially lower; this is an unresolved cross-product discrepancy, not a finding of corruption. Station diagnostics and GPM IMERG comparison remain open. See docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md and docs/RASTER_PIXEL_VALUE_AUDIT.md.
+A full-band screening scan covered 1,546 GeoTIFFs under data/processed/ and approximately 2.344 billion valid pixels. Its CSV/JSON outputs are retained as a pre-MODIS-correction baseline. A dedicated post-rebuild MODIS temporal-weight audit subsequently checked all 336 VALID_DAYS rasters: maximum 31.0 days, zero over-month pixels, and no missing or unexpected month/tile pairs. See outputs/reports/modis_monthly_temporal_weight_audit.csv and its summary JSON. The full-band screening flagged unusually high local CHIRPS v3 monthly/seasonal values in western coastal and mountainous Syria. A source COG check matched the local clipped pixel, while nearby CERRA, ERA5, ECMWF IFS, and NASA POWER MERRA-2 estimates were substantially lower; this is an unresolved cross-product discrepancy, not a finding of corruption. Station diagnostics and GPM IMERG comparison remain open. See docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md and docs/RASTER_PIXEL_VALUE_AUDIT.md.
 
 ## Required next audit layers
 
