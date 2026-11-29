@@ -44,6 +44,7 @@ jobs:
           cp web/monthly-analysis.html site/monthly-analysis.html
           cp web/anomalies.html site/anomalies.html
           cp web/lst-analysis.html site/lst-analysis.html
+          cp web/terrain-analysis.html site/terrain-analysis.html
           cp web/climate-intelligence.html site/climate-intelligence.html
           cp web/atlas.html site/atlas.html
           cp web/atlas-interactive.html site/atlas-interactive.html
