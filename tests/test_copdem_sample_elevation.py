@@ -89,6 +89,45 @@ class CopernicusSampleElevationTests(unittest.TestCase):
         np.testing.assert_allclose(joined["ratio_new"], joined["ratio_source"], rtol=0, atol=0)
         np.testing.assert_allclose(joined["difference_mm_new"], joined["difference_mm_source"], rtol=0, atol=0)
 
+    def test_250m_footprint_terrain_summaries_cover_all_76_cells(self):
+        cop = pd.read_csv(REPORTS / "terrain_0p5deg_cell_syria_copernicus.csv")
+        nas = pd.read_csv(REPORTS / "terrain_0p5deg_cell_syria_nasadem.csv")
+        self.assertEqual(len(cop), 76)
+        self.assertEqual(len(nas), 76)
+        for frame in (cop, nas):
+            self.assertEqual(frame[["lon", "lat"]].drop_duplicates().shape[0], 76)
+            self.assertTrue(np.isfinite(frame[["slope_median_deg", "slope_p90_deg", "tri_median_m", "tri_p90_m"]].to_numpy()).all())
+            self.assertTrue((frame["target_resolution_m"] == 250).all())
+            self.assertTrue((frame["coverage_fraction"] >= 0.995).all())
+
+    def test_footprint_terrain_cross_dem_agreement_is_high(self):
+        agreement = pd.read_csv(REPORTS / "terrain_0p5deg_cell_cross_dem_agreement_summary.csv")
+        slope = agreement.loc[agreement.terrain_metric == "slope_median_deg"].iloc[0]
+        tri = agreement.loc[agreement.terrain_metric == "tri_median_m"].iloc[0]
+        self.assertGreater(float(slope.spearman_copdem_nasadem), 0.99)
+        self.assertGreater(float(tri.spearman_copdem_nasadem), 0.99)
+
+    def test_footprint_association_and_block_bootstrap_are_complete(self):
+        assoc = pd.read_csv(REPORTS / "terrain_0p5deg_cell_precipitation_association_summary.csv")
+        boot = pd.read_csv(REPORTS / "terrain_0p5deg_cell_spatial_block_bootstrap.csv")
+        relative = pd.read_csv(REPORTS / "terrain_0p5deg_cell_relative_bias_partial_associations.csv")
+        relative_boot = pd.read_csv(REPORTS / "terrain_0p5deg_cell_relative_bias_spatial_block_bootstrap.csv")
+        self.assertEqual(len(assoc), 2 * 11 * 2)
+        self.assertEqual(len(boot), 2 * 2 * 6)
+        self.assertEqual(len(relative), 2 * 5 * 5)
+        self.assertEqual(len(relative_boot), 2 * 2 * 4 * 2)
+        self.assertTrue((boot.n_bootstrap == 5000).all())
+        self.assertTrue((relative_boot.n_bootstrap == 5000).all())
+        self.assertTrue((relative_boot.lower_95 < 0).all())
+        self.assertTrue((relative_boot.upper_95 > 0).all())
+
+    def test_footprint_relative_bias_diagnostic_controls_precipitation_magnitude(self):
+        relative = pd.read_csv(REPORTS / "terrain_0p5deg_cell_relative_bias_partial_associations.csv")
+        rows = relative[(relative.terrain_metric == "slope_median_deg") & (relative.response == "median_difference_mm")]
+        self.assertEqual(len(rows), 2)
+        self.assertLess(abs(float(rows.iloc[0].partial_spearman_control_mean_precip)), 0.05)
+        self.assertLess(abs(float(rows.iloc[1].partial_spearman_control_mean_precip)), 0.05)
+
 
 if __name__ == "__main__":
     unittest.main()

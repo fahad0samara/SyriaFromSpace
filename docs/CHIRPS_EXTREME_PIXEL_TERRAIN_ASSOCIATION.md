@@ -322,3 +322,54 @@ Reproducibility outputs:
 - Season-by-season associations: `outputs/reports/chirps_merra2_terrain_seasonal_associations.csv`
 - Spatial-block bootstrap: `outputs/reports/chirps_merra2_terrain_spatial_block_bootstrap.csv`
 - Figures: `outputs/figures/chirps_merra2_slope_vs_product_ratio.png`, `outputs/figures/chirps_merra2_slope_seasonal_correlations.png`, `outputs/figures/chirps_merra2_roughness_vs_product_ratio.png`, and `outputs/figures/copdem_nasadem_local_slope_agreement.png`.
+
+
+## Terrain summaries at the 0.5-degree precipitation-sampling footprint
+
+### Why the scale was changed
+
+The preceding 3 × 3 native-pixel analysis described only the few tens of metres around each sample coordinate. It was not a defensible proxy for the much larger spatial support surrounding a 0.5-degree CHIRPS–NASA POWER/MERRA-2 sampling location. This follow-on analysis therefore summarized terrain across a geographic 0.5° × 0.5° window centred on each of the 76 fixed precipitation-comparison coordinates. These windows approximate the sampling footprint; they are **not claimed to be native MERRA-2 grid-cell boundaries**, because the POWER data were retrieved as point queries.
+
+### DEM processing and footprint coverage
+
+Copernicus DEM GLO-30 and NASADEM HGT v001 were independently accessed as cloud-optimised assets through Microsoft Planetary Computer. The source DEMs were bilinearly resampled to a common **250 m grid in EPSG:6933**. Each 0.5-degree window was clipped to the Syria ADM0 polygon before calculating summary statistics. Thus, areas outside Syria were excluded, and border windows represent only their in-country portions. The in-country window area ranged from **1,350.4 to 2,593.4 km²** (median **2,521.1 km²**). Both DEMs supplied complete in-country coverage for **76/76 windows** (100% coverage for every window); no full raw DEM tiles were staged or committed.
+
+On the 250 m surface, slope was calculated from metric-grid elevation derivatives. Riley terrain ruggedness (TRI) and local elevation standard deviation were calculated over 3 × 3 cells; elevation relief was summarized as the 90th minus 10th percentile. For each window, mean, median, and upper-percentile terrain summaries were retained, together with fractions of the area exceeding selected slope thresholds. These are **250 m, footprint-level summaries**, not native 30 m terrain measurements.
+
+### Terrain summary agreement between DEMs
+
+The median of the 76 window-level median slopes was **0.542°** for Copernicus and **0.550°** for NASADEM. Median window-level Riley TRI was **6.12 m** and **6.27 m**, respectively. Despite the differences observed in the preceding point-centred 3 × 3 derivatives, the footprint-level summaries were almost identically ranked across the two products: Copernicus–NASADEM Spearman correlations were **0.9992 for median slope**, **0.9998 for 90th-percentile slope**, **0.9979 for median TRI**, **0.9998 for 90th-percentile TRI**, and **0.9999 for the 90th–10th percentile elevation relief**. Median absolute differences were **0.0105°** for median slope and **0.186 m** for median TRI. Aggregation to the precipitation-sampling footprint substantially reduces the local derivative disagreement; it does not establish either DEM as ground truth.
+
+### Relationship to the CHIRPS–MERRA-2 comparison
+
+The rainfall response was summarized at the same 76 locations using the 24 complete October–April wet seasons (2001–02 through 2024–25) already documented in the preceding sections. Two relative metrics were examined: (i) the median of the 24 seasonal CHIRPS/MERRA-2 ratios, and (ii) the ratio of the location's median CHIRPS and median MERRA-2 seasonal totals. Absolute median seasonal difference and the mean of the two median precipitation totals were retained as separate diagnostics.
+
+For median window slope, the Spearman association with the median seasonal ratio was **−0.131** (Copernicus) and **−0.135** (NASADEM). Using the ratio of median totals, the corresponding coefficients were **−0.234** and **−0.238**. The 90th-percentile slope coefficients for this latter ratio were **−0.274** and **−0.275**; median TRI coefficients were **−0.228** and **−0.224**. These are modest inverse sample associations, not strong or deterministic relationships. Dividing the 76 sites into equal-count median-slope quartiles also did not yield a monotonic pattern: the ratio of median totals was **1.67** in the lowest-slope quartile, **1.08** and **1.06** in the middle quartiles, and **1.14** in the highest-slope quartile (19 locations per group).
+
+Spatial-block bootstrap sensitivity (5,000 replicates; seed 20261129) did **not** establish a stable non-zero terrain association. For median slope versus the ratio of median totals, the 1-degree block 95% percentile intervals were **−0.533 to +0.123** (Copernicus) and **−0.537 to +0.129** (NASADEM). At 2-degree block width they were **−0.526 to +0.242** and **−0.531 to +0.264**. The intervals for the median seasonal ratio, 90th-percentile slope, and TRI likewise crossed zero. There were 26 occupied 1-degree blocks but only nine 2-degree blocks, so the coarser resampling is especially sensitive to the small number of spatial groups. These are sample-specific spatial sensitivity intervals, not population confidence intervals.
+
+The seasonal association was also variable: across the 24 seasons, the median across-location Spearman coefficient for median slope versus seasonal CHIRPS/MERRA-2 ratio was **−0.180** (Copernicus) and **−0.181** (NASADEM), but individual seasonal coefficients ranged from approximately **−0.42 to +0.48**. The sign was negative in 18 and 19 seasons, respectively, and positive in the remaining seasons. The seasonal variation cautions against interpreting the long-run sample correlation as a stable physical relationship.
+
+### Absolute differences, precipitation magnitude, and confounding
+
+A different picture appears if the response is expressed as an absolute difference in millimetres. Pearson correlation between median slope and the median absolute difference was about **+0.65** for both DEMs, while Spearman correlation was only **+0.06 to +0.07**. The mean precipitation magnitude itself was positively associated with median slope (Spearman **+0.54** for Copernicus and **+0.54** for NASADEM). After controlling for mean precipitation magnitude using a partial rank correlation, the slope–absolute-difference association was essentially zero (**+0.014** and **+0.009**). The Pearson coefficient was also sensitive to the largest-difference cells: it fell from 0.65 to 0.27 after removing the two largest-difference locations. Thus, the apparently strong linear association in millimetres is not evidence that terrain independently explains relative product disagreement; it is strongly affected by precipitation magnitude and a small number of high-difference locations.
+
+### Interpretation
+
+The scale-matched analysis improves on point-centred terrain derivatives: Copernicus and NASADEM agree extremely well on the ranking of 250 m terrain summaries across the 0.5-degree sampling windows. However, the evidence for a terrain explanation of relative CHIRPS–MERRA-2 differences remains weak and spatially uncertain. Modest negative rank associations appear for some relative-ratio definitions, but all spatial-block intervals cross zero and the seasonal associations vary. Absolute differences in millimetres rise with precipitation magnitude, but the partial-rank result does not support an independent monotonic slope effect.
+
+This analysis remains exploratory. The 76 points form a regular 0.5-degree sampling lattice, not a complete area-weighted national sample. The 0.5-degree windows are approximate footprints around point-query locations, not official native MERRA-2 grid cells. CHIRPS and MERRA-2 are different gridded products; neither is ground truth. Spatial dependence, the small number of occupied coarse blocks, the differing DEM source characteristics and vertical datums, and the lack of a dense gauge-validation network all limit interpretation. The results do not establish causation, product accuracy, or the absence of orographic effects on precipitation.
+
+Reproducibility:
+
+- Footprint terrain extraction: `src/build_terrain_0p5deg_cell_summaries.py`
+- Terrain–precipitation analysis: `src/analyze_terrain_0p5deg_cell_precipitation.py`
+- Relative-bias and partial-rank diagnostics: `src/analyze_terrain_0p5deg_relative_bias.py`
+- Spatial-block bootstrap for relative-ratio alternatives: `src/bootstrap_terrain_0p5deg_relative_bias.py`
+- Cell maps: `src/plot_terrain_0p5deg_cell_maps.py`
+- Copernicus and NASADEM window summaries: `outputs/reports/terrain_0p5deg_cell_syria_copernicus.csv`, `outputs/reports/terrain_0p5deg_cell_syria_nasadem.csv`
+- Paired DEM summary: `outputs/reports/terrain_0p5deg_cell_syria_paired.csv`
+- Association tables: `outputs/reports/terrain_0p5deg_cell_precipitation_association_summary.csv`, `outputs/reports/terrain_0p5deg_cell_seasonal_association_summary.csv`, `outputs/reports/terrain_0p5deg_cell_relative_bias_partial_associations.csv`, and `outputs/reports/terrain_0p5deg_cell_slope_quartiles.csv`
+- Spatial-block bootstrap tables: `outputs/reports/terrain_0p5deg_cell_spatial_block_bootstrap.csv` and `outputs/reports/terrain_0p5deg_cell_relative_bias_spatial_block_bootstrap.csv`
+- Cross-DEM agreement: `outputs/reports/terrain_0p5deg_cell_cross_dem_agreement_summary.csv`
+- Figures: `outputs/figures/terrain_0p5deg_copernicus_slope_median_deg_map.png`, `outputs/figures/terrain_0p5deg_copernicus_ratio_of_medians_map.png`, `outputs/figures/terrain_0p5deg_copernicus_relative_difference_pct_map.png`, and corresponding `nasadem` maps; plus `outputs/figures/terrain_0p5deg_cell_slope_vs_precip_ratio.png`, `outputs/figures/terrain_0p5deg_cell_slope_p90_vs_precip_ratio.png`, `outputs/figures/terrain_0p5deg_cell_tri_vs_precip_ratio.png`, `outputs/figures/terrain_0p5deg_cell_slope_seasonal_association.png`, and `outputs/figures/terrain_0p5deg_cell_relative_bias_vs_slope.png`.
