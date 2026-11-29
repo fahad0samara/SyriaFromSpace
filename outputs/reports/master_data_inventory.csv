@@ -1551,6 +1551,21 @@ data/processed/spatial_ndvi_trends/NDVI_OLS_SLOPE_PER_DECADE.tif,data,.tif,11953
 data/processed/spatial_ndvi_trends/NDVI_VALID_SEASONS_COUNT.tif,data,.tif,47303,2026-11-28T09:43:49.175473+00:00,untracked_or_ignored,sha256,c131f9cbae6607878ecd0fa3f14635e8cd0cc693392f11b598480aa8637643f7
 data/processed/worldcover2021_modis_grid/ESA_WorldCover_2021_v200_modal_on_MODIS_grid.tif,data,.tif,424617,2026-11-28T09:54:32.235600+00:00,untracked_or_ignored,sha256,250f8c6f9fcd24f0d0ea191e060f9768ed47fc463a64cc99c11e6793cff56261
 data/processed/worldcover2021_modis_grid/worldcover_metadata.json,data,.json,1382,2026-11-28T09:57:25.133642+00:00,untracked_or_ignored,sha256,50d4b6d3279b6688ed17d3881bfeaeab0703baed03567da6fb7b6bc01b6754fd
+data/external/gpm_imerg_final_v07b/IMERG_2002-10_V07B.HDF5,data,.hdf5,18863530,2026-11-29T12:37:12.937516+00:00,untracked_or_ignored,sha256,9d926718f5d9ffe6356b8d137df5b2cc78f699ac6117b01114eab126b683bacc
+data/external/gpm_imerg_final_v07b/IMERG_2002-11_V07B.HDF5,data,.hdf5,18727198,2026-11-29T12:37:17.315517+00:00,untracked_or_ignored,sha256,0531d0deb7a0233706eae3e63bccbaff6f4ef25e486c0a0fe762da36415bf16d
+data/external/gpm_imerg_final_v07b/IMERG_2002-12_V07B.HDF5,data,.hdf5,18513859,2026-11-29T12:37:20.090674+00:00,untracked_or_ignored,sha256,992a742a23cb113124aeb953620a03dbac2566fd6955bb85fccae09a1e8bbb77
+data/external/gpm_imerg_final_v07b/IMERG_2003-01_V07B.HDF5,data,.hdf5,17644542,2026-11-29T12:42:14.066381+00:00,untracked_or_ignored,sha256,1a81e18ae4eb8598fe62878a9040093d96864b7978ac82aba6f2f44706f32403
+data/external/gpm_imerg_final_v07b/IMERG_2003-02_V07B.HDF5,data,.hdf5,18141553,2026-11-29T12:40:50.340681+00:00,untracked_or_ignored,sha256,14e86328cd233003a77afde7bcfddbbcb62b35e3555517c2301598b3dec203b5
+data/external/gpm_imerg_final_v07b/IMERG_2003-03_V07B.HDF5,data,.hdf5,18462884,2026-11-29T12:41:12.396980+00:00,untracked_or_ignored,sha256,4af8f5f82bf69c5779698eb02bdab93688e525e2ddf57baaaee20aad01799f71
+data/external/gpm_imerg_final_v07b/IMERG_2003-04_V07B.HDF5,data,.hdf5,18824914,2026-11-29T12:41:17.363182+00:00,untracked_or_ignored,sha256,a8884233a420ffb58870646cd40f40597652d9ba509890f5dad2a93c8a452581
+data/external/gpm_imerg_final_v07b/IMERG_2012-12_V07B.HDF5,data,.hdf5,18509838,2026-11-29T12:35:59.668975+00:00,untracked_or_ignored,sha256,9244b1428de1033e7afc2441e2d992aa068004db38f66e4020a0848d0fb1a894
+data/external/gpm_imerg_final_v07b/IMERG_2018-10_V07B.HDF5,data,.hdf5,19148448,2026-11-29T12:41:21.310491+00:00,untracked_or_ignored,sha256,f3b674b4eb172c2fc66146a26f12f6fc0d800953cc75320996554ff4f004027f
+data/external/gpm_imerg_final_v07b/IMERG_2018-11_V07B.HDF5,data,.hdf5,18405086,2026-11-29T12:41:35.589871+00:00,untracked_or_ignored,sha256,27c4f8f9b420e1ed85931aac64b587cceb44bb16b3115d5335744d6ecabf66aa
+data/external/gpm_imerg_final_v07b/IMERG_2018-12_V07B.HDF5,data,.hdf5,18100637,2026-11-29T12:42:09.658172+00:00,untracked_or_ignored,sha256,bf7b9c41ce39fa29f85c645b9ed6c79f45a5bd3392f60d27ada3cf5dcdff19c4
+data/external/gpm_imerg_final_v07b/IMERG_2019-01_V07B.HDF5,data,.hdf5,17800660,2026-11-29T12:41:50.293005+00:00,untracked_or_ignored,sha256,23aa8279631faff10a314993132893835d1a8bd5886cee8e1812de0f7707d9c6
+data/external/gpm_imerg_final_v07b/IMERG_2019-02_V07B.HDF5,data,.hdf5,17968693,2026-11-29T12:42:12.987651+00:00,untracked_or_ignored,sha256,6baab607f719ea91454679fcc395f8242c9c492eaf5bafbf4c57e4f914190156
+data/external/gpm_imerg_final_v07b/IMERG_2019-03_V07B.HDF5,data,.hdf5,18301841,2026-11-29T12:42:24.172832+00:00,untracked_or_ignored,sha256,d43cf5a068611ee3a0a195fb9c93240d23427b6c84b86e2043ff410475b1f78b
+data/external/gpm_imerg_final_v07b/IMERG_2019-04_V07B.HDF5,data,.hdf5,18913935,2026-11-29T12:42:20.356183+00:00,untracked_or_ignored,sha256,5e85914133a9fd8d6297d1386cdde0ee24de7d495ad55ed8f9f35c3a8d7cce4d
 data/external/hdx_cod_ab_syr/hdx_dataset_metadata.json,data,.json,1397,2026-11-28T07:31:21.018850+00:00,tracked,sha256,0a8de93c25f388b822f0b7d7922c33d6ad605d1a5da17667ce5ea8dc5e76ec62
 data/external/hdx_cod_ab_syr/syr_admin0.geojson,data,.geojson,226795,2026-11-28T07:31:21.069591+00:00,tracked,sha256,79bc009384c8f916186edf6813b69f9a9bb88e418d717a31839b1b7dd9496d9c
 data/external/hdx_cod_ab_syr/syr_admin1.geojson,data,.geojson,1267801,2026-11-28T07:31:21.065589+00:00,tracked,sha256,58f64cbe1989e8645a93ed7c8b5e8a8b07f2d4857befe401b2d7608f170c00f8
@@ -1563,6 +1578,7 @@ outputs/atlas/qa_page_9.png,outputs,.png,113333,2026-11-28T19:50:52.859476+00:00
 outputs/atlas/Syria_Climate_Atlas_2001-2025.pdf,outputs,.pdf,4895621,2026-11-28T19:49:30.008173+00:00,tracked,sha256,d77e918ef32df95c4e0328e9fe8bbd8954ca15e62c63a906ffbd6443cc69c68a
 outputs/atlas/Syria_Climate_Atlas_Governorate_Profiles.pdf,outputs,.pdf,5450686,2026-11-28T19:56:11.919600+00:00,tracked,sha256,ea1b5d086e9c72fa46d5d8b304b8b9bebe60af225058b8593eaac90df800c62e
 outputs/figures/.gitkeep,outputs,[no extension],0,2026-11-27T18:34:47.418722+00:00,untracked_or_ignored,sha256,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+outputs/figures/imerg_chirps_extreme_pixel_comparison.png,outputs,.png,187558,2026-11-29T12:50:17.568496+00:00,tracked,sha256,16e8bbc2246ca3cf4f7c57ba4844727b73300ea21402306ff5a3850b124ffcb3
 outputs/figures/ndvi_trend_by_worldcover_class.png,outputs,.png,53069,2026-11-28T09:57:32.960208+00:00,tracked,sha256,c20e99fd639d02420723059655dadbb75db0b58f2c82084d11975f0aefc3932e
 outputs/figures/syria_chirps_anomaly_2024_2025.png,outputs,.png,220075,2026-11-28T07:16:37.446041+00:00,tracked,sha256,39d4d2c83f536d81fb0a75921043a7be8878803735b17275a3478c2aa660ae82
 outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png,outputs,.png,429119,2026-11-28T09:31:55.685716+00:00,tracked,sha256,9bc68e070d980c0a4f6621027b6bd04e294a88a87a309e825f95e88448e98ce6
@@ -1581,7 +1597,7 @@ outputs/figures/_rain_qa_preview.jpg,outputs,.jpg,94861,2026-11-28T07:15:23.1534
 outputs/maps/.gitkeep,outputs,[no extension],0,2026-11-27T18:34:46.114429+00:00,untracked_or_ignored,sha256,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 outputs/reports/.gitkeep,outputs,[no extension],0,2026-11-27T18:34:48.868652+00:00,untracked_or_ignored,sha256,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 outputs/reports/chirps_early_winter_summary.json,outputs,.json,5850,2026-11-27T19:35:19.000622+00:00,tracked,sha256,44ab4774fb8ff4f2d8fe8342afd40d13f068e1d5d4dc61cb05a19ed8a9c77c43
-outputs/reports/chirps_extreme_pixel_cross_product_comparison.csv,outputs,.csv,6358,2026-11-29T12:25:36.748454+00:00,M,sha256,73829ed61e10ebada768f6caf64f69e65f25d0e43f1664d51d5bb7c38c946f6d
+outputs/reports/chirps_extreme_pixel_cross_product_comparison.csv,outputs,.csv,6358,2026-11-29T12:25:36.748454+00:00,tracked,sha256,73829ed61e10ebada768f6caf64f69e65f25d0e43f1664d51d5bb7c38c946f6d
 outputs/reports/chirps_winter_summary.json,outputs,.json,4187,2026-11-27T19:35:19.001609+00:00,tracked,sha256,b9594941c302196371a9b0d12e2913a482d0814548778a12da5e6c72bed139a1
 outputs/reports/drought_joint_events.csv,outputs,.csv,3228,2026-11-29T09:56:26.068444+00:00,tracked,sha256,9dab3bc733e8c0c207d508e2ce6bd898bd96cba664c6b4aa04c7ddb47d27c19a
 outputs/reports/governorate_analysis_summary.json,outputs,.json,2711,2026-11-28T09:31:56.179980+00:00,tracked,sha256,3959a023044b79560f503bad3073d3bf0a6d3e83440e07b4ccb8f17425b34138
@@ -1596,6 +1612,9 @@ outputs/reports/governorate_trend_robustness.csv,outputs,.csv,3634,2026-11-28T09
 outputs/reports/governorate_winter_anomalies.csv,outputs,.csv,54226,2026-11-29T09:49:18.152831+00:00,tracked,sha256,c1caa97557b088c66b533c6f9d9b3b12b2dfd94514e54de8b080141c95407875
 outputs/reports/governorate_winter_metrics.csv,outputs,.csv,65764,2026-11-28T09:31:54.168275+00:00,tracked,sha256,035b4fe7d22088a778a3f2f8013852dc545f8a38f16fe88478836f9886d94892
 outputs/reports/governorate_winter_metrics.json,outputs,.json,191866,2026-11-28T09:31:54.179681+00:00,tracked,sha256,4ca6aa809d0fab34401ba0eabb4eec4ac84864b459781e5f4b3dbb531dcc4694
+outputs/reports/imerg_chirps_extreme_pixel_comparison.csv,outputs,.csv,2110,2026-11-29T12:50:15.123013+00:00,tracked,sha256,4a73b4cd812fdc7b533a28b137cc74e06bf2b73440c75f459faf57135372f7f9
+outputs/reports/imerg_chirps_monthly_details.csv,outputs,.csv,3789,2026-11-29T12:50:15.124013+00:00,tracked,sha256,e5b5fde54759d219be3221f439220863afc27cfc5b2cb40a1930907dedbc32ac
+outputs/reports/imerg_v07b_download_manifest.json,outputs,.json,6010,2026-11-29T12:50:15.124013+00:00,tracked,sha256,18798b007fee26a82db047fa18730f342fbca208e90e1323c7cc7584d3d5dfd7
 outputs/reports/landcover_seasonal_ndvi_by_governorate.csv,outputs,.csv,399428,2026-11-28T10:14:30.232269+00:00,tracked,sha256,d20756c7e610620851967b3d92321734382a517cf9a4d49ed139ad809d643bbe
 outputs/reports/landcover_seasonal_ndvi_chirps_association.csv,outputs,.csv,15160,2026-11-28T10:14:31.627623+00:00,tracked,sha256,854bb8f1fe0fad9d9a4412a0770191daebf4c9544fa08fe42e497dd2cc2e1319
 outputs/reports/landcover_seasonal_ndvi_country.csv,outputs,.csv,7551,2026-11-28T10:14:31.748490+00:00,tracked,sha256,53b6c3823ea0f35cfeca421e94e9e0bf0fb5a0dc0dc3ec12d821650eb0d9fdc9
@@ -1724,10 +1743,10 @@ outputs/atlas/governorate_profiles/qa_fixed_14.png,outputs,.png,91634,2026-11-28
 outputs/atlas/governorate_profiles/qa_fixed_5.png,outputs,.png,93831,2026-11-28T19:55:17.871790+00:00,untracked_or_ignored,sha256,35e1c63a0f2ee8836d36d99b8e88d218760048f2af5b5005944c73f25798414c
 docs/ANALYSIS_METHOD.md,docs,.md,1655,2026-11-27T18:52:09.624896+00:00,tracked,sha256,afe5671f12bf4f066e748eae395da33a9e5a41f5d54fb88e4f5f9bbd3a0927ef
 docs/BOUNDARY_SOURCE.md,docs,.md,1800,2026-11-28T07:35:59.030414+00:00,tracked,sha256,da8da43d95c8acf6789581ba2d158df640204d45181073a52c50c46f59ae5a06
-docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md,docs,.md,7480,2026-11-29T12:25:10.352489+00:00,M,sha256,0f08e3ad3feae25dff67845aa9d5cf5e5443cd88f8ba11b4feaa60189b9d2a10
+docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md,docs,.md,11440,2026-11-29T12:50:08.217536+00:00,tracked,sha256,8dbe8d997daeae373943b7a2f42f9207fe721ff2dc87eceb80b0111d7b31e605
 docs/DATA_INVENTORY.csv,docs,.csv,2575,2026-11-28T09:56:34.762808+00:00,tracked,sha256,f27f1e74ecd048a8159d47a8c7d2bc3ea51d2f32206df0edc87b231ff96510d9
 docs/DATA_POLICY.md,docs,.md,1510,2026-11-28T09:56:34.761789+00:00,tracked,sha256,40b53bd320fa5a847344344ca631b33447bee3a5bf495384e533f668762baa63
-docs/DATA_SOURCES.md,docs,.md,6445,2026-11-29T09:55:42.099523+00:00,tracked,sha256,096b8224bb09ccab842a49afa5b21d8c33fcf3eb86c7d4a99e04aef9933e77ac
+docs/DATA_SOURCES.md,docs,.md,8475,2026-11-29T12:49:35.835604+00:00,tracked,sha256,ece8219c522dca0f3c1295e01f87d3786d0280e5c96daecf714a1fbf94c57074
 docs/GOVERNORATE_ANALYSIS.md,docs,.md,8661,2026-11-28T09:38:55.604186+00:00,tracked,sha256,8733c89eccf5bd00531efa7aca7e6eef886d4ff6dc2f3cdd5944a0293b3fb91e
 docs/GOVERNORATE_ANOMALIES.md,docs,.md,2644,2026-11-29T09:54:45.695660+00:00,tracked,sha256,7d0a646a557d0c83c7f983340e6f7c3d9c92d0d8a2319134e34804c72e946663
 docs/GOVERNORATE_RESULTS.md,docs,.md,3586,2026-11-28T09:31:56.178998+00:00,tracked,sha256,c35f8e52cc86205819809895cbafcd63690f5f273c2a6b240b876ac93e82c59c
@@ -1748,19 +1767,20 @@ docs/MODIS_LST_SPATIAL_ATLAS.md,docs,.md,3112,2026-11-28T19:26:52.388284+00:00,t
 docs/MONTHLY_CLIMATE_VEGETATION.md,docs,.md,2540,2026-11-29T12:04:08.337444+00:00,tracked,sha256,4098d57851c6566c7d0a5035863538510864bbef9b5a3df23238f6edc41b06dc
 docs/PROCESSING_QA.md,docs,.md,1824,2026-11-27T19:07:23.934657+00:00,tracked,sha256,b9b22908ebb3a19479d8049ef9164ccc610ee83131315d7b18faa7493e7412cd
 docs/PROJECT_CHARTER.md,docs,.md,1477,2026-11-27T18:34:25.442391+00:00,tracked,sha256,f28065e212f4965842801824aeb14d2b51a32e6d91ea2d28149d37eda4a4c538
-docs/RASTER_PIXEL_VALUE_AUDIT.md,docs,.md,9311,2026-11-29T12:25:12.535497+00:00,M,sha256,7fc05d2a635076a205eca0888d6f98f06f46a06f5c47ecf615526021428ecd0d
-docs/RELEASE_CHECKLIST.md,docs,.md,2841,2026-11-29T12:22:44.577038+00:00,tracked,sha256,deda6ba197f0a4699379f13472f3d4da69895d8f8dbcc5b3ddccfbae339c0b3c
-docs/REPRODUCIBILITY.md,docs,.md,2907,2026-11-28T09:58:34.551661+00:00,tracked,sha256,4ab276e45f013a47f8c315f1d33b7bc670f5e48b8432653ad8321ac28e790a9a
+docs/RASTER_PIXEL_VALUE_AUDIT.md,docs,.md,11138,2026-11-29T12:50:10.949327+00:00,tracked,sha256,b26ba182fa04db3fb8c97ccd94b73c03da450b9d002b256f86dc738e393efd58
+docs/RELEASE_CHECKLIST.md,docs,.md,2911,2026-11-29T12:48:09.582086+00:00,tracked,sha256,7ca158b57b1607a1a034be37595638d74ac0c28fd08dfd94f4b05b78490fcb8c
+docs/REPRODUCIBILITY.md,docs,.md,4084,2026-11-29T12:47:04.477871+00:00,tracked,sha256,d963b6ed7c82f0affebdd1627b8628dbe1a21d00f25e655ed2c1c64dc83ff142
 docs/RESULTS.md,docs,.md,1122,2026-11-28T07:18:21.638977+00:00,tracked,sha256,058acaab24b72b9df6d46a767b33a2dc39bddeebfa56b3291a6cfce7890b7b67
-docs/ROADMAP.md,docs,.md,4398,2026-11-29T12:22:30.840379+00:00,tracked,sha256,9e6f826fc480d4735bb4927ee3c055a419c07d12700e46f46097360fb59d863f
+docs/ROADMAP.md,docs,.md,4521,2026-11-29T12:45:41.155482+00:00,tracked,sha256,44c90382f468eee342f07071316cfb0108485a72f56ff43cae6a2e0b0dcda665
 docs/SCAN_FINDINGS.md,docs,.md,661,2026-11-27T18:48:26.760817+00:00,tracked,sha256,1fc98f2ad3dd1d651644774c1184b7bb4e5ba8807d30f9eaab7115a4d05f1e6f
 docs/SPATIAL_NDVI_TRENDS.md,docs,.md,4516,2026-11-28T09:45:55.446727+00:00,tracked,sha256,07c9d1b0cf58fdceb6e0a6a6ce1295a503d81a4f3216f27106b7f673dd06f92c
 docs/STAC_SCAN_METHOD.md,docs,.md,752,2026-11-27T18:35:43.475718+00:00,tracked,sha256,c0580bc5a6806e3a4f50be48b1e791ae6227b791814bfb7fe20073952dd879dc
-docs/STATUS.md,docs,.md,8548,2026-11-29T12:25:14.669132+00:00,M,sha256,2bf8f26b433129f9b97e6b3c5574f7a3f6df349ac7939605817fe24770f733d8
+docs/STATUS.md,docs,.md,8836,2026-11-29T12:48:06.933283+00:00,tracked,sha256,f787cd868e44d7e9999bd41ddbf4289334bed69681b0a8c30b0402dffcec8b97
 docs/SYRIA_CLIMATE_ATLAS.md,docs,.md,2321,2026-11-28T19:55:40.055747+00:00,tracked,sha256,0c443fce6b763eb993e56014ae523c3805204b72f994f365a60f8f71a8ea271d
 docs/WORLDCOVER_STRATIFIED_NDVI.md,docs,.md,5505,2026-11-28T09:58:34.550696+00:00,tracked,sha256,1401a4a83a7e2fa2fc1ec7e1d39fec63fcac23d08c4ab3784451babe564414e1
 src/analyze_governorate_anomalies.py,src,.py,12085,2026-11-29T09:49:40.045201+00:00,tracked,sha256,39da3bfbc673753d010e53348ed2693cf7edc7388840a9e2ce15cd2421a66833
 src/analyze_governorate_robustness.py,src,.py,6747,2026-11-28T09:38:28.696954+00:00,tracked,sha256,e561ebaaf10c90cbe1a8e02d632ead5da72cbee2bcaa682b429dffd174db8120
+src/analyze_imerg_extreme_pixel_comparison.py,src,.py,12835,2026-11-29T12:50:05.668121+00:00,tracked,sha256,90619a797dc2068559135d899074b20e83050761fd42f0f00934866d97dbddc5
 src/analyze_landcover_seasonal_response.py,src,.py,8955,2026-11-28T10:13:56.273144+00:00,tracked,sha256,60fb8826650516ba72e5e19d23bd747fc534b86e5b9771fbc72acbb1b6d17e5c
 src/analyze_lst_divergence_pilot.py,src,.py,3537,2026-11-28T14:59:52.710351+00:00,tracked,sha256,d825cef28651217d0136c328eaa0da16669e70594b03178884f867845e8264a5
 src/analyze_lst_divergence_pilot_v2.py,src,.py,5146,2026-11-28T15:16:52.713952+00:00,tracked,sha256,bbee70e3c1cd0f2fac4364b9b92512f3be108bd8623bebe523487c4debb419c6
@@ -1787,7 +1807,7 @@ src/build_governorate_atlas_profiles.py,src,.py,7892,2026-11-28T19:55:49.373477+
 src/build_linkedin_visuals.py,src,.py,4937,2026-11-28T11:05:40.101820+00:00,??,sha256,e32d356161ce0bddfccbc50a92cb3167c3e8eba0d9681fcfb4d0d11794682111
 src/build_lst_qa_two_winter_report.py,src,.py,8403,2026-11-28T16:00:58.317476+00:00,tracked,sha256,4c694652b8b87cd4fc4faaa1f5ec38cb81abb97a755addcb10c2252360c457b1
 src/build_lst_visuals.py,src,.py,3412,2026-11-28T19:14:32.494403+00:00,tracked,sha256,e889d1a879291bf8f714c64f1a6ffc73e7bf90f41e874a2af2cec469d454f27e
-src/build_master_data_audit.py,src,.py,8787,2026-11-29T12:25:19.293267+00:00,M,sha256,3c970bd6b3c27bffee63fad51452127ee2104342a0891a1f9b0f3e2fe20b6d88
+src/build_master_data_audit.py,src,.py,8868,2026-11-29T12:47:26.138455+00:00,tracked,sha256,2fbe595be6749a2b85ba8efbc6a6e703f6656ee5b78b871d961545c1b89faf1f
 src/build_modis_codab_winter.py,src,.py,10446,2026-11-28T09:33:16.822953+00:00,tracked,sha256,7e0c460173a33f5958ed052f742432e40355c62aab15b751164feb6119be7e88
 src/build_modis_early_composites.py,src,.py,4600,2026-11-27T19:21:03.265998+00:00,tracked,sha256,29e4064c437a77b25dd2561f44bde4bc1389cbd10b8c53e57f5c212c535feea2
 src/build_modis_manifest.py,src,.py,1687,2026-11-27T19:21:10.453432+00:00,tracked,sha256,32c1256ee17579cceb3eaf794332fb1769513c3bf101ea1780beaeeb1caf2da1
@@ -1813,6 +1833,7 @@ src/fetch_boundary.py,src,.py,952,2026-11-27T18:36:29.301191+00:00,tracked,sha25
 src/fetch_governorate_boundaries.py,src,.py,2492,2026-11-28T07:35:51.516180+00:00,tracked,sha256,3243fed88fca5b8fe626bb4d33c27fd98d9d62fe8fc0128dd66fda567631ba5f
 src/finalize_docs.py,src,.py,6912,2026-11-27T19:38:01.230334+00:00,tracked,sha256,101b5bcbcd2bd71f5c3f0a025709f8d93f318a78df6d9b982119ea3d4fc16d0b
 src/fix_season_footer.py,src,.py,1364,2026-11-28T11:29:29.306029+00:00,untracked_or_ignored,sha256,38732e0961d4ede7d47389647cc32c6eaf54aa247cacebaa0fff97ea4170575c
+src/imerg_utils.py,src,.py,649,2026-11-29T12:42:48.558607+00:00,tracked,sha256,580069c08f754f7ec85b4a4268f56e20398c828f0ced488305f8ef7c03995e11
 src/inventory_laads_mod11a2.py,src,.py,5050,2026-11-28T16:41:41.784941+00:00,tracked,sha256,27593f42f53dc29cf1be879b60360b50c525c3f1a286896cdb3e53753e161991
 src/inventory_summary.py,src,.py,1092,2026-11-27T18:47:58.931368+00:00,tracked,sha256,1e4930db5981900c6429d44b0d067b3173f30a7f6a4eae8df946fdab2079865b
 src/list_modis_collections.py,src,.py,317,2026-11-28T07:07:38.303137+00:00,tracked,sha256,a636c07cadd6efe3d48616213a0b3dc549397e7e18ecd8f6de8fa39e1561b516
@@ -1823,6 +1844,7 @@ src/patch_gif_v2.py,src,.py,336,2026-11-28T11:25:27.217671+00:00,untracked_or_ig
 src/patch_national_guard.py,src,.py,631,2026-11-27T19:41:08.773481+00:00,untracked_or_ignored,sha256,d63583c686184d9eafde509401b6cdebfa6d21c0236b8f6b060678c3a7e10446
 src/patch_professional_layout.py,src,.py,2194,2026-11-28T11:27:55.926502+00:00,untracked_or_ignored,sha256,18e7692a1a20865c862a888ca9a94af645c99937dd21bbb2c4a44b9d336b9b8e
 src/patch_terra_note.py,src,.py,748,2026-11-27T19:43:06.870365+00:00,untracked_or_ignored,sha256,f627705a4e41d4a88803f4172c691df42e37830b3035c550b339cf8442cd74de
+src/plot_imerg_chirps_comparison.py,src,.py,2403,2026-11-29T12:46:49.320605+00:00,tracked,sha256,fd20a2a0f28be54f27dff810f136abecd4c47619e9ad96b960b0468e40bea99f
 src/polish_arabic_gif.py,src,.py,1714,2026-11-28T11:15:42.515160+00:00,??,sha256,06c12f4f338aa58a2d02ac5e3a269fd3837a1b5c95e046b64f9a30d5acce477c
 src/polish_arabic_gif_frames.py,src,.py,2274,2026-11-28T11:16:58.310183+00:00,??,sha256,cd3a8b6e30639466cb800576f29955db7d9783bfd632a68859fe466205f3d48d
 src/polish_professional_gif_arabic.py,src,.py,3149,2026-11-28T11:27:13.696114+00:00,??,sha256,ab71652299648f94e85716392d79915e5585f97d40339cd04898cd2d27b1d083
@@ -1841,6 +1863,7 @@ tests/test_governorate_anomaly_standardization.py,tests,.py,1381,2026-11-29T09:4
 tests/test_governorate_boundaries.py,tests,.py,2481,2026-11-28T07:39:59.954723+00:00,tracked,sha256,b9fd8b79ffaff646272f0d5e9400c5f34fe9f8ed0c8580db4c2cf4355a9f607a
 tests/test_governorate_metrics.py,tests,.py,1931,2026-11-28T07:43:33.270812+00:00,tracked,sha256,3a7bbcc5b8ac58906719c6c239f29b1c14fef1989eb768251bb05b3ccf30024c
 tests/test_governorate_robustness.py,tests,.py,2194,2026-11-28T09:39:13.937929+00:00,tracked,sha256,93936c81e6ebc564f55d8c777df6990241fb348085b1bfa00c56a082e497a3fb
+tests/test_imerg_monthly_accumulation.py,tests,.py,1010,2026-11-29T12:42:51.065131+00:00,tracked,sha256,51b9e7e4d1aad1c20bda61a74bd34f22a8e1adfd4d72c167aa947a020e9b6ef5
 tests/test_landcover_seasonal_response.py,tests,.py,1755,2026-11-28T10:13:32.791176+00:00,tracked,sha256,347d080486d5d347c29ca0f074100ea05ef0734826b97b7d5d38e19428bac229
 tests/test_modis_monthly_temporal_weights.py,tests,.py,3500,2026-11-29T12:13:19.879763+00:00,tracked,sha256,c4b7754238042430d49994c514f77c042f1e703e2e7e6a917d46b0f1209a7328
 tests/test_project.py,tests,.py,1976,2026-11-28T07:09:26.004715+00:00,tracked,sha256,cb8ea82ccf8db56463084e36f90986e7978c41e16d5db925a4a424b86049cbfb
