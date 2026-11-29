@@ -18,5 +18,10 @@ for group in events:
     start,end=group[0],group[-1]
     records.append({'governorate':start.adm1_name,'start_season':start.season_label,'end_season':end.season_label,'duration_seasons':len(group),'seasons':'; '.join(r.season_label for r in group),'mean_ndvi_z':round(float(np.mean([r.ndvi_seasonal_zscore for r in group])),3),'mean_rain_z':round(float(np.mean([r.precipitation_seasonal_zscore for r in group])),3),'minimum_ndvi_z':round(float(np.min([r.ndvi_seasonal_zscore for r in group])),3),'minimum_rain_z':round(float(np.min([r.precipitation_seasonal_zscore for r in group])),3),'method':'Consecutive governorate seasons with both z-scores <= -1; descriptive, not validated drought event'} )
 out=pd.DataFrame(records).sort_values(['duration_seasons','start_season'],ascending=[False,True])
-Path('outputs/reports/drought_joint_events.csv').parent.mkdir(exist_ok=True,parents=True);out.to_csv('outputs/reports/drought_joint_events.csv',index=False)
-print(out.to_string(index=False));print('count',len(out))
+Path('outputs/reports/drought_joint_events.csv').parent.mkdir(exist_ok=True,parents=True)
+out.to_csv('outputs/reports/drought_joint_events.csv',index=False)
+# Publish the exact same generated catalogue at the URL consumed by Drought Watch.
+public_path=Path('web/assets/drought_joint_events.csv')
+public_path.parent.mkdir(exist_ok=True,parents=True)
+out.to_csv(public_path,index=False)
+print(out.to_string(index=False));print('count',len(out),'public_asset',public_path)

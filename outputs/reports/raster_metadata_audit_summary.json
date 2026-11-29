@@ -1,0 +1,170 @@
+{
+  "generated_utc": "2026-11-29T09:53:03.268824+00:00",
+  "raster_count": 1546,
+  "status_counts": {
+    "ok": 1546
+  },
+  "crs_counts": {
+    "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]": 1279,
+    "EPSG:4326": 267
+  },
+  "band_counts": {
+    "1": 1546
+  },
+  "dtype_counts": {
+    "float32": 1039,
+    "uint16": 456,
+    "uint8": 51
+  },
+  "nodata_counts": {
+    "0.0": 843,
+    "-9999.0": 703
+  },
+  "resolution_counts": {
+    "231.65635826395834": 1279,
+    "0.05000000074505806": 267
+  },
+  "by_dataset_folder": {
+    "data/processed/chirps_codab_monthly": {
+      "count": 168,
+      "status_counts": {
+        "ok": 168
+      },
+      "crs_counts": {
+        "EPSG:4326": 168
+      },
+      "dimensions": {
+        "136x101": 168
+      },
+      "resolution": {
+        "0.05000000074505806x0.05000000074505806": 168
+      }
+    },
+    "data/processed/chirps_codab_winter": {
+      "count": 48,
+      "status_counts": {
+        "ok": 48
+      },
+      "crs_counts": {
+        "EPSG:4326": 48
+      },
+      "dimensions": {
+        "136x101": 48
+      },
+      "resolution": {
+        "0.05000000074505806x0.05000000074505806": 48
+      }
+    },
+    "data/processed/chirps_winter": {
+      "count": 51,
+      "status_counts": {
+        "ok": 51
+      },
+      "crs_counts": {
+        "EPSG:4326": 51
+      },
+      "dimensions": {
+        "134x101": 51
+      },
+      "resolution": {
+        "0.05000000074505806x0.05000000074505806": 51
+      }
+    },
+    "data/processed/modis_codab_monthly": {
+      "count": 1008,
+      "status_counts": {
+        "ok": 1008
+      },
+      "crs_counts": {
+        "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]": 1008
+      },
+      "dimensions": {
+        "471x2403": 504,
+        "1858x2403": 504
+      },
+      "resolution": {
+        "231.65635826395834x231.65635826395834": 1008
+      }
+    },
+    "data/processed/modis_codab_winter": {
+      "count": 96,
+      "status_counts": {
+        "ok": 96
+      },
+      "crs_counts": {
+        "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]": 96
+      },
+      "dimensions": {
+        "471x2403": 48,
+        "1858x2403": 48
+      },
+      "resolution": {
+        "231.65635826395834x231.65635826395834": 96
+      }
+    },
+    "data/processed/modis_national": {
+      "count": 75,
+      "status_counts": {
+        "ok": 75
+      },
+      "crs_counts": {
+        "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]": 75
+      },
+      "dimensions": {
+        "2316x2406": 75
+      },
+      "resolution": {
+        "231.65635826395834x231.65635826395834": 75
+      }
+    },
+    "data/processed/modis_winter": {
+      "count": 96,
+      "status_counts": {
+        "ok": 96
+      },
+      "crs_counts": {
+        "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]": 96
+      },
+      "dimensions": {
+        "472x2406": 48,
+        "1844x2406": 48
+      },
+      "resolution": {
+        "231.65635826395834x231.65635826395834": 96
+      }
+    },
+    "data/processed/spatial_ndvi_trends": {
+      "count": 3,
+      "status_counts": {
+        "ok": 3
+      },
+      "crs_counts": {
+        "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]": 3
+      },
+      "dimensions": {
+        "2329x2403": 3
+      },
+      "resolution": {
+        "231.65635826395834x231.65635826395834": 3
+      }
+    },
+    "data/processed/worldcover2021_modis_grid": {
+      "count": 1,
+      "status_counts": {
+        "ok": 1
+      },
+      "crs_counts": {
+        "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]": 1
+      },
+      "dimensions": {
+        "2329x2401": 1
+      },
+      "resolution": {
+        "231.65635826395834x231.65635826395834": 1
+      }
+    }
+  },
+  "unreadable": [],
+  "metadata_warnings": [],
+  "csv": "outputs/reports/raster_metadata_audit.csv"
+}

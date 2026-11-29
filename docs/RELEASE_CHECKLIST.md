@@ -1,11 +1,38 @@
-# Release checklist
+# Syria From Space — release 1.0 checklist
 
-- [ ] Dataset licenses and attributions checked.
-- [ ] Data provenance documented.
-- [ ] Methods and limitations documented.
-- [ ] Reproducibility tested from clean environment.
-- [ ] Maps checked for misleading color, scale, labels, and comparability.
-- [ ] All statistics independently checked.
-- [ ] No raw data redistributed in violation of terms.
-- [ ] No sensitive or unsupported claims.
-- [ ] README, citations, and release notes finalized.
+## Data governance and provenance
+- [x] Open-data-only policy and source documentation exist.
+- [x] Initial filesystem inventory and SHA-256 manifest generated.
+- [ ] Product/version/DOI/access date/license/attribution complete for every input family.
+- [ ] Each published table and map traceable to input files, processing script, and parameters.
+- [ ] Confirm raw-data redistribution restrictions and keep restricted source files out of Git.
+
+## Data quality and scientific validity
+- [x] Core CHIRPS/MODIS processing has documented QA and missing-data rules.
+- [x] Governorate seasonal anomaly z-score centering corrected and regression-tested.
+- [ ] Raster CRS/grid/nodata/scale/offset/coverage audit complete.
+- [ ] Tabular schema, key, null, duplicate, units, and physical-range audit complete.
+- [ ] Independent comparison and uncertainty/sensitivity results documented.
+- [ ] Field validation status stated accurately; no unsupported accuracy claims.
+- [ ] NDVI, LST, precipitation, drought-screening, and hydrological limitations visible to users.
+
+## Software and platform
+- [x] Current unittest suite passes (37 tests on 2026-11-29).
+- [x] Python dependency check clean.
+- [x] Anomaly, monthly-event, and Drought Watch local browser QA passed in tested scenarios, including mobile-width overflow checks.
+- [x] Deployment assembly reference audit: 11 pages, 112 local references, zero missing files.
+- [ ] Full cross-page regression suite completed.
+- [ ] Mobile, accessibility, keyboard, contrast, and export checks completed.
+- [ ] Clean-environment reproduction completed.
+
+## Release artifacts
+- [ ] README, status, roadmap, methods, and site content reconciled.
+- [ ] Final atlas/report and data tables regenerated from frozen inputs.
+- [ ] Release manifest and changelog generated.
+- [ ] Git diff reviewed; only intended files staged and committed.
+- [ ] Version tag created and verified.
+- [ ] GitHub Pages deployment verified after release commit.
+
+## Release decision
+- [ ] All mandatory gates passed or remaining limitations explicitly accepted.
+- [ ] Version 1.0 declared and cited.

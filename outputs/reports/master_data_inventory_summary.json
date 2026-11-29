@@ -1,0 +1,35 @@
+{
+  "generated_utc": "2026-11-29T09:58:34.513596+00:00",
+  "inventory_files": 1903,
+  "by_area": {
+    "data": {
+      "files": 1556,
+      "bytes": 2865200966
+    },
+    "outputs": {
+      "files": 164,
+      "bytes": 123790517
+    },
+    "docs": {
+      "files": 36,
+      "bytes": 129326
+    },
+    "src": {
+      "files": 73,
+      "bytes": 393470
+    },
+    "tests": {
+      "files": 9,
+      "bytes": 17605
+    },
+    "web": {
+      "files": 65,
+      "bytes": 29539190
+    }
+  },
+  "git_status_entries": 40,
+  "hashed_files": 1903,
+  "large_unhashed_files": 0,
+  "inventory_csv": "outputs\\reports\\master_data_inventory.csv",
+  "audit_markdown": "docs/MASTER_DATA_AUDIT.md"
+}

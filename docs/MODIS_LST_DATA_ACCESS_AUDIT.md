@@ -1,47 +1,46 @@
 # MODIS LST Data-Access Audit — Full 2001–2025 Series
 
-**Status:** Source-readiness audit only. No full-period LST series has been generated and no source gaps have been imputed.
+**Status:** The initial Planetary Computer source-readiness audit below is historical and has been superseded by the successful NASA LAADS archive inventory and full-period processing completed on 28–29 November 2026.
 
-## Required coverage
+## Final LAADS acquisition result
 
-The intended diagnostic period is October 2001–April 2025, restricted to the 24 October–April winter seasons and all 14 COD-AB ADM1 governorates. A complete winter contains 27 MOD11A2 8-day composite dates. The target is 648 dates × two MODIS tiles per date.
+The 24 winter seasons from 2001–02 through 2024–25 require 648 MOD11A2 composite dates and 1,296 tile granules for h20v05 and h21v05.
 
-## Microsoft Planetary Computer audit
+- LAADS archive inventory: 1,294 granules found.
+- Paired dates: 647 / 648.
+- Missing tile records: 2, both on 2022-10-16.
+- Full date-level governorate metrics: 9,072 rows (648 dates × 14 governorates).
+- Status counts: 9,058 COMPLETE and 14 MISSING_BOTH_TILES.
+- No interpolation or substitute date was applied.
 
-The collection modis-11A2-061 was queried over the full time range and Syria-region bounding box. After selecting the winter composite dates:
+See MODIS_LST_LAADS_INVENTORY_2001_2025.md and MODIS_LST_8DAY_PROCESSING_METHOD.md for the inventory, processing, QA policy, and final output paths.
 
-- 1,247 Terra tile-items were returned.
-- 612 unique composite dates were present, not the required 648.
-- Latest available composite date in this catalogue query: 2024-03-05.
-- Only 23 winter labels were represented; 2024–25 was absent.
-- 2022–23 contained only 19 dates and 2023–24 only 21 dates.
-- Some date groups contained 3 or 4 records rather than two, reflecting duplicate granule versions. The intended h20v05 and h21v05 tile IDs can be identified, but duplicates must be resolved by granule version/production metadata before processing.
+## Historical source-readiness findings
 
-Conclusion: this catalogue snapshot is not a complete source for the required period. Do not treat it as a complete 24-winter archive.
+### Microsoft Planetary Computer
 
-## INPE STAC audit
+The initial modis-11A2-061 catalogue query returned 1,247 Terra tile-items and 612 unique winter composite dates, not the required 648. The latest date in that catalogue snapshot was 2024-03-05, and 2024–25 was absent. Some date groups contained duplicate versions requiring deterministic resolution. That catalogue snapshot was therefore not treated as a complete archive.
 
-The INPE Brazil Data Cube STAC catalogue includes a MOD11A2.061 COG collection, but a search for the Syria bounding box returned no items for the test periods. This collection is therefore not a valid replacement source for the Syrian study area.
+### INPE STAC
 
-## NASA LAADS / Earthdata route
+The INPE Brazil Data Cube STAC catalogue included a MOD11A2.061 COG collection, but the Syria-region test queries returned no items for the sampled periods. It was not used as a replacement source.
 
-The NASA LAADS archive lists MOD11A2 Collection 6.1 directories from 2000 through 2026. NASA's scripted-download guidance specifies an Earthdata Download (EDL) token for authorized HTTP downloads. The token is a personal credential and must not be embedded in scripts or committed to Git. NASA documentation states EDL tokens expire after a limited period and must be regenerated.
+### NASA LAADS / Earthdata
 
-A local environment check found no configured Earthdata username/password environment variables, no Earthdata entry in the user's .netrc, and no installed earthaccess package. No credential values were read or exposed.
+The full inventory was subsequently completed through NASA LAADS DAAC Collection 6.1. Granules were selected by exact composite start date and the two required tile IDs. Duplicate adjacent-year results were removed by matching the filename date code exactly. A direct archive-directory fallback resolved one API search response that had returned HTTP 404 despite the granules being present.
 
-## Decision
+The processor streams each date's two HDF granules through PyHDF, extracts the required SDS layers, and removes temporary HDF files after processing. Authentication credentials remain local and are not stored in the repository.
 
-1. Retain the two-winter, all-14-governorate QA diagnostics as completed pilot evidence.
-2. Do not run the 24-winter build from the incomplete Planetary Computer inventory.
-3. Use NASA LAADS MOD11A2.061 as the authoritative full archive after Earthdata authentication is configured locally.
-4. Store the token only in a local environment variable or secure credential store; scripts should read it at runtime. Never put it in source code, CSV, Markdown, Git history, or ChatGPT messages.
-5. Rebuild the inventory by selecting exactly h20v05 and h21v05 for each winter composite date, resolving multiple production versions deterministically, and auditing all 648 dates before any large download.
-6. If authentication cannot be configured, mark the full-period LST component as unavailable rather than fabricating or interpolating observations.
+## Scientific interpretation limits
+
+MOD11A2 provides 8-day land-surface temperature and emissivity at nominal 1 km. It is not 2-m air temperature. Product QA, strict QA, detailed-review QA, and clear-sky flags are separate diagnostics. A missing composite date is retained as missing rather than interpolated.
+
+The series is descriptive remote-sensing evidence. It does not independently validate air temperature, human heat exposure, agricultural impacts, or causal relationships.
 
 ## References
 
 - NASA LAADS MOD11A2 product page: https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/products/MOD11A2/
 - NASA LAADS archive: https://ladsweb.modaps.eosdis.nasa.gov/archive/allData/61/MOD11A2/
+- NASA Earthdata DOI record: https://doi.org/10.5067/MODIS/MOD11A2.061
 - LAADS download using EDL tokens: https://ladsweb.modaps.eosdis.nasa.gov/learn/download-files-using-edl-tokens/
 - LAADS API V2 documentation: https://ladsweb.modaps.eosdis.nasa.gov/tools-and-services/api-v2/user-guide/
-- INPE BDC STAC documentation: https://data.inpe.br/docs/stac/

@@ -1,36 +1,77 @@
-# Project status — 27 November 2026
+# Syria From Space — project status
 
-## Completed
-- Independent workspace, project charter, open-data policy, and Git repository.
-- Generalized Natural Earth Syria AOI obtained and spatially validated.
-- STAC feasibility scans completed for Landsat C2 L2 and Sentinel-2 L2A.
-- Polygon-intersect winter scene inventory completed for 2015–2016 through 2024–2025: 19,184 records (15,354 Sentinel-2; 3,830 Landsat).
-- Scene metadata summaries, cloud metadata summaries, and bounding-box footprint screening generated.
-- Isolated Python geospatial environment and dashboard/report dependencies installed.
-- CHIRPS v3 monthly COGs acquired and clipped for all seven months October–April across 24 winters (2001–02 to 2024–25): 168 monthly reads and 24 seasonal rainfall GeoTIFFs complete.
-- CHIRPS summaries recalculated with cosine-of-latitude area weights; 24-season rainfall record validated.
-- MODIS MOD13Q1.061 Terra 2015–25 pilot complete: 256 acquisitions processed across 20 tile-season groups with conservative pixel-level DetailedQA screening.
-- MODIS 2001–15 extension search complete: 1,220 STAC records retrieved; 364 Terra acquisitions selected across 28 tile-season groups; raster processing is running.
-- Portfolio site, Streamlit dashboard, PDF report generator, QA tests, CI and Pages workflows drafted.
+**Status date:** 29 November 2026
+**Release target:** 1.0 (not yet declared)
 
-## Current interpretation limits
-- Catalogue counts are not cloud-free pixels or per-pixel temporal coverage.
-- Bounding-box union is only an upper-bound geometric screening metric.
-- National 24-year MODIS mosaics, anomalies, trend layers and NDVI–rainfall comparisons are not complete until the 2001–15 extension finishes and all rasters pass QA.
-- CHIRPS is a blended gridded rainfall product and is not a substitute for local gauge observations.
-- Natural Earth AOI is generalized, not legal/cadastral.
+## Executive status
 
-## Next execution targets
-1. Finish MODIS 2001–15 seasonal composites.
-2. Merge 24 seasons into national rasters and calculate valid-pixel coverage.
-3. Derive long-term baseline, anomalies, per-pixel NDVI trend and national statistics.
-4. Render six-panel atlas, 24-frame animation, dashboard and PDF report.
-5. Run automated QA, clean the repository, publish GitHub repository and Pages site.
+The project has progressed beyond the original national winter vegetation prototype. It now contains national and governorate-scale climate/vegetation analyses, monthly and seasonal anomaly products, MODIS land-surface-temperature analysis, interactive explorers, downloadable data, and published atlas/story products.
 
-## Additional QA and publication setup (27 November 2026)
-- Unit tests: 5/5 passed using Python unittest discovery.
+The public site is live at https://fahad0samara.github.io/SyriaFromSpace/. The current state is best described as **research platform operational; release 1.0 audit in progress**. A working site is not, by itself, proof of scientific validation.
+
+## Current verified inventory snapshot
+
+The filesystem inventory generated on 29 November 2026 recorded:
+
+- 1,903 files across data, outputs, documentation, source code, tests, and web assets.
+- 1,556 files / approximately 2.67 GiB under data/.
+- 164 output files / approximately 118.05 MiB.
+- SHA-256 checksums were calculated for all 1,903 inventoried files in that run.
+- A structural raster scan opened 1,546/1,546 GeoTIFFs; no unreadable files or basic metadata warnings were found, with per-product grid families documented.
+- Detailed manifest: outputs/reports/master_data_inventory.csv.
+- Summary: outputs/reports/master_data_inventory_summary.json.
+- Audit interpretation and next checks: MASTER_DATA_AUDIT.md.
+
+This inventory is a file/provenance baseline, not a scientific accuracy certificate. Re-run the inventory after any material data refresh or release freeze.
+
+## Completed analysis and products
+
+- CHIRPS v3 and MODIS Terra MOD13Q1.061 winter series covering 24 winters, 2001–02 through 2024–25.
+- National winter rainfall and vegetation summaries and spatial products.
+- Governorate analysis across 14 Syrian ADM1 units using HDX/OCHA COD-AB v02, with separate boundary provenance from the original Natural Earth national AOI.
+- Monthly climate/vegetation analysis covering 168 months, October 2001–April 2025.
+- Governorate anomaly analysis: 2,251 paired-valid monthly records, 336 governorate-season records, and 306 seasons meeting the six-of-seven-month paired-quality rule.
+- Seasonal anomaly standardization corrected on 29 November 2026 to center qualifying seasonal anomalies by the governorate-specific mean before dividing by sample standard deviation. This changed the strong opposite-direction screening count from five to four; dependent seasonal anomaly and drought-watch products were rebuilt.
+- MODIS Terra MOD11A2.061 8-day land-surface-temperature analysis, with explicit QA and missing-date caveats.
+- Monthly joint rainfall/vegetation anomaly event explorer with threshold and duration sensitivity.
+- Drought Watch, Climate Intelligence, governorate explorer, monthly analysis, LST analysis, atlas pages, interactive atlas, winter story, and PDF atlases.
+- GitHub Pages deployment and multi-page resource/mobile QA previously completed; latest local anomaly, monthly-event, and Drought Watch page checks are recorded in the current work log. The Drought Watch event CSV path was repaired and is now generated by the event builder.
+
+## Software quality checks
+
+- Python unittest suite: **37 tests passed** on 29 November 2026.
 - Python dependency check: no broken requirements.
-- Official source terms checked: NASA LP DAAC reuse/redistribution policy; CHIRPS v3 attribution/licence statement; Natural Earth public-domain terms.
-- Public GitHub repository created (currently not yet populated/pushed): https://github.com/fahad0samara/SyriaFromSpace
-- MODIS early-record processing is actively progressing; the 2007?2008 season was completed for both tiles and 2008?2009 is underway.
-- National mosaic, trend, atlas, report, dashboard publication and GitHub Pages deployment remain pending until all required seasonal rasters pass completeness and QA checks.
+- Git whitespace check: clean at the latest check.
+- Local browser checks: anomaly page shows four records and all three map images load; monthly event explorer loads four baseline events and responds to filters; Drought Watch loads all 19 event rows, responds to metric/season controls, and has no JavaScript errors in the tested run. All three tested pages fit 390 px and 768 px viewports without horizontal document overflow. The GitHub Pages assembly was reproduced locally: 11 pages, 112 local references, zero missing files.
+
+Software tests and browser checks establish implementation consistency only. They do not validate satellite measurements against field observations.
+
+## Known scientific limitations
+
+- No sufficiently complete local station network is available in the project to independently validate all precipitation and temperature products.
+- NDVI is a vegetation greenness proxy, not crop yield, biomass, or measured agricultural loss.
+- MODIS LST is land-surface skin temperature, not 2 m air temperature.
+- CHIRPS is a gridded precipitation estimate, not a substitute for local gauge observations.
+- The MODIS LST record has a missing composite date on 2022-10-16 for both tiles; no interpolation was applied.
+- Strict-QA acceptance for Damascus is exceptionally low; strict and detailed-review metrics must not be conflated.
+- Seasonal anomaly classes and monthly joint episodes are exploratory screening outputs, not official drought declarations, significance tests, or causal explanations.
+- Runoff, streamflow, reservoir operations, groundwater storage, and a complete validated water balance are not established by the current evidence base.
+- Landsat/Sentinel-2 scene inventories are not equivalent to completed independent pixel-level validation.
+
+## Active release blockers
+
+1. Complete source/product/version/license/access-date metadata and trace each published metric to its source files and scripts.
+2. Run systematic raster metadata and QA checks: CRS, grid alignment, dimensions, nodata, scale/offset, date continuity, valid-pixel coverage, and QA policy.
+3. Run table-level checks for schema, units, duplicate keys, missing values, physical bounds, and aggregation logic.
+4. Reconcile all status, roadmap, README, methods notes, dashboard labels, and downloadable tables.
+5. Complete cross-page and mobile browser QA, including anomaly, monthly-event, drought-watch, and climate-intelligence interfaces.
+6. Test the documented workflow from a clean environment without relying on hidden local state.
+7. Finalize attribution/license review, release notes, repository tags, and public reproducibility package.
+
+## Data and repository safety
+
+Raw and processed raster data are not to be committed unless the relevant terms explicitly permit redistribution. Preserve source links, checksums, scripts, metadata, and shareable derived outputs. Existing local modifications and untracked work must be reviewed before staging; never use broad staging or destructive cleanup commands.
+
+## Next gate
+
+Do not declare version 1.0 until the active release blockers are closed or explicitly documented as accepted limitations, the complete test suite passes, and the final release artifacts are frozen and traceable.

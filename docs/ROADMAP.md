@@ -1,42 +1,52 @@
-# Roadmap
+# Syria From Space — release roadmap
 
-## Phase 0 — Workspace and charter
-- [x] Create isolated project folder.
-- [x] Define project identity and scope.
-- [x] Define open-data-only rules.
-- [x] Initialize version-controlled repository and isolated Python environment.
+## Gate 0 — Project foundation
+- [x] Isolated project workspace, charter, open-data policy, Python environment, Git repository.
+- [x] Source feasibility work for CHIRPS, MODIS, Landsat, Sentinel-2, and administrative boundaries.
+- [x] National and governorate analysis tracks established with explicit boundary provenance.
 
-## Phase 1 — Dataset feasibility audit
-- [x] Candidate dataset shortlist.
-- [x] Obtain generalized Syria boundary for AOI prototyping.
-- [x] Confirm catalogue availability in sample date windows.
-- [x] Complete paginated, polygon-based winter scene inventory.
-- [x] Evaluate scene metadata cloud summaries and bounding-box footprint coverage.
-- [x] Record dataset sources and preliminary attribution.
-- [ ] Finalize release-specific boundary attribution note.
+## Gate 1 — Core data acquisition and processing
+- [x] CHIRPS v3 monthly/winter processing for the 2001–02 to 2024–25 study period.
+- [x] MODIS Terra MOD13Q1.061 seasonal vegetation processing and QA workflows.
+- [x] Governorate-scale monthly and winter products for 14 ADM1 units.
+- [x] MODIS Terra MOD11A2.061 LST series with pixel QA and missing-date accounting.
+- [x] Data and output inventory with SHA-256 checksums.
+- [ ] Complete product-level metadata catalog for every input family and derived release table.
+- [ ] Complete systematic raster-grid, nodata, scale/offset, valid-pixel, and temporal-continuity audit.
 
-## Phase 2 — Data acquisition and processing
-- [x] Build reproducible MODIS and CHIRPS acquisition workflows.
-- [x] Create AOI spatial masks.
-- [x] Build QA and missing-data checks.
-- [ ] Complete MODIS seasonal composites and valid-observation counts.
-- [ ] Extend baseline to 2001–2025.
-- [ ] Validate seasonal pixel coverage and output rasters.
+## Gate 2 — Scientific analysis and robustness
+- [x] National and governorate seasonal climate/vegetation characterization.
+- [x] Monthly climate/vegetation series and calendar-month anomaly products.
+- [x] Governorate anomaly screening and monthly joint-event sensitivity analysis.
+- [x] Trend robustness and land-cover-stratified analysis.
+- [x] Seasonal anomaly z-score centering correction and regression tests (29 Nov 2026).
+- [x] Explicit LST quality and missing-date caveats.
+- [ ] Independent cross-product comparisons with clearly matched variables, periods, grids, and units.
+- [ ] Quantify uncertainty and sensitivity for key published indicators.
+- [ ] Add field/station validation if suitable independent observations become available; otherwise retain the stated limitation.
 
-## Phase 3 — Analysis
-- [ ] Seasonal metrics and annual summaries.
-- [ ] Vegetation anomalies and change indicators.
-- [ ] Rainfall context and cautious interpretation.
-- [ ] Regional case studies.
+## Gate 3 — Platform and cartographic quality
+- [x] Public static site and GitHub Pages workflow.
+- [x] Interactive climate intelligence, anomaly, drought, monthly-event, governorate, and atlas experiences.
+- [x] Atlas PDFs, interactive atlas, winter story, and downloadable products.
+- [x] Previous multi-page asset and responsive-layout QA.
+- [ ] Complete regression QA for all interactive filters, maps, charts, downloads, and missing-data states.
+- [ ] Check keyboard accessibility, semantic labels, color contrast, and map legends.
+- [ ] Reconcile every static headline/count with the current generated source tables.
 
-## Phase 4 — Visual storytelling
-- [ ] Design publication-quality map series.
-- [ ] Create matched-season comparisons and animation.
-- [ ] Create concise report and infographic.
-- [ ] Complete interactive dashboard.
+## Gate 4 — Reproducibility and release packaging
+- [ ] Clean-environment rebuild using only documented commands and public sources.
+- [ ] Final source/license/attribution audit and per-product citation metadata.
+- [ ] Freeze data inventory, scripts, outputs, and environment lock.
+- [ ] Finalize README, project status, methods, limitations, and release checklist.
+- [ ] Produce a release manifest and changelog with checksums.
+- [ ] Create and verify a versioned 1.0 release tag and deployment.
 
-## Phase 5 — Public release
-- [ ] Repository cleanup and documentation.
-- [ ] Reproducibility and QA review.
-- [ ] Publish GitHub repository and Pages site.
-- [ ] Prepare LinkedIn launch package.
+## Gate 5 — Public communication
+- [ ] Prepare a concise scientific project brief and a technical methods brief.
+- [ ] Prepare publication-quality figures with source, units, coverage, and uncertainty notes.
+- [ ] Prepare public launch material only after release 1.0 passes the gates above.
+
+## Release rule
+
+A gate is complete only when there is an auditable artifact or test result. A visually complete dashboard does not substitute for scientific validation. Where reference observations are unavailable, the limitation must remain explicit rather than being replaced by an unsupported accuracy claim.

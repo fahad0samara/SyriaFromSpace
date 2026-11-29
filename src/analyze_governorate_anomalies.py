@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 import numpy as np, pandas as pd
 ROOT=Path(__file__).resolve().parents[1]
 REPORT=ROOT/'outputs/reports'; FIG=ROOT/'outputs/figures/monthly_climate_vegetation'
@@ -29,10 +29,13 @@ season['season_label']=season.winter_season.astype(str)+'-'+(season.winter_seaso
 # Standardize the season-mean anomalies across qualifying winters within each governorate.
 eligible=season[season.valid_months>=6].copy()
 season_ref=eligible.groupby(['adm1_pcode','adm1_name'],as_index=False).agg(
-    ndvi_season_anomaly_sd=('ndvi_anomaly_mean','std'),precipitation_season_anomaly_sd=('precipitation_anomaly_mm_mean','std'))
+    ndvi_season_anomaly_mean=('ndvi_anomaly_mean','mean'),ndvi_season_anomaly_sd=('ndvi_anomaly_mean','std'),
+    precipitation_season_anomaly_mean=('precipitation_anomaly_mm_mean','mean'),precipitation_season_anomaly_sd=('precipitation_anomaly_mm_mean','std'))
 season=season.merge(season_ref,on=['adm1_pcode','adm1_name'],how='left',validate='many_to_one')
-season['ndvi_seasonal_zscore']=np.where(season.ndvi_season_anomaly_sd>0,season.ndvi_anomaly_mean/season.ndvi_season_anomaly_sd,np.nan)
-season['precipitation_seasonal_zscore']=np.where(season.precipitation_season_anomaly_sd>0,season.precipitation_anomaly_mm_mean/season.precipitation_season_anomaly_sd,np.nan)
+# Correct seasonal standardization: center the seasonal anomaly against the mean of
+# qualifying seasons before dividing by the sample standard deviation.
+season['ndvi_seasonal_zscore']=np.where(season.ndvi_season_anomaly_sd>0,(season.ndvi_anomaly_mean-season.ndvi_season_anomaly_mean)/season.ndvi_season_anomaly_sd,np.nan)
+season['precipitation_seasonal_zscore']=np.where(season.precipitation_season_anomaly_sd>0,(season.precipitation_anomaly_mm_mean-season.precipitation_season_anomaly_mean)/season.precipitation_season_anomaly_sd,np.nan)
 season['anomaly_pattern']=np.select([
     (season.ndvi_seasonal_zscore>=1)&(season.precipitation_seasonal_zscore<=-1),
     (season.ndvi_seasonal_zscore<=-1)&(season.precipitation_seasonal_zscore>=1),
@@ -97,7 +100,7 @@ notes='''# Governorate climate-vegetation anomalies
 ## Method
 Monthly MODIS NDVI and CHIRPS precipitation observations are screened using MODIS valid-pixel share >=90% and CHIRPS valid-cell share >=99%. For each governorate and calendar month separately, the reference climatology is the arithmetic mean across all quality-screened years available in October-April 2001-2025. Monthly anomalies are observed minus that calendar-month mean. Monthly standardized anomalies divide the anomaly by the sample standard deviation for the same governorate and calendar month.
 
-Winter-season values are arithmetic means of monthly anomalies across paired valid months. A season is eligible only when at least 6 of 7 October-April months pass the paired quality screen. The seasonal-mean anomaly is then standardized across qualifying winters separately within each governorate. Precipitation anomalies are expressed as mm/month and are not seasonal totals.
+Winter-season values are arithmetic means of monthly anomalies across paired valid months. A season is eligible only when at least 6 of 7 October-April months pass the paired quality screen. The seasonal-mean anomaly is then centered by subtracting the mean seasonal anomaly across qualifying winters for that governorate, and divided by the sample standard deviation across those same qualifying winters. Precipitation anomalies are expressed as mm/month and are not seasonal totals.
 
 ## Divergence labels
 A label of greener-than-usual/drier-than-usual requires the standardized seasonal-mean NDVI anomaly >= +1 and precipitation anomaly <= -1; the reverse requires <= -1 and >= +1. These are screening thresholds, not significance tests. Other seasons are labelled as co-directional, near-usual, or mixed/moderate.
@@ -110,7 +113,7 @@ A label of greener-than-usual/drier-than-usual requires the standardized seasona
 - `latest_winter_ndvi_anomaly.png` and `latest_winter_precipitation_anomaly.png`: COD-AB maps for the latest eligible winter.
 
 ## Limitations
-The monthly climatology uses the full study period, not an independent fixed climate-normal period; trends within the period therefore influence the reference mean and standard deviation. Seasonal z-scores are descriptive and may be sensitive to skewed precipitation distributions and changing variance. They are not formal test statistics. Satellite NDVI is a vegetation proxy, and CHIRPS is gridded precipitation rather than gauge observations. The analysis does not establish that rainfall caused vegetation anomalies.
+The monthly climatology uses the full study period, not an independent fixed climate-normal period; trends within the period therefore influence the reference mean and standard deviation. Seasonal z-scores are centered within each governorate using qualifying winters and are descriptive; they may be sensitive to skewed precipitation distributions, changing variance, and the chosen reference period. They are not formal test statistics. Satellite NDVI is a vegetation proxy, and CHIRPS is gridded precipitation rather than gauge observations. The analysis does not establish that rainfall caused vegetation anomalies.
 '''
 (ROOT/'docs/GOVERNORATE_ANOMALIES.md').write_text(notes,encoding='utf-8')
 print('MONTHLY_VALID',len(monthly_out),'SEASON_RECORDS',len(season),'QUALIFYING',len(complete),'GOVERNORATES',summary.adm1_pcode.nunique())

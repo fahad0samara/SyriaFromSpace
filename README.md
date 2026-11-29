@@ -1,35 +1,77 @@
 # SYRIA FROM SPACE
-### Syria Green Watch â€” Open Earth Observation Initiative
+### Open Earth Observation & Climate Intelligence Initiative
 
-**A reproducible satellite-based view of Syria's winter vegetation signal and rainfall context, 2001â€“2025.**
+**A reproducible satellite-based analysis of Syria's vegetation, rainfall, land-surface temperature, and climate variability, 2001–2025.**
 
-Syria Green Watch combines MODIS Terra vegetation indices and CHIRPS precipitation to describe seasonal vegetation dynamics across Syria. It is designed as a transparent, open-data geospatial research and portfolio project.
+Syria From Space is an open-data geospatial research platform. It combines satellite-derived vegetation indicators, gridded precipitation, land-surface temperature, administrative boundaries, and reproducible analysis workflows to describe environmental patterns across Syria. The project includes national and governorate-scale analyses, interactive map explorers, downloadable tables, and visual atlases.
 
-## What the project delivers
+**Public platform:** https://fahad0samara.github.io/SyriaFromSpace/
+**Repository:** https://github.com/fahad0samara/SyriaFromSpace
 
-- 24 winter seasons of pixel-QA-screened MODIS Terra MOD13Q1.061 NDVI composites (Octoberâ€“April).
-- Per-pixel valid-observation counts and long-term baseline.
-- Per-pixel seasonal NDVI anomalies and linear trend estimates (NDVI per decade).
-- CHIRPS v3 Octoberâ€“April rainfall totals and national seasonal summaries.
-- Landsat and Sentinel-2 candidate scene inventory for higher-resolution follow-up.
-- Publication-quality atlas, 24-frame seasonal animation, PDF report, and interactive dashboard.
-- Governorate-level seasonal NDVI and CHIRPS aggregation for 14 ADM1 units using a topology-checked HDX/OCHA COD-AB boundary set.
-- Reproducible scripts, dataset inventory, data citations, QA notes, and automated tests.
+> **Scientific scope:** The platform provides descriptive remote-sensing evidence and exploratory anomaly screening. It is not a field-validated drought-monitoring service, crop-yield estimator, operational water-balance model, or official early-warning system.
 
-## Primary data
+## What the platform contains
 
-| Dataset | Role | Resolution | Period |
-|---|---|---:|---|
-| MODIS Terra MOD13Q1.061 | Primary vegetation time series | 250 m nominal, 16-day | 2001â€“2025 winters |
-| CHIRPS v3 monthly | Rainfall context | 0.05Â° | 2001â€“2025 winters |
-| Sentinel-2 L2A | Higher-resolution scene inventory / follow-up | 10 m visible/NIR | 2015â€“2025 |
-| Landsat Collection 2 Level-2 | Independent scene inventory / follow-up | 30 m | 2015â€“2025 |
-| Natural Earth Admin 0 | Generalized country AOI for the original national release | 1:10m generalized | Current source release |
-| HDX/OCHA COD-AB v02 | ADM0-ADM3 administrative boundaries for the separate governorate analysis | Administrative polygons | Valid on 2020-12-17 |
+- 24 winter seasons (2001–02 to 2024–25) of MODIS Terra MOD13Q1.061 vegetation-index analysis.
+- CHIRPS v3 monthly and winter precipitation context.
+- Monthly climate/vegetation analysis covering October 2001–April 2025.
+- Governorate-scale summaries for 14 ADM1 units using the HDX/OCHA COD-AB v02 administrative boundary set.
+- Calendar-month and winter-season anomaly screening, with explicit paired-data quality rules.
+- Monthly joint rainfall–vegetation anomaly episodes with threshold and duration sensitivity.
+- MODIS Terra MOD11A2.061 8-day day/night land-surface-temperature analysis and QA diagnostics.
+- ESA WorldCover 2021 land-cover stratification of vegetation response.
+- Trend robustness, spatial heterogeneity, downloadable CSV/JSON products, PDF atlases, and interactive visualizations.
 
-No commercial imagery, paid APIs, private field data, or Google Earth Engine account is required by the current workflow. Microsoft Planetary Computer STAC is accessed anonymously; short-lived asset URLs are signed programmatically.
+## Explore the platform
 
-## Quick start
+- [Main project portal](https://fahad0samara.github.io/SyriaFromSpace/)
+- [Climate Intelligence](https://fahad0samara.github.io/SyriaFromSpace/climate-intelligence.html)
+- [Vegetation and rainfall anomalies](https://fahad0samara.github.io/SyriaFromSpace/anomalies.html)
+- [Drought Watch](https://fahad0samara.github.io/SyriaFromSpace/drought-watch.html)
+- [Monthly joint-event explorer](https://fahad0samara.github.io/SyriaFromSpace/monthly-events.html)
+- [Monthly climate analysis](https://fahad0samara.github.io/SyriaFromSpace/monthly-analysis.html)
+- [Land-surface-temperature analysis](https://fahad0samara.github.io/SyriaFromSpace/lst-analysis.html)
+- [Governorate explorer](https://fahad0samara.github.io/SyriaFromSpace/governorates.html)
+- [Interactive atlas](https://fahad0samara.github.io/SyriaFromSpace/atlas-interactive.html)
+- [PDF atlas](https://fahad0samara.github.io/SyriaFromSpace/atlas.html)
+- [24-winter story](https://fahad0samara.github.io/SyriaFromSpace/winter-story.html)
+
+## Primary datasets
+
+| Dataset | Role | Nominal resolution / cadence | Main caveat |
+|---|---|---|---|
+| MODIS Terra MOD13Q1.061 | Vegetation index (NDVI) | 250 m / 16-day | QA-screened vegetation greenness, not crop yield |
+| CHIRPS v3 monthly | Precipitation | 0.05° / monthly | Gridded estimate, not local gauge observations |
+| MODIS Terra MOD11A2.061 | Day/night land-surface temperature | 1 km / 8-day | Surface skin temperature, not 2 m air temperature |
+| ESA WorldCover 2021 v200 | Land-cover stratification | 10 m / reference year 2021 | Fixed reference classes, not a historical transition series |
+| HDX/OCHA COD-AB v02 | Governorate boundaries | ADM0–ADM3 | Analytical boundary source, not a legal boundary assertion |
+| Natural Earth Admin 0 | Original national AOI | 1:10m generalized | Not suitable for legal, cadastral, or fine-scale analysis |
+
+The project uses publicly accessible sources and does not require Google Earth Engine. Microsoft Planetary Computer STAC and public CHIRPS COG resources are used where applicable. See [DATA_SOURCES.md](docs/DATA_SOURCES.md) for product identifiers, access methods, terms, and citations.
+
+## Data and methods
+
+- MOD13Q1 NDVI is converted using the product scale factor and screened with the documented DetailedQA policy.
+- Winter seasons are defined as October–April; monthly and seasonal aggregation rules are documented separately.
+- CHIRPS precipitation is aggregated to monthly and seasonal summaries using documented spatial weighting.
+- Governorate summaries use the COD-AB boundary track; national products based on Natural Earth are a separate analytical track and must not be conflated.
+- Missing dates and QA-screened observations remain explicit. No silent interpolation is used for the MODIS LST missing composite.
+- Seasonal anomaly standardization is centered within each governorate across qualifying winters before division by the sample standard deviation.
+- Monthly joint-event thresholds and minimum durations are exploratory parameters; sensitivity outputs are provided.
+
+## Important limitations
+
+- No complete independent in-country station dataset is available for validation of all precipitation and temperature estimates.
+- NDVI measures spectral vegetation greenness; it is not crop yield, biomass, soil moisture, or direct agricultural loss.
+- CHIRPS is a gridded precipitation estimate and may differ from local conditions.
+- MODIS LST is land-surface skin temperature, not near-surface air temperature.
+- MODIS LST has a missing composite date on 2022-10-16 for both processed tiles; no interpolation was applied.
+- Strict-QA acceptance in Damascus is exceptionally low; strict and detailed-review metrics are reported separately.
+- Anomaly classes and joint events are descriptive screens, not official drought declarations, significance tests, causal estimates, or validated impact assessments.
+- The current evidence does not establish a complete water balance, river discharge, reservoir operations, or groundwater storage.
+- Landsat and Sentinel-2 scene inventories are candidate-data audits, not completed independent pixel-level validation.
+
+## Reproducibility and quality assurance
 
 Windows PowerShell:
 
@@ -37,78 +79,33 @@ Windows PowerShell:
 py -3.13 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-.\run_pipeline.ps1
+python -m unittest discover -s tests -v
 ```
 
-Run the interactive dashboard:
+See [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for acquisition and processing commands. The latest project status, release roadmap, and release checklist are in [STATUS.md](docs/STATUS.md), [ROADMAP.md](docs/ROADMAP.md), and [RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md).
 
-```powershell
-streamlit run web\app.py
-```
+The initial Master Data Audit includes a file inventory and SHA-256 manifest:
+- [Master Data Audit](docs/MASTER_DATA_AUDIT.md)
+- outputs/reports/master_data_inventory.csv
+- outputs/reports/master_data_inventory_summary.json
 
-See [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for detailed acquisition and processing instructions.
-
-## Key outputs
-
-- `outputs/figures/syria_green_watch_atlas.png` â€” six-panel spatial atlas.
-- `outputs/figures/syria_green_pulse_2001_2025.gif` â€” seasonal NDVI animation.
-- `outputs/reports/Syria_Green_Watch_Report.pdf` â€” concise research report.
-- `outputs/reports/national_winter_metrics.csv` â€” national seasonal indicators.
-- `outputs/reports/governorate_winter_metrics.csv` and `governorate_trends.csv` - governorate seasonal indicators and descriptive trends.
-- `outputs/reports/governorate_trend_robustness.csv` and `docs/GOVERNORATE_ROBUSTNESS.md` - robust slope and temporal-sensitivity diagnostics.
-- `outputs/reports/governorate_spatial_trend_summary.csv` and `docs/SPATIAL_NDVI_TRENDS.md` - pixel-wise NDVI trends and within-governorate spatial heterogeneity.
-- `outputs/reports/landcover_stratified_ndvi_summary.csv` and `docs/WORLDCOVER_STRATIFIED_NDVI.md` - NDVI trend stratification by ESA WorldCover 2021 reference classes.
-- `outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png` - latest-season governorate map.
-- `docs/RESULTS.md` â€” concise results snapshot.
-- `web/index.html` â€” static portfolio website.
-- `web/governorates.html` - interactive governorate-level explorer.
-- `web/app.py` â€” interactive Streamlit dashboard.
-
-## Method and quality control
-
-MOD13Q1 NDVI is scaled by 0.0001. The current conservative DetailedQA screen retains VI quality class 0, land/coast pixel classes, and excludes snow/ice and shadow flags. Valid 16-day observations are composited into pixel-wise Octoberâ€“April medians. The project retains a per-pixel valid-observation count and only estimates long-term trends where at least 12 winter seasons are valid.
-
-CHIRPS v3 monthly precipitation grids are summed over Octoberâ€“April. Rainfall and NDVI have different spatial resolutions and are compared only as national seasonal context; no pixel-scale equivalence or causal attribution is claimed.
-
-## Limitations
-
-- NDVI is a spectral vegetation indicator, not crop yield, biomass, soil moisture, or a direct land-degradation measurement.
-- Soil background, crop calendars, irrigation, terrain, phenology, and land-cover changes can influence NDVI.
-- CHIRPS is a blended gridded rainfall product, not a substitute for local gauge observations.
-- Catalogue scene counts and scene cloud percentages do not equal cloud-free pixel coverage.
-- Natural Earth country boundaries are generalized and not suitable for legal, cadastral, or fine-scale applications.
-- Governorate summaries use a separate HDX/OCHA COD-AB v02 boundary set; they are not directly comparable with the original Natural Earth-based national metrics. See [docs/GOVERNORATE_ANALYSIS.md](docs/GOVERNORATE_ANALYSIS.md) and [docs/GOVERNORATE_RESULTS.md](docs/GOVERNORATE_RESULTS.md).
-- Landsat and Sentinel-2 inventories are candidate-scene audits; their pixel-level cross-validation is a separate follow-up task.
+Software tests verify processing and interface assumptions; they do not prove geophysical accuracy. Accuracy claims require appropriate independent reference observations.
 
 ## Repository structure
 
-- `src/` â€” acquisition, processing, analysis and report scripts.
-- `data/external/` â€” generalized Syria boundary and supporting external inputs.
-- `data/raw/` â€” local raw downloads (git-ignored).
-- `data/processed/` â€” local rasters (git-ignored).
-- `outputs/figures/` â€” release maps and animation.
-- `outputs/reports/` â€” release tables and PDF.
-- `docs/` â€” methods, policy, attribution, QA and status.
-- `web/` â€” static site and Streamlit dashboard.
-- `tests/` â€” automated project QA.
+- src/ — acquisition, processing, analysis, and report scripts.
+- data/external/ — boundary files and external inputs.
+- data/raw/ and data/processed/ — local source and derived data (not generally committed to Git).
+- outputs/figures/ and outputs/reports/ — maps, charts, reports, and tabular outputs.
+- docs/ — methods, attribution, QA, status, and release documentation.
+- web/ — static site and interactive pages.
+- tests/ — automated QA tests.
 
-## Attribution
+## Attribution and licensing
 
 - MODIS Terra MOD13Q1.061: Didan (2021), NASA LP DAAC, [DOI](https://doi.org/10.5067/MODIS/MOD13Q1.061).
 - CHIRPS v3: Funk et al. (2026), *Scientific Data*, 13, 718, [DOI](https://doi.org/10.1038/s41597-026-07096-4).
-- See [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for full source and attribution notes.
+- ESA WorldCover 2021 v200: [DOI](https://doi.org/10.5281/zenodo.7254221).
+- HDX/OCHA COD-AB Syria v02: see the [HDX dataset record](https://data.humdata.org/dataset/cod-ab-syr).
 
-## License
-
-Project code and documentation are released under the MIT License. Third-party datasets retain their own terms and attribution requirements.
-
-
-
-## Seasonal land-cover response
-
-See [seasonal NDVI response by land-cover class](docs/LANDCOVER_SEASONAL_RESPONSE.md) and the reproducible analysis in src/analyze_landcover_seasonal_response.py.
-
-
-### Temporal lag analysis
-
-- [Lagged response data-readiness assessment](docs/LAGGED_RESPONSE_READINESS.md)
+Project code and documentation are released under the MIT License. Third-party datasets retain their own terms and attribution requirements. See [LICENSE](LICENSE) and [DATA_SOURCES.md](docs/DATA_SOURCES.md).
