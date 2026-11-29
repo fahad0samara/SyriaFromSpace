@@ -48,3 +48,18 @@ The slope difference persists in this limited nearby/elevation-constrained subse
 Outputs: `chirps_extreme_spatial_matched_controls.csv` and `chirps_extreme_nearest_controls_with_replacement.csv`. Scripts: `src/analyze_chirps_spatial_matched_controls.py` and `src/analyze_chirps_nearest_controls_sensitivity.py`.
 
 
+
+## Spatial CHIRPS–IMERG comparison over selected extreme-period months
+
+A matched-grid comparison was extended beyond the three previously sampled maximum cells. For the 15 months already downloaded for the three extreme episodes (October 2002–April 2003, December 2012, and October 2018–April 2019), CHIRPS and GPM IMERG Final V07B were sampled at 712 CHIRPS grid-cell centres covered by the four Copernicus tiles. This produced 10,680 cell-month pairs. IMERG precipitation rate (mm h-1) was multiplied by exact calendar-month hours to obtain monthly accumulation. Each CHIRPS cell was compared with the nearest 0.1-degree IMERG grid cell; this is not a same-resolution or gauge validation.
+
+Across all pairs, Pearson r=0.819 and Spearman rho=0.822. The overall median CHIRPS/IMERG ratio was 1.026 (90th percentile 2.023). The relationship differed substantially by whether a CHIRPS cell had ever crossed 500 mm in the full 168-month CHIRPS record:
+
+| Cell group | Cell-month pairs | Mean CHIRPS (mm) | Mean IMERG (mm) | Median ratio | Median CHIRPS−IMERG (mm) | Positive-difference share |
+|---|---:|---:|---:|---:|---:|---:|
+| Never >=500 mm | 7,590 | 105.7 | 119.6 | 0.861 | -11.5 | 34.6% |
+| Ever >=500 mm | 3,090 | 277.3 | 168.3 | 1.650 | +75.3 | 94.3% |
+
+The selected high-rainfall cells therefore show a materially larger CHIRPS-to-IMERG ratio in these 15 months than the other cells in the local comparison window. However, this is a deliberately selected time window centred on known CHIRPS extremes, not an independent validation sample. Both products have different spatial resolutions, retrieval and gauge-adjustment procedures, and spatial errors; the nearest-grid-cell comparison is approximate. The 10,680 pairs are also not independent because cells are spatially autocorrelated and repeated across 15 months. No inferential p-values are reported for this descriptive comparison. IMERG gauge-relative weighting medians were similar between groups (73% vs 74%); this field is product metadata, not a station validation score.
+
+The monthly medians vary by month, so the aggregate contrast should not be read as a constant multiplicative bias. The full cell-month table is `outputs/reports/chirps_imerg_spatial_comparison_15months.csv`; figure: `outputs/figures/chirps_imerg_spatial_15months.png`; script: `src/compare_chirps_imerg_spatial_15months.py`.
