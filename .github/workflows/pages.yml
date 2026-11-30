@@ -103,6 +103,11 @@ on:
       - 'outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out.csv'
       - 'outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out_summary.csv'
       - 'web/chirps-v3-rnl-event-leave-one-season-out.png'
+      - 'src/analyze_chirps_v3_rnl_macroregion_governorate_omission.py'
+      - 'tests/test_chirps_v3_rnl_macroregion_governorate_omission.py'
+      - 'docs/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_sensitivity.csv'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv'
       - 'src/analyze_chirps_v3_rnl_spatial_event_trend_concentration.py'
       - 'src/plot_chirps_v3_rnl_spatial_event_trend_concentration.py'
       - 'tests/test_chirps_v3_rnl_spatial_event_trend_concentration.py'
@@ -259,6 +264,9 @@ jobs:
           cp docs/CHIRPS_V3_RNL_PRECIP_ADJUSTED_EVENT_TRENDS.md site/CHIRPS_V3_RNL_PRECIP_ADJUSTED_EVENT_TRENDS.md
           cp docs/CHIRPS_V3_RNL_EVENT_DEFINITION_ROBUSTNESS.md site/CHIRPS_V3_RNL_EVENT_DEFINITION_ROBUSTNESS.md
           cp docs/CHIRPS_V3_RNL_EVENT_LEAVE_ONE_SEASON_OUT.md site/CHIRPS_V3_RNL_EVENT_LEAVE_ONE_SEASON_OUT.md
+          cp docs/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md site/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md
+          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_sensitivity.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv site/assets/chirps_v3_rnl_daily_events/
           cp docs/CHIRPS_V3_RNL_SPATIAL_EVENT_TREND_CONCENTRATION.md site/CHIRPS_V3_RNL_SPATIAL_EVENT_TREND_CONCENTRATION.md
           cp docs/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md site/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md
           mkdir -p site/assets/chirps_v3_rnl_daily_events
@@ -332,3 +340,7 @@ jobs:
       - uses: actions/deploy-pages@v5.0.1
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
+          cp docs/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md site/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md
+          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_sensitivity.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv site/assets/chirps_v3_rnl_daily_events/
