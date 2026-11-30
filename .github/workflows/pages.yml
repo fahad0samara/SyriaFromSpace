@@ -47,6 +47,7 @@ jobs:
           cp web/terrain-analysis.html site/terrain-analysis.html
           cp web/spatial-clusters.html site/spatial-clusters.html
           cp web/chirps-spatial-clusters.png site/chirps-spatial-clusters.png
+          cp web/chirps-imerg-fullgrid-terrain.png site/chirps-imerg-fullgrid-terrain.png
           cp web/chirps-imerg-terrain-stratification.png site/chirps-imerg-terrain-stratification.png
           cp web/climate-intelligence.html site/climate-intelligence.html
           cp web/atlas.html site/atlas.html
@@ -62,6 +63,7 @@ jobs:
           cp outputs/atlas/Syria_Climate_Atlas_2001-2025.pdf site/assets/atlas/
           cp outputs/atlas/Syria_Climate_Atlas_Governorate_Profiles.pdf site/assets/atlas/
           cp -R web/assets/. site/assets/
+          cp docs/CHIRPS_IMERG_FULLGRID_TERRAIN.md site/CHIRPS_IMERG_FULLGRID_TERRAIN.md
           cp docs/MODIS_LST_FULL_PERIOD_AUDIT.md site/MODIS_LST_FULL_PERIOD_AUDIT.md
           cp docs/MODIS_LST_SPATIAL_ATLAS.md site/MODIS_LST_SPATIAL_ATLAS.md
           cp docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md site/MODIS_LST_CLIMATE_ASSOCIATIONS.md
