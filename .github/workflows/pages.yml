@@ -27,6 +27,10 @@ on:
       - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_SPATIAL_BOOTSTRAP.md'
       - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_CELL_CONTRIBUTIONS.md'
       - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_EXACT_POLYGON_SENSITIVITY.md'
+      - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_FRACTIONAL_AREA_SENSITIVITY.md'
+      - 'src/analyze_chirps_imerg_north_governorate_fractional_cell_overlap.py'
+      - 'outputs/reports/chirps_imerg_native_cell_adm1_area_fractions.csv'
+      - 'web/chirps-imerg-north-governorate-fractional-area-sensitivity.png'
       - 'src/analyze_chirps_imerg_north_governorate_exact_polygon_sensitivity.py'
       - 'data/external/hdx_cod_ab_syr/syr_admin1.geojson'
       - 'web/chirps-imerg-north-governorate-exact-polygon-sensitivity.png'
@@ -105,6 +109,7 @@ jobs:
           cp web/chirps-imerg-north-governorate-cell-contributions.png site/chirps-imerg-north-governorate-cell-contributions.png
           cp web/chirps-imerg-north-governorate-terrain-influence.png site/chirps-imerg-north-governorate-terrain-influence.png
           cp web/chirps-imerg-north-governorate-exact-polygon-sensitivity.png site/chirps-imerg-north-governorate-exact-polygon-sensitivity.png
+          cp web/chirps-imerg-north-governorate-fractional-area-sensitivity.png site/chirps-imerg-north-governorate-fractional-area-sensitivity.png
           cp web/chirps-imerg-terrain-stratification.png site/chirps-imerg-terrain-stratification.png
           cp web/climate-intelligence.html site/climate-intelligence.html
           cp web/atlas.html site/atlas.html
@@ -134,6 +139,7 @@ jobs:
           cp docs/CHIRPS_IMERG_NORTH_GOVERNORATE_SPATIAL_BOOTSTRAP.md site/CHIRPS_IMERG_NORTH_GOVERNORATE_SPATIAL_BOOTSTRAP.md
           cp docs/CHIRPS_IMERG_NORTH_GOVERNORATE_CELL_CONTRIBUTIONS.md site/CHIRPS_IMERG_NORTH_GOVERNORATE_CELL_CONTRIBUTIONS.md
           cp docs/CHIRPS_IMERG_NORTH_GOVERNORATE_EXACT_POLYGON_SENSITIVITY.md site/CHIRPS_IMERG_NORTH_GOVERNORATE_EXACT_POLYGON_SENSITIVITY.md
+          cp docs/CHIRPS_IMERG_NORTH_GOVERNORATE_FRACTIONAL_AREA_SENSITIVITY.md site/CHIRPS_IMERG_NORTH_GOVERNORATE_FRACTIONAL_AREA_SENSITIVITY.md
           cp docs/MODIS_LST_FULL_PERIOD_AUDIT.md site/MODIS_LST_FULL_PERIOD_AUDIT.md
           cp docs/MODIS_LST_SPATIAL_ATLAS.md site/MODIS_LST_SPATIAL_ATLAS.md
           cp docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md site/MODIS_LST_CLIMATE_ASSOCIATIONS.md
