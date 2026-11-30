@@ -1,0 +1,6 @@
+metric,metric_label,bootstrap_reps,seed,rho_median,rho_ci_lower,rho_ci_upper
+event_count_area_weighted_mean,Event count,1000,20261130,0.25991688276666036,0.14300769345213082,0.36658426871199423
+longest_dry_spell_days_area_weighted_mean,Longest dry spell,1000,20261130,-0.3444354213836551,-0.40829560094744116,-0.27146675972340656
+top_event_share_season_pct_area_weighted_mean,Top-event share,1000,20261130,-0.09240744560499496,-0.1889840219232098,0.015865467019620123
+wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,1000,20261130,0.39498744355795945,0.2999874908913483,0.4792008820521255
+mean_event_duration_days_area_weighted_mean,Mean event duration,1000,20261130,0.3095429571766075,0.20135308132470062,0.41221329958561487

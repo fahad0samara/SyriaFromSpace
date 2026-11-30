@@ -186,6 +186,16 @@ on:
       - 'src/analyze_chirps_imerg_native_diagnostics.py'
       - 'web/spatial-clusters.html'
       - 'web/rainfall-event-atlas.html'
+      - 'web/rainfall-event-vegetation.html'
+      - 'web/chirps-v3-rnl-event-ndvi-association.png'
+      - 'web/syria-governorate-wetday-ndvi-correlation-map.png'
+      - 'web/chirps-v3-rnl-landcover-event-ndvi-heatmap.png'
+      - 'docs/CHIRPS_V3_RNL_LANDCOVER_EVENT_NDVI.md'
+      - 'src/analyze_chirps_v3_rnl_event_landcover_stratified.py'
+      - 'tests/test_chirps_v3_rnl_event_landcover_stratified.py'
+      - 'docs/CHIRPS_V3_RNL_EVENT_NDVI_ASSOCIATION.md'
+      - 'src/analyze_chirps_v3_rnl_event_ndvi_association.py'
+      - 'tests/test_chirps_v3_rnl_event_ndvi_association.py'
       - 'web/syria-rainfall-event-atlas-map.png'
       - 'web/Syria_Rainfall_Event_Regime_Atlas_2001-2025.pdf'
       - 'web/atlas.html'
@@ -267,6 +277,12 @@ jobs:
           cp web/climate-intelligence.html site/climate-intelligence.html
           cp web/atlas.html site/atlas.html
           cp web/rainfall-event-atlas.html site/rainfall-event-atlas.html
+          cp web/rainfall-event-vegetation.html site/rainfall-event-vegetation.html
+          cp web/chirps-v3-rnl-event-ndvi-association.png site/chirps-v3-rnl-event-ndvi-association.png
+          cp web/syria-governorate-wetday-ndvi-correlation-map.png site/syria-governorate-wetday-ndvi-correlation-map.png
+          cp docs/CHIRPS_V3_RNL_EVENT_NDVI_ASSOCIATION.md site/CHIRPS_V3_RNL_EVENT_NDVI_ASSOCIATION.md
+          cp web/chirps-v3-rnl-landcover-event-ndvi-heatmap.png site/chirps-v3-rnl-landcover-event-ndvi-heatmap.png
+          cp docs/CHIRPS_V3_RNL_LANDCOVER_EVENT_NDVI.md site/CHIRPS_V3_RNL_LANDCOVER_EVENT_NDVI.md
           cp web/syria-rainfall-event-atlas-map.png site/syria-rainfall-event-atlas-map.png
           cp web/Syria_Rainfall_Event_Regime_Atlas_2001-2025.pdf site/Syria_Rainfall_Event_Regime_Atlas_2001-2025.pdf
           cp web/atlas-interactive.html site/atlas-interactive.html

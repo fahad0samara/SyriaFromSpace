@@ -1,0 +1,121 @@
+class_code,landcover_class,metric,metric_label,analysis,n,governorates,seasons,spearman_rho,pearson_r
+10,Tree cover,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate,336,14,24,0.28846115,0.35358036
+10,Tree cover,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_season,336,14,24,0.63817833,0.67864168
+10,Tree cover,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate_complete_MODIS,322,14,23,0.32729222,0.38193601
+10,Tree cover,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,first_difference_partial_rank_control_precip_change,322,14,23,0.34078287,0.34078287
+10,Tree cover,event_count_area_weighted_mean,Event count,within_governorate,336,14,24,0.15321476,0.22377036
+10,Tree cover,event_count_area_weighted_mean,Event count,within_season,336,14,24,0.54806932,0.58805294
+10,Tree cover,event_count_area_weighted_mean,Event count,within_governorate_complete_MODIS,322,14,23,0.18758517,0.25699973
+10,Tree cover,event_count_area_weighted_mean,Event count,first_difference_partial_rank_control_precip_change,322,14,23,0.21056151,0.21056151
+10,Tree cover,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate,336,14,24,-0.23319772,-0.21504638
+10,Tree cover,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_season,336,14,24,-0.53392375,-0.54199978
+10,Tree cover,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate_complete_MODIS,322,14,23,-0.27859518,-0.26252399
+10,Tree cover,longest_dry_spell_days_area_weighted_mean,Longest dry spell,first_difference_partial_rank_control_precip_change,322,14,23,-0.27932555,-0.27932555
+10,Tree cover,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate,336,14,24,-0.01572289,0.02080085
+10,Tree cover,top_event_share_season_pct_area_weighted_mean,Top-event share,within_season,336,14,24,-0.12845122,-0.13854872
+10,Tree cover,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate_complete_MODIS,322,14,23,-0.04266271,0.00180647
+10,Tree cover,top_event_share_season_pct_area_weighted_mean,Top-event share,first_difference_partial_rank_control_precip_change,322,14,23,-0.17448578,-0.17448578
+10,Tree cover,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate,336,14,24,0.26902242,0.28499032
+10,Tree cover,mean_event_duration_days_area_weighted_mean,Mean event duration,within_season,336,14,24,0.62665467,0.64756717
+10,Tree cover,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate_complete_MODIS,322,14,23,0.28129308,0.29071913
+10,Tree cover,mean_event_duration_days_area_weighted_mean,Mean event duration,first_difference_partial_rank_control_precip_change,322,14,23,0.10833281,0.10833281
+20,Shrubland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate,240,10,24,0.32004896,0.35814469
+20,Shrubland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_season,240,10,24,0.69932551,0.67966275
+20,Shrubland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate_complete_MODIS,230,10,23,0.35091565,0.37786548
+20,Shrubland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,first_difference_partial_rank_control_precip_change,230,10,23,0.35050955,0.35050955
+20,Shrubland,event_count_area_weighted_mean,Event count,within_governorate,240,10,24,0.20420841,0.26047355
+20,Shrubland,event_count_area_weighted_mean,Event count,within_season,240,10,24,0.63065939,0.63521006
+20,Shrubland,event_count_area_weighted_mean,Event count,within_governorate_complete_MODIS,230,10,23,0.22179412,0.27646238
+20,Shrubland,event_count_area_weighted_mean,Event count,first_difference_partial_rank_control_precip_change,230,10,23,0.19851963,0.19851963
+20,Shrubland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate,240,10,24,-0.22049341,-0.20400378
+20,Shrubland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_season,240,10,24,-0.61943263,-0.60027997
+20,Shrubland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate_complete_MODIS,230,10,23,-0.25490594,-0.24647810
+20,Shrubland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,first_difference_partial_rank_control_precip_change,230,10,23,-0.21418398,-0.21418398
+20,Shrubland,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate,240,10,24,-0.05787774,-0.01152382
+20,Shrubland,top_event_share_season_pct_area_weighted_mean,Top-event share,within_season,240,10,24,-0.30087241,-0.28392932
+20,Shrubland,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate_complete_MODIS,230,10,23,-0.07795611,-0.02577205
+20,Shrubland,top_event_share_season_pct_area_weighted_mean,Top-event share,first_difference_partial_rank_control_precip_change,230,10,23,-0.24098905,-0.24098905
+20,Shrubland,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate,240,10,24,0.22631990,0.25325615
+20,Shrubland,mean_event_duration_days_area_weighted_mean,Mean event duration,within_season,240,10,24,0.68117155,0.66466415
+20,Shrubland,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate_complete_MODIS,230,10,23,0.25781255,0.27168839
+20,Shrubland,mean_event_duration_days_area_weighted_mean,Mean event duration,first_difference_partial_rank_control_precip_change,230,10,23,0.11079923,0.11079923
+30,Grassland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate,336,14,24,0.38263272,0.46421559
+30,Grassland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_season,336,14,24,0.87313370,0.93044440
+30,Grassland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate_complete_MODIS,322,14,23,0.42537463,0.49144100
+30,Grassland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,first_difference_partial_rank_control_precip_change,322,14,23,0.30034449,0.30034449
+30,Grassland,event_count_area_weighted_mean,Event count,within_governorate,336,14,24,0.23802445,0.31869453
+30,Grassland,event_count_area_weighted_mean,Event count,within_season,336,14,24,0.81543153,0.85527045
+30,Grassland,event_count_area_weighted_mean,Event count,within_governorate_complete_MODIS,322,14,23,0.27835780,0.35178167
+30,Grassland,event_count_area_weighted_mean,Event count,first_difference_partial_rank_control_precip_change,322,14,23,0.19237594,0.19237594
+30,Grassland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate,336,14,24,-0.35522325,-0.32710182
+30,Grassland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_season,336,14,24,-0.74405263,-0.77585588
+30,Grassland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate_complete_MODIS,322,14,23,-0.40248307,-0.36975544
+30,Grassland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,first_difference_partial_rank_control_precip_change,322,14,23,-0.30328697,-0.30328697
+30,Grassland,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate,336,14,24,-0.08800592,-0.08177079
+30,Grassland,top_event_share_season_pct_area_weighted_mean,Top-event share,within_season,336,14,24,-0.22284803,-0.18521551
+30,Grassland,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate_complete_MODIS,322,14,23,-0.11918921,-0.10082575
+30,Grassland,top_event_share_season_pct_area_weighted_mean,Top-event share,first_difference_partial_rank_control_precip_change,322,14,23,-0.15236871,-0.15236871
+30,Grassland,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate,336,14,24,0.31564096,0.33192996
+30,Grassland,mean_event_duration_days_area_weighted_mean,Mean event duration,within_season,336,14,24,0.79527500,0.84775148
+30,Grassland,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate_complete_MODIS,322,14,23,0.32968964,0.33754253
+30,Grassland,mean_event_duration_days_area_weighted_mean,Mean event duration,first_difference_partial_rank_control_precip_change,322,14,23,0.06553643,0.06553643
+40,Cropland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate,336,14,24,0.41936660,0.49578115
+40,Cropland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_season,336,14,24,0.63480035,0.83060001
+40,Cropland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate_complete_MODIS,322,14,23,0.45375941,0.51443214
+40,Cropland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,first_difference_partial_rank_control_precip_change,322,14,23,0.31646514,0.31646514
+40,Cropland,event_count_area_weighted_mean,Event count,within_governorate,336,14,24,0.26997323,0.36802205
+40,Cropland,event_count_area_weighted_mean,Event count,within_season,336,14,24,0.55069249,0.72198463
+40,Cropland,event_count_area_weighted_mean,Event count,within_governorate_complete_MODIS,322,14,23,0.29997499,0.38912380
+40,Cropland,event_count_area_weighted_mean,Event count,first_difference_partial_rank_control_precip_change,322,14,23,0.21504047,0.21504047
+40,Cropland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate,336,14,24,-0.34782415,-0.34126447
+40,Cropland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_season,336,14,24,-0.55593503,-0.66355055
+40,Cropland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate_complete_MODIS,322,14,23,-0.38090128,-0.36821183
+40,Cropland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,first_difference_partial_rank_control_precip_change,322,14,23,-0.25384948,-0.25384948
+40,Cropland,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate,336,14,24,-0.13447166,-0.13398328
+40,Cropland,top_event_share_season_pct_area_weighted_mean,Top-event share,within_season,336,14,24,-0.14494980,-0.14720002
+40,Cropland,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate_complete_MODIS,322,14,23,-0.15536181,-0.14403069
+40,Cropland,top_event_share_season_pct_area_weighted_mean,Top-event share,first_difference_partial_rank_control_precip_change,322,14,23,-0.21763415,-0.21763415
+40,Cropland,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate,336,14,24,0.33543337,0.32539546
+40,Cropland,mean_event_duration_days_area_weighted_mean,Mean event duration,within_season,336,14,24,0.66871524,0.77296172
+40,Cropland,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate_complete_MODIS,322,14,23,0.35284467,0.33300916
+40,Cropland,mean_event_duration_days_area_weighted_mean,Mean event duration,first_difference_partial_rank_control_precip_change,322,14,23,0.07231881,0.07231881
+50,Built-up,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate,336,14,24,0.45627005,0.50159172
+50,Built-up,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_season,336,14,24,0.71510538,0.83738069
+50,Built-up,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate_complete_MODIS,322,14,23,0.48694405,0.52193537
+50,Built-up,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,first_difference_partial_rank_control_precip_change,322,14,23,0.32592518,0.32592518
+50,Built-up,event_count_area_weighted_mean,Event count,within_governorate,336,14,24,0.30164694,0.36314638
+50,Built-up,event_count_area_weighted_mean,Event count,within_season,336,14,24,0.65322898,0.74604869
+50,Built-up,event_count_area_weighted_mean,Event count,within_governorate_complete_MODIS,322,14,23,0.33399730,0.39004828
+50,Built-up,event_count_area_weighted_mean,Event count,first_difference_partial_rank_control_precip_change,322,14,23,0.19737599,0.19737599
+50,Built-up,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate,336,14,24,-0.37484451,-0.35069762
+50,Built-up,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_season,336,14,24,-0.60006738,-0.66976896
+50,Built-up,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate_complete_MODIS,322,14,23,-0.40824837,-0.38160502
+50,Built-up,longest_dry_spell_days_area_weighted_mean,Longest dry spell,first_difference_partial_rank_control_precip_change,322,14,23,-0.24329161,-0.24329161
+50,Built-up,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate,336,14,24,-0.16889651,-0.14852945
+50,Built-up,top_event_share_season_pct_area_weighted_mean,Top-event share,within_season,336,14,24,-0.14583273,-0.15841330
+50,Built-up,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate_complete_MODIS,322,14,23,-0.19263285,-0.16363201
+50,Built-up,top_event_share_season_pct_area_weighted_mean,Top-event share,first_difference_partial_rank_control_precip_change,322,14,23,-0.19804010,-0.19804010
+50,Built-up,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate,336,14,24,0.34699784,0.33437658
+50,Built-up,mean_event_duration_days_area_weighted_mean,Mean event duration,within_season,336,14,24,0.68130564,0.76089128
+50,Built-up,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate_complete_MODIS,322,14,23,0.35632614,0.33754173
+50,Built-up,mean_event_duration_days_area_weighted_mean,Mean event duration,first_difference_partial_rank_control_precip_change,322,14,23,0.09172384,0.09172384
+60,Bare / sparse vegetation,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate,264,11,24,0.36794149,0.46608608
+60,Bare / sparse vegetation,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_season,264,11,24,0.66946175,0.88583855
+60,Bare / sparse vegetation,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,within_governorate_complete_MODIS,253,11,23,0.40497383,0.50309067
+60,Bare / sparse vegetation,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,first_difference_partial_rank_control_precip_change,253,11,23,0.07262023,0.07262023
+60,Bare / sparse vegetation,event_count_area_weighted_mean,Event count,within_governorate,264,11,24,0.27746219,0.34587795
+60,Bare / sparse vegetation,event_count_area_weighted_mean,Event count,within_season,264,11,24,0.54174814,0.73632454
+60,Bare / sparse vegetation,event_count_area_weighted_mean,Event count,within_governorate_complete_MODIS,253,11,23,0.32993134,0.39369060
+60,Bare / sparse vegetation,event_count_area_weighted_mean,Event count,first_difference_partial_rank_control_precip_change,253,11,23,0.08916772,0.08916772
+60,Bare / sparse vegetation,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate,264,11,24,-0.34426103,-0.30526849
+60,Bare / sparse vegetation,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_season,264,11,24,-0.57077200,-0.69593643
+60,Bare / sparse vegetation,longest_dry_spell_days_area_weighted_mean,Longest dry spell,within_governorate_complete_MODIS,253,11,23,-0.40874708,-0.35886785
+60,Bare / sparse vegetation,longest_dry_spell_days_area_weighted_mean,Longest dry spell,first_difference_partial_rank_control_precip_change,253,11,23,-0.13060682,-0.13060682
+60,Bare / sparse vegetation,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate,264,11,24,-0.17678195,-0.19329403
+60,Bare / sparse vegetation,top_event_share_season_pct_area_weighted_mean,Top-event share,within_season,264,11,24,-0.26925761,-0.21101308
+60,Bare / sparse vegetation,top_event_share_season_pct_area_weighted_mean,Top-event share,within_governorate_complete_MODIS,253,11,23,-0.23587368,-0.23776910
+60,Bare / sparse vegetation,top_event_share_season_pct_area_weighted_mean,Top-event share,first_difference_partial_rank_control_precip_change,253,11,23,-0.16115293,-0.16115293
+60,Bare / sparse vegetation,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate,264,11,24,0.25602724,0.28296583
+60,Bare / sparse vegetation,mean_event_duration_days_area_weighted_mean,Mean event duration,within_season,264,11,24,0.66858716,0.81203499
+60,Bare / sparse vegetation,mean_event_duration_days_area_weighted_mean,Mean event duration,within_governorate_complete_MODIS,253,11,23,0.24257393,0.28053753
+60,Bare / sparse vegetation,mean_event_duration_days_area_weighted_mean,Mean event duration,first_difference_partial_rank_control_precip_change,253,11,23,-0.01356953,-0.01356953

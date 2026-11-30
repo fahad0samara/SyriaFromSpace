@@ -1,0 +1,71 @@
+governorate,adm1_pcode,metric,metric_label,n,spearman_rho
+Al-Hasakeh,SY08,event_count_area_weighted_mean,Event count,24,0.5695652173913043
+Al-Hasakeh,SY08,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.4782608695652173
+Al-Hasakeh,SY08,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.5017391304347826
+Al-Hasakeh,SY08,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.6321739130434781
+Al-Hasakeh,SY08,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.45652173913043476
+Aleppo,SY02,event_count_area_weighted_mean,Event count,24,0.5269565217391303
+Aleppo,SY02,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.4843478260869564
+Aleppo,SY02,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.29913043478260865
+Aleppo,SY02,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.6365217391304347
+Aleppo,SY02,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.36173913043478256
+Ar-Raqqa,SY11,event_count_area_weighted_mean,Event count,24,0.26347826086956516
+Ar-Raqqa,SY11,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.40086956521739125
+Ar-Raqqa,SY11,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.2052173913043478
+Ar-Raqqa,SY11,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.4434782608695652
+Ar-Raqqa,SY11,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.34521739130434775
+As-Sweida,SY13,event_count_area_weighted_mean,Event count,24,0.6026086956521738
+As-Sweida,SY13,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.4556521739130434
+As-Sweida,SY13,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.06
+As-Sweida,SY13,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.5234782608695652
+As-Sweida,SY13,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.02695652173913043
+Damascus,SY01,event_count_area_weighted_mean,Event count,24,0.19134594929397594
+Damascus,SY01,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.4652173913043478
+Damascus,SY01,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.03217391304347826
+Damascus,SY01,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.2026086956521739
+Damascus,SY01,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.21043478260869564
+Dar'a,SY12,event_count_area_weighted_mean,Event count,24,0.48260869565217385
+Dar'a,SY12,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.268695652173913
+Dar'a,SY12,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.03304347826086956
+Dar'a,SY12,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.4139130434782608
+Dar'a,SY12,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.1034782608695652
+Deir-ez-Zor,SY09,event_count_area_weighted_mean,Event count,24,0.3069565217391304
+Deir-ez-Zor,SY09,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.27478260869565213
+Deir-ez-Zor,SY09,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.23826086956521736
+Deir-ez-Zor,SY09,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.31478260869565217
+Deir-ez-Zor,SY09,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.27999999999999997
+Hama,SY05,event_count_area_weighted_mean,Event count,24,0.37217391304347824
+Hama,SY05,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.46782608695652167
+Hama,SY05,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.16869565217391302
+Hama,SY05,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.5165217391304348
+Hama,SY05,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.5156521739130434
+Homs,SY04,event_count_area_weighted_mean,Event count,24,0.20173913043478262
+Homs,SY04,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.3478260869565217
+Homs,SY04,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.1208695652173913
+Homs,SY04,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.22608695652173913
+Homs,SY04,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.08173913043478259
+Idleb,SY07,event_count_area_weighted_mean,Event count,24,0.31565217391304345
+Idleb,SY07,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.3521739130434782
+Idleb,SY07,top_event_share_season_pct_area_weighted_mean,Top-event share,24,0.025217391304347827
+Idleb,SY07,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.54
+Idleb,SY07,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.548695652173913
+Lattakia,SY06,event_count_area_weighted_mean,Event count,24,-0.1226086956521739
+Lattakia,SY06,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.13391304347826086
+Lattakia,SY06,top_event_share_season_pct_area_weighted_mean,Top-event share,24,0.19565217391304346
+Lattakia,SY06,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.2269565217391304
+Lattakia,SY06,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.32521739130434785
+Quneitra,SY14,event_count_area_weighted_mean,Event count,24,0.05739130434782608
+Quneitra,SY14,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.23565217391304347
+Quneitra,SY14,top_event_share_season_pct_area_weighted_mean,Top-event share,24,-0.14782608695652172
+Quneitra,SY14,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.5113043478260869
+Quneitra,SY14,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.5721739130434782
+Rural Damascus,SY03,event_count_area_weighted_mean,Event count,24,0.03652173913043478
+Rural Damascus,SY03,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.07652173913043478
+Rural Damascus,SY03,top_event_share_season_pct_area_weighted_mean,Top-event share,24,0.11826086956521738
+Rural Damascus,SY03,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.06608695652173913
+Rural Damascus,SY03,mean_event_duration_days_area_weighted_mean,Mean event duration,24,-0.01217391304347826
+Tartous,SY10,event_count_area_weighted_mean,Event count,24,-0.06869565217391303
+Tartous,SY10,longest_dry_spell_days_area_weighted_mean,Longest dry spell,24,-0.13826086956521738
+Tartous,SY10,top_event_share_season_pct_area_weighted_mean,Top-event share,24,0.248695652173913
+Tartous,SY10,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,24,0.24434782608695652
+Tartous,SY10,mean_event_duration_days_area_weighted_mean,Mean event duration,24,0.21826086956521737
