@@ -1,0 +1,281 @@
+configuration,governorate,macroregion,metric,metric_label,unit,adjusted_slope_per_decade,n_seasons,grid_cells
+t0p1_consecutive,Al-Hasakeh,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.7451452614366361,24,933
+t0p1_consecutive,Al-Hasakeh,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-1.7973553189644096,24,933
+t0p1_consecutive,Al-Hasakeh,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.16785915170450932,24,933
+t0p1_consecutive,Al-Hasakeh,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,1.9766285556221632,24,933
+t0p1_consecutive,Al-Hasakeh,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.556953016317908,24,933
+t0p1_consecutive,Aleppo,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,1.0173234155760444,24,800
+t0p1_consecutive,Aleppo,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-1.4876472962268328,24,800
+t0p1_consecutive,Aleppo,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.2748909698981184,24,800
+t0p1_consecutive,Aleppo,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-1.332521049585183,24,800
+t0p1_consecutive,Aleppo,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.8146811065690793,24,800
+t0p1_consecutive,Ar-Raqqa,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.18088517510459615,24,699
+t0p1_consecutive,Ar-Raqqa,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-1.3710480207125646,24,699
+t0p1_consecutive,Ar-Raqqa,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.1901119870982333,24,699
+t0p1_consecutive,Ar-Raqqa,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,3.8013576125102984,24,699
+t0p1_consecutive,Ar-Raqqa,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.6417468649509197,24,699
+t0p1_consecutive,As-Sweida,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,1.6522277847020876,24,247
+t0p1_consecutive,As-Sweida,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,1.3495370809554057,24,247
+t0p1_consecutive,As-Sweida,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.0168658602311587,24,247
+t0p1_consecutive,As-Sweida,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.028416806481899207,24,247
+t0p1_consecutive,As-Sweida,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,-1.0306004066605978,24,247
+t0p1_consecutive,Damascus,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-1.3914960899416555,24,5
+t0p1_consecutive,Damascus,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-0.7178028133831109,24,5
+t0p1_consecutive,Damascus,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.045727320488812354,24,5
+t0p1_consecutive,Damascus,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.6068856420525077,24,5
+t0p1_consecutive,Damascus,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.86536096987319,24,5
+t0p1_consecutive,Dar'a,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,1.0185501479015853,24,146
+t0p1_consecutive,Dar'a,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,1.0205908873389833,24,146
+t0p1_consecutive,Dar'a,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.04326756370919976,24,146
+t0p1_consecutive,Dar'a,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-0.0009929229712545952,24,146
+t0p1_consecutive,Dar'a,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,0.18584534156676327,24,146
+t0p1_consecutive,Deir-ez-Zor,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.9589175681895434,24,998
+t0p1_consecutive,Deir-ez-Zor,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-2.3637640781313203,24,998
+t0p1_consecutive,Deir-ez-Zor,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.2001507096826671,24,998
+t0p1_consecutive,Deir-ez-Zor,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,5.988592558151958,24,998
+t0p1_consecutive,Deir-ez-Zor,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,4.323973631559161,24,998
+t0p1_consecutive,Hama,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.1561368944007185,24,441
+t0p1_consecutive,Hama,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-1.059185112541531,24,441
+t0p1_consecutive,Hama,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.1588354634437175,24,441
+t0p1_consecutive,Hama,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.033934018925717534,24,441
+t0p1_consecutive,Hama,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.4853127904014243,24,441
+t0p1_consecutive,Homs,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.11151549036562819,24,1689
+t0p1_consecutive,Homs,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-0.554628895411138,24,1689
+t0p1_consecutive,Homs,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.0848247808449144,24,1689
+t0p1_consecutive,Homs,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,3.7438278421979048,24,1689
+t0p1_consecutive,Homs,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,3.1720941549923447,24,1689
+t0p1_consecutive,Idleb,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.10981284992932536,24,215
+t0p1_consecutive,Idleb,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-1.181864150978916,24,215
+t0p1_consecutive,Idleb,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.18218195083589656,24,215
+t0p1_consecutive,Idleb,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-1.6053107103386446,24,215
+t0p1_consecutive,Idleb,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,3.0801873623324294,24,215
+t0p1_consecutive,Lattakia,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.21220622216188134,24,94
+t0p1_consecutive,Lattakia,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,0.23825864908857042,24,94
+t0p1_consecutive,Lattakia,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.009982789268621676,24,94
+t0p1_consecutive,Lattakia,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.1561393506107454,24,94
+t0p1_consecutive,Lattakia,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.8829836625038774,24,94
+t0p1_consecutive,Quneitra,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,1.1381662568243551,24,65
+t0p1_consecutive,Quneitra,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-0.7884564171754029,24,65
+t0p1_consecutive,Quneitra,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.18964148904894676,24,65
+t0p1_consecutive,Quneitra,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,1.209193975989557,24,65
+t0p1_consecutive,Quneitra,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,3.4678175225477155,24,65
+t0p1_consecutive,Rural Damascus,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.24103385393015847,24,1023
+t0p1_consecutive,Rural Damascus,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,0.604763958665647,24,1023
+t0p1_consecutive,Rural Damascus,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.054848761308203264,24,1023
+t0p1_consecutive,Rural Damascus,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,1.8725266431096446,24,1023
+t0p1_consecutive,Rural Damascus,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.0558955910633716,24,1023
+t0p1_consecutive,Tartous,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.33463760429406736,24,73
+t0p1_consecutive,Tartous,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-0.20420645928078096,24,73
+t0p1_consecutive,Tartous,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.10160838385452399,24,73
+t0p1_consecutive,Tartous,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.31278063958660085,24,73
+t0p1_consecutive,Tartous,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.795103688017659,24,73
+t1_consecutive,Al-Hasakeh,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.7006996974817354,24,933
+t1_consecutive,Al-Hasakeh,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.9523386287321249,24,933
+t1_consecutive,Al-Hasakeh,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.01542945023403676,24,933
+t1_consecutive,Al-Hasakeh,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,1.5048861474582393,24,933
+t1_consecutive,Al-Hasakeh,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.5240844060556245,24,933
+t1_consecutive,Aleppo,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.7043694931944043,24,800
+t1_consecutive,Aleppo,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.6212575897717959,24,800
+t1_consecutive,Aleppo,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.11818160532039285,24,800
+t1_consecutive,Aleppo,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-2.325296687928731,24,800
+t1_consecutive,Aleppo,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,0.9382039384922769,24,800
+t1_consecutive,Ar-Raqqa,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.2513151521115173,24,699
+t1_consecutive,Ar-Raqqa,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.856235339174811,24,699
+t1_consecutive,Ar-Raqqa,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.10766363316228267,24,699
+t1_consecutive,Ar-Raqqa,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,5.0393407362928375,24,699
+t1_consecutive,Ar-Raqqa,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.935863530225864,24,699
+t1_consecutive,As-Sweida,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.472086003646376,24,247
+t1_consecutive,As-Sweida,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,1.5568162418405946,24,247
+t1_consecutive,As-Sweida,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.08413628659364525,24,247
+t1_consecutive,As-Sweida,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-0.2859521237020565,24,247
+t1_consecutive,As-Sweida,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,-1.3036437246455737,24,247
+t1_consecutive,Damascus,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.9552733382773664,24,5
+t1_consecutive,Damascus,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-1.7463835889414545,24,5
+t1_consecutive,Damascus,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.011084938424871668,24,5
+t1_consecutive,Damascus,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,2.608864387154701,24,5
+t1_consecutive,Damascus,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.5579366833349657,24,5
+t1_consecutive,Dar'a,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.2383590419936304,24,146
+t1_consecutive,Dar'a,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,1.193101634741089,24,146
+t1_consecutive,Dar'a,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.07754154559788518,24,146
+t1_consecutive,Dar'a,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-1.235313472736002,24,146
+t1_consecutive,Dar'a,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,-0.1475026531351663,24,146
+t1_consecutive,Deir-ez-Zor,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.5542881446396807,24,998
+t1_consecutive,Deir-ez-Zor,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-1.7828152606918342,24,998
+t1_consecutive,Deir-ez-Zor,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.11624647220665518,24,998
+t1_consecutive,Deir-ez-Zor,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,6.322708813800104,24,998
+t1_consecutive,Deir-ez-Zor,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,4.78188793354798,24,998
+t1_consecutive,Hama,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.1001931248630731,24,441
+t1_consecutive,Hama,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-1.236025287143798,24,441
+t1_consecutive,Hama,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.09097062559281927,24,441
+t1_consecutive,Hama,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.7356554417391908,24,441
+t1_consecutive,Hama,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.6256510789833305,24,441
+t1_consecutive,Homs,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.23457859675784345,24,1689
+t1_consecutive,Homs,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-0.686118723705888,24,1689
+t1_consecutive,Homs,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.031154052573227762,24,1689
+t1_consecutive,Homs,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,4.700825117989329,24,1689
+t1_consecutive,Homs,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,3.1989725578274113,24,1689
+t1_consecutive,Idleb,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.055374475631634626,24,215
+t1_consecutive,Idleb,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-1.581625420774205,24,215
+t1_consecutive,Idleb,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.13699952465230833,24,215
+t1_consecutive,Idleb,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-2.2343786026525,24,215
+t1_consecutive,Idleb,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.7408536725908945,24,215
+t1_consecutive,Lattakia,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.6770872190669377,24,94
+t1_consecutive,Lattakia,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-0.9520129369521717,24,94
+t1_consecutive,Lattakia,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.05215100775739708,24,94
+t1_consecutive,Lattakia,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.5662573290582229,24,94
+t1_consecutive,Lattakia,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,3.3539088338760816,24,94
+t1_consecutive,Quneitra,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.04358571943481902,24,65
+t1_consecutive,Quneitra,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-0.22171953143755183,24,65
+t1_consecutive,Quneitra,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.02973161384940364,24,65
+t1_consecutive,Quneitra,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-0.17975446101532805,24,65
+t1_consecutive,Quneitra,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.569399987832436,24,65
+t1_consecutive,Rural Damascus,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.039090006218797345,24,1023
+t1_consecutive,Rural Damascus,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,0.01685228662352714,24,1023
+t1_consecutive,Rural Damascus,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.02216520626447709,24,1023
+t1_consecutive,Rural Damascus,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,2.34154092441924,24,1023
+t1_consecutive,Rural Damascus,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,0.5847744540363836,24,1023
+t1_consecutive,Tartous,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.22573458070490832,24,73
+t1_consecutive,Tartous,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-0.47855161419447284,24,73
+t1_consecutive,Tartous,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.054689615832318475,24,73
+t1_consecutive,Tartous,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-0.10635445612577718,24,73
+t1_consecutive,Tartous,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.0877331132755677,24,73
+t5_consecutive,Al-Hasakeh,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.40128993200961915,24,933
+t5_consecutive,Al-Hasakeh,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.9430526961895741,24,933
+t5_consecutive,Al-Hasakeh,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.04662278744666343,24,933
+t5_consecutive,Al-Hasakeh,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,2.739790902072257,24,933
+t5_consecutive,Al-Hasakeh,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.478658553236052,24,933
+t5_consecutive,Aleppo,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.30216298945170855,24,800
+t5_consecutive,Aleppo,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.7180412242015317,24,800
+t5_consecutive,Aleppo,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.09426776511513074,24,800
+t5_consecutive,Aleppo,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.3145758326168551,24,800
+t5_consecutive,Aleppo,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,0.5891687634762848,24,800
+t5_consecutive,Ar-Raqqa,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.07410521976282274,24,699
+t5_consecutive,Ar-Raqqa,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.6483052223673045,24,699
+t5_consecutive,Ar-Raqqa,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.09908132270546025,24,699
+t5_consecutive,Ar-Raqqa,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,8.46494908990104,24,699
+t5_consecutive,Ar-Raqqa,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.4986103485358393,24,699
+t5_consecutive,As-Sweida,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.03530814083925942,24,247
+t5_consecutive,As-Sweida,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,0.28638482388069275,24,247
+t5_consecutive,As-Sweida,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.058278163948074155,24,247
+t5_consecutive,As-Sweida,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-2.8357413142488923,24,247
+t5_consecutive,As-Sweida,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,-0.9487444018666235,24,247
+t5_consecutive,Damascus,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.3043270889288272,24,5
+t5_consecutive,Damascus,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-0.34979661276480356,24,5
+t5_consecutive,Damascus,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.04297180736535636,24,5
+t5_consecutive,Damascus,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,5.240424706417878,24,5
+t5_consecutive,Damascus,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.8918403846624507,24,5
+t5_consecutive,Dar'a,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.2441127047810831,24,146
+t5_consecutive,Dar'a,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-0.39757670784260296,24,146
+t5_consecutive,Dar'a,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.012714048454392543,24,146
+t5_consecutive,Dar'a,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-0.5613545089353004,24,146
+t5_consecutive,Dar'a,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,0.18178877091027365,24,146
+t5_consecutive,Deir-ez-Zor,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.0037752381298598496,24,998
+t5_consecutive,Deir-ez-Zor,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.6636113574518414,24,998
+t5_consecutive,Deir-ez-Zor,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.10561833399053602,24,998
+t5_consecutive,Deir-ez-Zor,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,5.725515637656513,24,998
+t5_consecutive,Deir-ez-Zor,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,4.185761488104323,24,998
+t5_consecutive,Hama,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.24945684900114534,24,441
+t5_consecutive,Hama,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-1.1570718328568563,24,441
+t5_consecutive,Hama,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.05916873612382519,24,441
+t5_consecutive,Hama,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,5.061171008923903,24,441
+t5_consecutive,Hama,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.9943375358068616,24,441
+t5_consecutive,Homs,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.033763773330656055,24,1689
+t5_consecutive,Homs,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-0.3874675183700072,24,1689
+t5_consecutive,Homs,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.07399203709046383,24,1689
+t5_consecutive,Homs,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,5.260724794364204,24,1689
+t5_consecutive,Homs,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,3.0692918230641704,24,1689
+t5_consecutive,Idleb,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.051867551465631906,24,215
+t5_consecutive,Idleb,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-1.4783829206803356,24,215
+t5_consecutive,Idleb,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.1254293504901054,24,215
+t5_consecutive,Idleb,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.06957037489385154,24,215
+t5_consecutive,Idleb,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.7909572401485674,24,215
+t5_consecutive,Lattakia,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.6122377053945606,24,94
+t5_consecutive,Lattakia,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-2.7647889408802415,24,94
+t5_consecutive,Lattakia,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.1715658452185409,24,94
+t5_consecutive,Lattakia,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,1.555199049261262,24,94
+t5_consecutive,Lattakia,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,3.056973135695852,24,94
+t5_consecutive,Quneitra,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.8196710439713448,24,65
+t5_consecutive,Quneitra,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-0.7529131678088299,24,65
+t5_consecutive,Quneitra,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.013828214241091102,24,65
+t5_consecutive,Quneitra,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.18959203439535402,24,65
+t5_consecutive,Quneitra,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.457585791177077,24,65
+t5_consecutive,Rural Damascus,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.06105261059314505,24,1023
+t5_consecutive,Rural Damascus,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-0.048831711686177164,24,1023
+t5_consecutive,Rural Damascus,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.007875846655401449,24,1023
+t5_consecutive,Rural Damascus,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,1.9254510328737895,24,1023
+t5_consecutive,Rural Damascus,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,0.5025046238119673,24,1023
+t5_consecutive,Tartous,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.16108353757427313,24,73
+t5_consecutive,Tartous,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-1.5410651755404678,24,73
+t5_consecutive,Tartous,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.13320395068785695,24,73
+t5_consecutive,Tartous,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-1.3990770225679217,24,73
+t5_consecutive,Tartous,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.9227953034013912,24,73
+t1_bridge1day,Al-Hasakeh,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.7006996974817354,24,933
+t1_bridge1day,Al-Hasakeh,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.9645588075026041,24,933
+t1_bridge1day,Al-Hasakeh,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.04109615101473198,24,933
+t1_bridge1day,Al-Hasakeh,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,1.5048861474582393,24,933
+t1_bridge1day,Al-Hasakeh,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.5597398455800717,24,933
+t1_bridge1day,Aleppo,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.7043694931944043,24,800
+t1_bridge1day,Aleppo,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.1400419899247909,24,800
+t1_bridge1day,Aleppo,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.08157595849181964,24,800
+t1_bridge1day,Aleppo,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-2.325296687928731,24,800
+t1_bridge1day,Aleppo,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.4401705184887375,24,800
+t1_bridge1day,Ar-Raqqa,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.2513151521115173,24,699
+t1_bridge1day,Ar-Raqqa,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-0.6107600788337365,24,699
+t1_bridge1day,Ar-Raqqa,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.09972715262835555,24,699
+t1_bridge1day,Ar-Raqqa,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,5.0393407362928375,24,699
+t1_bridge1day,Ar-Raqqa,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,1.9848045852339355,24,699
+t1_bridge1day,As-Sweida,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.472086003646376,24,247
+t1_bridge1day,As-Sweida,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,1.1297316617075297,24,247
+t1_bridge1day,As-Sweida,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.08211714990305367,24,247
+t1_bridge1day,As-Sweida,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-0.2859521237020565,24,247
+t1_bridge1day,As-Sweida,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,-1.4117380003794868,24,247
+t1_bridge1day,Damascus,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.9552733382773664,24,5
+t1_bridge1day,Damascus,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-1.3503972931272274,24,5
+t1_bridge1day,Damascus,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.045669352002957825,24,5
+t1_bridge1day,Damascus,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,2.608864387154701,24,5
+t1_bridge1day,Damascus,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.5078324918123363,24,5
+t1_bridge1day,Dar'a,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.2383590419936304,24,146
+t1_bridge1day,Dar'a,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,0.8163160748767142,24,146
+t1_bridge1day,Dar'a,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.07500393102267838,24,146
+t1_bridge1day,Dar'a,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-1.235313472736002,24,146
+t1_bridge1day,Dar'a,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,0.28372428817778605,24,146
+t1_bridge1day,Deir-ez-Zor,North/northeast,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.5542881446396807,24,998
+t1_bridge1day,Deir-ez-Zor,North/northeast,event_count_area_weighted_mean,Event count,events/cell/season,-1.7826922601453996,24,998
+t1_bridge1day,Deir-ez-Zor,North/northeast,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.18425892988732026,24,998
+t1_bridge1day,Deir-ez-Zor,North/northeast,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,6.322708813800104,24,998
+t1_bridge1day,Deir-ez-Zor,North/northeast,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,4.2052352556762616,24,998
+t1_bridge1day,Hama,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.1001931248630731,24,441
+t1_bridge1day,Hama,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-0.3799081372019186,24,441
+t1_bridge1day,Hama,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.02929372850320259,24,441
+t1_bridge1day,Hama,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.7356554417391908,24,441
+t1_bridge1day,Hama,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.274488629989561,24,441
+t1_bridge1day,Homs,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.23457859675784345,24,1689
+t1_bridge1day,Homs,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-0.38572606442806767,24,1689
+t1_bridge1day,Homs,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.013646999317298335,24,1689
+t1_bridge1day,Homs,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,4.700825117989329,24,1689
+t1_bridge1day,Homs,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,3.0131040670860565,24,1689
+t1_bridge1day,Idleb,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.055374475631634626,24,215
+t1_bridge1day,Idleb,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,-0.7663062218665329,24,215
+t1_bridge1day,Idleb,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.0644381505256106,24,215
+t1_bridge1day,Idleb,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-2.2343786026525,24,215
+t1_bridge1day,Idleb,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,3.5603401403541506,24,215
+t1_bridge1day,Lattakia,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.6770872190669377,24,94
+t1_bridge1day,Lattakia,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,0.2014700280605768,24,94
+t1_bridge1day,Lattakia,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.1116172086151228,24,94
+t1_bridge1day,Lattakia,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,0.5662573290582229,24,94
+t1_bridge1day,Lattakia,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.828758586600645,24,94
+t1_bridge1day,Quneitra,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.04358571943481902,24,65
+t1_bridge1day,Quneitra,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,-0.38664318425283645,24,65
+t1_bridge1day,Quneitra,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,0.08079369953864392,24,65
+t1_bridge1day,Quneitra,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-0.17975446101532805,24,65
+t1_bridge1day,Quneitra,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,2.262912898468737,24,65
+t1_bridge1day,Rural Damascus,South/Damascus,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,-0.039090006218797345,24,1023
+t1_bridge1day,Rural Damascus,South/Damascus,event_count_area_weighted_mean,Event count,events/cell/season,0.19883491258680513,24,1023
+t1_bridge1day,Rural Damascus,South/Damascus,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.05970310560425716,24,1023
+t1_bridge1day,Rural Damascus,South/Damascus,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,2.34154092441924,24,1023
+t1_bridge1day,Rural Damascus,South/Damascus,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,0.8492708631936152,24,1023
+t1_bridge1day,Tartous,West/coastal/upland,wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,percentage points,0.22573458070490832,24,73
+t1_bridge1day,Tartous,West/coastal/upland,event_count_area_weighted_mean,Event count,events/cell/season,0.6988810765168018,24,73
+t1_bridge1day,Tartous,West/coastal/upland,mean_event_duration_days_area_weighted_mean,Mean event duration,days,-0.12367682253971515,24,73
+t1_bridge1day,Tartous,West/coastal/upland,longest_dry_spell_days_area_weighted_mean,Longest dry spell,days,-0.10635445612577718,24,73
+t1_bridge1day,Tartous,West/coastal/upland,top_event_share_season_pct_area_weighted_mean,Top-event share,percentage points,0.8171804992355305,24,73
