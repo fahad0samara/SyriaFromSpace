@@ -1,0 +1,85 @@
+macro_region,episode,month,metric,n_cells,raw_spearman
+Northern and northeastern interior,2002-03,2002-10,absolute_difference_mm,820,-0.3237924899667256
+Northern and northeastern interior,2002-03,2002-11,absolute_difference_mm,820,-0.2148562841066345
+Northern and northeastern interior,2002-03,2002-12,absolute_difference_mm,820,0.5567415264477074
+Northern and northeastern interior,2002-03,2003-01,absolute_difference_mm,820,0.22231091394900368
+Northern and northeastern interior,2002-03,2003-02,absolute_difference_mm,820,0.49200622848034786
+Northern and northeastern interior,2002-03,2003-03,absolute_difference_mm,820,0.37517811597515527
+Northern and northeastern interior,2002-03,2003-04,absolute_difference_mm,820,-0.13972386203635756
+Northern and northeastern interior,2002-03,2002-10,relative_absolute_difference,820,-0.47620306564812875
+Northern and northeastern interior,2002-03,2002-11,relative_absolute_difference,820,-0.3447870025662108
+Northern and northeastern interior,2002-03,2002-12,relative_absolute_difference,820,0.08399342577006633
+Northern and northeastern interior,2002-03,2003-01,relative_absolute_difference,820,0.13820585485290138
+Northern and northeastern interior,2002-03,2003-02,relative_absolute_difference,820,-0.506156440451816
+Northern and northeastern interior,2002-03,2003-03,relative_absolute_difference,820,0.3155967978647541
+Northern and northeastern interior,2002-03,2003-04,relative_absolute_difference,820,-0.41170482904661726
+Northern and northeastern interior,2018-19,2018-10,absolute_difference_mm,820,0.25656118886727125
+Northern and northeastern interior,2018-19,2018-11,absolute_difference_mm,820,0.1143166689923881
+Northern and northeastern interior,2018-19,2018-12,absolute_difference_mm,820,0.046672662980274775
+Northern and northeastern interior,2018-19,2019-01,absolute_difference_mm,820,0.3933843704656466
+Northern and northeastern interior,2018-19,2019-02,absolute_difference_mm,820,-0.11393306530794459
+Northern and northeastern interior,2018-19,2019-03,absolute_difference_mm,820,0.45289596231587687
+Northern and northeastern interior,2018-19,2019-04,absolute_difference_mm,820,0.513441330080457
+Northern and northeastern interior,2018-19,2018-10,relative_absolute_difference,820,0.15447478168151263
+Northern and northeastern interior,2018-19,2018-11,relative_absolute_difference,820,-0.08786951777345639
+Northern and northeastern interior,2018-19,2018-12,relative_absolute_difference,820,0.03506671101439033
+Northern and northeastern interior,2018-19,2019-01,relative_absolute_difference,820,-0.0833428674905034
+Northern and northeastern interior,2018-19,2019-02,relative_absolute_difference,820,-0.2278495654340822
+Northern and northeastern interior,2018-19,2019-03,relative_absolute_difference,820,0.03030885540924304
+Northern and northeastern interior,2018-19,2019-04,relative_absolute_difference,820,0.3326879797373907
+Western coastal and upland belt,2002-03,2002-10,absolute_difference_mm,619,-0.33100523031388296
+Western coastal and upland belt,2002-03,2002-11,absolute_difference_mm,619,0.636893028451269
+Western coastal and upland belt,2002-03,2002-12,absolute_difference_mm,619,0.6893838387675533
+Western coastal and upland belt,2002-03,2003-01,absolute_difference_mm,619,0.6441088767605598
+Western coastal and upland belt,2002-03,2003-02,absolute_difference_mm,619,0.7140303779957862
+Western coastal and upland belt,2002-03,2003-03,absolute_difference_mm,619,0.344904559470639
+Western coastal and upland belt,2002-03,2003-04,absolute_difference_mm,619,-0.09424545095643261
+Western coastal and upland belt,2002-03,2002-10,relative_absolute_difference,619,-0.37845876340068857
+Western coastal and upland belt,2002-03,2002-11,relative_absolute_difference,619,0.6393417028781686
+Western coastal and upland belt,2002-03,2002-12,relative_absolute_difference,619,-0.347264161879423
+Western coastal and upland belt,2002-03,2003-01,relative_absolute_difference,619,-0.15175448896199206
+Western coastal and upland belt,2002-03,2003-02,relative_absolute_difference,619,-0.5331733518619308
+Western coastal and upland belt,2002-03,2003-03,relative_absolute_difference,619,0.1693577535141249
+Western coastal and upland belt,2002-03,2003-04,relative_absolute_difference,619,-0.5481242234676603
+Western coastal and upland belt,2018-19,2018-10,absolute_difference_mm,619,-0.09685055882313023
+Western coastal and upland belt,2018-19,2018-11,absolute_difference_mm,619,0.18104458331381074
+Western coastal and upland belt,2018-19,2018-12,absolute_difference_mm,619,0.1600763896856418
+Western coastal and upland belt,2018-19,2019-01,absolute_difference_mm,619,0.6544489277989215
+Western coastal and upland belt,2018-19,2019-02,absolute_difference_mm,619,0.18600836055074613
+Western coastal and upland belt,2018-19,2019-03,absolute_difference_mm,619,0.4419478633261321
+Western coastal and upland belt,2018-19,2019-04,absolute_difference_mm,619,0.5706204097001981
+Western coastal and upland belt,2018-19,2018-10,relative_absolute_difference,619,-0.3327040073641802
+Western coastal and upland belt,2018-19,2018-11,relative_absolute_difference,619,0.03064186034428116
+Western coastal and upland belt,2018-19,2018-12,relative_absolute_difference,619,-0.43633039951039493
+Western coastal and upland belt,2018-19,2019-01,relative_absolute_difference,619,-0.09806269673144537
+Western coastal and upland belt,2018-19,2019-02,relative_absolute_difference,619,-0.04935517042000162
+Western coastal and upland belt,2018-19,2019-03,relative_absolute_difference,619,-0.08721871738124119
+Western coastal and upland belt,2018-19,2019-04,relative_absolute_difference,619,0.4266805370397206
+Southern highlands and Damascus basin,2002-03,2002-10,absolute_difference_mm,349,0.2372624990617903
+Southern highlands and Damascus basin,2002-03,2002-11,absolute_difference_mm,349,0.01207148292221502
+Southern highlands and Damascus basin,2002-03,2002-12,absolute_difference_mm,349,0.44579250758799294
+Southern highlands and Damascus basin,2002-03,2003-01,absolute_difference_mm,349,0.2322634958417765
+Southern highlands and Damascus basin,2002-03,2003-02,absolute_difference_mm,349,0.754519744396414
+Southern highlands and Damascus basin,2002-03,2003-03,absolute_difference_mm,349,-0.057339871827741425
+Southern highlands and Damascus basin,2002-03,2003-04,absolute_difference_mm,349,0.330058662407301
+Southern highlands and Damascus basin,2002-03,2002-10,relative_absolute_difference,349,-0.021222547052708075
+Southern highlands and Damascus basin,2002-03,2002-11,relative_absolute_difference,349,-0.04316083746958025
+Southern highlands and Damascus basin,2002-03,2002-12,relative_absolute_difference,349,-0.22789290112219704
+Southern highlands and Damascus basin,2002-03,2003-01,relative_absolute_difference,349,-0.10226950949860979
+Southern highlands and Damascus basin,2002-03,2003-02,relative_absolute_difference,349,-0.4648730887038984
+Southern highlands and Damascus basin,2002-03,2003-03,relative_absolute_difference,349,-0.22277977926285128
+Southern highlands and Damascus basin,2002-03,2003-04,relative_absolute_difference,349,0.05415883024679491
+Southern highlands and Damascus basin,2018-19,2018-10,absolute_difference_mm,349,-0.16610250989505243
+Southern highlands and Damascus basin,2018-19,2018-11,absolute_difference_mm,349,0.048586211292640444
+Southern highlands and Damascus basin,2018-19,2018-12,absolute_difference_mm,349,0.6466032921150661
+Southern highlands and Damascus basin,2018-19,2019-01,absolute_difference_mm,349,0.6866362562354231
+Southern highlands and Damascus basin,2018-19,2019-02,absolute_difference_mm,349,0.0796700510463846
+Southern highlands and Damascus basin,2018-19,2019-03,absolute_difference_mm,349,0.04973970123665976
+Southern highlands and Damascus basin,2018-19,2019-04,absolute_difference_mm,349,-0.05327972310352878
+Southern highlands and Damascus basin,2018-19,2018-10,relative_absolute_difference,349,-0.5630863025653874
+Southern highlands and Damascus basin,2018-19,2018-11,relative_absolute_difference,349,-0.17596232739111747
+Southern highlands and Damascus basin,2018-19,2018-12,relative_absolute_difference,349,0.32324359976016487
+Southern highlands and Damascus basin,2018-19,2019-01,relative_absolute_difference,349,0.3678743418687284
+Southern highlands and Damascus basin,2018-19,2019-02,relative_absolute_difference,349,-0.3075365254433336
+Southern highlands and Damascus basin,2018-19,2019-03,relative_absolute_difference,349,-0.117826585799194
+Southern highlands and Damascus basin,2018-19,2019-04,relative_absolute_difference,349,-0.23892436390096117

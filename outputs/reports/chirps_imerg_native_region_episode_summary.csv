@@ -1,0 +1,13 @@
+macro_region,episode,n_months,n_cells,n_cell_months,metric,raw_spearman,partial_rank_correlation
+Northern and northeastern interior,2002-03,7,820,5740,absolute_difference_mm,0.5503724383588058,0.11907784148151819
+Northern and northeastern interior,2002-03,7,820,5740,relative_absolute_difference,0.1387332556124413,0.149320242695212
+Northern and northeastern interior,2018-19,7,820,5740,absolute_difference_mm,0.5397900294318952,0.13903061583580145
+Northern and northeastern interior,2018-19,7,820,5740,relative_absolute_difference,0.2777363713291754,0.1276969396859535
+Western coastal and upland belt,2002-03,7,619,4333,absolute_difference_mm,0.6574533189623415,0.058202522148913624
+Western coastal and upland belt,2002-03,7,619,4333,relative_absolute_difference,0.07814805946063763,0.05300320769973799
+Western coastal and upland belt,2018-19,7,619,4333,absolute_difference_mm,0.5121840406613435,0.039729383888169684
+Western coastal and upland belt,2018-19,7,619,4333,relative_absolute_difference,0.1271287561082366,0.04164713265024617
+Southern highlands and Damascus basin,2002-03,7,349,2443,absolute_difference_mm,0.5503663991467486,-0.09547718475501349
+Southern highlands and Damascus basin,2002-03,7,349,2443,relative_absolute_difference,0.09361637165573086,-0.050282737044425256
+Southern highlands and Damascus basin,2018-19,7,349,2443,absolute_difference_mm,0.2862191356127843,0.014292587457292887
+Southern highlands and Damascus basin,2018-19,7,349,2443,relative_absolute_difference,-0.08983736272989476,0.020054054043858665
