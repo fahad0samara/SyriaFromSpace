@@ -264,9 +264,6 @@ jobs:
           cp docs/CHIRPS_V3_RNL_PRECIP_ADJUSTED_EVENT_TRENDS.md site/CHIRPS_V3_RNL_PRECIP_ADJUSTED_EVENT_TRENDS.md
           cp docs/CHIRPS_V3_RNL_EVENT_DEFINITION_ROBUSTNESS.md site/CHIRPS_V3_RNL_EVENT_DEFINITION_ROBUSTNESS.md
           cp docs/CHIRPS_V3_RNL_EVENT_LEAVE_ONE_SEASON_OUT.md site/CHIRPS_V3_RNL_EVENT_LEAVE_ONE_SEASON_OUT.md
-          cp docs/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md site/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md
-          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_sensitivity.csv site/assets/chirps_v3_rnl_daily_events/
-          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv site/assets/chirps_v3_rnl_daily_events/
           cp docs/CHIRPS_V3_RNL_SPATIAL_EVENT_TREND_CONCENTRATION.md site/CHIRPS_V3_RNL_SPATIAL_EVENT_TREND_CONCENTRATION.md
           cp docs/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md site/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md
           mkdir -p site/assets/chirps_v3_rnl_daily_events
@@ -331,6 +328,9 @@ jobs:
           cp outputs/reports/governorate_trend_robustness.csv site/assets/
           cp docs/GOVERNORATE_ROBUSTNESS.md site/GOVERNORATE_ROBUSTNESS.md
           cp outputs/reports/Syria_Green_Watch_Report.pdf site/assets/
+          cp docs/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md site/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md
+          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_sensitivity.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv site/assets/chirps_v3_rnl_daily_events/
       - uses: actions/upload-pages-artifact@v5.0.0
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
@@ -341,6 +341,3 @@ jobs:
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
-          cp docs/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md site/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md
-          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_sensitivity.csv site/assets/chirps_v3_rnl_daily_events/
-          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv site/assets/chirps_v3_rnl_daily_events/
