@@ -1,0 +1,14 @@
+{
+  "months": 15,
+  "matched_cell_months": 26820,
+  "unique_native_cells": 1788,
+  "median_monthly_pearson_r": 0.8059131350260366,
+  "median_monthly_spearman_rho": 0.7748347227474988,
+  "median_monthly_difference_mm": -5.985908508300781,
+  "median_monthly_ratio": 0.8552478983395086,
+  "median_monthly_imerg_gauge_weight_pct": 61.0,
+  "median_monthly_imerg_random_error_mm_hr": 0.01600000075995922,
+  "coverage_rule": "CHIRPS source support >=99.9% of each 0.1-degree IMERG cell; no partial boundary cells",
+  "aggregation": "area-weighted average via rasterio Resampling.average from CHIRPS 0.05-degree monthly cells to native IMERG 0.1-degree cells",
+  "IMERG_conversion": "monthly mean precipitation rate (mm/hr) multiplied by exact Gregorian month hours"
+}

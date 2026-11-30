@@ -1,0 +1,8 @@
+{
+  "matched_native_cell_months": 26820,
+  "all_groups_have_four_0p05_cells": true,
+  "chirps_aggregation_median_absdiff_mm": 0.000156402587890625,
+  "chirps_aggregation_max_absdiff_mm": 0.02483367919921875,
+  "imerg_native_median_absdiff_mm": 7.450580596923828e-07,
+  "imerg_native_max_absdiff_mm": 1.52587890625e-05
+}
