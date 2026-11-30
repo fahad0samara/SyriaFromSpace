@@ -1,0 +1,3 @@
+metric,n,partial_rank_correlation,controls
+absolute_difference_mm,26820,0.08531444260484705,log1p(IMERG monthly precipitation) + month fixed effects
+relative_absolute_difference,26820,0.09766438674050794,log1p(IMERG monthly precipitation) + month fixed effects
