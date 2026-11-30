@@ -21,6 +21,10 @@ on:
       - 'docs/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md'
       - 'docs/CHIRPS_IMERG_INTENSITY_STRATIFICATION_SENSITIVITY.md'
       - 'docs/CHIRPS_IMERG_SEASON_PHASE_SENSITIVITY.md'
+      - 'docs/CHIRPS_IMERG_EPISODE_ROBUSTNESS.md'
+      - 'src/analyze_chirps_imerg_native_episode_robustness.py'
+      - 'web/chirps-imerg-native-episode-sensitivity.png'
+      - 'web/chirps-imerg-native-episode-leave-one-out.png'
       - 'src/analyze_chirps_imerg_native_season_phase.py'
       - 'web/chirps-imerg-native-season-phase-sensitivity.png'
       - 'web/chirps-imerg-native-season-monthly-stability.png'
@@ -70,6 +74,8 @@ jobs:
           cp web/chirps-imerg-intensity-definition-sensitivity.png site/chirps-imerg-intensity-definition-sensitivity.png
           cp web/chirps-imerg-native-season-phase-sensitivity.png site/chirps-imerg-native-season-phase-sensitivity.png
           cp web/chirps-imerg-native-season-monthly-stability.png site/chirps-imerg-native-season-monthly-stability.png
+          cp web/chirps-imerg-native-episode-sensitivity.png site/chirps-imerg-native-episode-sensitivity.png
+          cp web/chirps-imerg-native-episode-leave-one-out.png site/chirps-imerg-native-episode-leave-one-out.png
           cp web/chirps-imerg-terrain-stratification.png site/chirps-imerg-terrain-stratification.png
           cp web/climate-intelligence.html site/climate-intelligence.html
           cp web/atlas.html site/atlas.html
@@ -93,6 +99,7 @@ jobs:
           cp docs/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md site/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md
           cp docs/CHIRPS_IMERG_INTENSITY_STRATIFICATION_SENSITIVITY.md site/CHIRPS_IMERG_INTENSITY_STRATIFICATION_SENSITIVITY.md
           cp docs/CHIRPS_IMERG_SEASON_PHASE_SENSITIVITY.md site/CHIRPS_IMERG_SEASON_PHASE_SENSITIVITY.md
+          cp docs/CHIRPS_IMERG_EPISODE_ROBUSTNESS.md site/CHIRPS_IMERG_EPISODE_ROBUSTNESS.md
           cp docs/MODIS_LST_FULL_PERIOD_AUDIT.md site/MODIS_LST_FULL_PERIOD_AUDIT.md
           cp docs/MODIS_LST_SPATIAL_ATLAS.md site/MODIS_LST_SPATIAL_ATLAS.md
           cp docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md site/MODIS_LST_CLIMATE_ASSOCIATIONS.md
