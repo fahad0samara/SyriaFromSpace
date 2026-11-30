@@ -96,6 +96,13 @@ on:
       - 'outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_trajectories.csv'
       - 'outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_summary.csv'
       - 'web/chirps-v3-rnl-event-definition-robustness.png'
+      - 'src/analyze_chirps_v3_rnl_event_leave_one_season_out.py'
+      - 'src/plot_chirps_v3_rnl_event_leave_one_season_out.py'
+      - 'tests/test_chirps_v3_rnl_event_leave_one_season_out.py'
+      - 'docs/CHIRPS_V3_RNL_EVENT_LEAVE_ONE_SEASON_OUT.md'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out.csv'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out_summary.csv'
+      - 'web/chirps-v3-rnl-event-leave-one-season-out.png'
       - 'docs/CHIRPS_V3_RNL_DAILY_EVENT_ANALYSIS.md'
       - 'docs/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md'
       - 'outputs/reports/chirps_v3_rnl_daily_events/national_season_event_metrics.csv'
@@ -195,6 +202,7 @@ jobs:
           cp web/chirps-v3-rnl-governorate-temporal-trends.png site/chirps-v3-rnl-governorate-temporal-trends.png
           cp web/chirps-v3-rnl-precip-adjusted-event-trends.png site/chirps-v3-rnl-precip-adjusted-event-trends.png
           cp web/chirps-v3-rnl-event-definition-robustness.png site/chirps-v3-rnl-event-definition-robustness.png
+          cp web/chirps-v3-rnl-event-leave-one-season-out.png site/chirps-v3-rnl-event-leave-one-season-out.png
           cp web/chirps-imerg-native-event-concordance.png site/chirps-imerg-native-event-concordance.png
           cp web/chirps-imerg-native-diagnostics.png site/chirps-imerg-native-diagnostics.png
           cp web/chirps-imerg-native-intensity-control.png site/chirps-imerg-native-intensity-control.png
@@ -242,6 +250,7 @@ jobs:
           cp docs/CHIRPS_V3_RNL_GOVERNORATE_TEMPORAL_TRENDS.md site/CHIRPS_V3_RNL_GOVERNORATE_TEMPORAL_TRENDS.md
           cp docs/CHIRPS_V3_RNL_PRECIP_ADJUSTED_EVENT_TRENDS.md site/CHIRPS_V3_RNL_PRECIP_ADJUSTED_EVENT_TRENDS.md
           cp docs/CHIRPS_V3_RNL_EVENT_DEFINITION_ROBUSTNESS.md site/CHIRPS_V3_RNL_EVENT_DEFINITION_ROBUSTNESS.md
+          cp docs/CHIRPS_V3_RNL_EVENT_LEAVE_ONE_SEASON_OUT.md site/CHIRPS_V3_RNL_EVENT_LEAVE_ONE_SEASON_OUT.md
           cp docs/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md site/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md
           mkdir -p site/assets/chirps_v3_rnl_daily_events
           cp outputs/reports/chirps_v3_rnl_daily_events/national_season_event_metrics.csv site/assets/chirps_v3_rnl_daily_events/
@@ -255,6 +264,8 @@ jobs:
           cp outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_robustness.csv site/assets/chirps_v3_rnl_daily_events/
           cp outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_trajectories.csv site/assets/chirps_v3_rnl_daily_events/
           cp outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_summary.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out_summary.csv site/assets/chirps_v3_rnl_daily_events/
           cp docs/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md site/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md
           cp docs/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md site/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md
           cp docs/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md site/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md
