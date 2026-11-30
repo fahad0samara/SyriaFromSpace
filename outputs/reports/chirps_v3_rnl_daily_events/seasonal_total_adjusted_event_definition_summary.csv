@@ -1,0 +1,21 @@
+configuration,definition_label,metric,metric_label,n_governorates,raw_positive,raw_negative,adjusted_positive,adjusted_negative,direction_retained,median_raw_slope,median_adjusted_slope,national_raw_slope,national_adjusted_slope
+t0p1_consecutive,">=0.1 mm/day, consecutive",event_count_area_weighted_mean,Event count,14,3,11,4,10,13,-1.347688158391548,-0.7531296152792569,-1.7742627212077728,-0.7535336105790101
+t0p1_consecutive,">=0.1 mm/day, consecutive",longest_dry_spell_days_area_weighted_mean,Longest dry spell,14,14,0,11,3,11,1.973401952143261,0.4598331408195543,4.059919387790432,2.118488113605441
+t0p1_consecutive,">=0.1 mm/day, consecutive",mean_event_duration_days_area_weighted_mean,Mean event duration,14,9,5,10,4,13,0.04425706759884407,0.13022192364912075,0.048894570604531735,0.12933410951991625
+t0p1_consecutive,">=0.1 mm/day, consecutive",top_event_share_season_pct_area_weighted_mean,Top-event share,14,13,1,13,1,14,3.0564332865405026,2.599349940634414,3.1826403274543624,2.3420498154690153
+t0p1_consecutive,">=0.1 mm/day, consecutive",wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,14,3,11,10,4,7,-1.5930134952131527,0.16851103475265733,-1.8069735340672168,0.28016241466418546
+t1_bridge1day,">=1 mm/day, one-day gap bridge",event_count_area_weighted_mean,Event count,14,4,10,5,9,13,-1.193008219597615,-0.38281710081499315,-1.3080383475309956,-0.37404483813078643
+t1_bridge1day,">=1 mm/day, one-day gap bridge",longest_dry_spell_days_area_weighted_mean,Longest dry spell,14,13,1,8,6,9,2.619620417091047,0.6509563853987068,4.8642575347790356,2.3296007351717503
+t1_bridge1day,">=1 mm/day, one-day gap bridge",mean_event_duration_days_area_weighted_mean,Mean event duration,14,2,12,7,7,9,-0.09557261249254688,0.013724575848716822,-0.05763278572452081,0.04077000090976403
+t1_bridge1day,">=1 mm/day, one-day gap bridge",top_event_share_season_pct_area_weighted_mean,Top-event share,14,13,1,13,1,14,2.7611724492389262,2.2687007642291492,2.955394396202731,2.131395519274601
+t1_bridge1day,">=1 mm/day, one-day gap bridge",wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,14,0,14,6,8,8,-1.2201146663180218,-0.04723224092521598,-1.5518808828074107,0.007186588583971207
+t1_consecutive,">=1 mm/day, consecutive (primary)",event_count_area_weighted_mean,Event count,14,2,12,3,11,13,-1.698614734767876,-0.7711770314403494,-1.9270798448597328,-0.5390767437284574
+t1_consecutive,">=1 mm/day, consecutive (primary)",longest_dry_spell_days_area_weighted_mean,Longest dry spell,14,13,1,8,6,9,2.619620417091047,0.6509563853987068,4.8642575347790356,2.3296007351717503
+t1_consecutive,">=1 mm/day, consecutive (primary)",mean_event_duration_days_area_weighted_mean,Mean event duration,14,9,5,11,3,12,0.00764962648541149,0.041652530165312424,0.011415847005885675,0.04841284965244784
+t1_consecutive,">=1 mm/day, consecutive (primary)",top_event_share_season_pct_area_weighted_mean,Top-event share,14,13,1,12,2,13,2.7223110220303974,2.305908759665596,3.0833430298812026,2.126730896289108
+t1_consecutive,">=1 mm/day, consecutive (primary)",wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,14,0,14,6,8,8,-1.2201146663180218,-0.04723224092521598,-1.5518808828074107,0.007186588583971207
+t5_consecutive,">=5 mm/day, consecutive",event_count_area_weighted_mean,Event count,14,0,14,1,13,13,-1.5071064876162965,-0.6908262908266866,-1.6220002965969518,-0.5639887325205948
+t5_consecutive,">=5 mm/day, consecutive",longest_dry_spell_days_area_weighted_mean,Longest dry spell,14,13,1,11,3,12,5.097482405408299,1.7403250410675257,7.55162639301421,3.2990689576592387
+t5_consecutive,">=5 mm/day, consecutive",mean_event_duration_days_area_weighted_mean,Mean event duration,14,9,5,9,5,14,0.0394444161681481,0.0665803866071445,0.04486434751050101,0.06088548241338098
+t5_consecutive,">=5 mm/day, consecutive",top_event_share_season_pct_area_weighted_mean,Top-event share,14,13,1,13,1,14,2.3179683164829203,1.907317844031921,2.8398705638617336,1.8699835067614667
+t5_consecutive,">=5 mm/day, consecutive",wet_day_frequency_pct_area_weighted_mean,Wet-day frequency,14,0,14,5,9,9,-0.9796304685814086,-0.048180375716202234,-0.8170478173025106,-0.057619914323303954
