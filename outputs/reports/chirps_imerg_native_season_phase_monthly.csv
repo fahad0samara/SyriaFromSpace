@@ -1,0 +1,31 @@
+season_phase,month,n_cells,metric,spearman_rho
+Early wet season (Oct-Nov),2002-10,1788,absolute_difference_mm,-0.19350971308201076
+Early wet season (Oct-Nov),2002-10,1788,relative_absolute_difference,-0.3279048072915947
+Early wet season (Oct-Nov),2002-11,1788,absolute_difference_mm,0.4435474044214483
+Early wet season (Oct-Nov),2002-11,1788,relative_absolute_difference,0.27129252433429935
+Early wet season (Oct-Nov),2018-10,1788,absolute_difference_mm,0.1287064016189518
+Early wet season (Oct-Nov),2018-10,1788,relative_absolute_difference,-0.3306241349033496
+Early wet season (Oct-Nov),2018-11,1788,absolute_difference_mm,0.3349299368226054
+Early wet season (Oct-Nov),2018-11,1788,relative_absolute_difference,-0.06536720605718134
+Core winter (Dec-Feb),2002-12,1788,absolute_difference_mm,0.5888192855523423
+Core winter (Dec-Feb),2002-12,1788,relative_absolute_difference,-0.08334025764313402
+Core winter (Dec-Feb),2003-01,1788,absolute_difference_mm,0.37782927980172104
+Core winter (Dec-Feb),2003-01,1788,relative_absolute_difference,-0.11751170543366009
+Core winter (Dec-Feb),2003-02,1788,absolute_difference_mm,0.5252936500124408
+Core winter (Dec-Feb),2003-02,1788,relative_absolute_difference,-0.49291000341446667
+Core winter (Dec-Feb),2012-12,1788,absolute_difference_mm,0.49483979539861983
+Core winter (Dec-Feb),2012-12,1788,relative_absolute_difference,-0.5305373359375385
+Core winter (Dec-Feb),2018-12,1788,absolute_difference_mm,0.42836100278899636
+Core winter (Dec-Feb),2018-12,1788,relative_absolute_difference,-0.03526112023538493
+Core winter (Dec-Feb),2019-01,1788,absolute_difference_mm,0.46975919071530015
+Core winter (Dec-Feb),2019-01,1788,relative_absolute_difference,-0.09345837547153596
+Core winter (Dec-Feb),2019-02,1788,absolute_difference_mm,-0.0026599901047917934
+Core winter (Dec-Feb),2019-02,1788,relative_absolute_difference,-0.20434470347777858
+Late wet season (Mar-Apr),2003-03,1788,absolute_difference_mm,0.28824236908705664
+Late wet season (Mar-Apr),2003-03,1788,relative_absolute_difference,0.1356393953395753
+Late wet season (Mar-Apr),2003-04,1788,absolute_difference_mm,-0.08155971629497548
+Late wet season (Mar-Apr),2003-04,1788,relative_absolute_difference,-0.4900881516642206
+Late wet season (Mar-Apr),2019-03,1788,absolute_difference_mm,0.49446937186776946
+Late wet season (Mar-Apr),2019-03,1788,relative_absolute_difference,-0.014079214427244847
+Late wet season (Mar-Apr),2019-04,1788,absolute_difference_mm,0.47233030549186156
+Late wet season (Mar-Apr),2019-04,1788,relative_absolute_difference,0.13505260746952405
