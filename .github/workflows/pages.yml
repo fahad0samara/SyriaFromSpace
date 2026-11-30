@@ -290,6 +290,7 @@ jobs:
           cp web/chirps-v3-rnl-landcover-event-ndvi-heatmap.png site/chirps-v3-rnl-landcover-event-ndvi-heatmap.png
           cp web/chirps-v3-rnl-spatial-ndvi-cell-correlations.png site/chirps-v3-rnl-spatial-ndvi-cell-correlations.png
           cp web/chirps-v3-rnl-spatial-ndvi-landcover-fixed-effects.png site/chirps-v3-rnl-spatial-ndvi-landcover-fixed-effects.png
+          mkdir -p site/assets/chirps_v3_rnl_daily_events
           cp docs/CHIRPS_V3_RNL_SPATIAL_EVENT_NDVI.md site/CHIRPS_V3_RNL_SPATIAL_EVENT_NDVI.md
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv site/assets/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_governorate_summary.csv site/assets/chirps_v3_rnl_daily_events/spatial_cellwise_governorate_summary.csv
