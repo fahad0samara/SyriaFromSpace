@@ -1,0 +1,217 @@
+omitted_season,intensity_control,disagreement_metric,partial_month_adjusted_rank_rho,months_retained
+2001-02,IMERG intensity,absolute difference,-0.00437241152130876,161
+2001-02,IMERG intensity,relative absolute difference,-0.015404089882837514,161
+2001-02,IMERG intensity,signed difference,-0.14149208101437372,161
+2001-02,CHIRPS intensity,absolute difference,0.18521718953052127,161
+2001-02,CHIRPS intensity,relative absolute difference,-0.03753143985283666,161
+2001-02,CHIRPS intensity,signed difference,-0.5520419314443962,161
+2001-02,symmetric mean intensity,absolute difference,0.010335797213981996,161
+2001-02,symmetric mean intensity,relative absolute difference,-0.05243513789332494,161
+2001-02,symmetric mean intensity,signed difference,-0.41863584486031485,161
+2002-03,IMERG intensity,absolute difference,-0.0024068989358894573,161
+2002-03,IMERG intensity,relative absolute difference,-0.010679097503771079,161
+2002-03,IMERG intensity,signed difference,-0.14439282881269386,161
+2002-03,CHIRPS intensity,absolute difference,0.18611912216183935,161
+2002-03,CHIRPS intensity,relative absolute difference,-0.0343474816630128,161
+2002-03,CHIRPS intensity,signed difference,-0.5550185851474047,161
+2002-03,symmetric mean intensity,absolute difference,0.013177009449009954,161
+2002-03,symmetric mean intensity,relative absolute difference,-0.048457204997828913,161
+2002-03,symmetric mean intensity,signed difference,-0.42171702545713574,161
+2003-04,IMERG intensity,absolute difference,-0.006590208466325794,161
+2003-04,IMERG intensity,relative absolute difference,-0.016324982410571676,161
+2003-04,IMERG intensity,signed difference,-0.14357586549306778,161
+2003-04,CHIRPS intensity,absolute difference,0.19388879131070363,161
+2003-04,CHIRPS intensity,relative absolute difference,-0.02719085078480544,161
+2003-04,CHIRPS intensity,signed difference,-0.552980675335544,161
+2003-04,symmetric mean intensity,absolute difference,0.016671392429623535,161
+2003-04,symmetric mean intensity,relative absolute difference,-0.04500866807253011,161
+2003-04,symmetric mean intensity,signed difference,-0.41779647402501086,161
+2004-05,IMERG intensity,absolute difference,0.0017500217802271885,161
+2004-05,IMERG intensity,relative absolute difference,-0.00967094620825264,161
+2004-05,IMERG intensity,signed difference,-0.14357766884234008,161
+2004-05,CHIRPS intensity,absolute difference,0.1931622965279179,161
+2004-05,CHIRPS intensity,relative absolute difference,-0.028529447860484478,161
+2004-05,CHIRPS intensity,signed difference,-0.5548830552026134,161
+2004-05,symmetric mean intensity,absolute difference,0.02033827667193604,161
+2004-05,symmetric mean intensity,relative absolute difference,-0.04301298439406586,161
+2004-05,symmetric mean intensity,signed difference,-0.41951650921354355,161
+2005-06,IMERG intensity,absolute difference,-0.006324252761788489,161
+2005-06,IMERG intensity,relative absolute difference,-0.01674470913124676,161
+2005-06,IMERG intensity,signed difference,-0.14506408599753512,161
+2005-06,CHIRPS intensity,absolute difference,0.18027582787940616,161
+2005-06,CHIRPS intensity,relative absolute difference,-0.04225202675116557,161
+2005-06,CHIRPS intensity,signed difference,-0.555477560042475,161
+2005-06,symmetric mean intensity,absolute difference,0.00799671944254751,161
+2005-06,symmetric mean intensity,relative absolute difference,-0.055060025633295824,161
+2005-06,symmetric mean intensity,signed difference,-0.4228452190633538,161
+2006-07,IMERG intensity,absolute difference,-0.004634914543195055,161
+2006-07,IMERG intensity,relative absolute difference,-0.016187470793394793,161
+2006-07,IMERG intensity,signed difference,-0.1439364652586468,161
+2006-07,CHIRPS intensity,absolute difference,0.18033406847755284,161
+2006-07,CHIRPS intensity,relative absolute difference,-0.04247787405818575,161
+2006-07,CHIRPS intensity,signed difference,-0.5539547126365181,161
+2006-07,symmetric mean intensity,absolute difference,0.008188881849228368,161
+2006-07,symmetric mean intensity,relative absolute difference,-0.0559045137136096,161
+2006-07,symmetric mean intensity,signed difference,-0.4210010855445134,161
+2007-08,IMERG intensity,absolute difference,0.0014470618356550815,161
+2007-08,IMERG intensity,relative absolute difference,-0.009744612613435406,161
+2007-08,IMERG intensity,signed difference,-0.1465086204596007,161
+2007-08,CHIRPS intensity,absolute difference,0.1860015564208354,161
+2007-08,CHIRPS intensity,relative absolute difference,-0.03471766346575295,161
+2007-08,CHIRPS intensity,signed difference,-0.5498741200715904,161
+2007-08,symmetric mean intensity,absolute difference,0.017379841830919562,161
+2007-08,symmetric mean intensity,relative absolute difference,-0.04799916777967633,161
+2007-08,symmetric mean intensity,signed difference,-0.4181945403728935,161
+2008-09,IMERG intensity,absolute difference,0.0020412674504008636,161
+2008-09,IMERG intensity,relative absolute difference,-0.009407942520473908,161
+2008-09,IMERG intensity,signed difference,-0.1468322308340624,161
+2008-09,CHIRPS intensity,absolute difference,0.18074458774124627,161
+2008-09,CHIRPS intensity,relative absolute difference,-0.03889542390908896,161
+2008-09,CHIRPS intensity,signed difference,-0.5491049995037438,161
+2008-09,symmetric mean intensity,absolute difference,0.014942320859463053,161
+2008-09,symmetric mean intensity,relative absolute difference,-0.049993433395278924,161
+2008-09,symmetric mean intensity,signed difference,-0.4186282842622852,161
+2009-10,IMERG intensity,absolute difference,-0.00019701173821394692,161
+2009-10,IMERG intensity,relative absolute difference,-0.01103714551097138,161
+2009-10,IMERG intensity,signed difference,-0.14544853870056626,161
+2009-10,CHIRPS intensity,absolute difference,0.1932982873390901,161
+2009-10,CHIRPS intensity,relative absolute difference,-0.028507904693552927,161
+2009-10,CHIRPS intensity,signed difference,-0.5521395994490437,161
+2009-10,symmetric mean intensity,absolute difference,0.019939282423759284,161
+2009-10,symmetric mean intensity,relative absolute difference,-0.04387907086277838,161
+2009-10,symmetric mean intensity,signed difference,-0.41919040878379527,161
+2010-11,IMERG intensity,absolute difference,-0.0012694578590695584,161
+2010-11,IMERG intensity,relative absolute difference,-0.00857022977994253,161
+2010-11,IMERG intensity,signed difference,-0.15136945966521148,161
+2010-11,CHIRPS intensity,absolute difference,0.1843587976026117,161
+2010-11,CHIRPS intensity,relative absolute difference,-0.03612170714481597,161
+2010-11,CHIRPS intensity,signed difference,-0.5537487736569543,161
+2010-11,symmetric mean intensity,absolute difference,0.013961739674751198,161
+2010-11,symmetric mean intensity,relative absolute difference,-0.04674468532093379,161
+2010-11,symmetric mean intensity,signed difference,-0.42220477782023214,161
+2011-12,IMERG intensity,absolute difference,-0.004797529582443603,161
+2011-12,IMERG intensity,relative absolute difference,-0.013896293063376098,161
+2011-12,IMERG intensity,signed difference,-0.14513803816939422,161
+2011-12,CHIRPS intensity,absolute difference,0.17569091232197842,161
+2011-12,CHIRPS intensity,relative absolute difference,-0.04224782673349453,161
+2011-12,CHIRPS intensity,signed difference,-0.5470932355534011,161
+2011-12,symmetric mean intensity,absolute difference,0.011346153218553076,161
+2011-12,symmetric mean intensity,relative absolute difference,-0.05196276238356119,161
+2011-12,symmetric mean intensity,signed difference,-0.41752056782561314,161
+2012-13,IMERG intensity,absolute difference,-0.00014352440569636663,161
+2012-13,IMERG intensity,relative absolute difference,-0.008239146692150411,161
+2012-13,IMERG intensity,signed difference,-0.15237793876203348,161
+2012-13,CHIRPS intensity,absolute difference,0.18745347930690687,161
+2012-13,CHIRPS intensity,relative absolute difference,-0.03256620098045618,161
+2012-13,CHIRPS intensity,signed difference,-0.5522494306758918,161
+2012-13,symmetric mean intensity,absolute difference,0.01843743578572856,161
+2012-13,symmetric mean intensity,relative absolute difference,-0.04496415781938285,161
+2012-13,symmetric mean intensity,signed difference,-0.4227548842589379,161
+2013-14,IMERG intensity,absolute difference,0.0038673021245275185,161
+2013-14,IMERG intensity,relative absolute difference,-0.004692557753843912,161
+2013-14,IMERG intensity,signed difference,-0.14446808276483478,161
+2013-14,CHIRPS intensity,absolute difference,0.18909161352771345,161
+2013-14,CHIRPS intensity,relative absolute difference,-0.031204719876515925,161
+2013-14,CHIRPS intensity,signed difference,-0.5530622393108316,161
+2013-14,symmetric mean intensity,absolute difference,0.018317007843795908,161
+2013-14,symmetric mean intensity,relative absolute difference,-0.043219320559537505,161
+2013-14,symmetric mean intensity,signed difference,-0.4191730549415057,161
+2014-15,IMERG intensity,absolute difference,-0.0028469425117944413,161
+2014-15,IMERG intensity,relative absolute difference,-0.015219974650416551,161
+2014-15,IMERG intensity,signed difference,-0.14489739314839276,161
+2014-15,CHIRPS intensity,absolute difference,0.17741871106062954,161
+2014-15,CHIRPS intensity,relative absolute difference,-0.04566456427662498,161
+2014-15,CHIRPS intensity,signed difference,-0.5512471619824701,161
+2014-15,symmetric mean intensity,absolute difference,0.006860170745118289,161
+2014-15,symmetric mean intensity,relative absolute difference,-0.05784606508445264,161
+2014-15,symmetric mean intensity,signed difference,-0.41978998968243286,161
+2015-16,IMERG intensity,absolute difference,-0.0033191300994964462,161
+2015-16,IMERG intensity,relative absolute difference,-0.013292342824569146,161
+2015-16,IMERG intensity,signed difference,-0.15281571873354485,161
+2015-16,CHIRPS intensity,absolute difference,0.18644650453603467,161
+2015-16,CHIRPS intensity,relative absolute difference,-0.03613654835023359,161
+2015-16,CHIRPS intensity,signed difference,-0.556010273317332,161
+2015-16,symmetric mean intensity,absolute difference,0.014403587986164762,161
+2015-16,symmetric mean intensity,relative absolute difference,-0.05030811550558843,161
+2015-16,symmetric mean intensity,signed difference,-0.42453451170124157,161
+2016-17,IMERG intensity,absolute difference,0.0024738504160280437,161
+2016-17,IMERG intensity,relative absolute difference,-0.010265344927305669,161
+2016-17,IMERG intensity,signed difference,-0.14198550721922024,161
+2016-17,CHIRPS intensity,absolute difference,0.19229974607391714,161
+2016-17,CHIRPS intensity,relative absolute difference,-0.026591727814939112,161
+2016-17,CHIRPS intensity,signed difference,-0.5479483661380238,161
+2016-17,symmetric mean intensity,absolute difference,0.02101798721901396,161
+2016-17,symmetric mean intensity,relative absolute difference,-0.04382509465656185,161
+2016-17,symmetric mean intensity,signed difference,-0.41455723769060365,161
+2017-18,IMERG intensity,absolute difference,0.0017582692796769674,161
+2017-18,IMERG intensity,relative absolute difference,-0.009994338257769598,161
+2017-18,IMERG intensity,signed difference,-0.1426703739129291,161
+2017-18,CHIRPS intensity,absolute difference,0.1993167810559276,161
+2017-18,CHIRPS intensity,relative absolute difference,-0.021653086949744493,161
+2017-18,CHIRPS intensity,signed difference,-0.5526490662529062,161
+2017-18,symmetric mean intensity,absolute difference,0.02731897094052895,161
+2017-18,symmetric mean intensity,relative absolute difference,-0.036133287155896525,161
+2017-18,symmetric mean intensity,signed difference,-0.41731239545017185,161
+2018-19,IMERG intensity,absolute difference,-0.002541620608144543,161
+2018-19,IMERG intensity,relative absolute difference,-0.012902845980844386,161
+2018-19,IMERG intensity,signed difference,-0.1497843122312793,161
+2018-19,CHIRPS intensity,absolute difference,0.18532916729015858,161
+2018-19,CHIRPS intensity,relative absolute difference,-0.03914607846746807,161
+2018-19,CHIRPS intensity,signed difference,-0.553431774951992,161
+2018-19,symmetric mean intensity,absolute difference,0.013329034071134135,161
+2018-19,symmetric mean intensity,relative absolute difference,-0.05182871770432829,161
+2018-19,symmetric mean intensity,signed difference,-0.42339862588258365,161
+2019-20,IMERG intensity,absolute difference,-0.0013456804109737244,161
+2019-20,IMERG intensity,relative absolute difference,-0.010255652923527335,161
+2019-20,IMERG intensity,signed difference,-0.15228358135828132,161
+2019-20,CHIRPS intensity,absolute difference,0.18160725651352647,161
+2019-20,CHIRPS intensity,relative absolute difference,-0.03740866240956891,161
+2019-20,CHIRPS intensity,signed difference,-0.5552983207168216,161
+2019-20,symmetric mean intensity,absolute difference,0.010560439310958254,161
+2019-20,symmetric mean intensity,relative absolute difference,-0.05125209541650854,161
+2019-20,symmetric mean intensity,signed difference,-0.4249612792968762,161
+2020-21,IMERG intensity,absolute difference,0.004950193132173676,161
+2020-21,IMERG intensity,relative absolute difference,-0.002458683315866206,161
+2020-21,IMERG intensity,signed difference,-0.14799841375807873,161
+2020-21,CHIRPS intensity,absolute difference,0.1913081985719421,161
+2020-21,CHIRPS intensity,relative absolute difference,-0.028851197461484106,161
+2020-21,CHIRPS intensity,signed difference,-0.5583629723625564,161
+2020-21,symmetric mean intensity,absolute difference,0.02030703312753368,161
+2020-21,symmetric mean intensity,relative absolute difference,-0.040053998291888486,161
+2020-21,symmetric mean intensity,signed difference,-0.425867960228962,161
+2021-22,IMERG intensity,absolute difference,0.002694289692824652,161
+2021-22,IMERG intensity,relative absolute difference,-0.008252729404001725,161
+2021-22,IMERG intensity,signed difference,-0.1472161514620642,161
+2021-22,CHIRPS intensity,absolute difference,0.1991032007071276,161
+2021-22,CHIRPS intensity,relative absolute difference,-0.018179936123657297,161
+2021-22,CHIRPS intensity,signed difference,-0.5545952770596246,161
+2021-22,symmetric mean intensity,absolute difference,0.027511613882338547,161
+2021-22,symmetric mean intensity,relative absolute difference,-0.035641502881028686,161
+2021-22,symmetric mean intensity,signed difference,-0.42090577288977427,161
+2022-23,IMERG intensity,absolute difference,-0.00313707748593416,161
+2022-23,IMERG intensity,relative absolute difference,-0.018404333136344563,161
+2022-23,IMERG intensity,signed difference,-0.1436497158482429,161
+2022-23,CHIRPS intensity,absolute difference,0.1835100711477995,161
+2022-23,CHIRPS intensity,relative absolute difference,-0.03911540320418975,161
+2022-23,CHIRPS intensity,signed difference,-0.5531117980954289,161
+2022-23,symmetric mean intensity,absolute difference,0.012745961182661303,161
+2022-23,symmetric mean intensity,relative absolute difference,-0.05400679388072909,161
+2022-23,symmetric mean intensity,signed difference,-0.41851960593629145,161
+2023-24,IMERG intensity,absolute difference,-0.0067693450401341585,161
+2023-24,IMERG intensity,relative absolute difference,-0.01749572150776403,161
+2023-24,IMERG intensity,signed difference,-0.1465487579485307,161
+2023-24,CHIRPS intensity,absolute difference,0.19121001333648188,161
+2023-24,CHIRPS intensity,relative absolute difference,-0.028114667803749775,161
+2023-24,CHIRPS intensity,signed difference,-0.5511085584647775,161
+2023-24,symmetric mean intensity,absolute difference,0.01680960408848799,161
+2023-24,symmetric mean intensity,relative absolute difference,-0.047134195687613956,161
+2023-24,symmetric mean intensity,signed difference,-0.4168284378800336,161
+2024-25,IMERG intensity,absolute difference,0.0055258058998941565,161
+2024-25,IMERG intensity,relative absolute difference,-0.006551509127005019,161
+2024-25,IMERG intensity,signed difference,-0.14544663170660405,161
+2024-25,CHIRPS intensity,absolute difference,0.18925908456292295,161
+2024-25,CHIRPS intensity,relative absolute difference,-0.02708526709524725,161
+2024-25,CHIRPS intensity,signed difference,-0.5538111697292323,161
+2024-25,symmetric mean intensity,absolute difference,0.022250052800785253,161
+2024-25,symmetric mean intensity,relative absolute difference,-0.039468508828212366,161
+2024-25,symmetric mean intensity,signed difference,-0.4179384205584834,161

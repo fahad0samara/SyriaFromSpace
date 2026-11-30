@@ -1,0 +1,19 @@
+phase,n_months,intensity_control,disagreement_metric,partial_month_adjusted_rank_rho
+early wet season,48,IMERG intensity,absolute difference,0.004477160453331792
+early wet season,48,IMERG intensity,relative absolute difference,-0.03725361011555358
+early wet season,48,CHIRPS intensity,absolute difference,0.2631907634213538
+early wet season,48,CHIRPS intensity,relative absolute difference,0.053394164626317984
+early wet season,48,symmetric mean intensity,absolute difference,0.033859497206224054
+early wet season,48,symmetric mean intensity,relative absolute difference,-0.03589953507560574
+core winter,72,IMERG intensity,absolute difference,0.017543139597064113
+core winter,72,IMERG intensity,relative absolute difference,0.02055361400351752
+core winter,72,CHIRPS intensity,absolute difference,0.24436771934203197
+core winter,72,CHIRPS intensity,relative absolute difference,0.01863685783929627
+core winter,72,symmetric mean intensity,absolute difference,0.09421643302560559
+core winter,72,symmetric mean intensity,relative absolute difference,0.02174479221280633
+late wet season,48,IMERG intensity,absolute difference,-0.027352473979835704
+late wet season,48,IMERG intensity,relative absolute difference,-0.01810932258327212
+late wet season,48,CHIRPS intensity,absolute difference,0.024544675805038222
+late wet season,48,CHIRPS intensity,relative absolute difference,-0.18248943259393044
+late wet season,48,symmetric mean intensity,absolute difference,-0.1126360744225233
+late wet season,48,symmetric mean intensity,relative absolute difference,-0.1534216192518333

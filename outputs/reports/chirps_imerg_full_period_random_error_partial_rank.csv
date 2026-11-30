@@ -1,0 +1,10 @@
+intensity_control,disagreement_metric,raw_month_adjusted_rank_rho,partial_month_adjusted_rank_rho,n_months,n_cells_per_month,n_cell_months
+IMERG intensity,absolute difference,0.2942830067616498,-0.000994041220521347,168,1788,300384
+IMERG intensity,relative absolute difference,-0.1481587680843996,-0.011484859618703092,168,1788,300384
+IMERG intensity,signed difference,-0.3303409124038804,-0.14623309594883394,168,1788,300384
+CHIRPS intensity,absolute difference,0.2942830067616498,0.18717092916785377,168,1788,300384
+CHIRPS intensity,relative absolute difference,-0.1481587680843996,-0.03356055134459065,168,1788,300384
+CHIRPS intensity,signed difference,-0.3303409124038804,-0.5528813082256072,168,1788,300384
+symmetric mean intensity,absolute difference,0.2942830067616498,0.016004192978648846,168,1788,300384
+symmetric mean intensity,relative absolute difference,-0.1481587680843996,-0.047358760246576564,168,1788,300384
+symmetric mean intensity,signed difference,-0.3303409124038804,-0.42016098208289376,168,1788,300384
