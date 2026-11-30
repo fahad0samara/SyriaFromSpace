@@ -64,6 +64,13 @@ on:
       - 'outputs/reports/chirps_imerg_macroregion_ratio_trends.csv'
       - 'web/chirps-imerg-governorate-ratio-trends.png'
       - 'web/chirps-imerg-macroregion-ratio-timeseries.png'
+      - 'src/analyze_chirps_imerg_mean_intensity_signed_disagreement.py'
+      - 'tests/test_chirps_imerg_mean_intensity_signed_disagreement.py'
+      - 'docs/CHIRPS_IMERG_MEAN_INTENSITY_SIGNED_DISAGREEMENT.md'
+      - 'outputs/reports/chirps_imerg_native_mean_intensity_signed_disagreement.csv'
+      - 'outputs/reports/chirps_imerg_native_mean_intensity_spatial_bootstrap.csv'
+      - 'outputs/reports/chirps_imerg_native_mean_intensity_bootstrap_intervals.csv'
+      - 'web/chirps-imerg-intensity-signed-difference.png'
       - 'outputs/reports/chirps_imerg_full_period_random_error_partial_rank.csv'
       - 'outputs/reports/chirps_imerg_full_period_random_error_spatial_bootstrap.csv'
       - 'outputs/reports/chirps_imerg_full_period_random_error_phase_sensitivity.csv'
@@ -147,6 +154,7 @@ jobs:
           cp web/chirps-imerg-macroregion-period-stability.png site/chirps-imerg-macroregion-period-stability.png
           cp web/chirps-imerg-governorate-ratio-trends.png site/chirps-imerg-governorate-ratio-trends.png
           cp web/chirps-imerg-macroregion-ratio-timeseries.png site/chirps-imerg-macroregion-ratio-timeseries.png
+          cp web/chirps-imerg-intensity-signed-difference.png site/chirps-imerg-intensity-signed-difference.png
           cp web/chirps-imerg-native-event-concordance.png site/chirps-imerg-native-event-concordance.png
           cp web/chirps-imerg-native-diagnostics.png site/chirps-imerg-native-diagnostics.png
           cp web/chirps-imerg-native-intensity-control.png site/chirps-imerg-native-intensity-control.png
@@ -189,6 +197,7 @@ jobs:
           cp docs/CHIRPS_IMERG_FULL_PERIOD_GOVERNORATE_AREA_WEIGHTED.md site/CHIRPS_IMERG_FULL_PERIOD_GOVERNORATE_AREA_WEIGHTED.md
           cp docs/CHIRPS_IMERG_PERIOD_STABILITY.md site/CHIRPS_IMERG_PERIOD_STABILITY.md
           cp docs/CHIRPS_IMERG_RATIO_TRENDS.md site/CHIRPS_IMERG_RATIO_TRENDS.md
+          cp docs/CHIRPS_IMERG_MEAN_INTENSITY_SIGNED_DISAGREEMENT.md site/CHIRPS_IMERG_MEAN_INTENSITY_SIGNED_DISAGREEMENT.md
           cp docs/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md site/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md
           cp docs/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md site/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md
           cp docs/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md site/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md

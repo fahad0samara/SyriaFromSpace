@@ -1,0 +1,26 @@
+﻿import pandas as pd,numpy as np
+from pathlib import Path
+import matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt
+p=Path('outputs/reports/chirps_imerg_native_0p1deg_matched_panel.csv'); d=pd.read_csv(p); out=Path('outputs/reports'); docs=Path('docs'); web=Path('web')
+d['mean_intensity']=(d.chirps_native_0p1_mm+d.imerg_native_0p1_mm)/2; d['signed_difference']=d.chirps_native_0p1_mm-d.imerg_native_0p1_mm; d['absolute_difference']=d.signed_difference.abs(); d['ratio']=d.chirps_native_0p1_mm/(d.imerg_native_0p1_mm+1e-6)
+d['intensity_bin']=pd.cut(d.mean_intensity,[0,25,50,100,200,np.inf],labels=['0-25','25-50','50-100','100-200','200+'],include_lowest=True)
+summary=d.groupby('intensity_bin',observed=True).agg(n=('month','size'),median_mean_intensity=('mean_intensity','median'),median_signed_difference=('signed_difference','median'),median_absolute_difference=('absolute_difference','median'),median_ratio=('ratio','median'),chirps_higher_share=('signed_difference',lambda x:(x>0).mean())).reset_index(); summary.to_csv(out/'chirps_imerg_native_mean_intensity_signed_disagreement.csv',index=False)
+rng=np.random.default_rng(20261130); draws=[]
+for width in [0.5,1.0]:
+ d['block']=np.floor(d.lon/width).astype(str)+'_'+np.floor(d.lat/width).astype(str); blockids=d.block.unique()
+ for label in d.intensity_bin.cat.categories:
+  x=d[d.intensity_bin==label]; groups={b:g for b,g in x.groupby('block')}; avail=list(groups)
+  for k in range(150):
+   sel=rng.choice(avail,size=len(avail),replace=True); sampled=pd.concat([groups[b] for b in sel],ignore_index=True)
+   draws.append({'width':width,'bin':str(label),'draw':k,'median_signed_difference':sampled.signed_difference.median(),'median_absolute_difference':sampled.absolute_difference.median(),'median_ratio':sampled.ratio.median(),'positive_share':(sampled.signed_difference>0).mean()})
+boot=pd.DataFrame(draws); boot.to_csv(out/'chirps_imerg_native_mean_intensity_spatial_bootstrap.csv',index=False)
+ci=boot.groupby(['width','bin']).agg(signed_lo=('median_signed_difference',lambda x:x.quantile(.025)),signed_hi=('median_signed_difference',lambda x:x.quantile(.975)),abs_lo=('median_absolute_difference',lambda x:x.quantile(.025)),abs_hi=('median_absolute_difference',lambda x:x.quantile(.975)),ratio_lo=('median_ratio',lambda x:x.quantile(.025)),ratio_hi=('median_ratio',lambda x:x.quantile(.975)),share_lo=('positive_share',lambda x:x.quantile(.025)),share_hi=('positive_share',lambda x:x.quantile(.975))).reset_index(); ci.to_csv(out/'chirps_imerg_native_mean_intensity_bootstrap_intervals.csv',index=False)
+fig,ax=plt.subplots(figsize=(9,5)); ax.plot(summary.intensity_bin.astype(str),summary.median_signed_difference,marker='o'); ax.axhline(0,color='black',linestyle='--'); ax.set_xlabel('Mean CHIRPS-IMERG intensity (mm/month)'); ax.set_ylabel('Median signed difference (CHIRPS - IMERG)'); ax.set_title('Signed disagreement by mean precipitation intensity'); fig.tight_layout(); fig.savefig(web/'chirps-imerg-intensity-signed-difference.png',dpi=180); plt.close(fig)
+lines=['# Signed CHIRPS–IMERG disagreement by mean precipitation intensity','','## Design','','The 15 selected months on the native 0.1-degree IMERG grid (1,788 cells per month) are stratified by the arithmetic mean of CHIRPS and IMERG monthly amounts. Signed difference is CHIRPS minus IMERG. This avoids assigning strata exclusively from one product but conditions on a constructed quantity involving both estimates. The selected-month design remains selection-conditioned and cannot establish either product as truth. Geographic block bootstrap resamples 0.5- and 1-degree blocks; 150 draws per bin and block scale.','', '## Point summaries','','| Intensity bin (mm/month) | n | Median signed difference | Median absolute difference | Median ratio | CHIRPS higher share |','|---|---:|---:|---:|---:|---:|']
+for _,r in summary.iterrows(): lines.append(f"| {r.intensity_bin} | {r.n} | {r.median_signed_difference:.2f} | {r.median_absolute_difference:.2f} | {r.median_ratio:.3f} | {r.chirps_higher_share:.1%} |")
+lines+=['','## Spatial block sensitivity','','Intervals are percentile ranges of bootstrap medians, not independent-cell confidence intervals or validation uncertainty.','']
+for width in [0.5,1.0]:
+ lines += [f'### {width}-degree blocks','', '| Bin | Signed median 95% range | Absolute median range | Ratio median range | Share CHIRPS higher |','|---|---:|---:|---:|---:|']
+ for _,r in ci[ci.width==width].iterrows(): lines.append(f"| {r.bin} | {r.signed_lo:.2f} to {r.signed_hi:.2f} | {r.abs_lo:.2f} to {r.abs_hi:.2f} | {r.ratio_lo:.3f} to {r.ratio_hi:.3f} | {r.share_lo:.1%} to {r.share_hi:.1%} |")
+lines+=['','## Figure','','![Signed differences by precipitation intensity](../web/chirps-imerg-intensity-signed-difference.png)','','## Limitations','','- The 15 months were selected, not a continuous full record.','- Spatial dependence, selected extreme episodes, and overlapping product inputs may affect patterns.','- Both products are estimates; no ground truth is supplied.','- Mean intensity strata are descriptive and mathematically include both products.']
+(docs/'CHIRPS_IMERG_MEAN_INTENSITY_SIGNED_DISAGREEMENT.md').write_text('\n'.join(lines),encoding='utf-8'); print(summary.to_string(index=False)); print(ci.to_string(index=False))
