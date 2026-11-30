@@ -1,0 +1,11 @@
+metric_a,metric_b,spearman_rho,p_unadjusted,n_governorates
+event_count,longest_dry_spell,-0.7406593406593407,0.002445197640446023,14
+event_count,top_event_share,-0.4593406593406593,0.09846837616829024,14
+event_count,wet_day_frequency,0.8109890109890111,0.0004322100649076796,14
+event_count,mean_event_duration,-0.7714285714285714,0.0012326572868001857,14
+longest_dry_spell,top_event_share,0.5780219780219781,0.030383014145237,14
+longest_dry_spell,wet_day_frequency,-0.4769230769230769,0.0846484341946867,14
+longest_dry_spell,mean_event_duration,0.6527472527472528,0.011384573997954192,14
+top_event_share,wet_day_frequency,-0.3010989010989011,0.2955144656072167,14
+top_event_share,mean_event_duration,0.7010989010989012,0.005211861769946944,14
+wet_day_frequency,mean_event_duration,-0.5076923076923077,0.06383915813376863,14
