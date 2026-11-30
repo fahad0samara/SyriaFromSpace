@@ -25,6 +25,10 @@ on:
       - 'docs/CHIRPS_IMERG_SPATIAL_REGION_DIAGNOSTICS.md'
       - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_ROBUSTNESS.md'
       - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_SPATIAL_BOOTSTRAP.md'
+      - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_CELL_CONTRIBUTIONS.md'
+      - 'src/analyze_chirps_imerg_north_governorate_cell_contributions.py'
+      - 'web/chirps-imerg-north-governorate-cell-contributions.png'
+      - 'web/chirps-imerg-north-governorate-terrain-influence.png'
       - 'src/analyze_chirps_imerg_north_governorate_spatial_bootstrap.py'
       - 'web/chirps-imerg-north-governorate-spatial-bootstrap.png'
       - 'web/chirps-imerg-north-governorate-pairwise.png'
@@ -94,6 +98,8 @@ jobs:
           cp web/chirps-imerg-north-leave-one-out.png site/chirps-imerg-north-leave-one-out.png
           cp web/chirps-imerg-north-governorate-spatial-bootstrap.png site/chirps-imerg-north-governorate-spatial-bootstrap.png
           cp web/chirps-imerg-north-governorate-pairwise.png site/chirps-imerg-north-governorate-pairwise.png
+          cp web/chirps-imerg-north-governorate-cell-contributions.png site/chirps-imerg-north-governorate-cell-contributions.png
+          cp web/chirps-imerg-north-governorate-terrain-influence.png site/chirps-imerg-north-governorate-terrain-influence.png
           cp web/chirps-imerg-terrain-stratification.png site/chirps-imerg-terrain-stratification.png
           cp web/climate-intelligence.html site/climate-intelligence.html
           cp web/atlas.html site/atlas.html
@@ -121,6 +127,7 @@ jobs:
           cp docs/CHIRPS_IMERG_SPATIAL_REGION_DIAGNOSTICS.md site/CHIRPS_IMERG_SPATIAL_REGION_DIAGNOSTICS.md
           cp docs/CHIRPS_IMERG_NORTH_GOVERNORATE_ROBUSTNESS.md site/CHIRPS_IMERG_NORTH_GOVERNORATE_ROBUSTNESS.md
           cp docs/CHIRPS_IMERG_NORTH_GOVERNORATE_SPATIAL_BOOTSTRAP.md site/CHIRPS_IMERG_NORTH_GOVERNORATE_SPATIAL_BOOTSTRAP.md
+          cp docs/CHIRPS_IMERG_NORTH_GOVERNORATE_CELL_CONTRIBUTIONS.md site/CHIRPS_IMERG_NORTH_GOVERNORATE_CELL_CONTRIBUTIONS.md
           cp docs/MODIS_LST_FULL_PERIOD_AUDIT.md site/MODIS_LST_FULL_PERIOD_AUDIT.md
           cp docs/MODIS_LST_SPATIAL_ATLAS.md site/MODIS_LST_SPATIAL_ATLAS.md
           cp docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md site/MODIS_LST_CLIMATE_ASSOCIATIONS.md
