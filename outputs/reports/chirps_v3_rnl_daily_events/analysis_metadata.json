@@ -1,0 +1,20 @@
+{
+  "product": "CHIRPS v3.0 daily RNL final",
+  "period": "2001-10-01 to 2025-04-30",
+  "seasons": 24,
+  "days": 5094,
+  "cells": 7428,
+  "thresholds_mm_day": [
+    0.1,
+    1.0,
+    5.0
+  ],
+  "gap_bridge_sensitivity": "one-day bridge only at 1.0 mm/day",
+  "event_definition": "A wet day is precipitation >= threshold. Events are consecutive wet-day runs; bridge sensitivity joins two wet runs separated by exactly one sub-threshold day. Event amount sums all daily precipitation between event start and end.",
+  "caveat": "RNL daily timing is ERA5-driven disaggregation of pentadal CHIRPS v3 totals, not independent daily gauge observation or daily gauge validation. Season boundaries censor events and dry spells. Cell summaries are descriptive; governorate and national summaries use cosine-latitude cell-area proxy weights and are not uncertainty estimates.",
+  "governorate_join": "OCHA/HDX Syria COD-AB ADM1 point-in-polygon join of cell centres; one unique governorate per cell required.",
+  "rows": {
+    "cell_season": 713088,
+    "events": 11392849
+  }
+}

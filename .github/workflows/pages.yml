@@ -71,6 +71,18 @@ on:
       - 'outputs/reports/chirps_imerg_native_mean_intensity_spatial_bootstrap.csv'
       - 'outputs/reports/chirps_imerg_native_mean_intensity_bootstrap_intervals.csv'
       - 'web/chirps-imerg-intensity-signed-difference.png'
+      - 'src/analyze_chirps_v3_rnl_daily_events.py'
+      - 'src/plot_chirps_v3_rnl_daily_events.py'
+      - 'tests/test_chirps_v3_rnl_daily_events.py'
+      - 'docs/CHIRPS_V3_RNL_DAILY_EVENT_ANALYSIS.md'
+      - 'docs/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/national_season_event_metrics.csv'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/governorate_season_event_metrics.csv'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/governorate_event_profile_medians.csv'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/analysis_metadata.json'
+      - 'web/chirps-v3-rnl-daily-event-trends.png'
+      - 'web/chirps-v3-rnl-governorate-event-profile.png'
+      - 'web/chirps-v3-rnl-threshold-sensitivity.png'
       - 'outputs/reports/chirps_imerg_full_period_random_error_partial_rank.csv'
       - 'outputs/reports/chirps_imerg_full_period_random_error_spatial_bootstrap.csv'
       - 'outputs/reports/chirps_imerg_full_period_random_error_phase_sensitivity.csv'
@@ -155,6 +167,9 @@ jobs:
           cp web/chirps-imerg-governorate-ratio-trends.png site/chirps-imerg-governorate-ratio-trends.png
           cp web/chirps-imerg-macroregion-ratio-timeseries.png site/chirps-imerg-macroregion-ratio-timeseries.png
           cp web/chirps-imerg-intensity-signed-difference.png site/chirps-imerg-intensity-signed-difference.png
+          cp web/chirps-v3-rnl-daily-event-trends.png site/chirps-v3-rnl-daily-event-trends.png
+          cp web/chirps-v3-rnl-governorate-event-profile.png site/chirps-v3-rnl-governorate-event-profile.png
+          cp web/chirps-v3-rnl-threshold-sensitivity.png site/chirps-v3-rnl-threshold-sensitivity.png
           cp web/chirps-imerg-native-event-concordance.png site/chirps-imerg-native-event-concordance.png
           cp web/chirps-imerg-native-diagnostics.png site/chirps-imerg-native-diagnostics.png
           cp web/chirps-imerg-native-intensity-control.png site/chirps-imerg-native-intensity-control.png
@@ -198,6 +213,13 @@ jobs:
           cp docs/CHIRPS_IMERG_PERIOD_STABILITY.md site/CHIRPS_IMERG_PERIOD_STABILITY.md
           cp docs/CHIRPS_IMERG_RATIO_TRENDS.md site/CHIRPS_IMERG_RATIO_TRENDS.md
           cp docs/CHIRPS_IMERG_MEAN_INTENSITY_SIGNED_DISAGREEMENT.md site/CHIRPS_IMERG_MEAN_INTENSITY_SIGNED_DISAGREEMENT.md
+          cp docs/CHIRPS_V3_RNL_DAILY_EVENT_ANALYSIS.md site/CHIRPS_V3_RNL_DAILY_EVENT_ANALYSIS.md
+          cp docs/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md site/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md
+          mkdir -p site/assets/chirps_v3_rnl_daily_events
+          cp outputs/reports/chirps_v3_rnl_daily_events/national_season_event_metrics.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/governorate_season_event_metrics.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/governorate_event_profile_medians.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/analysis_metadata.json site/assets/chirps_v3_rnl_daily_events/
           cp docs/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md site/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md
           cp docs/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md site/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md
           cp docs/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md site/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md

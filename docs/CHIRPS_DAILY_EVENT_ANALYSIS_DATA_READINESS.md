@@ -56,3 +56,13 @@ The preferred source is now the CHIRPS v3 daily RNL final product, not the incom
 - WFP / Source Cooperative STAC GeoParquet index: https://data.source.coop/wfp/chirps-rnl-daily/collection.geoparquet
 - CHC data downloader and polite-access guidance: https://github.com/chc-ucsb/chc-data-download
 
+
+## Completed daily extraction and event analysis (2026-11-30)
+
+- Full extraction completed: 5,094/5,094 dates, 7,428 valid Syria ADM0 cells per day, zero partial or failed dates. The array is `(5094, 7428)` float32; 37,838,232 cell-days; zero nodata, non-finite, or negative values.
+- Date axis is unique and strictly chronological from 2001-10-01 through 2025-04-30. All 24 wet seasons contain 212 or 213 days.
+- Daily event metrics were computed at >=0.1, >=1, and >=5 mm/day, with an additional >=1 mm/day one-day-gap bridge sensitivity.
+- Cell-season metrics: 713,088 rows; governorate-season metrics: 1,344 rows; national-season metrics: 96 rows; event catalogue: 11,392,849 rows.
+- Event catalogue validation matched all 96 season/configuration event counts to cell-summary totals and found zero violations in duration arithmetic, wet-day counts, bridge-day arithmetic, precipitation amount/peak consistency, seasonal date bounds, or event-share bounds.
+- The full methods, results and limitations are documented in `docs/CHIRPS_V3_RNL_DAILY_EVENT_ANALYSIS.md`. The large daily array and full event catalogue remain local and are not intended for GitHub source control.
+- Daily RNL is ERA5-driven disaggregation of pentadal CHIRPS v3 totals. Daily timing/intensity is derived, not independent daily gauge observation or daily gauge validation. No causal hydrological claims are supported.
