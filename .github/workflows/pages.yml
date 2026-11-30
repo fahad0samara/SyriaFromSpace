@@ -1,4 +1,4 @@
-﻿name: Deploy portfolio site
+name: Deploy portfolio site
           cp outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv site/assets/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv site/assets/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv
 on:
@@ -185,6 +185,12 @@ on:
       - 'web/chirps-imerg-native-intensity-control.png'
       - 'src/analyze_chirps_imerg_native_diagnostics.py'
       - 'web/spatial-clusters.html'
+      - 'web/rainfall-event-atlas.html'
+      - 'web/syria-rainfall-event-atlas-map.png'
+      - 'web/Syria_Rainfall_Event_Regime_Atlas_2001-2025.pdf'
+      - 'web/atlas.html'
+      - 'src/build_syria_rainfall_event_atlas.py'
+      - 'tests/test_syria_rainfall_event_atlas.py'
       - 'web/chirps-imerg-native-diagnostics.png'
       - 'src/build_climate_intelligence_data.py'
       - '.github/workflows/pages.yml'
@@ -260,6 +266,9 @@ jobs:
           cp web/chirps-imerg-terrain-stratification.png site/chirps-imerg-terrain-stratification.png
           cp web/climate-intelligence.html site/climate-intelligence.html
           cp web/atlas.html site/atlas.html
+          cp web/rainfall-event-atlas.html site/rainfall-event-atlas.html
+          cp web/syria-rainfall-event-atlas-map.png site/syria-rainfall-event-atlas-map.png
+          cp web/Syria_Rainfall_Event_Regime_Atlas_2001-2025.pdf site/Syria_Rainfall_Event_Regime_Atlas_2001-2025.pdf
           cp web/atlas-interactive.html site/atlas-interactive.html
           cp web/winter-story.html site/winter-story.html
           cp web/drought-watch.html site/drought-watch.html
