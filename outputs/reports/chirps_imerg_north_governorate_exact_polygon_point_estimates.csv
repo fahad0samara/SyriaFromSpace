@@ -1,0 +1,17 @@
+episode,governorate,metric,n_cells,n_cell_months,partial_rank_correlation
+2002-03,Al-Hasakeh,absolute_difference_mm,217,1519,0.05674288901166344
+2002-03,Al-Hasakeh,relative_absolute_difference,217,1519,0.05907979579673145
+2002-03,Aleppo,absolute_difference_mm,190,1330,0.15451955038215573
+2002-03,Aleppo,relative_absolute_difference,190,1330,0.16819800273979546
+2002-03,Ar-Raqqa,absolute_difference_mm,177,1239,0.1352329336687557
+2002-03,Ar-Raqqa,relative_absolute_difference,177,1239,0.12673963843451094
+2002-03,Deir-ez-Zor,absolute_difference_mm,244,1708,0.26592522731429097
+2002-03,Deir-ez-Zor,relative_absolute_difference,244,1708,0.26574906886671645
+2018-19,Al-Hasakeh,absolute_difference_mm,217,1519,0.03357314123820917
+2018-19,Al-Hasakeh,relative_absolute_difference,217,1519,0.02938918008027676
+2018-19,Aleppo,absolute_difference_mm,190,1330,0.23804555002414307
+2018-19,Aleppo,relative_absolute_difference,190,1330,0.24499000843562013
+2018-19,Ar-Raqqa,absolute_difference_mm,177,1239,0.10184877443918305
+2018-19,Ar-Raqqa,relative_absolute_difference,177,1239,0.1206453571240808
+2018-19,Deir-ez-Zor,absolute_difference_mm,244,1708,-0.0228050469531196
+2018-19,Deir-ez-Zor,relative_absolute_difference,244,1708,-0.012012611107372189
