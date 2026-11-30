@@ -1,0 +1,1704 @@
+{
+  "dataset": "GPM IMERG Final Precipitation L3 1 month 0.1 degree V07B",
+  "dataset_doi": "10.5067/GPM/IMERG/3B-MONTH/07",
+  "archive": "NSF NCAR Geoscience Data Exchange (GDEX), dataset d736000",
+  "archive_doi": "10.5065/KRNV-Y644",
+  "access_method": "Open Science Data Federation HTTPS",
+  "retrieval_date": "2026-11-30",
+  "requested_period": {
+    "start": "2001-10",
+    "end": "2025-04",
+    "expected_months": 168,
+    "months": [
+      "2001-10",
+      "2001-11",
+      "2001-12",
+      "2002-01",
+      "2002-02",
+      "2002-03",
+      "2002-04",
+      "2002-10",
+      "2002-11",
+      "2002-12",
+      "2003-01",
+      "2003-02",
+      "2003-03",
+      "2003-04",
+      "2003-10",
+      "2003-11",
+      "2003-12",
+      "2004-01",
+      "2004-02",
+      "2004-03",
+      "2004-04",
+      "2004-10",
+      "2004-11",
+      "2004-12",
+      "2005-01",
+      "2005-02",
+      "2005-03",
+      "2005-04",
+      "2005-10",
+      "2005-11",
+      "2005-12",
+      "2006-01",
+      "2006-02",
+      "2006-03",
+      "2006-04",
+      "2006-10",
+      "2006-11",
+      "2006-12",
+      "2007-01",
+      "2007-02",
+      "2007-03",
+      "2007-04",
+      "2007-10",
+      "2007-11",
+      "2007-12",
+      "2008-01",
+      "2008-02",
+      "2008-03",
+      "2008-04",
+      "2008-10",
+      "2008-11",
+      "2008-12",
+      "2009-01",
+      "2009-02",
+      "2009-03",
+      "2009-04",
+      "2009-10",
+      "2009-11",
+      "2009-12",
+      "2010-01",
+      "2010-02",
+      "2010-03",
+      "2010-04",
+      "2010-10",
+      "2010-11",
+      "2010-12",
+      "2011-01",
+      "2011-02",
+      "2011-03",
+      "2011-04",
+      "2011-10",
+      "2011-11",
+      "2011-12",
+      "2012-01",
+      "2012-02",
+      "2012-03",
+      "2012-04",
+      "2012-10",
+      "2012-11",
+      "2012-12",
+      "2013-01",
+      "2013-02",
+      "2013-03",
+      "2013-04",
+      "2013-10",
+      "2013-11",
+      "2013-12",
+      "2014-01",
+      "2014-02",
+      "2014-03",
+      "2014-04",
+      "2014-10",
+      "2014-11",
+      "2014-12",
+      "2015-01",
+      "2015-02",
+      "2015-03",
+      "2015-04",
+      "2015-10",
+      "2015-11",
+      "2015-12",
+      "2016-01",
+      "2016-02",
+      "2016-03",
+      "2016-04",
+      "2016-10",
+      "2016-11",
+      "2016-12",
+      "2017-01",
+      "2017-02",
+      "2017-03",
+      "2017-04",
+      "2017-10",
+      "2017-11",
+      "2017-12",
+      "2018-01",
+      "2018-02",
+      "2018-03",
+      "2018-04",
+      "2018-10",
+      "2018-11",
+      "2018-12",
+      "2019-01",
+      "2019-02",
+      "2019-03",
+      "2019-04",
+      "2019-10",
+      "2019-11",
+      "2019-12",
+      "2020-01",
+      "2020-02",
+      "2020-03",
+      "2020-04",
+      "2020-10",
+      "2020-11",
+      "2020-12",
+      "2021-01",
+      "2021-02",
+      "2021-03",
+      "2021-04",
+      "2021-10",
+      "2021-11",
+      "2021-12",
+      "2022-01",
+      "2022-02",
+      "2022-03",
+      "2022-04",
+      "2022-10",
+      "2022-11",
+      "2022-12",
+      "2023-01",
+      "2023-02",
+      "2023-03",
+      "2023-04",
+      "2023-10",
+      "2023-11",
+      "2023-12",
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04"
+    ],
+    "selection_rule": "exactly the months for which local CHIRPS monthly rasters exist"
+  },
+  "variable": "Grid/precipitation",
+  "native_units": "mm/hr",
+  "monthly_conversion": "mean rate x exact number of hours in Gregorian calendar month",
+  "grid_dimensions": "time, lon, lat; 3600 x 1800 at 0.1 degree",
+  "files": [
+    {
+      "year": 2001,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2001-10_V07B.HDF5",
+      "size_bytes": 18425440,
+      "sha256": "223c990af495e6cf87449169bf6a3f1d7b24eb65932f9d92cfa0853f40f4ca95",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2001/3B-MO.MS.MRG.3IMERG.20011001-S000000-E235959.10.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2001,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2001-11_V07B.HDF5",
+      "size_bytes": 18661456,
+      "sha256": "7522283ae959a924b4d96e98665b62f43147c4fb165095459776921f4945d64f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2001/3B-MO.MS.MRG.3IMERG.20011101-S000000-E235959.11.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2001,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2001-12_V07B.HDF5",
+      "size_bytes": 18635252,
+      "sha256": "4e8120f750a5c381ad7dc501ea7c613b8437829f3334c53b1154cccbb2f041e5",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2001/3B-MO.MS.MRG.3IMERG.20011201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2002,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2002-01_V07B.HDF5",
+      "size_bytes": 17919426,
+      "sha256": "83b3370c6f3b376724a86366923c3638a6c1bc32b0ac345ce01a9ca8c462520d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2002/3B-MO.MS.MRG.3IMERG.20020101-S000000-E235959.01.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2002,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2002-02_V07B.HDF5",
+      "size_bytes": 18044561,
+      "sha256": "b57bdfa94df742bf2b79e0d5a4ac4789c51ff49559a852c651c9e599bbcb39a4",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2002/3B-MO.MS.MRG.3IMERG.20020201-S000000-E235959.02.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2002,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2002-03_V07B.HDF5",
+      "size_bytes": 18735932,
+      "sha256": "896c182fccab8d801900407e7fc2b5e080eefe635a3bdf765c0678e8d2516341",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2002/3B-MO.MS.MRG.3IMERG.20020301-S000000-E235959.03.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2002,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2002-04_V07B.HDF5",
+      "size_bytes": 18723954,
+      "sha256": "91aa5919b66aee282f36e4c546c1ee27c63a0772337c2bed6c53c84efc9bd942",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2002/3B-MO.MS.MRG.3IMERG.20020401-S000000-E235959.04.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2002,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2002-10_V07B.HDF5",
+      "size_bytes": 18863530,
+      "sha256": "9d926718f5d9ffe6356b8d137df5b2cc78f699ac6117b01114eab126b683bacc",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2002/3B-MO.MS.MRG.3IMERG.20021001-S000000-E235959.10.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2002,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2002-11_V07B.HDF5",
+      "size_bytes": 18727198,
+      "sha256": "0531d0deb7a0233706eae3e63bccbaff6f4ef25e486c0a0fe762da36415bf16d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2002/3B-MO.MS.MRG.3IMERG.20021101-S000000-E235959.11.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2002,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2002-12_V07B.HDF5",
+      "size_bytes": 18513859,
+      "sha256": "992a742a23cb113124aeb953620a03dbac2566fd6955bb85fccae09a1e8bbb77",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2002/3B-MO.MS.MRG.3IMERG.20021201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2003,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2003-01_V07B.HDF5",
+      "size_bytes": 17644542,
+      "sha256": "1a81e18ae4eb8598fe62878a9040093d96864b7978ac82aba6f2f44706f32403",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2003/3B-MO.MS.MRG.3IMERG.20030101-S000000-E235959.01.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2003,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2003-02_V07B.HDF5",
+      "size_bytes": 18141553,
+      "sha256": "14e86328cd233003a77afde7bcfddbbcb62b35e3555517c2301598b3dec203b5",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2003/3B-MO.MS.MRG.3IMERG.20030201-S000000-E235959.02.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2003,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2003-03_V07B.HDF5",
+      "size_bytes": 18462884,
+      "sha256": "4af8f5f82bf69c5779698eb02bdab93688e525e2ddf57baaaee20aad01799f71",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2003/3B-MO.MS.MRG.3IMERG.20030301-S000000-E235959.03.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2003,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2003-04_V07B.HDF5",
+      "size_bytes": 18824914,
+      "sha256": "a8884233a420ffb58870646cd40f40597652d9ba509890f5dad2a93c8a452581",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2003/3B-MO.MS.MRG.3IMERG.20030401-S000000-E235959.04.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2003,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2003-10_V07B.HDF5",
+      "size_bytes": 18701520,
+      "sha256": "7f58ebce745c853ad10d9ecb7a164343e9010f51ecf1c9c2d95b85d70afec101",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2003/3B-MO.MS.MRG.3IMERG.20031001-S000000-E235959.10.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2003,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2003-11_V07B.HDF5",
+      "size_bytes": 18556720,
+      "sha256": "6313a3240491bdde102f8cf824baf3af72ad61575be3ed2b8b3be4b973140dfa",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2003/3B-MO.MS.MRG.3IMERG.20031101-S000000-E235959.11.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2003,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2003-12_V07B.HDF5",
+      "size_bytes": 18199025,
+      "sha256": "2fdb90fca8fcca5816db24de7cb1a2175e1f066e4e4f7e21292a1a308576574a",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2003/3B-MO.MS.MRG.3IMERG.20031201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2004,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2004-01_V07B.HDF5",
+      "size_bytes": 17783010,
+      "sha256": "82741a03ea94a76fc7488d908bf87e533a741075e7cba3ecc08355c8dd68f510",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2004/3B-MO.MS.MRG.3IMERG.20040101-S000000-E235959.01.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2004,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2004-02_V07B.HDF5",
+      "size_bytes": 17943909,
+      "sha256": "ef4781c0961842d16d08e77f540bc3f4bd49b52a15c20d9ce9e08e23421fc266",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2004/3B-MO.MS.MRG.3IMERG.20040201-S000000-E235959.02.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2004,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2004-03_V07B.HDF5",
+      "size_bytes": 18458199,
+      "sha256": "7c55b87421787c9c4716d8353d622ac637730ed62ae82e5c01d4bd5dcdcb79ff",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2004/3B-MO.MS.MRG.3IMERG.20040301-S000000-E235959.03.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2004,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2004-04_V07B.HDF5",
+      "size_bytes": 18837930,
+      "sha256": "00ac2aeaafa926111874e04fd7036b608817902a0b6f1218e7738db7f177e048",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2004/3B-MO.MS.MRG.3IMERG.20040401-S000000-E235959.04.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2004,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2004-10_V07B.HDF5",
+      "size_bytes": 18688924,
+      "sha256": "9bb8907c8aea31953830fd92331d582bd475fee8db6ab21edf838d2e6606b8c5",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2004/3B-MO.MS.MRG.3IMERG.20041001-S000000-E235959.10.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2004,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2004-11_V07B.HDF5",
+      "size_bytes": 18425326,
+      "sha256": "8f638bbc2abf675e22baa08dc49e7d9248459dcab3e3a93585daed49d173ceb1",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2004/3B-MO.MS.MRG.3IMERG.20041101-S000000-E235959.11.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2004,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2004-12_V07B.HDF5",
+      "size_bytes": 18084110,
+      "sha256": "1703fe2432ee8b88c04099b620c00c4ffc511701f39510feba9df1884c4ed72f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2004/3B-MO.MS.MRG.3IMERG.20041201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2005,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2005-01_V07B.HDF5",
+      "size_bytes": 18028945,
+      "sha256": "bac3b9bc5ee8cc3eb1e5fe844778d54fd86e2b722813055b37f3872e6e4c73d5",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2005/3B-MO.MS.MRG.3IMERG.20050101-S000000-E235959.01.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2005,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2005-02_V07B.HDF5",
+      "size_bytes": 18706618,
+      "sha256": "fe0aa14ac528459d485ca5a8685f2d4e4019992b976379ca2880a3422bc85e24",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2005/3B-MO.MS.MRG.3IMERG.20050201-S000000-E235959.02.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2005,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2005-03_V07B.HDF5",
+      "size_bytes": 18870125,
+      "sha256": "ddc2aa593acf426ba0314a2deea1ab67292936deae7dbfa7a2450a528bc76e38",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2005/3B-MO.MS.MRG.3IMERG.20050301-S000000-E235959.03.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2005,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2005-04_V07B.HDF5",
+      "size_bytes": 18937100,
+      "sha256": "7cc4510027369ac01919d8e3eb37dba1b38f5947e8d66fff37092ae4d78e415f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2005/3B-MO.MS.MRG.3IMERG.20050401-S000000-E235959.04.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2005,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2005-10_V07B.HDF5",
+      "size_bytes": 18659588,
+      "sha256": "2010f5adf42e99ceec0c968399360944e13ed2c06ba5e68f65984ed4b21c6529",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2005/3B-MO.MS.MRG.3IMERG.20051001-S000000-E235959.10.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2005,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2005-11_V07B.HDF5",
+      "size_bytes": 18941510,
+      "sha256": "378adc0ff8210c10354f694301f2536444cea73ca557838240ebc71cdc93daf8",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2005/3B-MO.MS.MRG.3IMERG.20051101-S000000-E235959.11.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2005,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2005-12_V07B.HDF5",
+      "size_bytes": 18525166,
+      "sha256": "6566b1594efc9163cc4952767df58d9396cd2db206c4baa1f6540b04077661c3",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2005/3B-MO.MS.MRG.3IMERG.20051201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2006,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2006-01_V07B.HDF5",
+      "size_bytes": 18068892,
+      "sha256": "6d09d3ebb900f3baa7ae57618c08e2f7dac8a8602445b22dd671e14fdb201f17",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2006/3B-MO.MS.MRG.3IMERG.20060101-S000000-E235959.01.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2006,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2006-02_V07B.HDF5",
+      "size_bytes": 18677612,
+      "sha256": "b001069dca853080bc41ed60322017255dd42055f65b107d477800c152fda3d4",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2006/3B-MO.MS.MRG.3IMERG.20060201-S000000-E235959.02.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2006,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2006-03_V07B.HDF5",
+      "size_bytes": 18561389,
+      "sha256": "88abefca1a1e89f27a8a2565f02e77f558f1f43ec8b6bb30256449e5320b8e63",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2006/3B-MO.MS.MRG.3IMERG.20060301-S000000-E235959.03.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2006,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2006-04_V07B.HDF5",
+      "size_bytes": 18907817,
+      "sha256": "c4e42725c533a6503553629a81ffa82492f3ad875277fda85853807c87fe5c8d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2006/3B-MO.MS.MRG.3IMERG.20060401-S000000-E235959.04.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2006,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2006-10_V07B.HDF5",
+      "size_bytes": 19337981,
+      "sha256": "a09d004c64d87a1acadb246c9a0d8614698c439563e13a942697f6a057b7d425",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2006/3B-MO.MS.MRG.3IMERG.20061001-S000000-E235959.10.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2006,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2006-11_V07B.HDF5",
+      "size_bytes": 19305785,
+      "sha256": "6032e94abeb7766ec3d8b8ecd7bfd2f14fa74600cd44dc0cc0558cb15c4c0f89",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2006/3B-MO.MS.MRG.3IMERG.20061101-S000000-E235959.11.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2006,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2006-12_V07B.HDF5",
+      "size_bytes": 18599003,
+      "sha256": "18b316871433d0f08e8bef8730a8b27aaa78e708bdfb48ad3a737ab596d6ee5d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2006/3B-MO.MS.MRG.3IMERG.20061201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2007,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2007-01_V07B.HDF5",
+      "size_bytes": 17748441,
+      "sha256": "f8095eb471c65bb9f3a2fa5e9d522c6aa091f6a41fcee30340b865882cdde1f2",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2007/3B-MO.MS.MRG.3IMERG.20070101-S000000-E235959.01.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2007,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2007-02_V07B.HDF5",
+      "size_bytes": 18378333,
+      "sha256": "fe2f401c2e5a47d3ae2e223366b3418f07450dc97ee4ca7463804444c88809c1",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2007/3B-MO.MS.MRG.3IMERG.20070201-S000000-E235959.02.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2007,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2007-03_V07B.HDF5",
+      "size_bytes": 19005064,
+      "sha256": "47812fd906e9649072bdb1d0868ac8a551ba1e776ce129433ac7034f69a1b138",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2007/3B-MO.MS.MRG.3IMERG.20070301-S000000-E235959.03.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2007,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2007-04_V07B.HDF5",
+      "size_bytes": 18894866,
+      "sha256": "188e9a75ad83534c2391eca6100e2da57ee3e9bab3ed13e0a6cc646d1f53891f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2007/3B-MO.MS.MRG.3IMERG.20070401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2007,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2007-10_V07B.HDF5",
+      "size_bytes": 18807505,
+      "sha256": "5e49d816f888f178e6f6e0328fa98081c27eabaf7d8ae1ebd97512594b265f18",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2007/3B-MO.MS.MRG.3IMERG.20071001-S000000-E235959.10.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2007,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2007-11_V07B.HDF5",
+      "size_bytes": 18902189,
+      "sha256": "9f66f052aade23ecf45cc745b11ff2bdbf8421a7eb6b0a760950bd00b3d99d18",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2007/3B-MO.MS.MRG.3IMERG.20071101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2007,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2007-12_V07B.HDF5",
+      "size_bytes": 18821241,
+      "sha256": "5a2204dce5884c8f6ad148d3da130ae57fa4916f6107933969f42a82e4bdd613",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2007/3B-MO.MS.MRG.3IMERG.20071201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2008,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2008-01_V07B.HDF5",
+      "size_bytes": 17693235,
+      "sha256": "503d8348614473fa69eed3d624bc184b3b54cb61bcc92de597be390eeeabe8fb",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2008/3B-MO.MS.MRG.3IMERG.20080101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2008,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2008-02_V07B.HDF5",
+      "size_bytes": 18350631,
+      "sha256": "3131fe21cf38d9b04eda699666a46e9ba4d7b76253e34e04725a705d58b6891f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2008/3B-MO.MS.MRG.3IMERG.20080201-S000000-E235959.02.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2008,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2008-03_V07B.HDF5",
+      "size_bytes": 18265402,
+      "sha256": "3bdb00044d70636ac027e69ca203004454e30d63bb00e1d1a60916da4b729b23",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2008/3B-MO.MS.MRG.3IMERG.20080301-S000000-E235959.03.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2008,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2008-04_V07B.HDF5",
+      "size_bytes": 18937161,
+      "sha256": "8793315a8d42749c850ebb640b73ea27415e54a21e1e0c45ceab3dda6b3d65a7",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2008/3B-MO.MS.MRG.3IMERG.20080401-S000000-E235959.04.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2008,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2008-10_V07B.HDF5",
+      "size_bytes": 18983487,
+      "sha256": "5dbab09ebc66e83c85fb12888dfa87cc576706dcfc3776aadc36337c71e64c89",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2008/3B-MO.MS.MRG.3IMERG.20081001-S000000-E235959.10.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2008,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2008-11_V07B.HDF5",
+      "size_bytes": 19052463,
+      "sha256": "9c1facef303ea5d968604f769b32f24ec9f4899aa2389a3445919ec70760bcb0",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2008/3B-MO.MS.MRG.3IMERG.20081101-S000000-E235959.11.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2008,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2008-12_V07B.HDF5",
+      "size_bytes": 18465369,
+      "sha256": "72b4ae3479cbbe8d32188cdd89898043b628e1db31d22c2d906c2820b4248796",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2008/3B-MO.MS.MRG.3IMERG.20081201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2009,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2009-01_V07B.HDF5",
+      "size_bytes": 17911371,
+      "sha256": "dd293698553034b0c01b72341f4cf44faa8803bd3f497c464f11aea505e827b7",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2009/3B-MO.MS.MRG.3IMERG.20090101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2009,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2009-02_V07B.HDF5",
+      "size_bytes": 18066075,
+      "sha256": "d16c17bb5ec1d53da9259513f5f27d8bd6b0633a325a737eafcb98909870b233",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2009/3B-MO.MS.MRG.3IMERG.20090201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2009,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2009-03_V07B.HDF5",
+      "size_bytes": 18431894,
+      "sha256": "f1793507ba3a23675636924365e9a3098606442c6033e09e04086634eb25745d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2009/3B-MO.MS.MRG.3IMERG.20090301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2009,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2009-04_V07B.HDF5",
+      "size_bytes": 18770768,
+      "sha256": "2c706708f3e260bbd1a7f08cb18fc2b385af63e048b5141669223521c641841f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2009/3B-MO.MS.MRG.3IMERG.20090401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2009,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2009-10_V07B.HDF5",
+      "size_bytes": 19251173,
+      "sha256": "6dec11754ea775bdad767476b7defcbe78a57ae6494be32cc70ec4fd342cddfc",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2009/3B-MO.MS.MRG.3IMERG.20091001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2009,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2009-11_V07B.HDF5",
+      "size_bytes": 19319606,
+      "sha256": "6e0db8484c7f6a55faedfe11134abd4ae8f2bb2b8a8de062981dcd3cd275c3b9",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2009/3B-MO.MS.MRG.3IMERG.20091101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2009,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2009-12_V07B.HDF5",
+      "size_bytes": 18809870,
+      "sha256": "38bcd24ac50967d94fd4e48689b6e6fa8f0381be8d45360f9c59edc10104712a",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2009/3B-MO.MS.MRG.3IMERG.20091201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2010,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2010-01_V07B.HDF5",
+      "size_bytes": 17865117,
+      "sha256": "59d477ca483062e697e5d6e2c4a4947399ef3a1c008df16ed5494a52fb03007b",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2010/3B-MO.MS.MRG.3IMERG.20100101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2010,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2010-02_V07B.HDF5",
+      "size_bytes": 18622008,
+      "sha256": "271ca862caedd04f54bceff608e5918f37e141d7c2412a42f23cdd1c8f44c57c",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2010/3B-MO.MS.MRG.3IMERG.20100201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2010,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2010-03_V07B.HDF5",
+      "size_bytes": 18657414,
+      "sha256": "45eb7a69c4e61f2d805c9b3229711a9c7c2becd5a74387fdf426807d3262ad02",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2010/3B-MO.MS.MRG.3IMERG.20100301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2010,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2010-04_V07B.HDF5",
+      "size_bytes": 19074960,
+      "sha256": "a593af99e6aca862f150179deb3a1a266d71ae51c19d777ff8c26fad22c30a39",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2010/3B-MO.MS.MRG.3IMERG.20100401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2010,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2010-10_V07B.HDF5",
+      "size_bytes": 19150133,
+      "sha256": "6358e5a6144cfc857a0ff88f96aca525fbc422bceaff214b151fbac6b94b71d7",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2010/3B-MO.MS.MRG.3IMERG.20101001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2010,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2010-11_V07B.HDF5",
+      "size_bytes": 19215224,
+      "sha256": "9e652ad626d623a43d7190aedb8a4a9a1f5a449f9e2aa7d0def9ece4ea6854b1",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2010/3B-MO.MS.MRG.3IMERG.20101101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2010,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2010-12_V07B.HDF5",
+      "size_bytes": 18763604,
+      "sha256": "7405d87ff40d308a6cdb03eb864273f8648205719076300754ca71cfda3cc292",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2010/3B-MO.MS.MRG.3IMERG.20101201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2011,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2011-01_V07B.HDF5",
+      "size_bytes": 17733762,
+      "sha256": "f909cd3e8aeb5127b7c704d2ead9de5a2fbb0a90f5c00fa2c8b69d6db69d4654",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2011/3B-MO.MS.MRG.3IMERG.20110101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2011,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2011-02_V07B.HDF5",
+      "size_bytes": 18327322,
+      "sha256": "879540223293fe06152462521c6bcd8c7b81b328508648fbdb99ce44890df8b6",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2011/3B-MO.MS.MRG.3IMERG.20110201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2011,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2011-03_V07B.HDF5",
+      "size_bytes": 18732787,
+      "sha256": "0f765dd14b950a89254ff6780ad7ccefb918a0e9d0d6a568698b9a62990bc34f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2011/3B-MO.MS.MRG.3IMERG.20110301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2011,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2011-04_V07B.HDF5",
+      "size_bytes": 18814142,
+      "sha256": "98fd27dad744b4c922fefc9da433cc7cb3f426928b4471fde09b835892c0e9fb",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2011/3B-MO.MS.MRG.3IMERG.20110401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2011,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2011-10_V07B.HDF5",
+      "size_bytes": 19162102,
+      "sha256": "59d7d2bef9385f83c93efca4443654a607ff1a31f4d88de0f8174d8d41f81f9d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2011/3B-MO.MS.MRG.3IMERG.20111001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2011,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2011-11_V07B.HDF5",
+      "size_bytes": 18997407,
+      "sha256": "c4bc8452995ebd4de4636a7976318830792fc9d74b0309ff54bbd821fb8a86e5",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2011/3B-MO.MS.MRG.3IMERG.20111101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2011,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2011-12_V07B.HDF5",
+      "size_bytes": 18471539,
+      "sha256": "6371ac0641586e8aab5c29853dfdf8354c4ab5fefaaaa872e7067511d1bfb0d0",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2011/3B-MO.MS.MRG.3IMERG.20111201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2012,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2012-01_V07B.HDF5",
+      "size_bytes": 17728634,
+      "sha256": "37d50a55c97cb2ebb681fbb024fc70d288aa5c9ee4c334a754587505581e217b",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2012/3B-MO.MS.MRG.3IMERG.20120101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2012,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2012-02_V07B.HDF5",
+      "size_bytes": 18578224,
+      "sha256": "98a50ee81e3190993d70f63e1f6579f9036fc92107fe25d2d44296a5a253079a",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2012/3B-MO.MS.MRG.3IMERG.20120201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2012,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2012-03_V07B.HDF5",
+      "size_bytes": 18597962,
+      "sha256": "cc0009bde16777a412dcb07ccbbbf9ea5e709d0f05e5ba09aaeee2a4a13a7fa0",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2012/3B-MO.MS.MRG.3IMERG.20120301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2012,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2012-04_V07B.HDF5",
+      "size_bytes": 18804434,
+      "sha256": "5346c985a5fe99fb5428fef2b29be2386d44e2d011b20533de0e808b21be8b8f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2012/3B-MO.MS.MRG.3IMERG.20120401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2012-10_V07B.HDF5",
+      "size_bytes": 19098774,
+      "sha256": "cb8d5b43bfc71d6ceab80780fa55912896df41dcc1c4d493a55ec12b9af61973",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2012/3B-MO.MS.MRG.3IMERG.20121001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2012,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2012-11_V07B.HDF5",
+      "size_bytes": 19236396,
+      "sha256": "ce37d85d1cd502dbfd04c5a1679234e44cc6c8b081312359efc5904175479274",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2012/3B-MO.MS.MRG.3IMERG.20121101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2012-12_V07B.HDF5",
+      "size_bytes": 18509838,
+      "sha256": "9244b1428de1033e7afc2441e2d992aa068004db38f66e4020a0848d0fb1a894",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2012/3B-MO.MS.MRG.3IMERG.20121201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2013,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2013-01_V07B.HDF5",
+      "size_bytes": 17571009,
+      "sha256": "3ee6c2fa35bbbd841d5a6056392b14467a1aa9f624164bd3d2c128e9600299ef",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2013/3B-MO.MS.MRG.3IMERG.20130101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2013,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2013-02_V07B.HDF5",
+      "size_bytes": 18004760,
+      "sha256": "a6fc6a3653d4666eca9b414d1aed09218f7f7d429155ae69ee9c230ebeef2f15",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2013/3B-MO.MS.MRG.3IMERG.20130201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2013,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2013-03_V07B.HDF5",
+      "size_bytes": 18815726,
+      "sha256": "23fab77ee8874522c9d326ac602c4ff1d22c39448947ee61d40e084c9f0890f5",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2013/3B-MO.MS.MRG.3IMERG.20130301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2013,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2013-04_V07B.HDF5",
+      "size_bytes": 18897752,
+      "sha256": "cc4afc367d5bd9dd7ba2aff8b801d69952ec1668c9acda096b7714aa415573c6",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2013/3B-MO.MS.MRG.3IMERG.20130401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2013,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2013-10_V07B.HDF5",
+      "size_bytes": 18967700,
+      "sha256": "c11285b5ab6b9b8df5ac49732e845ad1e67829525b73731c3de56b711018a79a",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2013/3B-MO.MS.MRG.3IMERG.20131001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2013-11_V07B.HDF5",
+      "size_bytes": 18924044,
+      "sha256": "7aad7e335aa569d7862e74ffc1fa3821d096b17f7d0335cc89b64594422d11a7",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2013/3B-MO.MS.MRG.3IMERG.20131101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2013,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2013-12_V07B.HDF5",
+      "size_bytes": 18526208,
+      "sha256": "42c180c6a72897ae14997cb5ec4a606de62fb43114a91463a98b2501e3ebbb2a",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2013/3B-MO.MS.MRG.3IMERG.20131201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2014,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2014-01_V07B.HDF5",
+      "size_bytes": 17510822,
+      "sha256": "9b15776187afcefefb6432b45657fb5986f03b1c97650c36bbf82ada5e583ce4",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2014/3B-MO.MS.MRG.3IMERG.20140101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2014,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2014-02_V07B.HDF5",
+      "size_bytes": 18363387,
+      "sha256": "39fb5dcc40e1489552362caa9e14126b8bac55390aee5c3b3ccad87ff94b7dba",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2014/3B-MO.MS.MRG.3IMERG.20140201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2014,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2014-03_V07B.HDF5",
+      "size_bytes": 18846821,
+      "sha256": "24815bc86c60cf5090c23bb5b317897143015b63e05d22ab832e8f0dc1aac55b",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2014/3B-MO.MS.MRG.3IMERG.20140301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2014,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2014-04_V07B.HDF5",
+      "size_bytes": 18838939,
+      "sha256": "6be539348a27ae9a86064522decaab9ef5106e30fe2419ef374c50ddc4c82d2c",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2014/3B-MO.MS.MRG.3IMERG.20140401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2014,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2014-10_V07B.HDF5",
+      "size_bytes": 19131039,
+      "sha256": "849ae1dba64d8b6ddf02d007708c7ff75d0827fbf5ee098cc4f1faee0aa5095d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2014/3B-MO.MS.MRG.3IMERG.20141001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2014-11_V07B.HDF5",
+      "size_bytes": 18669958,
+      "sha256": "2db365eda9d3954182e7320a0138ef5c65daf13c40ffe54af2d31cbae2677459",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2014/3B-MO.MS.MRG.3IMERG.20141101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2014,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2014-12_V07B.HDF5",
+      "size_bytes": 18303383,
+      "sha256": "d73927033542c9ca65ce5730d482bf0743261478792f6ae93c55033c2de03d99",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2014/3B-MO.MS.MRG.3IMERG.20141201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2015,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2015-01_V07B.HDF5",
+      "size_bytes": 18194042,
+      "sha256": "47b369fd5b61c0e810661814103ec0ccf13b888a70b39dbe1114e8b5eef0550b",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2015/3B-MO.MS.MRG.3IMERG.20150101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2015,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2015-02_V07B.HDF5",
+      "size_bytes": 18248910,
+      "sha256": "cfba822f978b9a6f06352d0118cc1251278b187917f1a7d30385cc5a0e6e68d7",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2015/3B-MO.MS.MRG.3IMERG.20150201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2015,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2015-03_V07B.HDF5",
+      "size_bytes": 18473022,
+      "sha256": "f3d210f1d186e1a5c4cdde986548dde722bcf2abed656a6a4a8f23a4d8885b9f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2015/3B-MO.MS.MRG.3IMERG.20150301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2015,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2015-04_V07B.HDF5",
+      "size_bytes": 18882363,
+      "sha256": "6ca0788d8a45f6fb740e0b5177352f1a94c30c004176b39991cf7f2fcec959bf",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2015/3B-MO.MS.MRG.3IMERG.20150401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2015,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2015-10_V07B.HDF5",
+      "size_bytes": 19085634,
+      "sha256": "e2200ce98f33cc721c0d166d192a8c48de350d18ebaf85e1d4e87d034a2f3a24",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2015/3B-MO.MS.MRG.3IMERG.20151001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2015,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2015-11_V07B.HDF5",
+      "size_bytes": 18646024,
+      "sha256": "7956ed324d5c01f414cde0cd75ee13bc10752112e785507b6df6f7aa5837e4a3",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2015/3B-MO.MS.MRG.3IMERG.20151101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2015,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2015-12_V07B.HDF5",
+      "size_bytes": 18667200,
+      "sha256": "139991b9b9d7ba2139e7a3c9c39f273f6e237a6331a69135d9ff1deaed035215",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2015/3B-MO.MS.MRG.3IMERG.20151201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2016,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2016-01_V07B.HDF5",
+      "size_bytes": 18878181,
+      "sha256": "2790fb697627c0d28aeb5d1e7c245c0108060af1cfaed86c5e8255d0a62f8717",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2016/3B-MO.MS.MRG.3IMERG.20160101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2016,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2016-02_V07B.HDF5",
+      "size_bytes": 18411377,
+      "sha256": "2c06c53a5ffbd5a12590a8ce1cbb8f7b3b33585cb0c7b8e99100bd6388450570",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2016/3B-MO.MS.MRG.3IMERG.20160201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2016,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2016-03_V07B.HDF5",
+      "size_bytes": 18451112,
+      "sha256": "e9f91cbeb7b67018a3c011b6aa6600f7792141f6d778c9fa45027ac64ed5bb3c",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2016/3B-MO.MS.MRG.3IMERG.20160301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2016,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2016-04_V07B.HDF5",
+      "size_bytes": 19013023,
+      "sha256": "861e2168fda3daa305ad58eaf6534b569896ddbbf7073d02ccfefa10f710f457",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2016/3B-MO.MS.MRG.3IMERG.20160401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2016,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2016-10_V07B.HDF5",
+      "size_bytes": 19257334,
+      "sha256": "2602f51da80c7aad4b5f239c0bbaa5ed700056f4fc620e66570e3b08dba64e46",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2016/3B-MO.MS.MRG.3IMERG.20161001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2016,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2016-11_V07B.HDF5",
+      "size_bytes": 18883074,
+      "sha256": "9f787e36ccd68fca6f8aeca8e6b3cc4a0a9cca4f0df20189daa9cde5ca6a6eae",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2016/3B-MO.MS.MRG.3IMERG.20161101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2016,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2016-12_V07B.HDF5",
+      "size_bytes": 18493755,
+      "sha256": "e2afcb73bd8f88d0c69b4e36703bfce31e5a1d742a6bc0705edd9a9de1bfca33",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2016/3B-MO.MS.MRG.3IMERG.20161201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2017,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2017-01_V07B.HDF5",
+      "size_bytes": 18336381,
+      "sha256": "a573db3edd8e636c554693c643ced6dfb28a65de91e78339342973bdddd05be2",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2017/3B-MO.MS.MRG.3IMERG.20170101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2017-02_V07B.HDF5",
+      "size_bytes": 18391024,
+      "sha256": "1d6af7a6efb5ddfb61fba2504a2805d0c9a014e3b12de5978821c0ae420939e4",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2017/3B-MO.MS.MRG.3IMERG.20170201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2017-03_V07B.HDF5",
+      "size_bytes": 18552592,
+      "sha256": "0ab376b53e98c5888fc970a40d06e65ed2b3ed85ee35591fb97f1a38e66c3bec",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2017/3B-MO.MS.MRG.3IMERG.20170301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2017-04_V07B.HDF5",
+      "size_bytes": 18754846,
+      "sha256": "c107025325aef0a234aef44f1574b761413ab08a865bd86f62df50985e2d9ed4",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2017/3B-MO.MS.MRG.3IMERG.20170401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2017-10_V07B.HDF5",
+      "size_bytes": 18881095,
+      "sha256": "c8d3441d4bd1c6e8f200e767c4015f30bce20509d75f57ef482426e084766659",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2017/3B-MO.MS.MRG.3IMERG.20171001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2017-11_V07B.HDF5",
+      "size_bytes": 18764027,
+      "sha256": "bd043f1fd42d9f61acffe74bca94127399fd940b713a18beda086ae15163108e",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2017/3B-MO.MS.MRG.3IMERG.20171101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2017-12_V07B.HDF5",
+      "size_bytes": 18401451,
+      "sha256": "2b1ba4efaa0377dc593fe0b6885aee6d3dffbc99f49d220b0c129ada0048a52e",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2017/3B-MO.MS.MRG.3IMERG.20171201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2018-01_V07B.HDF5",
+      "size_bytes": 17900990,
+      "sha256": "34660aec60839dd121fdbbdf87b2dc9874bd505636666d15a3a8584cce09dccf",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2018/3B-MO.MS.MRG.3IMERG.20180101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2018-02_V07B.HDF5",
+      "size_bytes": 18345097,
+      "sha256": "1f5cb7e9d4c9459c110f0e0055f61b7932a7c0727deaf5415cef12246a368c67",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2018/3B-MO.MS.MRG.3IMERG.20180201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2018-03_V07B.HDF5",
+      "size_bytes": 17976778,
+      "sha256": "5c1e950aef9703695a66c0a691edd68b3074dba7c06789ed889f2cec6e943fa9",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2018/3B-MO.MS.MRG.3IMERG.20180301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2018-04_V07B.HDF5",
+      "size_bytes": 18736252,
+      "sha256": "3a7edfdc375dacadc91facd746ed04371f425fc4566f5901684dc86da2abe016",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2018/3B-MO.MS.MRG.3IMERG.20180401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2018-10_V07B.HDF5",
+      "size_bytes": 19148448,
+      "sha256": "f3b674b4eb172c2fc66146a26f12f6fc0d800953cc75320996554ff4f004027f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2018/3B-MO.MS.MRG.3IMERG.20181001-S000000-E235959.10.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2018-11_V07B.HDF5",
+      "size_bytes": 18405086,
+      "sha256": "27c4f8f9b420e1ed85931aac64b587cceb44bb16b3115d5335744d6ecabf66aa",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2018/3B-MO.MS.MRG.3IMERG.20181101-S000000-E235959.11.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2018-12_V07B.HDF5",
+      "size_bytes": 18100637,
+      "sha256": "bf7b9c41ce39fa29f85c645b9ed6c79f45a5bd3392f60d27ada3cf5dcdff19c4",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2018/3B-MO.MS.MRG.3IMERG.20181201-S000000-E235959.12.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2019-01_V07B.HDF5",
+      "size_bytes": 17800660,
+      "sha256": "23aa8279631faff10a314993132893835d1a8bd5886cee8e1812de0f7707d9c6",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2019/3B-MO.MS.MRG.3IMERG.20190101-S000000-E235959.01.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2019-02_V07B.HDF5",
+      "size_bytes": 17968693,
+      "sha256": "6baab607f719ea91454679fcc395f8242c9c492eaf5bafbf4c57e4f914190156",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2019/3B-MO.MS.MRG.3IMERG.20190201-S000000-E235959.02.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2019-03_V07B.HDF5",
+      "size_bytes": 18301841,
+      "sha256": "d43cf5a068611ee3a0a195fb9c93240d23427b6c84b86e2043ff410475b1f78b",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2019/3B-MO.MS.MRG.3IMERG.20190301-S000000-E235959.03.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2019-04_V07B.HDF5",
+      "size_bytes": 18913935,
+      "sha256": "5e85914133a9fd8d6297d1386cdde0ee24de7d495ad55ed8f9f35c3a8d7cce4d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2019/3B-MO.MS.MRG.3IMERG.20190401-S000000-E235959.04.V07B.HDF5",
+      "status": "verified_existing"
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2019-10_V07B.HDF5",
+      "size_bytes": 19063895,
+      "sha256": "383cbb1c12dc3a4082530f045b2eb3adf3c2c4d4fc919050651530df3d2de256",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2019/3B-MO.MS.MRG.3IMERG.20191001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2019-11_V07B.HDF5",
+      "size_bytes": 18615017,
+      "sha256": "83d1f2d410d68e7780cf64f47019871335b59fd8980d07a077059f8f050fecd4",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2019/3B-MO.MS.MRG.3IMERG.20191101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2019-12_V07B.HDF5",
+      "size_bytes": 18378289,
+      "sha256": "7f898ffaf158acf7a882943edf3e1d03585c9d5d940ca131348696eaaa3fd512",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2019/3B-MO.MS.MRG.3IMERG.20191201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2020-01_V07B.HDF5",
+      "size_bytes": 17953168,
+      "sha256": "67246ed8174a6db171d7c898e54b7231d972150c685c9a57658ef012c7a81539",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2020/3B-MO.MS.MRG.3IMERG.20200101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2020-02_V07B.HDF5",
+      "size_bytes": 17948734,
+      "sha256": "de8a065d714aac369f4e49a1a0ad69cf7b6c85b382697405a0e99653a865dd0d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2020/3B-MO.MS.MRG.3IMERG.20200201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2020-03_V07B.HDF5",
+      "size_bytes": 18230838,
+      "sha256": "cd7e47a279cd85f1d7c2e99666e3db18ac51f23c10a7ff731002728ebd3dd2fb",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2020/3B-MO.MS.MRG.3IMERG.20200301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2020-04_V07B.HDF5",
+      "size_bytes": 18772405,
+      "sha256": "a2f1b1ce83b98c55a1c80391c3bacf8dd4b68db5dade863aaa43ad93b4848272",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2020/3B-MO.MS.MRG.3IMERG.20200401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2020-10_V07B.HDF5",
+      "size_bytes": 18733879,
+      "sha256": "fe6e0bc46901c4c6410aeaef9468fffc610f0746263d5d35aab42989a1daa185",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2020/3B-MO.MS.MRG.3IMERG.20201001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2020-11_V07B.HDF5",
+      "size_bytes": 18479229,
+      "sha256": "f40d5341549e6f69c0157667061405e1803d0c8c19b31c6c7ee647764cc9af9f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2020/3B-MO.MS.MRG.3IMERG.20201101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2020-12_V07B.HDF5",
+      "size_bytes": 18214478,
+      "sha256": "dc08d6834cca5c1aa5e60e14064b84a47b45f6856f044e0b2be8622d857cb434",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2020/3B-MO.MS.MRG.3IMERG.20201201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2021-01_V07B.HDF5",
+      "size_bytes": 18135691,
+      "sha256": "fd4932244b891beca7d87b61e290df182592d11227d037a4c02069bfd131bf5f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2021/3B-MO.MS.MRG.3IMERG.20210101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2021,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2021-02_V07B.HDF5",
+      "size_bytes": 18139718,
+      "sha256": "ae1b5f644cc781a6de8ce291c1a7105c59e7a6afca4df9d8f236d964311dfba5",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2021/3B-MO.MS.MRG.3IMERG.20210201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2021,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2021-03_V07B.HDF5",
+      "size_bytes": 17907310,
+      "sha256": "1c18520573386b94e924065f1313b8670c19d3d62b7c3df9ac9c906365ebbbd4",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2021/3B-MO.MS.MRG.3IMERG.20210301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2021-04_V07B.HDF5",
+      "size_bytes": 18681649,
+      "sha256": "49a10ea34b75c175a79ac48a730c10c86dda00c7191f0b188b6d4424830477b2",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2021/3B-MO.MS.MRG.3IMERG.20210401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2021,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2021-10_V07B.HDF5",
+      "size_bytes": 18907066,
+      "sha256": "7145b3080b7aad1f296c7d495265169148ef36ef8effbad2398d20b7cad11e8a",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2021/3B-MO.MS.MRG.3IMERG.20211001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2021,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2021-11_V07B.HDF5",
+      "size_bytes": 18340748,
+      "sha256": "1dff29ae6c5e68588560a72ce22951f1bc206963b61e096d28a333e538d4cec1",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2021/3B-MO.MS.MRG.3IMERG.20211101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2021,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2021-12_V07B.HDF5",
+      "size_bytes": 18270911,
+      "sha256": "6e9fd01a8df92044a16eb80116fbb1bd68e7fc94b02c78e0be5d09d5969e012e",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2021/3B-MO.MS.MRG.3IMERG.20211201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2022-01_V07B.HDF5",
+      "size_bytes": 18231035,
+      "sha256": "1847c8df47049e3366751b9cc6da666064c3ea42de08d277e28480289b05c75d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2022/3B-MO.MS.MRG.3IMERG.20220101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2022-02_V07B.HDF5",
+      "size_bytes": 18163914,
+      "sha256": "6f76507ecf2c10adb5c3af46a78a5dfdfc0d4bc8f9010c5374968d46eeb3cc8b",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2022/3B-MO.MS.MRG.3IMERG.20220201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2022,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2022-03_V07B.HDF5",
+      "size_bytes": 18321546,
+      "sha256": "4042b201e447febc9f36b7d28ad36a328ec522e09c2fad98fcea7da2068c8b39",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2022/3B-MO.MS.MRG.3IMERG.20220301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2022-04_V07B.HDF5",
+      "size_bytes": 18516985,
+      "sha256": "97e1fda1cd54a537d80d2fa2ce510a09887111709c3b5522e7dace15ee673f6c",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2022/3B-MO.MS.MRG.3IMERG.20220401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2022,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2022-10_V07B.HDF5",
+      "size_bytes": 18768118,
+      "sha256": "75ba1469bf0f3c0505b6707642cf242b88b326de8fda4708a188c6822b16a3d5",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2022/3B-MO.MS.MRG.3IMERG.20221001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2022,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2022-11_V07B.HDF5",
+      "size_bytes": 18379495,
+      "sha256": "0e71e136ef10248ef89feea0f1a02ca11bdc91bb0917c6a5f8a7e299a0de196d",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2022/3B-MO.MS.MRG.3IMERG.20221101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2022,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2022-12_V07B.HDF5",
+      "size_bytes": 18429053,
+      "sha256": "de3e9311b32721435c56ce5283884618019e48c97e6e02c3a449f2f492df6b77",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2022/3B-MO.MS.MRG.3IMERG.20221201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2023-01_V07B.HDF5",
+      "size_bytes": 17988876,
+      "sha256": "6a34e3feb914286720e045620b491a0acdf4955e90cef472def31285bd36264e",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2023/3B-MO.MS.MRG.3IMERG.20230101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2023-02_V07B.HDF5",
+      "size_bytes": 17866281,
+      "sha256": "34c0eedd937508e1d84380feedad3a112882518caa5ad16cf36edbb57ec7fb4a",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2023/3B-MO.MS.MRG.3IMERG.20230201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2023,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2023-03_V07B.HDF5",
+      "size_bytes": 18356532,
+      "sha256": "c698655497b01dca154528e4bd778580be37c6ec9afda2189191e6e9f5bc3d85",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2023/3B-MO.MS.MRG.3IMERG.20230301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2023-04_V07B.HDF5",
+      "size_bytes": 18712530,
+      "sha256": "6ce05bbd79e0cc851237b5dea02cd2c179799fe6576afae9fb7d4d4cdee11e48",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2023/3B-MO.MS.MRG.3IMERG.20230401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2023-10_V07B.HDF5",
+      "size_bytes": 18916760,
+      "sha256": "82a06f616fdbbd43208d1678f05eca683e8cf48b2bb93d563fa4447e733050b5",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2023/3B-MO.MS.MRG.3IMERG.20231001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2023,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2023-11_V07B.HDF5",
+      "size_bytes": 18541143,
+      "sha256": "b7b4686d1125499fa942ac890d0c5dbfaa629df9cefac3fbae710f481c487261",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2023/3B-MO.MS.MRG.3IMERG.20231101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2023,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2023-12_V07B.HDF5",
+      "size_bytes": 18436802,
+      "sha256": "8c1c358e351ebecc0a0f7194890a0e10fe2245e12ac831f28c1ae0a3302f16db",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2023/3B-MO.MS.MRG.3IMERG.20231201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2024-01_V07B.HDF5",
+      "size_bytes": 18177314,
+      "sha256": "b6fe17b948dd4cd4a9c3ae1e7515772a483ce05ba2a1300e3e1ef8a12fe18341",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2024/3B-MO.MS.MRG.3IMERG.20240101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2024-02_V07B.HDF5",
+      "size_bytes": 18173261,
+      "sha256": "96b6f80c8bb0dc3a03e99fc852e610b75aeacc0062a6fac197a4ad88557df82f",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2024/3B-MO.MS.MRG.3IMERG.20240201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2024-03_V07B.HDF5",
+      "size_bytes": 18318434,
+      "sha256": "a41a39ac3d2f53ddc8b4eed38f6f25e918390149c50561c45aff211023c7ee2c",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2024/3B-MO.MS.MRG.3IMERG.20240301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2024-04_V07B.HDF5",
+      "size_bytes": 18753876,
+      "sha256": "505937dd75aca9ed76266119c4ac99a552c49d7502c8597e7663b9460f28ff4a",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2024/3B-MO.MS.MRG.3IMERG.20240401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2024-10_V07B.HDF5",
+      "size_bytes": 18899246,
+      "sha256": "8699833e98552237ed2d4d6485ab87bdb00f2c1f91b8cd6dc437763841d72a4e",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2024/3B-MO.MS.MRG.3IMERG.20241001-S000000-E235959.10.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2024-11_V07B.HDF5",
+      "size_bytes": 18486431,
+      "sha256": "5cc60e8bad4f47b14e9b3b646710c8e0ac847cf1c6b4e970928ee047d8c85616",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2024/3B-MO.MS.MRG.3IMERG.20241101-S000000-E235959.11.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2024-12_V07B.HDF5",
+      "size_bytes": 18194516,
+      "sha256": "b7167fff5c3e2029004109a063f1308a5d14354ec77a5230e08402e7d414bafe",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2024/3B-MO.MS.MRG.3IMERG.20241201-S000000-E235959.12.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2025-01_V07B.HDF5",
+      "size_bytes": 18097279,
+      "sha256": "6ecc353662e146106bf1c596e0c0cc29bcfbc41db0a97ef1abe5753b60c49693",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2025/3B-MO.MS.MRG.3IMERG.20250101-S000000-E235959.01.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2025-02_V07B.HDF5",
+      "size_bytes": 18325865,
+      "sha256": "56f75cb65efe55ed6927ac402486ea75b01f4bc8a0f55fae0a7e012fe4847140",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2025/3B-MO.MS.MRG.3IMERG.20250201-S000000-E235959.02.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2025-03_V07B.HDF5",
+      "size_bytes": 18125779,
+      "sha256": "eea27fe54efdd732333f50b818eae0e9a52e52c45296e456aa7e81cd5b7fcc88",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2025/3B-MO.MS.MRG.3IMERG.20250301-S000000-E235959.03.V07B.HDF5",
+      "status": "downloaded"
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "path": "data/external/gpm_imerg_final_v07b/IMERG_2025-04_V07B.HDF5",
+      "size_bytes": 18662659,
+      "sha256": "a5fd07b3bbfd94d17d4978e3236c4ba7a7c75efc689a6fcc885d3644d79e8d20",
+      "source_url": "https://mghpcc-cache.nationalresearchplatform.org:8443/ncar/gdex/d736000/gpm_3imergm_v07/2025/3B-MO.MS.MRG.3IMERG.20250401-S000000-E235959.04.V07B.HDF5",
+      "status": "downloaded"
+    }
+  ],
+  "failures": [],
+  "complete": true
+}

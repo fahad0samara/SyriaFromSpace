@@ -28,6 +28,18 @@ on:
       - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_CELL_CONTRIBUTIONS.md'
       - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_EXACT_POLYGON_SENSITIVITY.md'
       - 'docs/CHIRPS_IMERG_NORTH_GOVERNORATE_FRACTIONAL_AREA_SENSITIVITY.md'
+      - 'src/download_imerg_monthly_series.py'
+      - 'src/analyze_chirps_imerg_full_period_native_grid.py'
+      - 'tests/test_chirps_imerg_full_period_native_grid.py'
+      - 'docs/CHIRPS_IMERG_FULL_PERIOD_NATIVE_GRID.md'
+      - 'src/analyze_chirps_imerg_full_period_selection_bias.py'
+      - 'docs/CHIRPS_IMERG_FULL_PERIOD_SELECTION_BIAS.md'
+      - 'outputs/reports/chirps_imerg_full_period_selection_bias_summary.csv'
+      - 'outputs/reports/chirps_imerg_full_period_native_0p1deg_summary.json'
+      - 'web/chirps-imerg-full-period-selection-bias.png'
+      - 'outputs/reports/imerg_v07b_download_manifest_full_period.json'
+      - 'outputs/reports/chirps_imerg_full_period_native_0p1deg_monthly_metrics.csv'
+      - 'outputs/reports/chirps_imerg_full_period_native_0p1deg_wet_season_metrics.csv'
       - 'src/analyze_chirps_imerg_north_governorate_fractional_cell_overlap.py'
       - 'outputs/reports/chirps_imerg_native_cell_adm1_area_fractions.csv'
       - 'web/chirps-imerg-north-governorate-fractional-area-sensitivity.png'
@@ -92,6 +104,8 @@ jobs:
           cp web/chirps-imerg-fullgrid-terrain.png site/chirps-imerg-fullgrid-terrain.png
           cp web/chirps-imerg-event-concordance.png site/chirps-imerg-event-concordance.png
           cp web/chirps-imerg-native-grid.png site/chirps-imerg-native-grid.png
+          cp web/chirps-imerg-full-period-native-grid.png site/chirps-imerg-full-period-native-grid.png
+          cp web/chirps-imerg-full-period-selection-bias.png site/chirps-imerg-full-period-selection-bias.png
           cp web/chirps-imerg-native-event-concordance.png site/chirps-imerg-native-event-concordance.png
           cp web/chirps-imerg-native-diagnostics.png site/chirps-imerg-native-diagnostics.png
           cp web/chirps-imerg-native-intensity-control.png site/chirps-imerg-native-intensity-control.png
@@ -128,6 +142,8 @@ jobs:
           cp docs/CHIRPS_IMERG_FULLGRID_TERRAIN.md site/CHIRPS_IMERG_FULLGRID_TERRAIN.md
           cp docs/CHIRPS_IMERG_EVENT_CONCORDANCE.md site/CHIRPS_IMERG_EVENT_CONCORDANCE.md
           cp docs/CHIRPS_IMERG_NATIVE_GRID.md site/CHIRPS_IMERG_NATIVE_GRID.md
+          cp docs/CHIRPS_IMERG_FULL_PERIOD_NATIVE_GRID.md site/CHIRPS_IMERG_FULL_PERIOD_NATIVE_GRID.md
+          cp docs/CHIRPS_IMERG_FULL_PERIOD_SELECTION_BIAS.md site/CHIRPS_IMERG_FULL_PERIOD_SELECTION_BIAS.md
           cp docs/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md site/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md
           cp docs/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md site/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md
           cp docs/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md site/CHIRPS_IMERG_NATIVE_INTENSITY_CONTROL.md
