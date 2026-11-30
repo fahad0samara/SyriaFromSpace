@@ -115,6 +115,8 @@ on:
       - 'outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv'
       - 'src/analyze_chirps_v3_rnl_spatial_event_trend_concentration.py'
       - 'src/plot_chirps_v3_rnl_spatial_event_trend_concentration.py'
+      - 'src/plot_chirps_v3_rnl_governorate_trend_maps.py'
+      - 'web/chirps-v3-rnl-governorate-trend-maps.png'
       - 'tests/test_chirps_v3_rnl_spatial_event_trend_concentration.py'
       - 'docs/CHIRPS_V3_RNL_SPATIAL_EVENT_TREND_CONCENTRATION.md'
       - 'outputs/reports/chirps_v3_rnl_daily_events/governorate_spatial_event_trend_concentration.csv'
@@ -221,6 +223,7 @@ jobs:
           cp web/chirps-v3-rnl-event-definition-robustness.png site/chirps-v3-rnl-event-definition-robustness.png
           cp web/chirps-v3-rnl-event-leave-one-season-out.png site/chirps-v3-rnl-event-leave-one-season-out.png
           cp web/chirps-v3-rnl-spatial-event-trend-concentration.png site/chirps-v3-rnl-spatial-event-trend-concentration.png
+          cp web/chirps-v3-rnl-governorate-trend-maps.png site/chirps-v3-rnl-governorate-trend-maps.png
           cp web/chirps-imerg-native-event-concordance.png site/chirps-imerg-native-event-concordance.png
           cp web/chirps-imerg-native-diagnostics.png site/chirps-imerg-native-diagnostics.png
           cp web/chirps-imerg-native-intensity-control.png site/chirps-imerg-native-intensity-control.png
