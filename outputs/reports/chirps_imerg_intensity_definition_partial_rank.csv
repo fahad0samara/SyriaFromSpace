@@ -1,0 +1,7 @@
+intensity_definition,metric,n,partial_rank_correlation
+IMERG,absolute_difference_mm,26820,0.08531444260484705
+IMERG,relative_absolute_difference,26820,0.09766438674050794
+CHIRPS,absolute_difference_mm,26820,0.35395167123837984
+CHIRPS,relative_absolute_difference,26820,0.1946368246087961
+Two-product mean,absolute_difference_mm,26820,0.20302129764356616
+Two-product mean,relative_absolute_difference,26820,0.18505883577122653
