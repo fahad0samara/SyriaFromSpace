@@ -1,0 +1,188 @@
+{
+  "rainfall": "CHIRPS v3 RNL daily event metrics, existing cell_season_event_metrics.csv",
+  "vegetation": "MOD13Q1.061 winter Oct-Apr median NDVI, DetailedQA screened",
+  "landcover": "ESA WorldCover 2021 v200 modal class raster; nearest-neighbour aligned to exact MODIS national grid",
+  "spatial_support": "Densified 0.05-degree CHIRPS cell footprints transformed from EPSG:4326 to MODIS sinusoidal; MODIS pixel centres assigned by rasterization; equal-area sinusoidal pixels averaged within each CHIRPS cell and class",
+  "minimum_pixels_per_cell_class": 10,
+  "panel_rows": 2122964,
+  "class_rows": 530741,
+  "coverage": [
+    {
+      "season": "2001-2002",
+      "valid_modis_pixels_in_chirps_cells": 3416254,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.5408736111595,
+      "cells_with_valid_ndvi": 7382
+    },
+    {
+      "season": "2002-2003",
+      "valid_modis_pixels_in_chirps_cells": 3416754,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.55514960960855,
+      "cells_with_valid_ndvi": 7383
+    },
+    {
+      "season": "2003-2004",
+      "valid_modis_pixels_in_chirps_cells": 3417383,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.57310881565746,
+      "cells_with_valid_ndvi": 7383
+    },
+    {
+      "season": "2004-2005",
+      "valid_modis_pixels_in_chirps_cells": 3417135,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.56602792042672,
+      "cells_with_valid_ndvi": 7383
+    },
+    {
+      "season": "2005-2006",
+      "valid_modis_pixels_in_chirps_cells": 3415953,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.53227946009316,
+      "cells_with_valid_ndvi": 7384
+    },
+    {
+      "season": "2006-2007",
+      "valid_modis_pixels_in_chirps_cells": 3416199,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.5393032513301,
+      "cells_with_valid_ndvi": 7382
+    },
+    {
+      "season": "2007-2008",
+      "valid_modis_pixels_in_chirps_cells": 3416800,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.55646300146586,
+      "cells_with_valid_ndvi": 7383
+    },
+    {
+      "season": "2008-2009",
+      "valid_modis_pixels_in_chirps_cells": 3416306,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.5423583149982,
+      "cells_with_valid_ndvi": 7383
+    },
+    {
+      "season": "2009-2010",
+      "valid_modis_pixels_in_chirps_cells": 3416047,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.53496334780158,
+      "cells_with_valid_ndvi": 7384
+    },
+    {
+      "season": "2010-2011",
+      "valid_modis_pixels_in_chirps_cells": 3417066,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.56405783264076,
+      "cells_with_valid_ndvi": 7382
+    },
+    {
+      "season": "2011-2012",
+      "valid_modis_pixels_in_chirps_cells": 3416347,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.54352894687102,
+      "cells_with_valid_ndvi": 7382
+    },
+    {
+      "season": "2012-2013",
+      "valid_modis_pixels_in_chirps_cells": 3416361,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.54392867482758,
+      "cells_with_valid_ndvi": 7382
+    },
+    {
+      "season": "2013-2014",
+      "valid_modis_pixels_in_chirps_cells": 3416861,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.55820467327665,
+      "cells_with_valid_ndvi": 7382
+    },
+    {
+      "season": "2014-2015",
+      "valid_modis_pixels_in_chirps_cells": 3416920,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.55988924109363,
+      "cells_with_valid_ndvi": 7382
+    },
+    {
+      "season": "2015-2016",
+      "valid_modis_pixels_in_chirps_cells": 3415755,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.52662616470732,
+      "cells_with_valid_ndvi": 7383
+    },
+    {
+      "season": "2016-2017",
+      "valid_modis_pixels_in_chirps_cells": 3416959,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.56100276897266,
+      "cells_with_valid_ndvi": 7382
+    },
+    {
+      "season": "2017-2018",
+      "valid_modis_pixels_in_chirps_cells": 3416760,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.55532092158994,
+      "cells_with_valid_ndvi": 7382
+    },
+    {
+      "season": "2018-2019",
+      "valid_modis_pixels_in_chirps_cells": 3416885,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.5588899212022,
+      "cells_with_valid_ndvi": 7384
+    },
+    {
+      "season": "2019-2020",
+      "valid_modis_pixels_in_chirps_cells": 3416853,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.55797625730146,
+      "cells_with_valid_ndvi": 7384
+    },
+    {
+      "season": "2020-2021",
+      "valid_modis_pixels_in_chirps_cells": 3416425,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.54575600262908,
+      "cells_with_valid_ndvi": 7383
+    },
+    {
+      "season": "2021-2022",
+      "valid_modis_pixels_in_chirps_cells": 3415045,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.50635424690968,
+      "cells_with_valid_ndvi": 7381
+    },
+    {
+      "season": "2022-2023",
+      "valid_modis_pixels_in_chirps_cells": 3416045,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.53490624380778,
+      "cells_with_valid_ndvi": 7383
+    },
+    {
+      "season": "2023-2024",
+      "valid_modis_pixels_in_chirps_cells": 3416424,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.54572745063217,
+      "cells_with_valid_ndvi": 7383
+    },
+    {
+      "season": "2024-2025",
+      "valid_modis_pixels_in_chirps_cells": 3415563,
+      "rasterized_modis_pixels": 3502382,
+      "valid_share_pct": 97.5211441813029,
+      "cells_with_valid_ndvi": 7382
+    }
+  ],
+  "associations": "Spearman rank variables residualized for CHIRPS cell and season fixed effects by alternating projections; partial version additionally residualizes rank of seasonal precipitation total",
+  "limitations": [
+    "MODIS and CHIRPS grids differ in resolution; MODIS pixels are aggregated to CHIRPS cell footprints, not resampled to artificial fine rainfall detail.",
+    "Rainfall event metrics are CHIRPS cell-wide and are repeated for each land-cover stratum within the cell; no class-specific rainfall exposure is claimed.",
+    "CHIRPS v3 RNL daily timing is ERA5-driven disaggregation of pentadal totals, not independent daily gauge observations.",
+    "WorldCover 2021 is fixed across all historical seasons and does not capture historical land-cover change.",
+    "NDVI and rainfall are both remote-sensing/reanalysis-derived; no ground-truth validation or causal inference.",
+    "Cell and season fixed effects do not eliminate spatial autocorrelation, serial dependence, land management, irrigation, phenology, or other confounding."
+  ]
+}
