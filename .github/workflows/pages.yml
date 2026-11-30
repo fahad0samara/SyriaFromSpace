@@ -103,6 +103,11 @@ on:
       - 'outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out.csv'
       - 'outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out_summary.csv'
       - 'web/chirps-v3-rnl-event-leave-one-season-out.png'
+      - 'src/analyze_chirps_v3_rnl_macroregion_event_concentration.py'
+      - 'tests/test_chirps_v3_rnl_macroregion_event_concentration.py'
+      - 'docs/CHIRPS_V3_RNL_MACROREGION_EVENT_CONCENTRATION.md'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories_summary.csv'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories.csv'
       - 'src/analyze_chirps_v3_rnl_macroregion_governorate_omission.py'
       - 'tests/test_chirps_v3_rnl_macroregion_governorate_omission.py'
       - 'docs/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md'
@@ -328,6 +333,9 @@ jobs:
           cp outputs/reports/governorate_trend_robustness.csv site/assets/
           cp docs/GOVERNORATE_ROBUSTNESS.md site/GOVERNORATE_ROBUSTNESS.md
           cp outputs/reports/Syria_Green_Watch_Report.pdf site/assets/
+          cp docs/CHIRPS_V3_RNL_MACROREGION_EVENT_CONCENTRATION.md site/CHIRPS_V3_RNL_MACROREGION_EVENT_CONCENTRATION.md
+          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories_summary.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories.csv site/assets/chirps_v3_rnl_daily_events/
           cp docs/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md site/CHIRPS_V3_RNL_MACROREGION_GOVERNORATE_OMISSION.md
           cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_sensitivity.csv site/assets/chirps_v3_rnl_daily_events/
           cp outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv site/assets/chirps_v3_rnl_daily_events/
