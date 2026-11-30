@@ -4,7 +4,7 @@
 
 This exploratory analysis uses the 1,788 complete-support native 0.1-degree IMERG cells and 15 previously selected months (26,820 cell-month records). CHIRPS v3 was area-aggregated to the native IMERG grid. The retained IMERG fields are gauge-relative weighting (%), random error (mm/hr), and precipitation quality index. They are product-internal diagnostics, not independent observations or ground truth.
 
-For each cell-month, the comparison metrics are signed CHIRPS minus IMERG difference (mm/month), its absolute value, and the log CHIRPS/IMERG ratio. To reduce confounding by month-wide shifts, pooled associations are calculated after subtracting each month's median from both variables. Monthly correlations are also reported separately.
+For each cell-month, the comparison metrics are signed CHIRPS minus IMERG difference (mm/month), its absolute value, and the log CHIRPS/IMERG ratio. To reduce confounding by month-wide shifts, pooled associations are calculated after subtracting the monthly median from both variables. Monthly correlations are also reported separately.
 
 ## Within-month demeaned associations
 
