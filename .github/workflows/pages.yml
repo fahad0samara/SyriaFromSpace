@@ -289,6 +289,9 @@ jobs:
           cp docs/CHIRPS_V3_RNL_EVENT_LEAVE_ONE_SEASON_OUT.md site/CHIRPS_V3_RNL_EVENT_LEAVE_ONE_SEASON_OUT.md
           cp docs/CHIRPS_V3_RNL_SPATIAL_EVENT_TREND_CONCENTRATION.md site/CHIRPS_V3_RNL_SPATIAL_EVENT_TREND_CONCENTRATION.md
           cp docs/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md site/CHIRPS_DAILY_EVENT_ANALYSIS_DATA_READINESS.md
+          mkdir -p site/assets/chirps_v3_rnl_daily_events
+          cp outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv site/assets/chirps_v3_rnl_daily_events/
+          cp outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv site/assets/chirps_v3_rnl_daily_events/
           cp outputs/reports/chirps_v3_rnl_daily_events/national_season_event_metrics.csv site/assets/chirps_v3_rnl_daily_events/
           cp outputs/reports/chirps_v3_rnl_daily_events/governorate_season_event_metrics.csv site/assets/chirps_v3_rnl_daily_events/
           cp outputs/reports/chirps_v3_rnl_daily_events/governorate_event_profile_medians.csv site/assets/chirps_v3_rnl_daily_events/
