@@ -17,6 +17,10 @@ on:
       - 'docs/MODIS_LST_FULL_PERIOD_AUDIT.md'
       - 'docs/MODIS_LST_SPATIAL_ATLAS.md'
       - 'docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md'
+      - 'docs/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md'
+      - 'src/analyze_chirps_imerg_native_diagnostics.py'
+      - 'web/spatial-clusters.html'
+      - 'web/chirps-imerg-native-diagnostics.png'
       - 'src/build_climate_intelligence_data.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
@@ -51,6 +55,7 @@ jobs:
           cp web/chirps-imerg-event-concordance.png site/chirps-imerg-event-concordance.png
           cp web/chirps-imerg-native-grid.png site/chirps-imerg-native-grid.png
           cp web/chirps-imerg-native-event-concordance.png site/chirps-imerg-native-event-concordance.png
+          cp web/chirps-imerg-native-diagnostics.png site/chirps-imerg-native-diagnostics.png
           cp web/chirps-imerg-terrain-stratification.png site/chirps-imerg-terrain-stratification.png
           cp web/climate-intelligence.html site/climate-intelligence.html
           cp web/atlas.html site/atlas.html
@@ -70,6 +75,7 @@ jobs:
           cp docs/CHIRPS_IMERG_EVENT_CONCORDANCE.md site/CHIRPS_IMERG_EVENT_CONCORDANCE.md
           cp docs/CHIRPS_IMERG_NATIVE_GRID.md site/CHIRPS_IMERG_NATIVE_GRID.md
           cp docs/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md site/CHIRPS_IMERG_NATIVE_EVENT_CONCORDANCE.md
+          cp docs/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md site/CHIRPS_IMERG_NATIVE_DIAGNOSTICS.md
           cp docs/MODIS_LST_FULL_PERIOD_AUDIT.md site/MODIS_LST_FULL_PERIOD_AUDIT.md
           cp docs/MODIS_LST_SPATIAL_ATLAS.md site/MODIS_LST_SPATIAL_ATLAS.md
           cp docs/MODIS_LST_CLIMATE_ASSOCIATIONS.md site/MODIS_LST_CLIMATE_ASSOCIATIONS.md
