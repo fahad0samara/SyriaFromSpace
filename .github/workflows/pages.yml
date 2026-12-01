@@ -326,6 +326,11 @@ jobs:
           cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_macroregion.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_macroregion.csv
           cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_cluster_profiles.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_cluster_profiles.csv
           cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_conditional_agreement.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_conditional_agreement.csv
+          cp web/MODIS_LST_CLUSTER_TERRAIN_CONTEXT.md site/MODIS_LST_CLUSTER_TERRAIN_CONTEXT.md
+          cp web/modis-lst-cluster-terrain-context.png site/modis-lst-cluster-terrain-context.png
+          cp web/assets/modis_lst_multivariate_patterns/terrain_cluster_matched_cells.csv site/assets/modis_lst_multivariate_patterns/terrain_cluster_matched_cells.csv
+          cp web/assets/modis_lst_multivariate_patterns/terrain_cluster_profiles.csv site/assets/modis_lst_multivariate_patterns/terrain_cluster_profiles.csv
+          cp web/assets/modis_lst_multivariate_patterns/terrain_cluster_associations.csv site/assets/modis_lst_multivariate_patterns/terrain_cluster_associations.csv
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
           cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv
