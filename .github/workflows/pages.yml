@@ -303,6 +303,15 @@ jobs:
           cp web/MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md site/MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md
           cp web/MODIS_LST_SPATIAL_AUTOCORRELATION.md site/MODIS_LST_SPATIAL_AUTOCORRELATION.md
           cp web/modis-lst-spatial-association-moran.csv site/modis-lst-spatial-association-moran.csv
+          cp web/MODIS_LST_MULTIVARIATE_PATTERN_CLUSTERS.md site/MODIS_LST_MULTIVARIATE_PATTERN_CLUSTERS.md
+          cp web/modis-lst-multivariate-pattern-clusters.png site/modis-lst-multivariate-pattern-clusters.png
+          cp web/modis-lst-multivariate-pattern-cluster-profiles.png site/modis-lst-multivariate-pattern-cluster-profiles.png
+          mkdir -p site/assets/modis_lst_multivariate_patterns
+          cp web/assets/modis-lst-multivariate-pattern-clusters.csv site/assets/modis_lst_multivariate_patterns/clusters.csv
+          cp web/assets/modis-lst-pattern-cluster-profiles.csv site/assets/modis_lst_multivariate_patterns/profiles.csv
+          cp web/assets/modis-lst-pattern-cluster-spatial-components.csv site/assets/modis_lst_multivariate_patterns/spatial_components.csv
+          cp web/assets/modis-lst-pattern-cluster-macroregion-share.csv site/assets/modis_lst_multivariate_patterns/macroregion_share.csv
+          cp web/assets/modis-lst-pattern-cluster-landcover-share.csv site/assets/modis_lst_multivariate_patterns/landcover_share.csv
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
           cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv
@@ -457,6 +466,7 @@ jobs:
       - uses: actions/deploy-pages@v5.0.1
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
 
 
 
