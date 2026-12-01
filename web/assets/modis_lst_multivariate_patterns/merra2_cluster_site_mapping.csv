@@ -1,0 +1,77 @@
+lon,lat,mapping_distance_deg,raw_cluster,stability_cluster,macroregion,dominant_class_label,elevation_m
+36.0,33.0,0.035352779389017756,1,2,South/Damascus,Cropland,743.359
+36.0,33.5,0.07906012275811651,2,1,South/Damascus,Grassland,1025.9097
+36.0,35.0,0.035352800603425785,1,1,West/coastal/upland,Tree cover,290.30594
+36.0,35.5,0.03535280767489293,1,1,West/coastal/upland,Tree cover,82.009834
+36.5,32.5,0.03535733319413606,1,1,South/Damascus,Cropland,919.4028
+36.5,33.0,0.07905758351096226,1,1,South/Damascus,Grassland,699.34515
+36.5,33.5,0.035352779389818255,2,1,South/Damascus,Cropland,619.2116
+36.5,34.0,0.035352779389818255,2,2,South/Damascus,Grassland,2415.2837
+36.5,34.5,0.03535278646128902,1,1,West/coastal/upland,Cropland,519.83276
+36.5,35.0,0.03535279353276119,1,1,West/coastal/upland,Grassland,487.92188
+36.5,35.5,0.03535280060422975,1,1,West/coastal/upland,Grassland,447.86038
+36.5,36.0,0.03535280060422975,2,1,West/coastal/upland,Grassland,241.4598
+37.0,32.5,0.03535276524688098,2,2,South/Damascus,Bare / sparse vegetation,1275.4948
+37.0,33.0,0.035352772318348914,2,2,South/Damascus,Bare / sparse vegetation,697.6967
+37.0,33.5,0.035352779389818255,2,1,South/Damascus,Bare / sparse vegetation,849.69727
+37.0,34.0,0.035352779389818255,2,1,South/Damascus,Bare / sparse vegetation,873.6219
+37.0,34.5,0.035353323897159186,2,2,West/coastal/upland,Grassland,837.2002
+37.0,35.0,0.03535279353276119,2,1,West/coastal/upland,Cropland,419.24506
+37.0,35.5,0.03535280060422975,1,1,West/coastal/upland,Cropland,437.2143
+37.0,36.0,0.03535280060422975,1,1,North/northeast,Cropland,265.73706
+37.0,36.5,0.03535280767570475,1,1,North/northeast,Cropland,540.1497
+37.5,33.0,0.03535276524768149,2,1,South/Damascus,Bare / sparse vegetation,605.8209
+37.5,33.5,0.035352772319152244,2,1,South/Damascus,Bare / sparse vegetation,656.1181
+37.5,34.0,0.035352772319152244,2,2,West/coastal/upland,Bare / sparse vegetation,1059.161
+37.5,34.5,0.035352779390624416,2,2,West/coastal/upland,Bare / sparse vegetation,618.8128
+37.5,35.0,0.035352786462098,2,2,West/coastal/upland,Grassland,694.5194
+37.5,35.5,0.03535279353356798,1,1,West/coastal/upland,Grassland,308.6506
+37.5,36.0,0.03535279353356798,1,1,North/northeast,Cropland,323.8134
+37.5,36.5,0.03535280060504439,1,1,North/northeast,Cropland,556.0075
+38.0,33.0,0.03535275817701548,2,1,South/Damascus,Bare / sparse vegetation,687.9391
+38.0,33.5,0.03535276524848765,2,2,South/Damascus,Bare / sparse vegetation,735.3431
+38.0,34.0,0.03535276524848765,2,1,West/coastal/upland,Bare / sparse vegetation,694.4395
+38.0,34.5,0.035352772319961236,2,2,West/coastal/upland,Bare / sparse vegetation,468.8537
+38.0,35.0,0.03535277939143623,2,2,West/coastal/upland,Grassland,850.61206
+38.0,35.5,0.035352786462907626,1,1,North/northeast,Grassland,419.49673
+38.0,36.0,0.035352786462907626,1,1,North/northeast,Cropland,367.78253
+38.0,36.5,0.03535279353438546,1,1,North/northeast,Built-up,462.06628
+38.5,33.5,0.03535275817782446,2,2,South/Damascus,Bare / sparse vegetation,732.62714
+38.5,34.0,0.03535275817782446,2,1,West/coastal/upland,Bare / sparse vegetation,590.4266
+38.5,34.5,0.035352765249299464,2,2,West/coastal/upland,Bare / sparse vegetation,382.80948
+38.5,35.0,0.03535277232077588,2,1,West/coastal/upland,Bare / sparse vegetation,666.85547
+38.5,35.5,0.035352779392248686,2,1,North/northeast,Bare / sparse vegetation,347.00705
+38.5,36.0,0.035352779392248686,1,1,North/northeast,Bare / sparse vegetation,368.02478
+38.5,36.5,0.07905992354379296,1,1,North/northeast,Grassland,451.73352
+39.0,33.5,0.03535275817782446,2,2,South/Damascus,Bare / sparse vegetation,700.9489
+39.0,34.0,0.03535275817782446,2,1,West/coastal/upland,Bare / sparse vegetation,691.6487
+39.0,34.5,0.035352765249299464,2,2,West/coastal/upland,Bare / sparse vegetation,382.63626
+39.0,35.0,0.03535277232077588,2,1,West/coastal/upland,Bare / sparse vegetation,412.248
+39.0,35.5,0.035352779392248686,2,2,North/northeast,Bare / sparse vegetation,372.70074
+39.0,36.0,0.035352779392248686,1,1,North/northeast,Cropland,285.13278
+39.0,36.5,0.03535278646372793,1,1,North/northeast,Cropland,342.22354
+39.5,34.0,0.0353527511071627,2,1,West/coastal/upland,Bare / sparse vegetation,605.72107
+39.5,34.5,0.03535275817863911,2,2,West/coastal/upland,Bare / sparse vegetation,392.31693
+39.5,35.0,0.03535276525011694,2,1,West/coastal/upland,Bare / sparse vegetation,308.582
+39.5,35.5,0.03535277232159116,2,2,North/northeast,Bare / sparse vegetation,511.90613
+39.5,36.0,0.03535277232159116,2,1,North/northeast,Bare / sparse vegetation,333.62122
+39.5,36.5,0.03535277939307182,1,1,North/northeast,Cropland,355.69418
+40.0,34.0,0.03535274403650234,2,1,West/coastal/upland,Bare / sparse vegetation,488.63083
+40.0,34.5,0.03535275110798017,2,2,North/northeast,Bare / sparse vegetation,360.03375
+40.0,35.0,0.03535275817945942,2,2,North/northeast,Bare / sparse vegetation,258.9769
+40.0,35.5,0.035352765250935045,2,2,North/northeast,Cropland,210.16809
+40.0,36.0,0.035352765250935045,1,1,North/northeast,Cropland,338.67807
+40.0,36.5,0.03535277232241712,1,1,North/northeast,Cropland,452.2203
+40.5,34.5,0.03535274403732767,2,1,North/northeast,Bare / sparse vegetation,267.3149
+40.5,35.0,0.035352751108808325,2,2,North/northeast,Cropland,184.96045
+40.5,35.5,0.035352758180285375,2,1,North/northeast,Bare / sparse vegetation,231.988
+40.5,36.0,0.035352758180285375,1,1,North/northeast,Cropland,303.7735
+40.5,36.5,0.035352765251768864,1,1,North/northeast,Cropland,344.6384
+41.0,34.5,0.03535274403732767,1,1,North/northeast,Bare / sparse vegetation,171.98589
+41.0,35.0,0.035352751108808325,2,1,North/northeast,Bare / sparse vegetation,194.4695
+41.0,35.5,0.035352758180285375,2,2,North/northeast,Bare / sparse vegetation,266.67572
+41.0,36.0,0.035352758180285375,2,1,North/northeast,Cropland,298.9459
+41.0,36.5,0.035352765251768864,1,1,North/northeast,Cropland,336.529
+41.0,37.0,0.03535277232325376,1,1,North/northeast,Cropland,435.66382
+41.5,37.0,0.03535276525260331,1,1,North/northeast,Cropland,403.90628
+42.0,37.0,0.03535275818195427,1,1,North/northeast,Cropland,488.42276
