@@ -8,16 +8,17 @@ class TestMODISLSTMultivariatePatterns(unittest.TestCase):
   s=pd.read_csv(ASSET/'modis-lst-pattern-cluster-selection.csv')
   self.assertEqual(set(s.k),{2,3,4,5,6})
   self.assertEqual(int(s.sort_values('silhouette_mean',ascending=False).iloc[0].k),2)
-  d=pd.read_csv(ASSET/'modis_lst_multivariate_patterns'/'clusters.csv')
+  d=pd.read_csv(ASSET/'modis-lst-multivariate-pattern-clusters.csv')
   self.assertEqual(len(d),6967); self.assertEqual(d.pattern_cluster.nunique(),2)
   self.assertEqual(set(d.pattern_cluster),{1,2})
  def test_profiles_and_spatial_components(self):
-  p=pd.read_csv(ASSET/'modis_lst_multivariate_patterns'/'profiles.csv')
+  p=pd.read_csv(ASSET/'modis-lst-pattern-cluster-profiles.csv')
   self.assertEqual(p.cells.sum(),6967)
-  c=pd.read_csv(ASSET/'modis_lst_multivariate_patterns'/'spatial_components.csv').set_index('pattern_cluster')
+  c=pd.read_csv(ASSET/'modis-lst-pattern-cluster-spatial-components.csv').set_index('pattern_cluster')
   self.assertEqual(int(c.loc[1,'largest_component_cells']),4659)
   self.assertGreater(int(c.loc[2,'rook_components']),int(c.loc[1,'rook_components']))
  def test_report_and_visuals_exist(self):
   for f in ['MODIS_LST_MULTIVARIATE_PATTERN_CLUSTERS.md','modis-lst-multivariate-pattern-clusters.png','modis-lst-multivariate-pattern-cluster-profiles.png']:
    self.assertTrue((ROOT/'web'/f).exists(),f)
 if __name__=='__main__': unittest.main()
+
