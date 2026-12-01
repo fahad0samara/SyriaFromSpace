@@ -1,0 +1,11 @@
+scenario,n_cells,n_features,k,silhouette,ARI_vs_original,matched_label_agreement,largest_component_share_cluster1,largest_component_share_cluster2,notes
+full_features_k3,6967,24,3,0.15763285225901386,,,,,Alternative k; labels not compared to k=2
+full_features_k4,6967,24,4,0.19410109934291186,,,,,Alternative k; labels not compared to k=2
+full_features_k5,6967,24,5,0.1373383951335383,,,,,Alternative k; labels not compared to k=2
+full_features_k6,6967,24,6,0.14642657764439415,,,,,Alternative k; labels not compared to k=2
+all_24_features,6967,24,2,0.2686396086600397,1.0,1.0,0.9189349112426035,0.20084343700579863,Same cells; alternative feature subset
+raw_correlations_only,6967,6,2,0.3059955981388784,0.018940129213093765,0.5851873116118846,0.4247787610619469,0.862984723854289,Same cells; alternative feature subset
+precip_year_adjusted_only,6967,6,2,0.17016542744543534,0.22679979637822908,0.7381943447681929,0.4802816901408451,0.6818846941761779,Same cells; alternative feature subset
+raw_and_adjusted_correlations,6967,12,2,0.20391067704514887,0.09155471709210274,0.6535094014640448,0.7771633051398829,0.7726688928846648,Same cells; alternative feature subset
+LOSO_stability_only,6967,12,2,0.3295059488890361,0.9940119632095453,0.9985646619778958,0.19979024646040902,0.9191699604743083,Same cells; alternative feature subset
+exclude_bare_sparse_cells,3068,24,2,0.20857392063995742,0.2212925899550135,0.7640156453715776,0.13844393592677345,0.3851412944393801,Excluded bare/sparse dominant-footprint cells

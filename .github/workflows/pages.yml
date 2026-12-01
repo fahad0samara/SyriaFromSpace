@@ -313,6 +313,9 @@ jobs:
           cp web/assets/modis-lst-pattern-cluster-macroregion-share.csv site/assets/modis_lst_multivariate_patterns/macroregion_share.csv
           cp web/assets/modis-lst-pattern-cluster-landcover-share.csv site/assets/modis_lst_multivariate_patterns/landcover_share.csv
           cp web/assets/modis-lst-pattern-cluster-selection.csv site/assets/modis_lst_multivariate_patterns/selection.csv
+          cp web/assets/modis_lst_multivariate_patterns/sensitivity.csv site/assets/modis_lst_multivariate_patterns/sensitivity.csv
+          cp web/assets/modis_lst_multivariate_patterns/sensitivity_landcover.csv site/assets/modis_lst_multivariate_patterns/sensitivity_landcover.csv
+          cp web/MODIS_LST_MULTIVARIATE_PATTERN_SENSITIVITY.md site/MODIS_LST_MULTIVARIATE_PATTERN_SENSITIVITY.md
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
           cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv

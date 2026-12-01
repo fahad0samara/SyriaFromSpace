@@ -1,0 +1,78 @@
+scenario,cluster,dominant_class,cells,cluster_share
+all_24_features,0,Bare / sparse vegetation,2568,0.506508875739645
+all_24_features,0,Cropland,1765,0.34812623274161736
+all_24_features,0,Grassland,627,0.12366863905325444
+all_24_features,0,Tree cover,90,0.01775147928994083
+all_24_features,0,Built-up,14,0.0027613412228796844
+all_24_features,0,Shrubland,5,0.0009861932938856016
+all_24_features,0,Unknown,1,0.0001972386587771203
+all_24_features,1,Bare / sparse vegetation,1331,0.7016341591987348
+all_24_features,1,Grassland,267,0.14074855034264627
+all_24_features,1,Cropland,211,0.11122825513969425
+all_24_features,1,Tree cover,80,0.04217185028993147
+all_24_features,1,Shrubland,4,0.0021085925144965737
+all_24_features,1,Unknown,2,0.0010542962572482868
+all_24_features,1,Built-up,2,0.0010542962572482868
+raw_correlations_only,0,Cropland,1558,0.5744837758112095
+raw_correlations_only,0,Bare / sparse vegetation,605,0.22308259587020648
+raw_correlations_only,0,Grassland,452,0.16666666666666666
+raw_correlations_only,0,Tree cover,88,0.032448377581120944
+raw_correlations_only,0,Built-up,7,0.0025811209439528023
+raw_correlations_only,0,Shrubland,2,0.0007374631268436578
+raw_correlations_only,1,Bare / sparse vegetation,3294,0.7741480611045829
+raw_correlations_only,1,Grassland,442,0.10387779083431257
+raw_correlations_only,1,Cropland,418,0.0982373678025852
+raw_correlations_only,1,Tree cover,82,0.01927144535840188
+raw_correlations_only,1,Built-up,9,0.0021151586368977674
+raw_correlations_only,1,Shrubland,7,0.001645123384253819
+raw_correlations_only,1,Unknown,3,0.0007050528789659225
+precip_year_adjusted_only,0,Bare / sparse vegetation,1810,0.5098591549295775
+precip_year_adjusted_only,0,Cropland,1335,0.376056338028169
+precip_year_adjusted_only,0,Grassland,376,0.10591549295774648
+precip_year_adjusted_only,0,Tree cover,19,0.005352112676056338
+precip_year_adjusted_only,0,Built-up,9,0.0025352112676056337
+precip_year_adjusted_only,0,Shrubland,1,0.00028169014084507044
+precip_year_adjusted_only,1,Bare / sparse vegetation,2089,0.6113549897570969
+precip_year_adjusted_only,1,Cropland,641,0.18759145449224465
+precip_year_adjusted_only,1,Grassland,518,0.15159496634474687
+precip_year_adjusted_only,1,Tree cover,151,0.044190810652619254
+precip_year_adjusted_only,1,Shrubland,8,0.002341235001463272
+precip_year_adjusted_only,1,Built-up,7,0.002048580626280363
+precip_year_adjusted_only,1,Unknown,3,0.000877963125548727
+raw_and_adjusted_correlations,0,Cropland,1624,0.5283018867924528
+raw_and_adjusted_correlations,0,Bare / sparse vegetation,872,0.2836694860117111
+raw_and_adjusted_correlations,0,Grassland,481,0.1564736499674691
+raw_and_adjusted_correlations,0,Tree cover,87,0.02830188679245283
+raw_and_adjusted_correlations,0,Built-up,9,0.0029277813923227064
+raw_and_adjusted_correlations,0,Shrubland,1,0.00032530904359141186
+raw_and_adjusted_correlations,1,Bare / sparse vegetation,3027,0.7775494477266889
+raw_and_adjusted_correlations,1,Grassland,413,0.10608784998715644
+raw_and_adjusted_correlations,1,Cropland,352,0.09041870023118417
+raw_and_adjusted_correlations,1,Tree cover,83,0.02132031852042127
+raw_and_adjusted_correlations,1,Shrubland,8,0.0020549704597996403
+raw_and_adjusted_correlations,1,Built-up,7,0.0017980991523246853
+raw_and_adjusted_correlations,1,Unknown,3,0.0007706139224248652
+LOSO_stability_only,0,Bare / sparse vegetation,1331,0.697954902988988
+LOSO_stability_only,0,Grassland,268,0.140534871525957
+LOSO_stability_only,0,Cropland,220,0.11536444677503933
+LOSO_stability_only,0,Tree cover,80,0.04195070791819612
+LOSO_stability_only,0,Shrubland,4,0.002097535395909806
+LOSO_stability_only,0,Unknown,2,0.001048767697954903
+LOSO_stability_only,0,Built-up,2,0.001048767697954903
+LOSO_stability_only,1,Bare / sparse vegetation,2568,0.5075098814229249
+LOSO_stability_only,1,Cropland,1756,0.34703557312252964
+LOSO_stability_only,1,Grassland,626,0.12371541501976284
+LOSO_stability_only,1,Tree cover,90,0.017786561264822136
+LOSO_stability_only,1,Built-up,14,0.002766798418972332
+LOSO_stability_only,1,Shrubland,5,0.0009881422924901185
+LOSO_stability_only,1,Unknown,1,0.0001976284584980237
+exclude_bare_sparse_cells,0,Cropland,479,0.5480549199084668
+exclude_bare_sparse_cells,0,Grassland,325,0.3718535469107552
+exclude_bare_sparse_cells,0,Tree cover,62,0.07093821510297482
+exclude_bare_sparse_cells,0,Built-up,5,0.005720823798627002
+exclude_bare_sparse_cells,0,Unknown,3,0.003432494279176201
+exclude_bare_sparse_cells,1,Cropland,1497,0.6823154056517776
+exclude_bare_sparse_cells,1,Grassland,569,0.2593436645396536
+exclude_bare_sparse_cells,1,Tree cover,108,0.049225159525979945
+exclude_bare_sparse_cells,1,Built-up,11,0.005013673655423883
+exclude_bare_sparse_cells,1,Shrubland,9,0.004102096627164996
