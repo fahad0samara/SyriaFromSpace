@@ -1,0 +1,96 @@
+model,geography,group,cluster,cells,group_cells,within_group_share
+raw_cluster,adm1_name,Al-Hasakeh,1,714,929,0.7685683530678149
+raw_cluster,adm1_name,Al-Hasakeh,2,215,929,0.23143164693218515
+raw_cluster,adm1_name,Aleppo,1,524,643,0.8149300155520995
+raw_cluster,adm1_name,Aleppo,2,119,643,0.18506998444790046
+raw_cluster,adm1_name,Ar-Raqqa,1,393,685,0.5737226277372263
+raw_cluster,adm1_name,Ar-Raqqa,2,292,685,0.42627737226277373
+raw_cluster,adm1_name,As-Sweida,1,68,190,0.35789473684210527
+raw_cluster,adm1_name,As-Sweida,2,122,190,0.6421052631578947
+raw_cluster,adm1_name,Damascus,1,1,3,0.3333333333333333
+raw_cluster,adm1_name,Damascus,2,2,3,0.6666666666666666
+raw_cluster,adm1_name,Dar'a,1,74,105,0.7047619047619048
+raw_cluster,adm1_name,Dar'a,2,31,105,0.29523809523809524
+raw_cluster,adm1_name,Deir-ez-Zor,1,148,990,0.1494949494949495
+raw_cluster,adm1_name,Deir-ez-Zor,2,842,990,0.8505050505050505
+raw_cluster,adm1_name,Hama,1,213,386,0.5518134715025906
+raw_cluster,adm1_name,Hama,2,173,386,0.4481865284974093
+raw_cluster,adm1_name,Homs,1,229,1640,0.13963414634146343
+raw_cluster,adm1_name,Homs,2,1411,1640,0.8603658536585366
+raw_cluster,adm1_name,Idleb,1,111,201,0.5522388059701493
+raw_cluster,adm1_name,Idleb,2,90,201,0.44776119402985076
+raw_cluster,adm1_name,Lattakia,1,34,94,0.3617021276595745
+raw_cluster,adm1_name,Lattakia,2,60,94,0.6382978723404256
+raw_cluster,adm1_name,Quneitra,1,26,29,0.896551724137931
+raw_cluster,adm1_name,Quneitra,2,3,29,0.10344827586206896
+raw_cluster,adm1_name,Rural Damascus,1,120,999,0.12012012012012012
+raw_cluster,adm1_name,Rural Damascus,2,879,999,0.8798798798798799
+raw_cluster,adm1_name,Tartous,1,57,73,0.7808219178082192
+raw_cluster,adm1_name,Tartous,2,16,73,0.2191780821917808
+raw_cluster,macroregion,North/northeast,1,1779,3247,0.5478903603326147
+raw_cluster,macroregion,North/northeast,2,1468,3247,0.45210963966738527
+raw_cluster,macroregion,South/Damascus,1,289,1326,0.21794871794871795
+raw_cluster,macroregion,South/Damascus,2,1037,1326,0.782051282051282
+raw_cluster,macroregion,West/coastal/upland,1,644,2394,0.26900584795321636
+raw_cluster,macroregion,West/coastal/upland,2,1750,2394,0.7309941520467836
+raw_cluster,dominant_class,Bare / sparse vegetation,1,605,3899,0.15516799179276738
+raw_cluster,dominant_class,Bare / sparse vegetation,2,3294,3899,0.8448320082072326
+raw_cluster,dominant_class,Built-up,1,7,16,0.4375
+raw_cluster,dominant_class,Built-up,2,9,16,0.5625
+raw_cluster,dominant_class,Cropland,1,1558,1976,0.7884615384615384
+raw_cluster,dominant_class,Cropland,2,418,1976,0.21153846153846154
+raw_cluster,dominant_class,Grassland,1,452,894,0.5055928411633109
+raw_cluster,dominant_class,Grassland,2,442,894,0.49440715883668906
+raw_cluster,dominant_class,Shrubland,1,2,9,0.2222222222222222
+raw_cluster,dominant_class,Shrubland,2,7,9,0.7777777777777778
+raw_cluster,dominant_class,Tree cover,1,88,170,0.5176470588235295
+raw_cluster,dominant_class,Tree cover,2,82,170,0.4823529411764706
+raw_cluster,dominant_class,Unknown,2,3,3,1.0
+stability_cluster,adm1_name,Al-Hasakeh,1,914,929,0.9838536060279871
+stability_cluster,adm1_name,Al-Hasakeh,2,15,929,0.016146393972012917
+stability_cluster,adm1_name,Aleppo,1,554,643,0.8615863141524106
+stability_cluster,adm1_name,Aleppo,2,89,643,0.13841368584758942
+stability_cluster,adm1_name,Ar-Raqqa,1,546,685,0.7970802919708029
+stability_cluster,adm1_name,Ar-Raqqa,2,139,685,0.2029197080291971
+stability_cluster,adm1_name,As-Sweida,1,116,190,0.6105263157894737
+stability_cluster,adm1_name,As-Sweida,2,74,190,0.3894736842105263
+stability_cluster,adm1_name,Damascus,1,2,3,0.6666666666666666
+stability_cluster,adm1_name,Damascus,2,1,3,0.3333333333333333
+stability_cluster,adm1_name,Dar'a,1,86,105,0.819047619047619
+stability_cluster,adm1_name,Dar'a,2,19,105,0.18095238095238095
+stability_cluster,adm1_name,Deir-ez-Zor,1,627,990,0.6333333333333333
+stability_cluster,adm1_name,Deir-ez-Zor,2,363,990,0.36666666666666664
+stability_cluster,adm1_name,Hama,1,271,386,0.7020725388601037
+stability_cluster,adm1_name,Hama,2,115,386,0.2979274611398964
+stability_cluster,adm1_name,Homs,1,1021,1640,0.6225609756097561
+stability_cluster,adm1_name,Homs,2,619,1640,0.3774390243902439
+stability_cluster,adm1_name,Idleb,1,185,201,0.9203980099502488
+stability_cluster,adm1_name,Idleb,2,16,201,0.07960199004975124
+stability_cluster,adm1_name,Lattakia,1,50,94,0.5319148936170213
+stability_cluster,adm1_name,Lattakia,2,44,94,0.46808510638297873
+stability_cluster,adm1_name,Quneitra,1,21,29,0.7241379310344828
+stability_cluster,adm1_name,Quneitra,2,8,29,0.27586206896551724
+stability_cluster,adm1_name,Rural Damascus,1,635,999,0.6356356356356356
+stability_cluster,adm1_name,Rural Damascus,2,364,999,0.36436436436436437
+stability_cluster,adm1_name,Tartous,1,32,73,0.4383561643835616
+stability_cluster,adm1_name,Tartous,2,41,73,0.5616438356164384
+stability_cluster,macroregion,North/northeast,1,2641,3247,0.8133661841700031
+stability_cluster,macroregion,North/northeast,2,606,3247,0.1866338158299969
+stability_cluster,macroregion,South/Damascus,1,860,1326,0.6485671191553545
+stability_cluster,macroregion,South/Damascus,2,466,1326,0.3514328808446455
+stability_cluster,macroregion,West/coastal/upland,1,1559,2394,0.6512113617376776
+stability_cluster,macroregion,West/coastal/upland,2,835,2394,0.3487886382623225
+stability_cluster,dominant_class,Bare / sparse vegetation,1,2568,3899,0.6586304180559118
+stability_cluster,dominant_class,Bare / sparse vegetation,2,1331,3899,0.34136958194408823
+stability_cluster,dominant_class,Built-up,1,14,16,0.875
+stability_cluster,dominant_class,Built-up,2,2,16,0.125
+stability_cluster,dominant_class,Cropland,1,1756,1976,0.888663967611336
+stability_cluster,dominant_class,Cropland,2,220,1976,0.11133603238866396
+stability_cluster,dominant_class,Grassland,1,626,894,0.7002237136465325
+stability_cluster,dominant_class,Grassland,2,268,894,0.29977628635346754
+stability_cluster,dominant_class,Shrubland,1,5,9,0.5555555555555556
+stability_cluster,dominant_class,Shrubland,2,4,9,0.4444444444444444
+stability_cluster,dominant_class,Tree cover,1,90,170,0.5294117647058824
+stability_cluster,dominant_class,Tree cover,2,80,170,0.47058823529411764
+stability_cluster,dominant_class,Unknown,1,1,3,0.3333333333333333
+stability_cluster,dominant_class,Unknown,2,2,3,0.6666666666666666

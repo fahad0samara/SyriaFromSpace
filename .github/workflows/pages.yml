@@ -316,6 +316,15 @@ jobs:
           cp web/assets/modis_lst_multivariate_patterns/sensitivity.csv site/assets/modis_lst_multivariate_patterns/sensitivity.csv
           cp web/assets/modis_lst_multivariate_patterns/sensitivity_landcover.csv site/assets/modis_lst_multivariate_patterns/sensitivity_landcover.csv
           cp web/MODIS_LST_MULTIVARIATE_PATTERN_SENSITIVITY.md site/MODIS_LST_MULTIVARIATE_PATTERN_SENSITIVITY.md
+          cp web/MODIS_LST_RAW_VS_STABILITY_GEOGRAPHY.md site/MODIS_LST_RAW_VS_STABILITY_GEOGRAPHY.md
+          cp web/modis-lst-raw-vs-stability-clusters.png site/modis-lst-raw-vs-stability-clusters.png
+          cp web/modis-lst-raw-vs-stability-governorates.png site/modis-lst-raw-vs-stability-governorates.png
+          cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_cell_assignments.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_cell_assignments.csv
+          cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_geography.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_geography.csv
+          cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_crosswalk.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_crosswalk.csv
+          cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_governorate.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_governorate.csv
+          cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_macroregion.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_macroregion.csv
+          cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_cluster_profiles.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_cluster_profiles.csv
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
           cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv
