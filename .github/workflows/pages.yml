@@ -312,6 +312,7 @@ jobs:
           cp web/assets/modis-lst-pattern-cluster-spatial-components.csv site/assets/modis_lst_multivariate_patterns/spatial_components.csv
           cp web/assets/modis-lst-pattern-cluster-macroregion-share.csv site/assets/modis_lst_multivariate_patterns/macroregion_share.csv
           cp web/assets/modis-lst-pattern-cluster-landcover-share.csv site/assets/modis_lst_multivariate_patterns/landcover_share.csv
+          cp web/assets/modis-lst-pattern-cluster-selection.csv site/assets/modis_lst_multivariate_patterns/selection.csv
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
           cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv
@@ -466,6 +467,7 @@ jobs:
       - uses: actions/deploy-pages@v5.0.1
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
 
 
 
