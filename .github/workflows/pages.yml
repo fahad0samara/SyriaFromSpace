@@ -195,6 +195,11 @@ on:
       - 'tests/test_modis_lst_cluster_climate_spatial_cv.py'
       - 'web/MODIS_LST_CLUSTER_CLIMATE_SPATIAL_CV.md'
       - 'web/modis-lst-cluster-climate-spatial-cv.png'
+      - 'src/analyze_modis_lst_cluster_imerg_spatial_cv.py'
+      - 'tests/test_modis_lst_cluster_imerg_spatial_cv.py'
+      - 'web/MODIS_LST_CLUSTER_IMERG_SPATIAL_CV.md'
+      - 'web/imerg-cluster-spatial-cv.png'
+      - 'web/imerg-cluster-purity-sensitivity.png'
       - 'web/chirps-v3-rnl-event-ndvi-association.png'
       - 'web/syria-governorate-wetday-ndvi-correlation-map.png'
       - 'web/chirps-v3-rnl-landcover-event-ndvi-heatmap.png'
@@ -339,6 +344,16 @@ jobs:
           cp web/MODIS_LST_CLUSTER_TERRAIN_SPATIAL_CV.md site/MODIS_LST_CLUSTER_TERRAIN_SPATIAL_CV.md
           cp web/MODIS_LST_CLUSTER_CLIMATE_SPATIAL_CV.md site/MODIS_LST_CLUSTER_CLIMATE_SPATIAL_CV.md
           cp web/modis-lst-cluster-climate-spatial-cv.png site/modis-lst-cluster-climate-spatial-cv.png
+          cp web/MODIS_LST_CLUSTER_IMERG_SPATIAL_CV.md site/MODIS_LST_CLUSTER_IMERG_SPATIAL_CV.md
+          cp web/imerg-cluster-spatial-cv.png site/imerg-cluster-spatial-cv.png
+          cp web/imerg-cluster-purity-sensitivity.png site/imerg-cluster-purity-sensitivity.png
+          cp web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_purity_sensitivity.csv site/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_purity_sensitivity.csv
+          cp web/assets/modis_lst_multivariate_patterns/imerg_native_cell_predictors_and_labels.csv site/assets/modis_lst_multivariate_patterns/imerg_native_cell_predictors_and_labels.csv
+          cp web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_summary.csv site/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_summary.csv
+          cp web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_fold_metrics.csv site/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_fold_metrics.csv
+          cp web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_oof_predictions.csv site/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_oof_predictions.csv
+          cp web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_block_bootstrap.csv site/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_block_bootstrap.csv
+          cp web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_manifest.json site/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_manifest.json
           cp web/modis-lst-cluster-terrain-spatial-cv.png site/modis-lst-cluster-terrain-spatial-cv.png
           cp web/modis-lst-cluster-terrain-national-map.png site/modis-lst-cluster-terrain-national-map.png
           cp web/modis-lst-cluster-terrain-national-profiles.png site/modis-lst-cluster-terrain-national-profiles.png

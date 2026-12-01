@@ -1,0 +1,65 @@
+{
+  "question": "Do long-term wet-season precipitation summaries from GPM IMERG Final V07B add spatially out-of-sample predictive information for the exploratory raw-only and LOSO-stability cluster labels beyond macroregion and dominant land cover?",
+  "precipitation_product": "GPM IMERG Final Precipitation L3 1 month 0.1 degree V07B",
+  "doi": "10.5067/GPM/IMERG/3B-MONTH/07",
+  "source_archive": "NCAR GDEX d736000, DOI 10.5065/KRNV-Y644",
+  "source_panel": "outputs/reports/chirps_imerg_full_period_native_0p1deg_wet_season_cell_totals.csv.gz",
+  "native_support": "IMERG native 0.1 degree grid; no interpolation of IMERG precipitation to 0.05 degree",
+  "season_period": "October-April 2001-02 through 2024-25; exclude 2022-23 to match the 23-season association labels",
+  "season_count": 23,
+  "label_aggregation": "Map 0.05-degree label cells to nearest centre in full native IMERG grid; aggregate categorical labels by mode; require at least 3 source subcells and modal cluster purity >=0.75 separately for each partition",
+  "label_mapping_max_distance_deg": 0.035360676138622135,
+  "predictors": [
+    "23-season mean IMERG wet-season precipitation total (mm)",
+    "23-season interannual coefficient of variation (%)"
+  ],
+  "baseline_features": [
+    "macroregion",
+    "dominant land-cover category"
+  ],
+  "models": {
+    "geography_landcover": [],
+    "plus_imerg_mean": [
+      "imerg_mean_wet_season_mm"
+    ],
+    "plus_imerg_cv": [
+      "imerg_wet_season_cv_pct"
+    ],
+    "plus_imerg_mean_and_cv": [
+      "imerg_mean_wet_season_mm",
+      "imerg_wet_season_cv_pct"
+    ]
+  },
+  "model": "Ridge-regularised logistic regression; L2=1.0; numeric predictors standardised within training folds",
+  "spatial_cv": {
+    "method": "five-fold spatially grouped cross-validation on native IMERG cells",
+    "block_widths_degrees": [
+      0.5,
+      1.0
+    ],
+    "folds": 5,
+    "seed": 20261201
+  },
+  "bootstrap": {
+    "method": "macroregion-stratified spatial block resampling of fixed out-of-fold predictions",
+    "replicates_per_partition_width_model": 500,
+    "models_refit": false,
+    "seed": 20261201
+  },
+  "label_purity_sensitivity": {
+    "alternative_rule": "strict unanimous cluster labels among at least 3 source subcells (modal cluster purity == 1.0)",
+    "same_models_and_spatial_blocks": true,
+    "replicates_per_partition_width_model": 500,
+    "results_file": "imerg_cluster_spatial_cv_purity_sensitivity.csv"
+  },
+  "limitations": [
+    "IMERG Final is a satellite multi-sensor product whose Final processing includes monthly gauge analysis (NASA GPM Data Directory: https://gpm.nasa.gov/data/directory); CHIRPS also incorporates station data, so this is a cross-product robustness test, not fully independent ground-truth validation.",
+    "The cluster labels include temporal associations derived from CHIRPS rainfall-event metrics; IMERG predictors are from a different precipitation product, but use the same seasons and may share some underlying gauge information.",
+    "The target labels are exploratory statistical partitions, not independently validated climatic or environmental classes.",
+    "Categorical labels are transferred from the 0.05-degree CHIRPS grid to the native 0.1-degree IMERG grid by nearest-centre assignment and modal aggregation; cells with fewer than 3 source labels or modal purity below 0.75 are excluded.",
+    "The interannual CV is estimated from only 23 winters and is sensitive to low mean totals.",
+    "Bootstrap intervals resample fixed out-of-fold predictions and omit model-refitting uncertainty.",
+    "Residual spatial dependence may remain between neighbouring held-out blocks.",
+    "No causal inference or physical-region classification is made."
+  ]
+}
