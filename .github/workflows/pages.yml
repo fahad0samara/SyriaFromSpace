@@ -307,8 +307,8 @@ jobs:
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv site/assets/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv site/assets/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv
-          cp outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_rook_moran.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_moran.csv
-          cp outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_rook_components.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_components.csv
+          cp web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_moran.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_moran.csv
+          cp web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_components.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_components.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_metadata.json site/assets/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_metadata.json
           cp docs/CHIRPS_V3_RNL_LANDCOVER_EVENT_NDVI.md site/CHIRPS_V3_RNL_LANDCOVER_EVENT_NDVI.md
           cp web/syria-rainfall-event-atlas-map.png site/syria-rainfall-event-atlas-map.png
