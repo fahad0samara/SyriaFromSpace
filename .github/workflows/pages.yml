@@ -1,4 +1,4 @@
-name: Deploy portfolio site
+﻿name: Deploy portfolio site
           cp outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv site/assets/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv site/assets/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv
 on:
@@ -301,6 +301,8 @@ jobs:
           cp web/modis-lst-ndvi-regional-strata.png site/modis-lst-ndvi-regional-strata.png
           cp web/modis-lst-ndvi-loso-stability-maps.png site/modis-lst-ndvi-loso-stability-maps.png
           cp web/MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md site/MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md
+          cp web/MODIS_LST_SPATIAL_AUTOCORRELATION.md site/MODIS_LST_SPATIAL_AUTOCORRELATION.md
+          cp web/modis-lst-spatial-association-moran.csv site/modis-lst-spatial-association-moran.csv
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
           cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv
@@ -455,6 +457,7 @@ jobs:
       - uses: actions/deploy-pages@v5.0.1
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
 
 
 
