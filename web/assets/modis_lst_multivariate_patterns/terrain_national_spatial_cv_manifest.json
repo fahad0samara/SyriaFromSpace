@@ -1,0 +1,39 @@
+{
+  "input": "terrain_national_cell_assignments.csv",
+  "cells": 6967,
+  "partitions": [
+    "raw_cluster",
+    "stability_cluster"
+  ],
+  "baseline_features": [
+    "macroregion",
+    "landcover_control"
+  ],
+  "added_features": [
+    "elevation_m",
+    "slope_deg"
+  ],
+  "model": "ridge-regularised logistic regression; L2=1.0; terrain variables standardised within each training fold",
+  "spatial_cv": {
+    "method": "five-fold spatially grouped cross-validation; deterministic greedy fold balancing by block-level class counts",
+    "block_widths_degrees": [
+      0.5,
+      1.0
+    ],
+    "folds": 5,
+    "seed": 20261201
+  },
+  "bootstrap": {
+    "method": "macroregion-stratified spatial block resampling of out-of-fold prediction records",
+    "replicates_per_partition_and_width": 500,
+    "seed": 20261201,
+    "refit_models": false
+  },
+  "limitations": [
+    "Bootstrap intervals condition on fitted out-of-fold predictions and do not include model-refitting uncertainty.",
+    "Spatial dependence may remain between neighbouring held-out blocks.",
+    "Only linear additive elevation and slope terms were added.",
+    "The target partitions are exploratory statistical labels, not independently validated environmental classes.",
+    "The underlying LST/NDVI association features use 23 complete winters."
+  ]
+}

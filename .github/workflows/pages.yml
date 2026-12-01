@@ -332,6 +332,8 @@ jobs:
           cp web/assets/modis_lst_multivariate_patterns/terrain_cluster_profiles.csv site/assets/modis_lst_multivariate_patterns/terrain_cluster_profiles.csv
           cp web/assets/modis_lst_multivariate_patterns/terrain_cluster_associations.csv site/assets/modis_lst_multivariate_patterns/terrain_cluster_associations.csv
           cp web/MODIS_LST_CLUSTER_TERRAIN_NATIONAL.md site/MODIS_LST_CLUSTER_TERRAIN_NATIONAL.md
+          cp web/MODIS_LST_CLUSTER_TERRAIN_SPATIAL_CV.md site/MODIS_LST_CLUSTER_TERRAIN_SPATIAL_CV.md
+          cp web/modis-lst-cluster-terrain-spatial-cv.png site/modis-lst-cluster-terrain-spatial-cv.png
           cp web/modis-lst-cluster-terrain-national-map.png site/modis-lst-cluster-terrain-national-map.png
           cp web/modis-lst-cluster-terrain-national-profiles.png site/modis-lst-cluster-terrain-national-profiles.png
           cp web/assets/modis_lst_multivariate_patterns/terrain_national_cell_assignments.csv site/assets/modis_lst_multivariate_patterns/terrain_national_cell_assignments.csv
