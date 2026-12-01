@@ -24,3 +24,6 @@ MODIS LST is land-surface skin temperature, not 2-m air temperature. Aggregation
 ## Geographic visualization
 
 A six-panel map of the raw cellwise temporal Spearman coefficient fields is available as modis-lst-chirps-cellwise-association-maps.png. These are descriptive coefficient maps; they are not local significance maps and do not show independent observations.
+
+
+Additional map products: modis-lst-ndvi-spatial-patterns.png maps the three LST–NDVI coefficients; modis-lst-ndvi-loso-stability-maps.png maps their raw coefficient sign-persistence percentages across leave-one-winter-out reruns. Persistence maps do not imply significance.

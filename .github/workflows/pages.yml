@@ -297,6 +297,8 @@ jobs:
           cp web/MODIS_LST_GOVERNORATE_HETEROGENEITY.md site/MODIS_LST_GOVERNORATE_HETEROGENEITY.md
           cp web/modis-lst-chirps-cellwise-associations.png site/modis-lst-chirps-cellwise-associations.png
           cp web/modis-lst-chirps-cellwise-association-maps.png site/modis-lst-chirps-cellwise-association-maps.png
+          cp web/modis-lst-ndvi-spatial-patterns.png site/modis-lst-ndvi-spatial-patterns.png
+          cp web/modis-lst-ndvi-loso-stability-maps.png site/modis-lst-ndvi-loso-stability-maps.png
           cp web/MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md site/MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
