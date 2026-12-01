@@ -2,7 +2,7 @@
 import unittest
 import pandas as pd
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'outputs/reports/chirps_v3_rnl_daily_events'
+OUT=ROOT/'web/assets/chirps_v3_rnl_daily_events'
 class SpatialNDVIClusterTests(unittest.TestCase):
  def test_global_moran_results_are_complete_and_bounded(self):
   d=pd.read_csv(OUT/'spatial_ndvi_rook_moran.csv')
