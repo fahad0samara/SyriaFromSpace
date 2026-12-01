@@ -1,0 +1,48 @@
+# Spatially blocked test of long-term climate predictors for exploratory LST pattern clusters
+
+## Question and design
+
+This analysis tests whether long-term wet-season precipitation and land-surface-temperature summaries add out-of-sample predictive information about the raw-only and leave-one-season-out (LOSO) stability cluster labels, beyond macroregion and dominant footprint land cover. The labels are exploratory statistical partitions, not independently validated climate zones.
+
+All predictors are aggregated over the same 23 complete winters used by the underlying cellwise association features; the incomplete 2022–23 MODIS LST winter is excluded. Precipitation predictors are the 23-winter mean October–April CHIRPS seasonal total and its interannual coefficient of variation. Thermal predictors are 23-winter means of strict-QA MODIS daytime LST, nighttime LST and their difference, aggregated to CHIRPS 0.05-degree cells.
+
+Four ridge-logistic feature sets are compared: macroregion + dominant land cover (baseline); baseline + precipitation; baseline + thermal summaries; and baseline + both precipitation and thermal summaries. Five-fold spatially grouped cross-validation holds all cells in each 0.5-degree or 1.0-degree block together. Numeric predictors are standardised within training folds only. A 500-replicate macroregion-stratified spatial block bootstrap resamples the fixed out-of-fold predictions; it does not refit models.
+
+## Results
+
+| partition         |   block_width_deg | comparison                     |   n_cells |   n_folds |   baseline_auc |   model_auc |   delta_auc |   baseline_brier |   model_brier |   delta_brier |   bootstrap_delta_auc_q025 |   bootstrap_delta_auc_q975 |   bootstrap_delta_brier_q025 |   bootstrap_delta_brier_q975 |   bootstrap_replicates |
+|:------------------|------------------:|:-------------------------------|----------:|----------:|---------------:|------------:|------------:|-----------------:|--------------:|--------------:|---------------------------:|---------------------------:|-----------------------------:|-----------------------------:|-----------------------:|
+| raw_cluster       |            0.5000 | plus_precipitation             |      6967 |         5 |         0.8295 |      0.8776 |      0.0481 |           0.1559 |        0.1371 |       -0.0188 |                     0.0299 |                     0.0685 |                      -0.0282 |                      -0.0103 |                    500 |
+| raw_cluster       |            0.5000 | plus_thermal                   |      6967 |         5 |         0.8295 |      0.8612 |      0.0317 |           0.1559 |        0.1462 |       -0.0096 |                     0.0140 |                     0.0516 |                      -0.0172 |                      -0.0020 |                    500 |
+| raw_cluster       |            0.5000 | plus_precipitation_and_thermal |      6967 |         5 |         0.8295 |      0.8907 |      0.0612 |           0.1559 |        0.1284 |       -0.0275 |                     0.0400 |                     0.0853 |                      -0.0399 |                      -0.0157 |                    500 |
+| raw_cluster       |            1.0000 | plus_precipitation             |      6967 |         5 |         0.8223 |      0.8704 |      0.0482 |           0.1609 |        0.1422 |       -0.0187 |                     0.0254 |                     0.0769 |                      -0.0268 |                      -0.0110 |                    500 |
+| raw_cluster       |            1.0000 | plus_thermal                   |      6967 |         5 |         0.8223 |      0.8506 |      0.0284 |           0.1609 |        0.1522 |       -0.0087 |                    -0.0006 |                     0.0597 |                      -0.0205 |                       0.0028 |                    500 |
+| raw_cluster       |            1.0000 | plus_precipitation_and_thermal |      6967 |         5 |         0.8223 |      0.8850 |      0.0628 |           0.1609 |        0.1326 |       -0.0283 |                     0.0364 |                     0.0944 |                      -0.0405 |                      -0.0164 |                    500 |
+| stability_cluster |            0.5000 | plus_precipitation             |      6967 |         5 |         0.6381 |      0.6341 |     -0.0040 |           0.1881 |        0.1891 |        0.0010 |                    -0.0175 |                     0.0093 |                      -0.0002 |                       0.0023 |                    500 |
+| stability_cluster |            0.5000 | plus_thermal                   |      6967 |         5 |         0.6381 |      0.6880 |      0.0499 |           0.1881 |        0.1827 |       -0.0053 |                     0.0248 |                     0.0767 |                      -0.0093 |                      -0.0014 |                    500 |
+| stability_cluster |            0.5000 | plus_precipitation_and_thermal |      6967 |         5 |         0.6381 |      0.6979 |      0.0599 |           0.1881 |        0.1816 |       -0.0065 |                     0.0321 |                     0.0898 |                      -0.0115 |                      -0.0015 |                    500 |
+| stability_cluster |            1.0000 | plus_precipitation             |      6967 |         5 |         0.6190 |      0.6170 |     -0.0020 |           0.1939 |        0.1953 |        0.0014 |                    -0.0146 |                     0.0090 |                      -0.0001 |                       0.0034 |                    500 |
+| stability_cluster |            1.0000 | plus_thermal                   |      6967 |         5 |         0.6190 |      0.6540 |      0.0350 |           0.1939 |        0.1922 |       -0.0018 |                     0.0092 |                     0.0622 |                      -0.0065 |                       0.0040 |                    500 |
+| stability_cluster |            1.0000 | plus_precipitation_and_thermal |      6967 |         5 |         0.6190 |      0.6708 |      0.0519 |           0.1939 |        0.1900 |       -0.0039 |                     0.0189 |                     0.0832 |                      -0.0097 |                       0.0023 |                    500 |
+
+![Incremental spatial cross-validated AUC from climate summaries](modis-lst-cluster-climate-spatial-cv.png)
+
+## Interpretation
+
+The precipitation-only model increases raw-partition AUC by about 0.048 at both block widths, with block-bootstrap intervals above zero; its Brier score also improves. For the LOSO-stability partition, precipitation alone produces essentially no AUC gain at either width, and intervals span zero. Thus, long-term CHIRPS seasonal-total summaries help distinguish the raw-only labels in this predictive setup, but do not explain the stability partition. This is not independent gauge validation because the precipitation summaries and event metrics derive from the CHIRPS product family.
+
+The thermal-only model increases LOSO-stability AUC by about 0.050 at 0.5-degree blocks and 0.035 at 1-degree blocks, with both bootstrap intervals above zero. The combined precipitation-plus-thermal model also improves stability-partition AUC at both widths. However, the target labels were constructed from cellwise association features that include MODIS LST/NDVI, so thermal predictor gains are potentially circular and must not be presented as independent validation or discovery of physical climate zones.
+
+For the raw-only partition, thermal-only AUC gains are smaller (about 0.032 at 0.5 degrees and 0.028 at 1 degree); the 1-degree bootstrap interval includes zero. Adding both precipitation and thermal summaries gives the largest raw-only gains (about 0.061?0.063) and improves Brier scores at both widths. These results describe prediction of the existing statistical labels, not causal climate controls.
+
+A positive AUC change indicates improved ranking; a negative Brier change indicates improved probability accuracy. The block-bootstrap intervals condition on fixed out-of-fold predictions and do not include model-refitting uncertainty. Compare both spatial scales and both partitions rather than selecting a single favourable result.
+
+## Important independence and interpretation limits
+
+The thermal predictors are not independent validation: the cluster labels were derived from cellwise temporal association features that include MODIS LST and NDVI. Long-term mean LST is a different summary from those temporal correlations, but it is still drawn from the same thermal product and period, so predictive gains may partly reflect shared information. The precipitation summaries also use CHIRPS, the product family underlying the rainfall-event features; they are not independent gauge validation.
+
+CHIRPS precipitation is a gridded satellite-gauge product and the study does not have a dense local gauge network for independent validation. MODIS LST is land-surface skin temperature, not 2-m air temperature. The spatial block bootstrap conditions on fitted out-of-fold predictions and omits model-refitting uncertainty; spatial dependence can remain across neighbouring blocks. Only additive linear numeric effects were tested. These results do not establish causal climate controls or validated environmental regions.
+
+## Reproducibility
+
+Script: `src/analyze_modis_lst_cluster_climate_spatial_cv.py`. Inputs: national cell assignments, primary CHIRPS cell-season event metrics, and strict-QA MOD11A2 cell-season summaries. Predictor table, fold metrics, out-of-fold predictions, bootstrap records and manifest are under `assets/modis_lst_multivariate_patterns/`.

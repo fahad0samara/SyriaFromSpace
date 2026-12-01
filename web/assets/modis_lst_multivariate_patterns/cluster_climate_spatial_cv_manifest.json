@@ -1,0 +1,102 @@
+{
+  "question": "Do long-term wet-season precipitation and thermal summaries add spatially out-of-sample predictive information for the exploratory raw and LOSO-stability cluster labels?",
+  "cells": 6967,
+  "complete_wet_seasons_event_format": [
+    "2001-2002",
+    "2002-2003",
+    "2003-2004",
+    "2004-2005",
+    "2005-2006",
+    "2006-2007",
+    "2007-2008",
+    "2008-2009",
+    "2009-2010",
+    "2010-2011",
+    "2011-2012",
+    "2012-2013",
+    "2013-2014",
+    "2014-2015",
+    "2015-2016",
+    "2016-2017",
+    "2017-2018",
+    "2018-2019",
+    "2019-2020",
+    "2020-2021",
+    "2021-2022",
+    "2023-2024",
+    "2024-2025"
+  ],
+  "complete_lst_seasons": [
+    "2001-02",
+    "2002-03",
+    "2003-04",
+    "2004-05",
+    "2005-06",
+    "2006-07",
+    "2007-08",
+    "2008-09",
+    "2009-10",
+    "2010-11",
+    "2011-12",
+    "2012-13",
+    "2013-14",
+    "2014-15",
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2023-24",
+    "2024-25"
+  ],
+  "excluded_incomplete_lst_season": "2022-23",
+  "precipitation_source": "CHIRPS v3 RNL daily-event cell-season metrics; season_precip_mm, primary t1_consecutive configuration; used only as seasonal total aggregation",
+  "thermal_source": "MOD11A2.061 strict-QA day/night LST aggregated to CHIRPS 0.05-degree cell footprints; arithmetic mean of 23 complete winter cell-season summaries",
+  "feature_sets": {
+    "geography_landcover": [],
+    "plus_precipitation": [
+      "mean_wetseason_precip_mm",
+      "precip_interannual_cv_pct"
+    ],
+    "plus_thermal": [
+      "mean_day_lst_c",
+      "mean_night_lst_c",
+      "mean_day_night_difference_c"
+    ],
+    "plus_precipitation_and_thermal": [
+      "mean_wetseason_precip_mm",
+      "precip_interannual_cv_pct",
+      "mean_day_lst_c",
+      "mean_night_lst_c",
+      "mean_day_night_difference_c"
+    ]
+  },
+  "model": "ridge-regularised logistic regression; L2=1.0; numeric predictors standardised within each training fold",
+  "spatial_cv": {
+    "method": "five-fold spatially grouped CV; all cells in a geographic block held out together",
+    "block_widths_degrees": [
+      0.5,
+      1.0
+    ],
+    "folds": 5,
+    "seed": 20261201
+  },
+  "bootstrap": {
+    "method": "macroregion-stratified spatial block resampling of out-of-fold predictions; compare each augmented model with geography+landcover baseline",
+    "replicates_per_partition_width_comparison": 500,
+    "models_refit": false,
+    "seed": 20261201
+  },
+  "limitations": [
+    "The cluster labels were constructed from temporal associations that include LST/NDVI; adding long-term LST summaries is therefore potentially circular and is a descriptive sensitivity test, not independent validation.",
+    "CHIRPS precipitation is a gridded satellite-gauge product, not independent local gauge observations; long-term mean and CV summarize the same product family used to construct event metrics.",
+    "The precipitation predictor is a 23-winter mean and interannual coefficient of variation, not an independent climate normal.",
+    "Thermal and precipitation summaries use the same 23 complete winters as the underlying association features.",
+    "Bootstrap intervals resample fixed out-of-fold predictions and do not include model-refitting uncertainty.",
+    "Residual spatial dependence may remain between neighbouring held-out blocks.",
+    "Cluster labels are exploratory statistical partitions, not validated climate or environmental zones.",
+    "MODIS LST is surface skin temperature, not 2-m air temperature."
+  ]
+}
