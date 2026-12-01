@@ -331,6 +331,17 @@ jobs:
           cp web/assets/modis_lst_multivariate_patterns/terrain_cluster_matched_cells.csv site/assets/modis_lst_multivariate_patterns/terrain_cluster_matched_cells.csv
           cp web/assets/modis_lst_multivariate_patterns/terrain_cluster_profiles.csv site/assets/modis_lst_multivariate_patterns/terrain_cluster_profiles.csv
           cp web/assets/modis_lst_multivariate_patterns/terrain_cluster_associations.csv site/assets/modis_lst_multivariate_patterns/terrain_cluster_associations.csv
+          cp web/MODIS_LST_CLUSTER_TERRAIN_NATIONAL.md site/MODIS_LST_CLUSTER_TERRAIN_NATIONAL.md
+          cp web/modis-lst-cluster-terrain-national-map.png site/modis-lst-cluster-terrain-national-map.png
+          cp web/modis-lst-cluster-terrain-national-profiles.png site/modis-lst-cluster-terrain-national-profiles.png
+          cp web/assets/modis_lst_multivariate_patterns/terrain_national_cell_assignments.csv site/assets/modis_lst_multivariate_patterns/terrain_national_cell_assignments.csv
+          cp web/assets/modis_lst_multivariate_patterns/terrain_national_cluster_profiles.csv site/assets/modis_lst_multivariate_patterns/terrain_national_cluster_profiles.csv
+          cp web/assets/modis_lst_multivariate_patterns/terrain_national_strata_profiles.csv site/assets/modis_lst_multivariate_patterns/terrain_national_strata_profiles.csv
+          cp web/assets/modis_lst_multivariate_patterns/terrain_national_partial_associations.csv site/assets/modis_lst_multivariate_patterns/terrain_national_partial_associations.csv
+          cp web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap.csv site/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap.csv
+          cp web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap_replicates.csv site/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap_replicates.csv
+          cp web/assets/modis_lst_multivariate_patterns/terrain_national_native_overlap_validation.csv site/assets/modis_lst_multivariate_patterns/terrain_national_native_overlap_validation.csv
+          cp web/assets/modis_lst_multivariate_patterns/terrain_national_manifest.json site/assets/modis_lst_multivariate_patterns/terrain_national_manifest.json
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
           cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv

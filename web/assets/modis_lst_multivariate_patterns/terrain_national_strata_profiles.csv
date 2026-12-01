@@ -1,0 +1,33 @@
+model,stratum_type,stratum,cluster,cells,elevation_median_m,slope_median_deg
+raw_cluster,macroregion,North/northeast,1,1779,373.57306,0.48963755
+raw_cluster,macroregion,North/northeast,2,1468,287.43518,0.3696247
+raw_cluster,macroregion,South/Damascus,1,289,781.8554,0.90077996
+raw_cluster,macroregion,South/Damascus,2,1037,717.26,0.5480655
+raw_cluster,macroregion,West/coastal/upland,1,644,447.1828,0.99271667
+raw_cluster,macroregion,West/coastal/upland,2,1750,563.4878,0.8557687
+raw_cluster,dominant_class,Bare / sparse vegetation,1,605,422.80743,0.60136616
+raw_cluster,dominant_class,Bare / sparse vegetation,2,3294,535.79004,0.4864974
+raw_cluster,dominant_class,Cropland,1,1558,383.654,0.5066346
+raw_cluster,dominant_class,Cropland,2,418,341.79486,0.46458632
+raw_cluster,dominant_class,Grassland,1,452,455.9673,1.1716952
+raw_cluster,dominant_class,Grassland,2,442,651.6448,2.0387588
+raw_cluster,dominant_class,Other (<30 cells),1,9,462.06628,0.8935461
+raw_cluster,dominant_class,Other (<30 cells),2,19,595.84814,1.0404973
+raw_cluster,dominant_class,Tree cover,1,88,268.39426,4.6784945
+raw_cluster,dominant_class,Tree cover,2,82,522.36035,8.99173
+stability_cluster,macroregion,North/northeast,1,2641,350.55783,0.44299546
+stability_cluster,macroregion,North/northeast,2,606,294.00958,0.3676312
+stability_cluster,macroregion,South/Damascus,1,860,701.6454,0.5621902
+stability_cluster,macroregion,South/Damascus,2,466,759.0424,0.77841985
+stability_cluster,macroregion,West/coastal/upland,1,1559,499.8331,0.85368645
+stability_cluster,macroregion,West/coastal/upland,2,835,587.96594,0.99088156
+stability_cluster,dominant_class,Bare / sparse vegetation,1,2568,478.99286,0.4933881
+stability_cluster,dominant_class,Bare / sparse vegetation,2,1331,547.2853,0.5218518
+stability_cluster,dominant_class,Cropland,1,1756,379.7779,0.4942251
+stability_cluster,dominant_class,Cropland,2,220,381.15897,0.5970371
+stability_cluster,dominant_class,Grassland,1,626,465.00275,1.6820276
+stability_cluster,dominant_class,Grassland,2,268,750.5132,1.5755482
+stability_cluster,dominant_class,Other (<30 cells),1,20,462.22482,0.8120645
+stability_cluster,dominant_class,Other (<30 cells),2,8,691.14325,5.13495
+stability_cluster,dominant_class,Tree cover,1,90,286.93036,4.551768
+stability_cluster,dominant_class,Tree cover,2,80,464.69055,8.359011

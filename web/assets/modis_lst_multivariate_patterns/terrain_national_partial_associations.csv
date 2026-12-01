@@ -1,0 +1,5 @@
+model,variable,partial_spearman_rho,controls
+raw_cluster,elevation_m,-0.10760477054729724,macroregion + dominant land-cover class; classes <30 cells grouped
+raw_cluster,slope_deg,-0.08032987006655011,macroregion + dominant land-cover class; classes <30 cells grouped
+stability_cluster,elevation_m,0.01780220752445058,macroregion + dominant land-cover class; classes <30 cells grouped
+stability_cluster,slope_deg,0.011720122429424946,macroregion + dominant land-cover class; classes <30 cells grouped
