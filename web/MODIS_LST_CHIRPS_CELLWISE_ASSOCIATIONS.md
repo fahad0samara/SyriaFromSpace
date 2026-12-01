@@ -19,3 +19,8 @@ Spatial block bootstrap summaries use 0.5-degree blocks, 500 replicates, and int
 
 ## Limitations
 MODIS LST is land-surface skin temperature, not 2-m air temperature. Aggregation to CHIRPS footprints reduces scale mismatch but does not produce independent observations or resolve within-cell land-cover contrasts. Partial-rank control for seasonal precipitation and linear time does not address irrigation, elevation, land-cover change, soil moisture, phenology, or other confounders. Daily CHIRPS v3 RNL event timing is partitioned using ERA5 daily precipitation and is not independently validated by local daily gauges. Spatial bootstrap is not temporal uncertainty estimation. Results are descriptive and non-causal.
+
+
+## Geographic visualization
+
+A six-panel map of the raw cellwise temporal Spearman coefficient fields is available as modis-lst-chirps-cellwise-association-maps.png. These are descriptive coefficient maps; they are not local significance maps and do not show independent observations.
