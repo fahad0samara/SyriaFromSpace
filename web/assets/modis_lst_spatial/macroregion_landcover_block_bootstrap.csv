@@ -1,0 +1,97 @@
+macroregion,dominant_landcover_class,relationship,cells,spatial_blocks,median_raw_spearman,median_partial_rank_precip_year,partial_block_bootstrap_ci_low,partial_block_bootstrap_ci_high,positive_partial_cells_pct,median_partial_loso_same_sign_pct,bootstrap_replicates,block_width_degrees,minimum_blocks_for_interval
+North/northeast,Cropland,Day-night LST difference -> NDVI,1386,42,-0.7243083,-0.59601302,-0.63512883,-0.57524183,0.43290043,100.0,500,0.5,10
+North/northeast,Cropland,Daytime LST -> NDVI,1391,42,-0.56027668,-0.45405665,-0.50608192,-0.38145863,0.93457944,100.0,500,0.5,10
+North/northeast,Cropland,Nighttime LST -> NDVI,1388,42,0.43972332,0.25251299,0.23260429,0.30918661,92.36311239,100.0,500,0.5,10
+North/northeast,Cropland,Wet-day frequency -> daytime LST,1391,42,-0.29772517,0.01877789,-0.01972622,0.06825545,54.06182602,95.65217391,500,0.5,10
+North/northeast,Cropland,Longest dry spell -> daytime LST,1391,42,0.19148957,0.02711158,-0.03384339,0.0769544,55.643422,100.0,500,0.5,10
+North/northeast,Cropland,Event count -> daytime LST,1391,42,-0.20833497,0.06029777,0.02097017,0.10366183,64.1984184,95.65217391,500,0.5,10
+North/northeast,Built-up,Day-night LST difference -> NDVI,5,5,-0.68972332,-0.60427516,,,0.0,100.0,0,0.5,10
+North/northeast,Built-up,Daytime LST -> NDVI,5,5,-0.62648221,-0.47782948,,,0.0,100.0,0,0.5,10
+North/northeast,Built-up,Nighttime LST -> NDVI,7,6,0.21852061,0.17193166,,,100.0,100.0,0,0.5,10
+North/northeast,Built-up,Wet-day frequency -> daytime LST,5,5,-0.24233444,-0.12209635,,,20.0,95.65217391,0,0.5,10
+North/northeast,Built-up,Longest dry spell -> daytime LST,5,5,0.2412856,0.08793733,,,60.0,100.0,0,0.5,10
+North/northeast,Built-up,Event count -> daytime LST,5,5,-0.20525528,0.14148874,,,80.0,100.0,0,0.5,10
+North/northeast,Grassland,Day-night LST difference -> NDVI,342,24,-0.63150094,-0.55410596,-0.59812429,-0.51280984,0.58479532,100.0,500,0.5,10
+North/northeast,Grassland,Daytime LST -> NDVI,352,24,-0.33102767,-0.3704119,-0.4143671,-0.31208458,3.40909091,100.0,500,0.5,10
+North/northeast,Grassland,Nighttime LST -> NDVI,350,24,0.42539526,0.2681945,0.18087715,0.3228906,89.71428571,100.0,500,0.5,10
+North/northeast,Grassland,Wet-day frequency -> daytime LST,352,24,-0.1355957,0.00945399,-0.06449236,0.03170017,52.27272727,95.65217391,500,0.5,10
+North/northeast,Grassland,Longest dry spell -> daytime LST,352,24,0.13028453,-0.0075079,-0.11796234,0.01620209,47.72727273,100.0,500,0.5,10
+North/northeast,Grassland,Event count -> daytime LST,352,24,-0.16627728,-0.00344713,-0.11228527,0.06998287,49.71590909,100.0,500,0.5,10
+North/northeast,Tree cover,Day-night LST difference -> NDVI,2,1,-0.5,-0.33582063,,,0.0,100.0,0,0.5,10
+North/northeast,Tree cover,Daytime LST -> NDVI,2,1,-0.34436759,-0.19971312,,,0.0,100.0,0,0.5,10
+North/northeast,Tree cover,Nighttime LST -> NDVI,2,1,0.22628458,0.18146204,,,100.0,100.0,0,0.5,10
+North/northeast,Tree cover,Wet-day frequency -> daytime LST,2,1,-0.36419688,-0.0978818,,,50.0,97.82608696,0,0.5,10
+North/northeast,Tree cover,Longest dry spell -> daytime LST,2,1,0.18589692,0.00251581,,,50.0,97.82608696,0,0.5,10
+North/northeast,Tree cover,Event count -> daytime LST,2,1,-0.21336867,-0.07756618,,,0.0,86.95652174,0,0.5,10
+North/northeast,Bare / sparse vegetation,Day-night LST difference -> NDVI,1509,32,-0.53853755,-0.51427492,-0.59574225,-0.47246499,0.99403579,100.0,500,0.5,10
+North/northeast,Bare / sparse vegetation,Daytime LST -> NDVI,1510,32,-0.27272727,-0.30909778,-0.38628226,-0.27175495,7.68211921,100.0,500,0.5,10
+North/northeast,Bare / sparse vegetation,Nighttime LST -> NDVI,1510,32,0.32756917,0.32350719,0.28535084,0.33725062,97.8807947,100.0,500,0.5,10
+North/northeast,Bare / sparse vegetation,Wet-day frequency -> daytime LST,1510,32,-0.03559511,0.02662758,0.01979745,0.08477771,55.7615894,100.0,500,0.5,10
+North/northeast,Bare / sparse vegetation,Longest dry spell -> daytime LST,1510,32,0.0,-0.08312137,-0.14255645,-0.01405143,32.25165563,100.0,500,0.5,10
+North/northeast,Bare / sparse vegetation,Event count -> daytime LST,1510,32,-0.05550075,0.02130134,-0.02250012,0.05487572,54.83443709,100.0,500,0.5,10
+West/coastal/upland,Grassland,Day-night LST difference -> NDVI,411,23,-0.54940711,-0.53475002,-0.60936801,-0.51191634,1.21654501,100.0,500,0.5,10
+West/coastal/upland,Grassland,Daytime LST -> NDVI,418,23,-0.16600791,-0.26567302,-0.37381891,-0.24043356,3.58851675,100.0,500,0.5,10
+West/coastal/upland,Grassland,Nighttime LST -> NDVI,415,23,0.49604743,0.35349135,0.24064228,0.36544143,96.86746988,100.0,500,0.5,10
+West/coastal/upland,Grassland,Wet-day frequency -> daytime LST,418,23,-0.09147077,-0.05343081,-0.18361864,-0.00880222,38.99521531,95.65217391,500,0.5,10
+West/coastal/upland,Grassland,Longest dry spell -> daytime LST,418,23,0.07761408,0.04107946,-0.0475362,0.06039056,57.65550239,100.0,500,0.5,10
+West/coastal/upland,Grassland,Event count -> daytime LST,418,23,-0.14376344,-0.09241653,-0.14521024,-0.0305892,23.68421053,95.65217391,500,0.5,10
+West/coastal/upland,Cropland,Day-night LST difference -> NDVI,366,14,-0.62747036,-0.56433685,-0.60506029,-0.52574965,0.54644809,100.0,500,0.5,10
+West/coastal/upland,Cropland,Daytime LST -> NDVI,368,14,-0.38043478,-0.40923218,-0.46737998,-0.29659916,2.17391304,100.0,500,0.5,10
+West/coastal/upland,Cropland,Nighttime LST -> NDVI,369,14,0.38241107,0.23447674,0.12933555,0.42860638,83.46883469,100.0,500,0.5,10
+West/coastal/upland,Cropland,Wet-day frequency -> daytime LST,368,14,-0.20076661,-0.15762428,-0.28630438,-0.07334223,16.0326087,100.0,500,0.5,10
+West/coastal/upland,Cropland,Longest dry spell -> daytime LST,368,14,0.05097087,-0.02791454,-0.07913058,0.09650999,42.66304348,97.82608696,500,0.5,10
+West/coastal/upland,Cropland,Event count -> daytime LST,368,14,-0.16433368,-0.10343715,-0.16564748,-0.00887846,23.36956522,100.0,500,0.5,10
+West/coastal/upland,Tree cover,Day-night LST difference -> NDVI,167,7,-0.59090909,-0.46309699,,,4.19161677,100.0,0,0.5,10
+West/coastal/upland,Tree cover,Daytime LST -> NDVI,167,7,-0.11561265,-0.16192018,,,16.76646707,100.0,0,0.5,10
+West/coastal/upland,Tree cover,Nighttime LST -> NDVI,167,7,0.56422925,0.34572784,,,98.20359281,100.0,0,0.5,10
+West/coastal/upland,Tree cover,Wet-day frequency -> daytime LST,167,7,-0.18235958,-0.26715975,,,3.59281437,100.0,0,0.5,10
+West/coastal/upland,Tree cover,Longest dry spell -> daytime LST,167,7,0.13058751,0.12732077,,,73.05389222,100.0,0,0.5,10
+West/coastal/upland,Tree cover,Event count -> daytime LST,167,7,-0.13535034,-0.10882282,,,28.74251497,100.0,0,0.5,10
+West/coastal/upland,Built-up,Day-night LST difference -> NDVI,2,2,-0.39772727,-0.52033739,,,0.0,100.0,0,0.5,10
+West/coastal/upland,Built-up,Daytime LST -> NDVI,2,2,-0.0993083,-0.36918635,,,0.0,100.0,0,0.5,10
+West/coastal/upland,Built-up,Nighttime LST -> NDVI,2,2,0.31027668,0.19400823,,,100.0,100.0,0,0.5,10
+West/coastal/upland,Built-up,Wet-day frequency -> daytime LST,2,2,0.12139482,0.0543135,,,100.0,86.95652174,0,0.5,10
+West/coastal/upland,Built-up,Longest dry spell -> daytime LST,2,2,-0.04854128,0.01778758,,,50.0,100.0,0,0.5,10
+West/coastal/upland,Built-up,Event count -> daytime LST,2,2,-0.10899656,-0.11815169,,,0.0,84.7826087,0,0.5,10
+West/coastal/upland,Bare / sparse vegetation,Day-night LST difference -> NDVI,1439,25,-0.55533597,-0.50999711,-0.53159945,-0.4597021,0.0,100.0,500,0.5,10
+West/coastal/upland,Bare / sparse vegetation,Daytime LST -> NDVI,1439,25,-0.15513834,-0.23475978,-0.3101021,-0.18410989,5.35093815,100.0,500,0.5,10
+West/coastal/upland,Bare / sparse vegetation,Nighttime LST -> NDVI,1439,25,0.37648221,0.27096034,0.19489527,0.3238913,97.98471161,100.0,500,0.5,10
+West/coastal/upland,Bare / sparse vegetation,Wet-day frequency -> daytime LST,1439,25,0.02026693,0.05209872,-0.01875967,0.10280639,60.52814454,95.65217391,500,0.5,10
+West/coastal/upland,Bare / sparse vegetation,Longest dry spell -> daytime LST,1439,25,-0.03657934,-0.11842296,-0.18058784,-0.00813775,25.71230021,100.0,500,0.5,10
+West/coastal/upland,Bare / sparse vegetation,Event count -> daytime LST,1439,25,-0.03934388,-0.01682684,-0.08176927,0.0519576,46.14315497,95.65217391,500,0.5,10
+West/coastal/upland,Shrubland,Day-night LST difference -> NDVI,9,2,-0.39822134,-0.40426064,,,0.0,100.0,0,0.5,10
+West/coastal/upland,Shrubland,Daytime LST -> NDVI,9,2,0.09980237,-0.04259128,,,44.44444444,100.0,0,0.5,10
+West/coastal/upland,Shrubland,Nighttime LST -> NDVI,9,2,0.53754941,0.47103944,,,100.0,100.0,0,0.5,10
+West/coastal/upland,Shrubland,Wet-day frequency -> daytime LST,9,2,-0.09982704,-0.38350949,,,0.0,100.0,0,0.5,10
+West/coastal/upland,Shrubland,Longest dry spell -> daytime LST,9,2,0.11650832,0.21849173,,,77.77777778,100.0,0,0.5,10
+West/coastal/upland,Shrubland,Event count -> daytime LST,9,2,-0.17436922,-0.26891452,,,0.0,100.0,0,0.5,10
+South/Damascus,Grassland,Day-night LST difference -> NDVI,141,11,-0.41106719,-0.34150577,-0.54285862,-0.22974343,12.05673759,100.0,500,0.5,10
+South/Damascus,Grassland,Daytime LST -> NDVI,150,11,-0.19071146,-0.19185835,-0.28978787,-0.11226589,18.66666667,100.0,500,0.5,10
+South/Damascus,Grassland,Nighttime LST -> NDVI,146,11,0.2891022,0.1992897,0.16648451,0.30997633,89.7260274,100.0,500,0.5,10
+South/Damascus,Grassland,Wet-day frequency -> daytime LST,150,11,-0.19634035,-0.16572168,-0.2490561,-0.09777992,18.66666667,100.0,500,0.5,10
+South/Damascus,Grassland,Longest dry spell -> daytime LST,150,11,0.13531236,0.13129569,0.08104933,0.34180468,78.0,100.0,500,0.5,10
+South/Damascus,Grassland,Event count -> daytime LST,150,11,-0.21321628,-0.16553041,-0.22257515,-0.13238417,18.0,100.0,500,0.5,10
+South/Damascus,Bare / sparse vegetation,Day-night LST difference -> NDVI,951,20,-0.45652174,-0.44580133,-0.49912141,-0.4082809,0.52576236,100.0,500,0.5,10
+South/Damascus,Bare / sparse vegetation,Daytime LST -> NDVI,960,20,-0.17391304,-0.17237913,-0.19282452,-0.12895902,7.70833333,100.0,500,0.5,10
+South/Damascus,Bare / sparse vegetation,Nighttime LST -> NDVI,954,20,0.25889328,0.21923231,0.14185485,0.26485303,92.9769392,100.0,500,0.5,10
+South/Damascus,Bare / sparse vegetation,Wet-day frequency -> daytime LST,960,20,0.08117804,0.1102815,0.07404492,0.17741349,71.5625,100.0,500,0.5,10
+South/Damascus,Bare / sparse vegetation,Longest dry spell -> daytime LST,960,20,0.01310928,0.02155341,-0.04724203,0.17465833,53.85416667,100.0,500,0.5,10
+South/Damascus,Bare / sparse vegetation,Event count -> daytime LST,960,20,0.00571512,-0.03496311,-0.09358683,0.07862732,43.95833333,100.0,500,0.5,10
+South/Damascus,Cropland,Day-night LST difference -> NDVI,224,11,-0.60474308,-0.51160545,-0.55416085,-0.38542524,1.78571429,100.0,500,0.5,10
+South/Damascus,Cropland,Daytime LST -> NDVI,231,11,-0.38537549,-0.28251536,-0.33421238,-0.21559236,6.92640693,100.0,500,0.5,10
+South/Damascus,Cropland,Nighttime LST -> NDVI,228,11,0.3562253,0.23979455,0.21621524,0.35747629,92.54385965,100.0,500,0.5,10
+South/Damascus,Cropland,Wet-day frequency -> daytime LST,231,11,-0.15388439,-0.09301291,-0.19029758,0.04735806,38.52813853,100.0,500,0.5,10
+South/Damascus,Cropland,Longest dry spell -> daytime LST,231,11,0.22385543,0.20078751,0.09342437,0.27822581,82.68398268,100.0,500,0.5,10
+South/Damascus,Cropland,Event count -> daytime LST,231,11,-0.19742219,-0.1448244,-0.20623498,-0.10461023,22.51082251,100.0,500,0.5,10
+South/Damascus,Tree cover,Day-night LST difference -> NDVI,1,1,-0.42786561,-0.40602732,,,0.0,100.0,0,0.5,10
+South/Damascus,Tree cover,Daytime LST -> NDVI,1,1,-0.22529644,-0.24927817,,,0.0,100.0,0,0.5,10
+South/Damascus,Tree cover,Nighttime LST -> NDVI,1,1,0.43873518,0.36959345,,,100.0,100.0,0,0.5,10
+South/Damascus,Tree cover,Wet-day frequency -> daytime LST,1,1,-0.38059943,-0.41293643,,,0.0,100.0,0,0.5,10
+South/Damascus,Tree cover,Longest dry spell -> daytime LST,1,1,0.04308008,0.04195532,,,100.0,78.26086957,0,0.5,10
+South/Damascus,Tree cover,Event count -> daytime LST,1,1,-0.21366808,-0.2081387,,,0.0,100.0,0,0.5,10
+South/Damascus,Built-up,Day-night LST difference -> NDVI,9,4,-0.39426877,-0.38929675,,,11.11111111,100.0,0,0.5,10
+South/Damascus,Built-up,Daytime LST -> NDVI,10,4,-0.30335968,-0.29183303,,,0.0,100.0,0,0.5,10
+South/Damascus,Built-up,Nighttime LST -> NDVI,10,4,0.01778656,0.06852561,,,50.0,100.0,0,0.5,10
+South/Damascus,Built-up,Wet-day frequency -> daytime LST,10,4,-0.09541908,-0.15456173,,,10.0,97.82608696,0,0.5,10
+South/Damascus,Built-up,Longest dry spell -> daytime LST,10,4,0.13667204,0.1808713,,,80.0,100.0,0,0.5,10
+South/Damascus,Built-up,Event count -> daytime LST,10,4,-0.22406942,-0.26194275,,,10.0,100.0,0,0.5,10
