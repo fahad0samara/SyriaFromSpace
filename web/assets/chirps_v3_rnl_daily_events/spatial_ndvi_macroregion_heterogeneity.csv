@@ -1,0 +1,13 @@
+macroregion,metric,metric_label,governorates,cells_total,equal_governorate_median,governorate_median_min,governorate_median_max,bootstrap_2p5,bootstrap_97p5,positive_governorates,negative_governorates,positive_cell_share_macro_pct,bootstrap_unit,bootstrap_replicates
+North/northeast,wetday_spearman,Wet-day frequency · raw,4,3418,0.39917106999999996,0.32324806,0.484492685,0.32324806,0.484492685,4,0,99.23932124049152,governorate,5000
+North/northeast,wetday_partial_precip_rank,Wet-day frequency · precipitation-adjusted,4,3418,-0.0720944075,-0.08529375,-0.02716032,-0.08529375,-0.02716032,0,4,36.65886483323581,governorate,5000
+North/northeast,dryspell_spearman,Longest dry spell · raw,4,3418,-0.27690323250000004,-0.386233435,-0.236100635,-0.386233435,-0.236100635,0,4,2.7794031597425395,governorate,5000
+North/northeast,dryspell_partial_precip_rank,Longest dry spell · precipitation-adjusted,4,3418,-0.0609160975,-0.08708449500000001,-0.0310128,-0.08708449500000001,-0.0310128,0,4,34.17203042715038,governorate,5000
+South/Damascus,wetday_spearman,Wet-day frequency · raw,5,1450,0.28857471,-0.09619744,0.38770351,-0.09619744,0.38770351,4,1,46.0,governorate,5000
+South/Damascus,wetday_partial_precip_rank,Wet-day frequency · precipitation-adjusted,5,1450,0.09987881,-0.1607576,0.30272175,-0.1607576,0.30272175,4,1,39.10344827586207,governorate,5000
+South/Damascus,dryspell_spearman,Longest dry spell · raw,5,1450,-0.174046745,-0.41253279,0.01741024,-0.41253279,0.01741024,1,4,43.172413793103445,governorate,5000
+South/Damascus,dryspell_partial_precip_rank,Longest dry spell · precipitation-adjusted,5,1450,-0.08744827,-0.27151888,0.02195398,-0.27151888,0.02195398,1,4,46.62068965517241,governorate,5000
+West/coastal/upland,wetday_spearman,Wet-day frequency · raw,5,2512,0.177743825,0.14624601,0.40618232,0.14624601,0.40618232,5,0,83.0812101910828,governorate,5000
+West/coastal/upland,wetday_partial_precip_rank,Wet-day frequency · precipitation-adjusted,5,2512,-0.05217703,-0.12891894,0.07035432,-0.12891894,0.07035432,2,3,36.066878980891715,governorate,5000
+West/coastal/upland,dryspell_spearman,Longest dry spell · raw,5,2512,-0.2048717,-0.32926451,-0.06379816499999999,-0.32926451,-0.06379816499999999,0,5,10.788216560509554,governorate,5000
+West/coastal/upland,dryspell_partial_precip_rank,Longest dry spell · precipitation-adjusted,5,2512,-0.04022785,-0.12970587,0.0205281,-0.12970587,0.0205281,1,4,29.339171974522294,governorate,5000
