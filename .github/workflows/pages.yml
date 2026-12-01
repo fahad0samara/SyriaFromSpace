@@ -294,17 +294,21 @@ jobs:
           cp web/chirps-v3-rnl-landcover-event-ndvi-heatmap.png site/chirps-v3-rnl-landcover-event-ndvi-heatmap.png
           cp web/chirps-v3-rnl-spatial-ndvi-cell-correlations.png site/chirps-v3-rnl-spatial-ndvi-cell-correlations.png
           cp web/chirps-v3-rnl-spatial-ndvi-loso-stability.png site/chirps-v3-rnl-spatial-ndvi-loso-stability.png
+          cp web/chirps-v3-rnl-spatial-ndvi-clusters.png site/chirps-v3-rnl-spatial-ndvi-clusters.png
           cp web/chirps-v3-rnl-spatial-ndvi-landcover-fixed-effects.png site/chirps-v3-rnl-spatial-ndvi-landcover-fixed-effects.png
           mkdir -p site/assets/chirps_v3_rnl_daily_events
           cp docs/CHIRPS_V3_RNL_SPATIAL_EVENT_NDVI.md site/CHIRPS_V3_RNL_SPATIAL_EVENT_NDVI.md
           cp docs/CHIRPS_V3_RNL_SPATIAL_NDVI_BLOCK_BOOTSTRAP.md site/CHIRPS_V3_RNL_SPATIAL_NDVI_BLOCK_BOOTSTRAP.md
           cp web/CHIRPS_V3_RNL_SPATIAL_NDVI_LOSO.md site/CHIRPS_V3_RNL_SPATIAL_NDVI_LOSO.md
+          cp web/CHIRPS_V3_RNL_SPATIAL_NDVI_CLUSTERS.md site/CHIRPS_V3_RNL_SPATIAL_NDVI_CLUSTERS.md
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_block_bootstrap_summary.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_block_bootstrap_summary.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv site/assets/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_governorate_summary.csv site/assets/chirps_v3_rnl_daily_events/spatial_cellwise_governorate_summary.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv site/assets/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv site/assets/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv
+          cp outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_rook_moran.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_moran.csv
+          cp outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_rook_components.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_components.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_metadata.json site/assets/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_metadata.json
           cp docs/CHIRPS_V3_RNL_LANDCOVER_EVENT_NDVI.md site/CHIRPS_V3_RNL_LANDCOVER_EVENT_NDVI.md
           cp web/syria-rainfall-event-atlas-map.png site/syria-rainfall-event-atlas-map.png

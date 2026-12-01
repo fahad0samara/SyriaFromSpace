@@ -1,0 +1,9 @@
+metric,class,cells,share_pct,components,largest_rook_component_cells,largest_component_null_95pct,largest_component_permutation_p,permutations,components_ge10
+wetday,raw_positive_stable,5450,73.89830508474576,53,4857,5396,1.0,999,4
+wetday,raw_negative_stable,727,9.857627118644068,62,552,7,0.001,999,5
+wetday,partial_negative_stable,3004,40.73220338983051,255,1180,86,0.001,999,18
+wetday,partial_positive_stable,1332,18.061016949152542,235,192,14,0.001,999,22
+dryspell,raw_positive_stable,558,7.566101694915255,94,359,6,0.001,999,4
+dryspell,raw_negative_stable,5690,77.15254237288136,70,5469,5660,1.0,999,7
+dryspell,partial_negative_stable,2990,40.54237288135593,285,1521,84,0.001,999,25
+dryspell,partial_positive_stable,1216,16.48813559322034,296,299,13,0.001,999,23
