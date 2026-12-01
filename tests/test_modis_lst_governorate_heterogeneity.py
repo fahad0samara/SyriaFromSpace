@@ -4,10 +4,13 @@ import pandas as pd
 ROOT=Path(__file__).resolve().parents[1]
 ASSET=ROOT/'web/assets/modis_lst_governorate_heterogeneity'
 class ModisLstGovernorateHeterogeneityTests(unittest.TestCase):
- def test_complete_governorate_winter_panel(self):
-  d=pd.read_csv(ROOT/'outputs/reports/modis_lst_chirps_event_ndvi_joined.csv')
-  q=d[(d.season_data_status_lst=='COMPLETE')&(d.season_data_status=='COMPLETE')&(d.configuration=='t1_consecutive')&(d.threshold_mm_day==1.0)]
-  self.assertEqual(len(q),322);self.assertEqual(q.adm1_name.nunique(),14);self.assertEqual(q.winter_season.nunique(),23)
+ def test_published_governorate_estimates_cover_complete_panel(self):
+  d=pd.read_csv(ASSET/'governorate_associations.csv')
+  q=d[~d.relationship.str.contains('NDVI') | ~d.relationship.str.contains('months')]
+  self.assertEqual(q.governorate.nunique(),14)
+  self.assertEqual(q.relationship.nunique(),6)
+  self.assertTrue(q.n_seasons.eq(23).all())
+  self.assertEqual(len(q),84)
  def test_all_governorates_have_six_primary_relationships(self):
   d=pd.read_csv(ASSET/'governorate_associations.csv')
   q=d[~d.relationship.str.contains('NDVI') | ~d.relationship.str.contains('months')]
