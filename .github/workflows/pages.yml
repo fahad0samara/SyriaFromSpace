@@ -192,6 +192,10 @@ on:
       - 'web/chirps-v3-rnl-landcover-event-ndvi-heatmap.png'
       - 'src/analyze_chirps_v3_rnl_event_spatial_ndvi.py'
       - 'src/analyze_chirps_v3_rnl_event_spatial_ndvi_maps.py'
+      - 'src/analyze_chirps_v3_rnl_event_spatial_ndvi_stability.py'
+      - 'docs/CHIRPS_V3_RNL_SPATIAL_NDVI_BLOCK_BOOTSTRAP.md'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_block_bootstrap.csv'
+      - 'outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_block_bootstrap_summary.csv'
       - 'tests/test_chirps_v3_rnl_event_spatial_ndvi.py'
       - 'docs/CHIRPS_V3_RNL_SPATIAL_EVENT_NDVI.md'
       - 'web/chirps-v3-rnl-spatial-ndvi-cell-correlations.png'
@@ -292,6 +296,8 @@ jobs:
           cp web/chirps-v3-rnl-spatial-ndvi-landcover-fixed-effects.png site/chirps-v3-rnl-spatial-ndvi-landcover-fixed-effects.png
           mkdir -p site/assets/chirps_v3_rnl_daily_events
           cp docs/CHIRPS_V3_RNL_SPATIAL_EVENT_NDVI.md site/CHIRPS_V3_RNL_SPATIAL_EVENT_NDVI.md
+          cp docs/CHIRPS_V3_RNL_SPATIAL_NDVI_BLOCK_BOOTSTRAP.md site/CHIRPS_V3_RNL_SPATIAL_NDVI_BLOCK_BOOTSTRAP.md
+          cp outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_block_bootstrap_summary.csv site/assets/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_block_bootstrap_summary.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv site/assets/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_governorate_summary.csv site/assets/chirps_v3_rnl_daily_events/spatial_cellwise_governorate_summary.csv
           cp outputs/reports/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv site/assets/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv
