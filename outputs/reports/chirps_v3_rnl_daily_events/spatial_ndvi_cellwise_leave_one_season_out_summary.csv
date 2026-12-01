@@ -1,0 +1,3 @@
+metric,cells,full_median,loo_sign_stable_share,full_positive_share,median_loo_min,median_loo_max,partial_median,partial_sign_stable_share,partial_crosszero_share,median_partial_loo_min,median_partial_loo_max
+dryspell,7375,-0.23634399,0.84718644,0.13450847,-0.34150014,-0.15285691,-0.06846375,0.57030508,0.42969492,-0.18781822,0.04702212
+wetday,7375,0.27223310,0.83755932,0.83335593,0.17853619,0.37128786,-0.07419601,0.58793220,0.41206780,-0.19810820,0.04918104
