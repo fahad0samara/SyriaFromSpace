@@ -365,6 +365,16 @@ jobs:
           cp web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap_replicates.csv site/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap_replicates.csv
           cp web/assets/modis_lst_multivariate_patterns/terrain_national_native_overlap_validation.csv site/assets/modis_lst_multivariate_patterns/terrain_national_native_overlap_validation.csv
           cp web/assets/modis_lst_multivariate_patterns/terrain_national_manifest.json site/assets/modis_lst_multivariate_patterns/terrain_national_manifest.json
+          cp web/MERRA2_CLUSTER_SITE_DIFFERENCES.md site/MERRA2_CLUSTER_SITE_DIFFERENCES.md
+          cp web/merra2-cluster-site-differences.png site/merra2-cluster-site-differences.png
+          cp web/assets/modis_lst_multivariate_patterns/merra2_cluster_period_sensitivity.csv site/assets/modis_lst_multivariate_patterns/merra2_cluster_period_sensitivity.csv
+          cp web/assets/modis_lst_multivariate_patterns/merra2_cluster_site_mapping.csv site/assets/modis_lst_multivariate_patterns/merra2_cluster_site_mapping.csv
+          cp web/assets/modis_lst_multivariate_patterns/merra2_cluster_site_season_panel.csv site/assets/modis_lst_multivariate_patterns/merra2_cluster_site_season_panel.csv
+          cp web/assets/modis_lst_multivariate_patterns/merra2_cluster_site_summary.csv site/assets/modis_lst_multivariate_patterns/merra2_cluster_site_summary.csv
+          cp web/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_dominant_class_label.csv site/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_dominant_class_label.csv
+          cp web/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_macroregion.csv site/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_macroregion.csv
+          cp web/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_raw_cluster.csv site/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_raw_cluster.csv
+          cp web/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_stability_cluster.csv site/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_stability_cluster.csv
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
           cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv
@@ -519,9 +529,4 @@ jobs:
       - uses: actions/deploy-pages@v5.0.1
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
-
-
-
-
-
 
