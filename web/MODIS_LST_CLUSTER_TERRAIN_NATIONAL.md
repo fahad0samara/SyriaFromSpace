@@ -4,7 +4,7 @@
 
 Terrain was sampled for **6,967 of 6,967 clustered CHIRPS 0.05-degree cell centres**. A Copernicus DEM GLO-30 STAC search returned 48 one-degree tile items across the study bounding box (35.5–42.4°E, 32.2–37.3°N). The analysis reads the public Cloud-Optimized GeoTIFF mosaic through a remote GDAL GTI index; it does not download the full tile files.
 
-The source mosaic was average-resampled to a 9-arcsecond grid (approximately 278 m north–south and 230–236 m east–west across the study area). Elevation and slope were then bilinearly sampled at the 6,967 CHIRPS cell centres. Slope was derived from central differences on the resampled surface, with longitude distance adjusted by latitude.
+The source mosaic was average-resampled to a 9-arcsecond grid (approximately 276.4 m north-south and 228.7 m east-west at the study-area mid-latitude). Elevation and slope were then bilinearly sampled at the 6,967 CHIRPS cell centres. Slope was derived from central differences on the resampled surface, with longitude distance adjusted by latitude.
 
 ## Cluster partitions
 
@@ -97,7 +97,7 @@ The earlier four-tile terrain table provides a geographically limited 674-cell o
 
 ## Interpretation
 
-The raw-only partition shows higher median elevation in cluster 2 overall, but this contrast is not consistent within macroregions: cluster 2 is lower in the north/northeast and south/Damascus, and higher in the west/coastal/upland region. Its overall median slope is slightly lower. After controlling macroregion and dominant land cover, the partial rank associations are weakly negative; the spatial block bootstrap intervals remain below zero at 0.25° and 0.5°, while the 1° elevation interval crosses zero.
+The raw-only partition shows higher median elevation in cluster 2 overall, but this contrast is not consistent within macroregions: cluster 2 is lower in the north/northeast and south/Damascus, and higher in the west/coastal/upland region. Its overall median slope is slightly lower. After controlling macroregion and dominant land cover, the partial rank associations are weakly negative; the spatial block bootstrap intervals remain below zero at 0.25 and 0.5 degrees; at 1 degree the elevation interval crosses zero, while the slope interval remains narrowly below zero (upper bound -0.008).
 
 The LOSO-stability partition shows higher overall median elevation and slope in cluster 2, but within-macroregion contrasts vary in direction. Once macroregion and dominant land cover are controlled, both adjusted associations are close to zero; all three block-width intervals cross zero. The apparent overall terrain contrast therefore does not provide evidence that terrain independently separates the stability clusters.
 

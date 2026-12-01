@@ -99,7 +99,7 @@
     "resolution_arcseconds": 9.0
   },
   "limitations": [
-    "The sampled surface is approximately 9 arc-seconds (~278 m north-south and ~230 m east-west), not native 30 m.",
+    "The sampled surface is 9 arc-seconds (~276.4 m north-south and ~228.7 m east-west at the study-area mid-latitude), not native 30 m.",
     "Copernicus DEM GLO-30 is a digital surface model (DSM), including buildings and vegetation, not a bare-earth DTM.",
     "Slope is computed after average resampling and is smoother than native-resolution slope.",
     "The two partitions are exploratory statistical groupings, not validated environmental zones.",

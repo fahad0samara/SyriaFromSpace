@@ -75,6 +75,13 @@ class TestModisLSTClusterTerrainNational(unittest.TestCase):
         manifest = pd.read_json(ASSET / 'terrain_national_manifest.json', typ='series')
         self.assertEqual(int(manifest['stac_tile_count']), 48)
         self.assertEqual(int(manifest['valid_cells']), 6967)
+        self.assertEqual(manifest['approx_ground_resolution_m']['north_south'], 276.4)
+        self.assertEqual(manifest['approx_ground_resolution_m']['east_west_at_bbox_midlatitude'], 228.7)
+        self.assertIn('276.4 m north-south', manifest['limitations'][0])
+        report = (ROOT / 'web' / 'MODIS_LST_CLUSTER_TERRAIN_NATIONAL.md').read_text(encoding='utf-8')
+        self.assertIn('276.4 m north-south and 228.7 m east-west', report)
+        self.assertNotIn('278 m north', report)
+        self.assertIn('upper bound -0.008', report)
 
 
 if __name__ == '__main__':
