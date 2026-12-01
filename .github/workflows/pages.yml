@@ -6,6 +6,8 @@ on:
     branches: [main, master]
     paths:
       - 'web/**'
+      - 'src/analyze_modis_lst_governorate_heterogeneity.py'
+      - 'tests/test_modis_lst_governorate_heterogeneity.py'
       - 'src/analyze_modis_lst_chirps_event_ndvi.py'
       - 'tests/test_modis_lst_chirps_event_ndvi.py'
       - 'outputs/atlas/**'
@@ -290,6 +292,12 @@ jobs:
           cp web/atlas.html site/atlas.html
           cp web/rainfall-event-atlas.html site/rainfall-event-atlas.html
           cp web/rainfall-event-vegetation.html site/rainfall-event-vegetation.html
+          cp web/modis-lst-governorate-ndvi-heterogeneity.png site/modis-lst-governorate-ndvi-heterogeneity.png
+          cp web/modis-lst-governorate-association-dotplot.png site/modis-lst-governorate-association-dotplot.png
+          cp web/MODIS_LST_GOVERNORATE_HETEROGENEITY.md site/MODIS_LST_GOVERNORATE_HETEROGENEITY.md
+          mkdir -p site/assets/modis_lst_governorate_heterogeneity
+          cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
+          cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv
           cp web/modis-lst-chirps-events-ndvi-associations.png site/modis-lst-chirps-events-ndvi-associations.png
           cp web/modis-lst-ndvi-qa-sensitivity.png site/modis-lst-ndvi-qa-sensitivity.png
           cp web/MODIS_LST_CHIRPS_EVENT_NDVI_ASSOCIATIONS.md site/MODIS_LST_CHIRPS_EVENT_NDVI_ASSOCIATIONS.md
