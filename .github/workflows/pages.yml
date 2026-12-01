@@ -6,6 +6,8 @@ on:
     branches: [main, master]
     paths:
       - 'web/**'
+      - 'src/analyze_modis_lst_chirps_event_ndvi.py'
+      - 'tests/test_modis_lst_chirps_event_ndvi.py'
       - 'outputs/atlas/**'
       - 'src/build_syria_climate_atlas.py'
       - 'src/build_governorate_atlas_profiles.py'
@@ -288,6 +290,13 @@ jobs:
           cp web/atlas.html site/atlas.html
           cp web/rainfall-event-atlas.html site/rainfall-event-atlas.html
           cp web/rainfall-event-vegetation.html site/rainfall-event-vegetation.html
+          cp web/modis-lst-chirps-events-ndvi-associations.png site/modis-lst-chirps-events-ndvi-associations.png
+          cp web/modis-lst-ndvi-qa-sensitivity.png site/modis-lst-ndvi-qa-sensitivity.png
+          cp web/MODIS_LST_CHIRPS_EVENT_NDVI_ASSOCIATIONS.md site/MODIS_LST_CHIRPS_EVENT_NDVI_ASSOCIATIONS.md
+          mkdir -p site/assets/modis_lst_chirps_event_ndvi
+          cp web/assets/modis_lst_chirps_event_ndvi/associations.csv site/assets/modis_lst_chirps_event_ndvi/associations.csv
+          cp web/assets/modis_lst_chirps_event_ndvi/governorate_bootstrap.csv site/assets/modis_lst_chirps_event_ndvi/governorate_bootstrap.csv
+          cp web/assets/modis_lst_chirps_event_ndvi/qa_missing_season_sensitivity.csv site/assets/modis_lst_chirps_event_ndvi/qa_missing_season_sensitivity.csv
           cp web/chirps-v3-rnl-event-ndvi-association.png site/chirps-v3-rnl-event-ndvi-association.png
           cp web/syria-governorate-wetday-ndvi-correlation-map.png site/syria-governorate-wetday-ndvi-correlation-map.png
           cp docs/CHIRPS_V3_RNL_EVENT_NDVI_ASSOCIATION.md site/CHIRPS_V3_RNL_EVENT_NDVI_ASSOCIATION.md

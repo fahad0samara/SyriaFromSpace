@@ -1,0 +1,10 @@
+sensitivity_case,lst_metric,n_governorate_seasons,seasons,ndvi_within_governorate_season_rho,ndvi_precipitation_adjusted_rho
+Strict QA ? 23 complete winters,day_lst_strict_mean_c,322,23,-0.36384078,-0.27524224
+Strict QA ? 23 complete winters,night_lst_strict_mean_c,322,23,0.29751774,0.28985838
+Strict QA ? 23 complete winters,day_night_strict_difference_c,322,23,-0.52594898,-0.44116428
+Strict QA ? all 24 winters,day_lst_strict_mean_c,336,24,-0.37523858,-0.29658237
+Strict QA ? all 24 winters,night_lst_strict_mean_c,336,24,0.31570903,0.31574218
+Strict QA ? all 24 winters,day_night_strict_difference_c,336,24,-0.53701937,-0.46234308
+Detailed-review QA ? 23 complete winters,day_lst_review_mean_c,322,23,-0.38104617,-0.28747749
+Detailed-review QA ? 23 complete winters,night_lst_review_mean_c,322,23,0.30703842,0.31086748
+Detailed-review QA ? 23 complete winters,day_night_review_difference_c,322,23,-0.53834922,-0.45269351
