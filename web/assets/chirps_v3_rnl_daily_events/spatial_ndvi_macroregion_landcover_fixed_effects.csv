@@ -1,0 +1,96 @@
+macroregion,class_code,landcover_class,metric,metric_label,cell_season_pairs,unique_cells,governorates,seasons,two_way_FE_rank_rho,two_way_FE_rank_rho_controlling_season_precip,rainfall_exposure
+North/northeast,0,All pixels,wet_day_frequency_pct,Wet-day frequency,81948,3418,4,24,0.15424686,0.01309982,cell-wide; repeated across within-cell land-cover strata
+North/northeast,0,All pixels,event_count,Event count,81948,3418,4,24,0.02004381,-0.06473797,cell-wide; repeated across within-cell land-cover strata
+North/northeast,0,All pixels,mean_event_duration_days,Mean event duration,81948,3418,4,24,0.14938003,0.07781030,cell-wide; repeated across within-cell land-cover strata
+North/northeast,0,All pixels,longest_dry_spell_days,Longest dry spell,81948,3418,4,24,0.03791101,0.06947322,cell-wide; repeated across within-cell land-cover strata
+North/northeast,0,All pixels,top_event_share_season_pct,Top-event share,81948,3418,4,24,0.05959926,0.07076011,cell-wide; repeated across within-cell land-cover strata
+North/northeast,30,Grassland,wet_day_frequency_pct,Wet-day frequency,45813,1909,4,24,0.17100901,0.00728165,cell-wide; repeated across within-cell land-cover strata
+North/northeast,30,Grassland,event_count,Event count,45813,1909,4,24,0.03251684,-0.05935551,cell-wide; repeated across within-cell land-cover strata
+North/northeast,30,Grassland,mean_event_duration_days,Mean event duration,45813,1909,4,24,0.14799532,0.06670002,cell-wide; repeated across within-cell land-cover strata
+North/northeast,30,Grassland,longest_dry_spell_days,Longest dry spell,45813,1909,4,24,0.04546794,0.07600441,cell-wide; repeated across within-cell land-cover strata
+North/northeast,30,Grassland,top_event_share_season_pct,Top-event share,45813,1909,4,24,0.07464968,0.07739981,cell-wide; repeated across within-cell land-cover strata
+North/northeast,40,Cropland,wet_day_frequency_pct,Wet-day frequency,57073,2379,4,24,0.15256919,0.00430331,cell-wide; repeated across within-cell land-cover strata
+North/northeast,40,Cropland,event_count,Event count,57073,2379,4,24,0.03358571,-0.04758854,cell-wide; repeated across within-cell land-cover strata
+North/northeast,40,Cropland,mean_event_duration_days,Mean event duration,57073,2379,4,24,0.14640913,0.07162174,cell-wide; repeated across within-cell land-cover strata
+North/northeast,40,Cropland,longest_dry_spell_days,Longest dry spell,57073,2379,4,24,0.03281088,0.05875569,cell-wide; repeated across within-cell land-cover strata
+North/northeast,40,Cropland,top_event_share_season_pct,Top-event share,57073,2379,4,24,0.07233048,0.07245024,cell-wide; repeated across within-cell land-cover strata
+North/northeast,10,Tree cover,wet_day_frequency_pct,Wet-day frequency,2015,84,4,24,0.16644294,0.00047745,cell-wide; repeated across within-cell land-cover strata
+North/northeast,10,Tree cover,event_count,Event count,2015,84,4,24,-0.07685042,-0.09547079,cell-wide; repeated across within-cell land-cover strata
+North/northeast,10,Tree cover,mean_event_duration_days,Mean event duration,2015,84,4,24,0.19326360,0.06562756,cell-wide; repeated across within-cell land-cover strata
+North/northeast,10,Tree cover,longest_dry_spell_days,Longest dry spell,2015,84,4,24,0.06186388,0.07892279,cell-wide; repeated across within-cell land-cover strata
+North/northeast,10,Tree cover,top_event_share_season_pct,Top-event share,2015,84,4,24,0.12582699,0.07552378,cell-wide; repeated across within-cell land-cover strata
+North/northeast,50,Built-up,wet_day_frequency_pct,Wet-day frequency,11066,462,4,24,0.15403638,-0.02069614,cell-wide; repeated across within-cell land-cover strata
+North/northeast,50,Built-up,event_count,Event count,11066,462,4,24,0.02946003,-0.04697238,cell-wide; repeated across within-cell land-cover strata
+North/northeast,50,Built-up,mean_event_duration_days,Mean event duration,11066,462,4,24,0.14180936,0.03960145,cell-wide; repeated across within-cell land-cover strata
+North/northeast,50,Built-up,longest_dry_spell_days,Longest dry spell,11066,462,4,24,0.02688389,0.05139727,cell-wide; repeated across within-cell land-cover strata
+North/northeast,50,Built-up,top_event_share_season_pct,Top-event share,11066,462,4,24,0.09459458,0.07049186,cell-wide; repeated across within-cell land-cover strata
+North/northeast,60,Bare/sparse,wet_day_frequency_pct,Wet-day frequency,57823,2411,4,24,0.11544688,0.03163189,cell-wide; repeated across within-cell land-cover strata
+North/northeast,60,Bare/sparse,event_count,Event count,57823,2411,4,24,-0.01100750,-0.06552918,cell-wide; repeated across within-cell land-cover strata
+North/northeast,60,Bare/sparse,mean_event_duration_days,Mean event duration,57823,2411,4,24,0.12421310,0.08239543,cell-wide; repeated across within-cell land-cover strata
+North/northeast,60,Bare/sparse,longest_dry_spell_days,Longest dry spell,57823,2411,4,24,0.05687781,0.08404740,cell-wide; repeated across within-cell land-cover strata
+North/northeast,60,Bare/sparse,top_event_share_season_pct,Top-event share,57823,2411,4,24,0.03373564,0.04516074,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,0,All pixels,wet_day_frequency_pct,Wet-day frequency,60288,2512,5,24,0.03428350,-0.07173849,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,0,All pixels,event_count,Event count,60288,2512,5,24,0.04548448,-0.02937639,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,0,All pixels,mean_event_duration_days,Mean event duration,60288,2512,5,24,-0.01057914,-0.03403144,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,0,All pixels,longest_dry_spell_days,Longest dry spell,60288,2512,5,24,-0.03810238,-0.00682044,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,0,All pixels,top_event_share_season_pct,Top-event share,60288,2512,5,24,0.01718485,0.02991373,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,10,Tree cover,wet_day_frequency_pct,Wet-day frequency,7800,325,5,24,-0.02458848,-0.01161888,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,10,Tree cover,event_count,Event count,7800,325,5,24,0.12221493,0.12140375,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,10,Tree cover,mean_event_duration_days,Mean event duration,7800,325,5,24,-0.08928421,-0.08444309,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,10,Tree cover,longest_dry_spell_days,Longest dry spell,7800,325,5,24,-0.03099020,-0.03218161,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,10,Tree cover,top_event_share_season_pct,Top-event share,7800,325,5,24,-0.04921512,-0.04382400,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,30,Grassland,wet_day_frequency_pct,Wet-day frequency,36624,1526,5,24,0.05590288,-0.05750064,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,30,Grassland,event_count,Event count,36624,1526,5,24,0.06594265,-0.00581437,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,30,Grassland,mean_event_duration_days,Mean event duration,36624,1526,5,24,0.00149248,-0.02762327,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,30,Grassland,longest_dry_spell_days,Longest dry spell,36624,1526,5,24,-0.03514550,-0.00242901,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,30,Grassland,top_event_share_season_pct,Top-event share,36624,1526,5,24,0.03110473,0.04073921,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,40,Cropland,wet_day_frequency_pct,Wet-day frequency,19008,792,5,24,0.07259533,0.03976092,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,40,Cropland,event_count,Event count,19008,792,5,24,0.09795737,0.07861504,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,40,Cropland,mean_event_duration_days,Mean event duration,19008,792,5,24,-0.03275889,-0.04671649,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,40,Cropland,longest_dry_spell_days,Longest dry spell,19008,792,5,24,-0.10793705,-0.09369151,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,40,Cropland,top_event_share_season_pct,Top-event share,19008,792,5,24,-0.00911332,-0.02023243,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,50,Built-up,wet_day_frequency_pct,Wet-day frequency,8756,365,5,24,0.09789472,0.06982981,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,50,Built-up,event_count,Event count,8756,365,5,24,0.12015767,0.10461463,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,50,Built-up,mean_event_duration_days,Mean event duration,8756,365,5,24,-0.00823041,-0.02049060,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,50,Built-up,longest_dry_spell_days,Longest dry spell,8756,365,5,24,-0.10924841,-0.09671130,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,50,Built-up,top_event_share_season_pct,Top-event share,8756,365,5,24,-0.02317811,-0.04004204,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,60,Bare/sparse,wet_day_frequency_pct,Wet-day frequency,41112,1713,5,24,-0.00108807,-0.05023642,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,60,Bare/sparse,event_count,Event count,41112,1713,5,24,0.01603242,-0.01923610,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,60,Bare/sparse,mean_event_duration_days,Mean event duration,41112,1713,5,24,-0.02572614,-0.03723971,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,60,Bare/sparse,longest_dry_spell_days,Longest dry spell,41112,1713,5,24,-0.03113613,-0.01643809,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,60,Bare/sparse,top_event_share_season_pct,Top-event share,41112,1713,5,24,-0.01599565,-0.01040162,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,20,Shrubland,wet_day_frequency_pct,Wet-day frequency,5592,233,5,24,0.00718668,0.01997165,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,20,Shrubland,event_count,Event count,5592,233,5,24,0.12213797,0.12108720,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,20,Shrubland,mean_event_duration_days,Mean event duration,5592,233,5,24,-0.04614165,-0.04198064,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,20,Shrubland,longest_dry_spell_days,Longest dry spell,5592,233,5,24,-0.03707693,-0.03767598,cell-wide; repeated across within-cell land-cover strata
+West/coastal/upland,20,Shrubland,top_event_share_season_pct,Top-event share,5592,233,5,24,-0.06549838,-0.06171706,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,0,All pixels,wet_day_frequency_pct,Wet-day frequency,34800,1450,5,24,-0.01063248,-0.02925476,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,0,All pixels,event_count,Event count,34800,1450,5,24,-0.04378802,-0.05885612,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,0,All pixels,mean_event_duration_days,Mean event duration,34800,1450,5,24,0.02716478,0.02374196,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,0,All pixels,longest_dry_spell_days,Longest dry spell,34800,1450,5,24,-0.00955421,-0.00756007,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,0,All pixels,top_event_share_season_pct,Top-event share,34800,1450,5,24,0.01481400,0.01483587,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,30,Grassland,wet_day_frequency_pct,Wet-day frequency,12429,519,5,24,0.03060157,0.00022610,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,30,Grassland,event_count,Event count,12429,519,5,24,-0.02604789,-0.04613792,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,30,Grassland,mean_event_duration_days,Mean event duration,12429,519,5,24,0.08732291,0.07800412,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,30,Grassland,longest_dry_spell_days,Longest dry spell,12429,519,5,24,0.02392985,0.03228083,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,30,Grassland,top_event_share_season_pct,Top-event share,12429,519,5,24,-0.00553070,-0.00556619,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,60,Bare/sparse,wet_day_frequency_pct,Wet-day frequency,27120,1130,4,24,0.03131054,0.02403967,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,60,Bare/sparse,event_count,Event count,27120,1130,4,24,-0.00839150,-0.01953919,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,60,Bare/sparse,mean_event_duration_days,Mean event duration,27120,1130,4,24,0.02205890,0.01820195,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,60,Bare/sparse,longest_dry_spell_days,Longest dry spell,27120,1130,4,24,-0.04856164,-0.04637606,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,60,Bare/sparse,top_event_share_season_pct,Top-event share,27120,1130,4,24,-0.01931305,-0.01870069,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,50,Built-up,wet_day_frequency_pct,Wet-day frequency,6069,253,5,24,-0.00065219,0.00836540,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,50,Built-up,event_count,Event count,6069,253,5,24,-0.02168087,-0.01838052,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,50,Built-up,mean_event_duration_days,Mean event duration,6069,253,5,24,0.05789087,0.06165645,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,50,Built-up,longest_dry_spell_days,Longest dry spell,6069,253,5,24,0.09654606,0.09550919,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,50,Built-up,top_event_share_season_pct,Top-event share,6069,253,5,24,-0.02442917,-0.02468467,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,40,Cropland,wet_day_frequency_pct,Wet-day frequency,11522,481,5,24,0.01464735,0.00011385,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,40,Cropland,event_count,Event count,11522,481,5,24,-0.00715955,-0.01558089,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,40,Cropland,mean_event_duration_days,Mean event duration,11522,481,5,24,0.04944097,0.04478776,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,40,Cropland,longest_dry_spell_days,Longest dry spell,11522,481,5,24,0.07075164,0.07462468,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,40,Cropland,top_event_share_season_pct,Top-event share,11522,481,5,24,0.00438460,0.00344018,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,10,Tree cover,wet_day_frequency_pct,Wet-day frequency,2371,99,5,24,-0.01074450,-0.01007842,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,10,Tree cover,event_count,Event count,2371,99,5,24,-0.00050524,0.00000504,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,10,Tree cover,mean_event_duration_days,Mean event duration,2371,99,5,24,-0.04462826,-0.04469659,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,10,Tree cover,longest_dry_spell_days,Longest dry spell,2371,99,5,24,0.01814862,0.01788377,cell-wide; repeated across within-cell land-cover strata
+South/Damascus,10,Tree cover,top_event_share_season_pct,Top-event share,2371,99,5,24,-0.01891964,-0.01884840,cell-wide; repeated across within-cell land-cover strata
