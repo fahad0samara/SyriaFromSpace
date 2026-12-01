@@ -34,6 +34,31 @@ This analysis separates the two feature families implicated by the prior sensiti
 | South/Damascus      |    1326 |                0.218 |                      0.649 |              0.465 |
 | West/coastal/upland |    2394 |                0.269 |                      0.651 |              0.518 |
 
+### Conditional agreement within regions, land-cover classes and governorates
+
+ARI is recalculated within each stratum after fitting both models globally. Only strata with at least 30 cells are shown; Damascus (3 cells) and Quneitra (29 cells) are excluded from the governorate comparison. These are descriptive conditional comparisons, not independent validation.
+| stratum_type   | stratum                  |   cells |   adjusted_rand_index |   aligned_cell_agreement |   raw_cluster1_share |   stability_cluster1_share |
+|:---------------|:-------------------------|--------:|----------------------:|-------------------------:|---------------------:|---------------------------:|
+| adm1_name      | Al-Hasakeh               |     929 |                 0.028 |                    0.770 |                0.769 |                      0.984 |
+| adm1_name      | Aleppo                   |     643 |                 0.114 |                    0.773 |                0.815 |                      0.862 |
+| adm1_name      | Ar-Raqqa                 |     685 |                 0.221 |                    0.739 |                0.574 |                      0.797 |
+| adm1_name      | As-Sweida                |     190 |                 0.005 |                    0.558 |                0.358 |                      0.611 |
+| adm1_name      | Dar'a                    |     105 |                 0.028 |                    0.657 |                0.705 |                      0.819 |
+| adm1_name      | Deir-ez-Zor              |     990 |                -0.037 |                    0.496 |                0.149 |                      0.633 |
+| adm1_name      | Hama                     |     386 |                 0.046 |                    0.611 |                0.552 |                      0.702 |
+| adm1_name      | Homs                     |    1640 |                -0.030 |                    0.476 |                0.140 |                      0.623 |
+| adm1_name      | Idleb                    |     201 |                 0.025 |                    0.592 |                0.552 |                      0.920 |
+| adm1_name      | Lattakia                 |      94 |                 0.093 |                    0.660 |                0.362 |                      0.532 |
+| adm1_name      | Rural Damascus           |     999 |                -0.020 |                    0.422 |                0.120 |                      0.636 |
+| adm1_name      | Tartous                  |      73 |                 0.028 |                    0.603 |                0.781 |                      0.438 |
+| dominant_class | Bare / sparse vegetation |    3899 |                -0.046 |                    0.468 |                0.155 |                      0.659 |
+| dominant_class | Cropland                 |    1976 |                 0.171 |                    0.790 |                0.788 |                      0.889 |
+| dominant_class | Grassland                |     894 |                 0.065 |                    0.629 |                0.506 |                      0.700 |
+| dominant_class | Tree cover               |     170 |                 0.044 |                    0.612 |                0.518 |                      0.529 |
+| macroregion    | North/northeast          |    3247 |                 0.127 |                    0.680 |                0.548 |                      0.813 |
+| macroregion    | South/Damascus           |    1326 |                -0.024 |                    0.465 |                0.218 |                      0.649 |
+| macroregion    | West/coastal/upland      |    2394 |                -0.019 |                    0.518 |                0.269 |                      0.651 |
+
 ### Governorate composition
 
 | governorate    |   cells |   raw_cluster1_share |   stability_cluster1_share |   same_label_share |   dominant_bare_sparse_share |

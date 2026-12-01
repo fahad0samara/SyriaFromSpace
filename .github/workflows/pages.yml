@@ -325,6 +325,7 @@ jobs:
           cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_governorate.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_governorate.csv
           cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_macroregion.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_macroregion.csv
           cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_cluster_profiles.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_cluster_profiles.csv
+          cp web/assets/modis_lst_multivariate_patterns/raw_vs_stability_conditional_agreement.csv site/assets/modis_lst_multivariate_patterns/raw_vs_stability_conditional_agreement.csv
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
           cp web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv site/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv
           cp web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv site/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv

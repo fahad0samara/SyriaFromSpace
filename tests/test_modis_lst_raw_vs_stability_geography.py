@@ -23,6 +23,14 @@ class TestModisLSTRawVsStabilityGeography(unittest.TestCase):
         self.assertEqual(int(gov.cells.sum()),6967)
         self.assertEqual(int(macro.cells.sum()),6967)
         self.assertTrue(gov[['raw_cluster1_share','stability_cluster1_share','same_label_share']].apply(lambda x:x.between(0,1).all()).all())
+    def test_conditional_agreement_covers_supported_strata(self):
+        d=pd.read_csv(ASSET/'raw_vs_stability_conditional_agreement.csv')
+        self.assertEqual(len(d),19)
+        self.assertEqual(d.stratum_type.value_counts().to_dict(),{'adm1_name':12,'dominant_class':4,'macroregion':3})
+        self.assertTrue(d.cells.ge(30).all())
+        self.assertTrue(d.adjusted_rand_index.between(-1,1).all())
+        self.assertNotIn('Damascus',set(d.loc[d.stratum_type.eq('adm1_name'),'stratum']))
+        self.assertNotIn('Quneitra',set(d.loc[d.stratum_type.eq('adm1_name'),'stratum']))
     def test_crosswalk_and_profiles_present(self):
         cross=pd.read_csv(ASSET/'raw_vs_stability_crosswalk.csv')
         prof=pd.read_csv(ASSET/'raw_vs_stability_cluster_profiles.csv')

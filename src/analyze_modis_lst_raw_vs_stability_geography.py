@@ -77,6 +77,21 @@ for model in ['raw_cluster','stability_cluster']:
         rec={'model':model,'cluster':int(c),'cells':len(g),'median_daynight_raw':part[raw[0]].median(),'median_daytime_raw':part[raw[1]].median(),'median_nighttime_raw':part[raw[2]].median(),'median_raw_loso_mean':part[[f'{r}|raw_loso_same_sign_pct' for r in rels]].median().mean(),'median_partial_loso_mean':part[[f'{r}|partial_loso_same_sign_pct' for r in rels]].median().mean(),'bare_sparse_share':g.dominant_class.astype(str).str.contains('bare|sparse',case=False).mean()}
         prof.append(rec)
 profiles=pd.DataFrame(prof); profiles.to_csv(ASSET/'raw_vs_stability_cluster_profiles.csv',index=False)
+# Conditional agreement within macroregions, dominant land-cover classes and governorates. Small strata (<30 cells) are omitted from this diagnostic.
+def adjusted_rand(a,b):
+    t=pd.crosstab(pd.Series(a),pd.Series(b)).to_numpy(dtype=float)
+    comb=lambda x:x*(x-1)/2
+    nij=comb(t).sum(); ai=comb(t.sum(axis=1)).sum(); bj=comb(t.sum(axis=0)).sum(); total=comb(len(a))
+    expected=ai*bj/total; maximum=(ai+bj)/2
+    return float((nij-expected)/(maximum-expected)) if maximum!=expected else 1.0
+conditional=[]
+for field in ['macroregion','dominant_class','adm1_name']:
+    for group,g in df.groupby(field,dropna=False):
+        if len(g)<30: continue
+        conditional.append({'stratum_type':field,'stratum':str(group),'cells':len(g),'adjusted_rand_index':adjusted_rand(g.raw_cluster,g.stability_cluster),'aligned_cell_agreement':(g.raw_cluster==g.stability_cluster).mean(),'raw_cluster1_share':(g.raw_cluster==1).mean(),'stability_cluster1_share':(g.stability_cluster==1).mean()})
+conditional=pd.DataFrame(conditional).sort_values(['stratum_type','stratum'])
+conditional.to_csv(ASSET/'raw_vs_stability_conditional_agreement.csv',index=False)
+
 # Report
 lines=['# Geographic comparison: raw-correlation and LOSO-stability partitions','',
 '## Question and method','',
@@ -86,6 +101,9 @@ f'- Cells: {len(df):,}.',f'- Adjusted Rand index between raw-only and stability-
 '- The two models are not expected to identify identical cells because they use different information: association magnitude versus persistence of sign under omission of each winter.',
 '', '### Cross-tabulation (cell counts)','',cross.to_markdown(index=False),'',
 '### Cluster signatures (label 1 = more negative median raw day-night LST-difference/NDVI association)','',profiles.to_markdown(index=False,floatfmt='.3f'),'', '### Macroregion composition','',macro[['macroregion','cells','raw_cluster1_share','stability_cluster1_share','same_label_share']].to_markdown(index=False,floatfmt='.3f'),'',
+'### Conditional agreement within regions, land-cover classes and governorates','',
+'ARI is recalculated within each stratum after fitting both models globally. Only strata with at least 30 cells are shown; Damascus (3 cells) and Quneitra (29 cells) are excluded from the governorate comparison. These are descriptive conditional comparisons, not independent validation.',
+conditional.to_markdown(index=False,floatfmt='.3f'),'',
 '### Governorate composition','',gov[['governorate','cells','raw_cluster1_share','stability_cluster1_share','same_label_share','dominant_bare_sparse_share']].to_markdown(index=False,floatfmt='.3f'),'',
 '## Interpretation','',
 'The comparison should be read as two alternative statistical partitions, not a test of which partition is true. A low ARI means the location of cells assigned to a cluster depends strongly on whether features encode raw association magnitudes or leave-one-season-out sign persistence. Differences in governorate shares can reveal geographic concentration, but administrative composition alone does not establish a physical boundary. Within-governorate variation is visible where both cluster shares are appreciable; a mixed share within a governorate indicates that the partition is not simply a governorate label. Land-cover composition is descriptive and cannot separate land-cover confounding from climate, terrain, irrigation or phenology.','',
