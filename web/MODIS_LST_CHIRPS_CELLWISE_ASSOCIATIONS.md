@@ -27,3 +27,8 @@ A six-panel map of the raw cellwise temporal Spearman coefficient fields is avai
 
 
 Additional map products: modis-lst-ndvi-spatial-patterns.png maps the three LST–NDVI coefficients; modis-lst-ndvi-loso-stability-maps.png maps their raw coefficient sign-persistence percentages across leave-one-winter-out reruns. Persistence maps do not imply significance.
+
+
+## Macroregion and dominant land-cover strata
+
+The regional-strata figure summarizes partial rank correlations controlling same-cell seasonal precipitation and linear year, across three macroregions and dominant land-cover classes (cropland, grassland, bare/sparse vegetation). 0.5-degree spatial-block bootstrap intervals are displayed only for strata with at least 10 spatial blocks (500 replicates). Cells/classes are not independent; intervals characterize spatial-block resampling of coefficient fields, not causal effects or temporal sampling uncertainty.

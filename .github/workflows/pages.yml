@@ -298,6 +298,7 @@ jobs:
           cp web/modis-lst-chirps-cellwise-associations.png site/modis-lst-chirps-cellwise-associations.png
           cp web/modis-lst-chirps-cellwise-association-maps.png site/modis-lst-chirps-cellwise-association-maps.png
           cp web/modis-lst-ndvi-spatial-patterns.png site/modis-lst-ndvi-spatial-patterns.png
+          cp web/modis-lst-ndvi-regional-strata.png site/modis-lst-ndvi-regional-strata.png
           cp web/modis-lst-ndvi-loso-stability-maps.png site/modis-lst-ndvi-loso-stability-maps.png
           cp web/MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md site/MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md
           mkdir -p site/assets/modis_lst_governorate_heterogeneity
