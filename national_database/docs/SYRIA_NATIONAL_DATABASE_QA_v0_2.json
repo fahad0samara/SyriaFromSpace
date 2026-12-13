@@ -1,0 +1,133 @@
+{
+  "database": "C:\\Users\\fahad\\AppData\\Local\\Temp\\sfs_chirps3_pentad_validation\\esa_cci_soil_moisture_syria_national_2001_2024\\national_database_v0_1\\SYRIA_NATIONAL_ENVIRONMENTAL_DATABASE_v0_1.sqlite",
+  "build_version": "0.2.0",
+  "build_date": "2026-12-11",
+  "sqlite_integrity": "ok",
+  "admin_tables": {
+    "dim_admin_unit": 349,
+    "bridge_grid_cell_admin_area": 2112,
+    "dim_admin_capital_reference": 266,
+    "admin_level_counts": {
+      "ADM0": 1,
+      "ADM1": 14,
+      "ADM2": 62,
+      "ADM3": 272
+    },
+    "admin_capital_level_counts": {
+      "0": 1,
+      "1": 12,
+      "2": 42,
+      "3": 211
+    },
+    "admin1_damascus_present": 1,
+    "cell_intersections_by_level": {
+      "ADM1": 419,
+      "ADM2": 613,
+      "ADM3": 1080
+    },
+    "area_comparison": {
+      "ADM1_vs_ADM2": {
+        "max_abs_cell_difference_km2": 3.183231456205249e-12,
+        "mean_abs_cell_difference_km2": 7.965812438997586e-14,
+        "cells_compared": 294
+      },
+      "ADM2_vs_ADM3": {
+        "max_abs_cell_difference_km2": 1.2505552149377763e-12,
+        "mean_abs_cell_difference_km2": 8.893868257133227e-14,
+        "cells_compared": 294
+      },
+      "ADM1_vs_ADM3": {
+        "max_abs_cell_difference_km2": 2.1600499167107046e-12,
+        "mean_abs_cell_difference_km2": 1.0672641908559873e-13,
+        "cells_compared": 294
+      }
+    },
+    "geometry_repairs": {
+      "ADM0": 0,
+      "ADM1": 1,
+      "ADM2": 1,
+      "ADM3": 1
+    },
+    "invalid_admin_geometries_after_repair": {
+      "ADM0": 0,
+      "ADM1": 0,
+      "ADM2": 0,
+      "ADM3": 0
+    },
+    "admin1_names": [
+      "Al-Hasakeh",
+      "Aleppo",
+      "Ar-Raqqa",
+      "As-Sweida",
+      "Damascus",
+      "Dar'a",
+      "Deir-ez-Zor",
+      "Hama",
+      "Homs",
+      "Idleb",
+      "Lattakia",
+      "Quneitra",
+      "Rural Damascus",
+      "Tartous"
+    ],
+    "source_metadata": {
+      "dataset_name": "Syrian Arab Republic - Subnational Administrative Boundaries",
+      "dataset_license": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+      "license_id": "cc-by-igo",
+      "metadata_modified": "2026-12-09T18:09:35.621031",
+      "resource_last_modified": "2026-12-08T02:35:25.363758",
+      "resource_id": "b6cac0a7-f44c-47d3-831a-43cdfeb83c85",
+      "downloaded_file_sha256": "65e92a3161267978ae6bc55ec382e98dba89eb4947d1083277358f4743d65cb9"
+    }
+  },
+  "checks": [
+    {
+      "check": "ADM0_feature_count",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "check": "ADM1_feature_count",
+      "expected": 14,
+      "actual": 14,
+      "pass": true
+    },
+    {
+      "check": "ADM2_feature_count",
+      "expected": 62,
+      "actual": 62,
+      "pass": true
+    },
+    {
+      "check": "ADM3_feature_count",
+      "expected": 272,
+      "actual": 272,
+      "pass": true
+    },
+    {
+      "check": "damascus_adm1_present",
+      "pass": true
+    },
+    {
+      "check": "sqlite_integrity",
+      "pass": true
+    },
+    {
+      "check": "all_admin_geometries_valid_after_repair",
+      "pass": true
+    },
+    {
+      "check": "nested_admin_intersection_area_consistency",
+      "pass": true
+    }
+  ],
+  "warnings": [
+    "Area-weighted grid-cell to administrative-unit intersections are analytical overlays, not official administrative statistics.",
+    "Boundary reference period and current administrative practice must be checked before government use.",
+    "City-level polygon summaries are not yet available; capital points are reference locations only.",
+    "Legacy admin labels in earlier facts remain preserved for traceability and must not be used as official assignments.",
+    "Product support differs by dataset: 108, 291, and 294 grid cells."
+  ],
+  "database_sha256": "2e7f837db737f53b6ce007a8c2382a64e0703e44354f398241ea7e7988b7402b"
+}

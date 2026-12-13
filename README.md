@@ -112,3 +112,12 @@ Software tests verify processing and interface assumptions; they do not prove ge
 - HDX/OCHA COD-AB Syria v02: see the [HDX dataset record](https://data.humdata.org/dataset/cod-ab-syr).
 
 Project code and documentation are released under the MIT License. Third-party datasets retain their own terms and attribution requirements. See [LICENSE](LICENSE) and [DATA_SOURCES.md](docs/DATA_SOURCES.md).
+
+
+## National environmental and geospatial database
+
+A companion national database workstream is now versioned under [`national_database/`](national_database/README.md). It provides the architecture, PostGIS schema, local API/MapLibre UI, WaPOR processing pipelines, administrative statistics, data catalogs and QA reports.
+
+Current WaPOR coverage includes 1,008 dekadal national raster derivatives and 336 derived monthly rasters (AETI, E, I, T; 2018–2024), plus 116,928 administrative monthly statistics across ADM1/ADM2/ADM3. The latest documented milestone is v1.39. These monthly layers are derived from dekadal products and are not official FAO monthly products.
+
+**Large rasters and the live PostgreSQL data directory are not stored in GitHub.** They remain on the development workstation and require a verified external backup. See [the storage and recovery register](national_database/docs/DATA_STORAGE_AND_RECOVERY.md) before attempting migration or cleanup. The local API is not a public service and must remain bound to loopback unless a separate security deployment is designed.

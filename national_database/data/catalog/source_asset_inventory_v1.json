@@ -1,0 +1,659 @@
+{
+    "inventory_version":  "1.0",
+    "inventory_date":  "2026-12-11",
+    "database":  "syria_national_dev",
+    "asset_count":  35,
+    "asset_role_counts":  {
+                              "original":  27,
+                              "intermediate":  5,
+                              "metadata":  3
+                          },
+    "assets":  [
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2001_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  574210,
+                       "sha256":  "55d8d718704a143927b0b1337fd051662e8b0b0d4d820fdae840985a0804f43a",
+                       "time_start":  "2001-01-01T00:00:00Z",
+                       "time_end":  "2002-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2001_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2002_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  573373,
+                       "sha256":  "b2037b3dd55d95d27e2bab5e2cf608bc85037b8d76cfa9f34c8d4ddc1f55bf86",
+                       "time_start":  "2002-01-01T00:00:00Z",
+                       "time_end":  "2003-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2002_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2003_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  571533,
+                       "sha256":  "4ec84f90bc4848331b3a8ea54da73d7b8b722b7e6d771af9ef7b38640b86190b",
+                       "time_start":  "2003-01-01T00:00:00Z",
+                       "time_end":  "2004-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2003_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2004_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  572113,
+                       "sha256":  "a66d2592d42ed6df65713a8ba14989228128335fcaca569752d8388aab1fe231",
+                       "time_start":  "2004-01-01T00:00:00Z",
+                       "time_end":  "2005-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2004_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2005_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  576994,
+                       "sha256":  "02fe133d2920ab71722a06fb16bc3c6db710ad560743f68647e85aaa74629642",
+                       "time_start":  "2005-01-01T00:00:00Z",
+                       "time_end":  "2006-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2005_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2006_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  575721,
+                       "sha256":  "d36c91e6ffddc25cee499a1e9b2d86d54cc8dde46e13564ed791bdaf4a555071",
+                       "time_start":  "2006-01-01T00:00:00Z",
+                       "time_end":  "2007-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2006_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2007_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  576524,
+                       "sha256":  "f7c0733bb7da5b4b317023b0897aa174c625635710e21acaf8a8afefdb429015",
+                       "time_start":  "2007-01-01T00:00:00Z",
+                       "time_end":  "2008-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2007_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2008_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  576349,
+                       "sha256":  "001b576a70b5f2b2a95d84418fd0231dcfaf3b683ab66460c4c1350ee3a2930b",
+                       "time_start":  "2008-01-01T00:00:00Z",
+                       "time_end":  "2009-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2008_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2009_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  575984,
+                       "sha256":  "559f63bbabfa89a5fa0a29603fa983f17bee3b5f7ef15d33ed5e17212dd6b763",
+                       "time_start":  "2009-01-01T00:00:00Z",
+                       "time_end":  "2010-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2009_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2010_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  583234,
+                       "sha256":  "01196ed2984398b858d2764e3ece39ff8cc0cfca43b99f6d7e3f9a4a747f61e6",
+                       "time_start":  "2010-01-01T00:00:00Z",
+                       "time_end":  "2011-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2010_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2011_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  574768,
+                       "sha256":  "c382c352f2d13d5737b0eb8a17f8b919614388cb41c9fa85961596fd21f4ccbf",
+                       "time_start":  "2011-01-01T00:00:00Z",
+                       "time_end":  "2012-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2011_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2012_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  574678,
+                       "sha256":  "c2e52b07cd1ef6b6a64448e6a5e12824bf60deb87abc57c41d40f11321d206a9",
+                       "time_start":  "2012-01-01T00:00:00Z",
+                       "time_end":  "2013-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2012_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2013_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  575927,
+                       "sha256":  "a42df31e73e744e944c089ac1420e20b8a2e1aed7ca2ac907cf99315a194d6bf",
+                       "time_start":  "2013-01-01T00:00:00Z",
+                       "time_end":  "2014-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2013_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2014_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  576496,
+                       "sha256":  "a459afdff1019b23d4348bca50cc4cfeb8cc3fcda9ed125de3af9cb77dd6b61f",
+                       "time_start":  "2014-01-01T00:00:00Z",
+                       "time_end":  "2015-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2014_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2015_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  575464,
+                       "sha256":  "9ffea50e1248ffa0af19d216492e9e8418dbd329ec19a5c01b55d87b5789cd9a",
+                       "time_start":  "2015-01-01T00:00:00Z",
+                       "time_end":  "2016-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2015_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2016_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  578279,
+                       "sha256":  "51b03aed3e76b85c7069a5572cbb924df32a3fbd98db87b4025acd1eeec189d1",
+                       "time_start":  "2016-01-01T00:00:00Z",
+                       "time_end":  "2017-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2016_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2017_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  578262,
+                       "sha256":  "c2d78e0e14bdcef14f6ac106d01fd9714d1c24da6f44cb836fcc9de4f07a0732",
+                       "time_start":  "2017-01-01T00:00:00Z",
+                       "time_end":  "2018-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2017_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2018_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  575395,
+                       "sha256":  "7ca1b48da8668e0cbe289b69d74616e15e88f78e81ac343902b86c9b6f189fce",
+                       "time_start":  "2018-01-01T00:00:00Z",
+                       "time_end":  "2019-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2018_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2019_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  574475,
+                       "sha256":  "0272e3e3d495219ce53c8da409cea5c54e0a87fa5a69f0345b424ea45145be0e",
+                       "time_start":  "2019-01-01T00:00:00Z",
+                       "time_end":  "2020-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2019_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2020_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  576601,
+                       "sha256":  "9b5abb620af9863e48125a26d9fa5c3383a25d2d2458d662ea587abb679b70ef",
+                       "time_start":  "2020-01-01T00:00:00Z",
+                       "time_end":  "2021-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2020_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2021_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  582522,
+                       "sha256":  "7f24be0b43308fa9c7155bfd1eaa8041d3106cfdcb290b5ef3bb8ad16f0a3bf2",
+                       "time_start":  "2021-01-01T00:00:00Z",
+                       "time_end":  "2022-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2021_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2022_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  574656,
+                       "sha256":  "5d7c3a6325b5b9cbecec198330fab4097f9b4fb8b934a5f845590aee2ed1d533",
+                       "time_start":  "2022-01-01T00:00:00Z",
+                       "time_end":  "2023-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2022_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2023_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  576528,
+                       "sha256":  "2519fbc723f495d9dc1b80cf5d7f8e12f2ea5a56ec995ed4d83e309f09d436c6",
+                       "time_start":  "2023-01-01T00:00:00Z",
+                       "time_end":  "2024-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2023_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "TERRACLIMATE_V1_1_ET0",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://terraclimate_v11_pet_2001_2024/TerraClimate_pet_2024_Syria_bbox.nc",
+                       "media_type":  "application/x-netcdf",
+                       "file_format":  "nc",
+                       "file_size_bytes":  577542,
+                       "sha256":  "f66d29a274428d5eb964075d09c18bd55c094b5fb25275188e18496141e283f6",
+                       "time_start":  "2024-01-01T00:00:00Z",
+                       "time_end":  "2025-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "terraclimate_v11_pet_2001_2024/TerraClimate_pet_2024_Syria_bbox.nc",
+                                        "inventory_note":  "Annual TerraClimate PET NetCDF file present in local working data; upstream checksum/release identifier not independently recorded.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  5
+                   },
+                   {
+                       "dataset_code":  "MOD16A2GF_C061",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://mod16a2gf_v061/MOD16A2GF.A2018001.h20v05.061.2021361183929.hdf",
+                       "media_type":  "application/x-hdf",
+                       "file_format":  "hdf",
+                       "file_size_bytes":  10863689,
+                       "sha256":  "25f320713e2f18631a36d9e50c76de2c3a1b81ef5d5cfd1f14ebd7900d8eb44f",
+                       "time_start":  "2018-01-01T00:00:00Z",
+                       "time_end":  "2018-01-09T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "mod16a2gf_v061/MOD16A2GF.A2018001.h20v05.061.2021361183929.hdf",
+                                        "inventory_note":  "MOD16A2GF Collection 6.1 HDF tile present locally. Only the listed tile/date is represented; not a complete archive.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  7
+                   },
+                   {
+                       "dataset_code":  "MOD16A2GF_C061",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://mod16a2gf_v061/MOD16A2GF.A2018001.h21v05.061.2021361191000.hdf",
+                       "media_type":  "application/x-hdf",
+                       "file_format":  "hdf",
+                       "file_size_bytes":  13898954,
+                       "sha256":  "047377c059cc155c3c2593c86760c153c41de7ffdd12bbf859ab768ba2dd561d",
+                       "time_start":  "2018-01-01T00:00:00Z",
+                       "time_end":  "2018-01-09T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "mod16a2gf_v061/MOD16A2GF.A2018001.h21v05.061.2021361191000.hdf",
+                                        "inventory_note":  "MOD16A2GF Collection 6.1 HDF tile present locally. Only the listed tile/date is represented; not a complete archive.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  7
+                   },
+                   {
+                       "dataset_code":  "OCHA_COD_AB_SYRIA",
+                       "asset_role":  "original",
+                       "asset_uri":  "relative://national_database_v0_1/admin_boundaries/OCHA_COD_AB_SYRIA_resource_b6cac0a7.zip",
+                       "media_type":  "application/zip",
+                       "file_format":  "zip",
+                       "file_size_bytes":  3688999,
+                       "sha256":  "65e92a3161267978ae6bc55ec382e98dba89eb4947d1083277358f4743d65cb9",
+                       "time_start":  null,
+                       "time_end":  null,
+                       "metadata":  {
+                                        "local_path":  "national_database_v0_1/admin_boundaries/OCHA_COD_AB_SYRIA_resource_b6cac0a7.zip",
+                                        "inventory_note":  "Archived OCHA COD-AB Syria resource package retained locally; exact upstream release date/license still unverified.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  9
+                   },
+                   {
+                       "dataset_code":  "CHIRPS_V3",
+                       "asset_role":  "intermediate",
+                       "asset_uri":  "relative://chirps_v3_monthly_full_year_2001_2024/chirps_v3_monthly_108cells_2001_2024.csv",
+                       "media_type":  "text/csv",
+                       "file_format":  "csv",
+                       "file_size_bytes":  2233880,
+                       "sha256":  "b915f512b31c0081fe9d41c95dda3b148f3f550119a16b0e3d1b06201e73639d",
+                       "time_start":  "2001-01-01T00:00:00Z",
+                       "time_end":  "2025-01-01T00:00:00Z",
+                       "metadata":  {
+                                        "local_path":  "chirps_v3_monthly_full_year_2001_2024/chirps_v3_monthly_108cells_2001_2024.csv",
+                                        "inventory_note":  "Monthly 108-cell Syria extraction/aggregation used as migration input; not the original global CHIRPS raster.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  4
+                   },
+                   {
+                       "dataset_code":  "CHIRPS_V3",
+                       "asset_role":  "metadata",
+                       "asset_uri":  "relative://chirps_v3_monthly_full_year_2001_2024/chirps_v3_monthly_108cells_metadata.json",
+                       "media_type":  "application/json",
+                       "file_format":  "json",
+                       "file_size_bytes":  911,
+                       "sha256":  "30cf875c2054d2562a4da07afa77f4e4271d91223510e655213e577225c0b515",
+                       "time_start":  null,
+                       "time_end":  null,
+                       "metadata":  {
+                                        "local_path":  "chirps_v3_monthly_full_year_2001_2024/chirps_v3_monthly_108cells_metadata.json",
+                                        "inventory_note":  "Metadata sidecar for the CHIRPS 108-cell monthly extraction.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  4
+                   },
+                   {
+                       "dataset_code":  "ESA_CCI_SM_V09_2",
+                       "asset_role":  "intermediate",
+                       "asset_uri":  "relative://active_passive_combined_monthly_panel.csv",
+                       "media_type":  "text/csv",
+                       "file_format":  "csv",
+                       "file_size_bytes":  38740551,
+                       "sha256":  "e9ecfae51c23f325856519646838ca6269eb3780c230cb7da8ee5a64de601715",
+                       "time_start":  null,
+                       "time_end":  null,
+                       "metadata":  {
+                                        "local_path":  "active_passive_combined_monthly_panel.csv",
+                                        "inventory_note":  "Processed monthly panel for ESA CCI ACTIVE/PASSIVE/COMBINED; not original ESA CCI NetCDF source files.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  3
+                   },
+                   {
+                       "dataset_code":  "ESA_CCI_SM_V09_2",
+                       "asset_role":  "metadata",
+                       "asset_uri":  "relative://active_passive_extraction_manifest.json",
+                       "media_type":  "application/json",
+                       "file_format":  "json",
+                       "file_size_bytes":  2335,
+                       "sha256":  "e9cd7144cc5f68f3fc5939a71fd78dc09d045dd0d6c5338a82920d8d69c28260",
+                       "time_start":  null,
+                       "time_end":  null,
+                       "metadata":  {
+                                        "local_path":  "active_passive_extraction_manifest.json",
+                                        "inventory_note":  "Extraction manifest documenting successful/failed sample downloads and aggregation caveats.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  3
+                   },
+                   {
+                       "dataset_code":  "MOD16A2GF_C061",
+                       "asset_role":  "intermediate",
+                       "asset_uri":  "relative://mod16a2gf_v061/mod16_monthly_cell_2018_2024.csv",
+                       "media_type":  "text/csv",
+                       "file_format":  "csv",
+                       "file_size_bytes":  3911127,
+                       "sha256":  "477082ba7d21ab6297c1d0fa23ff3a440215046d466d8f6f99341444f8cc402d",
+                       "time_start":  null,
+                       "time_end":  null,
+                       "metadata":  {
+                                        "local_path":  "mod16a2gf_v061/mod16_monthly_cell_2018_2024.csv",
+                                        "inventory_note":  "Processed monthly grid-cell extraction used for MOD16 fact records; original HDF tiles separately inventoried where present.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  7
+                   },
+                   {
+                       "dataset_code":  "FAO_WAPOR_V3_L2",
+                       "asset_role":  "intermediate",
+                       "asset_uri":  "relative://wapor_v3_aeti_monthly_2018_2024/wapor_v3_l2_monthly_components_from_dekadal_294_syria_2018_2024.csv",
+                       "media_type":  "text/csv",
+                       "file_format":  "csv",
+                       "file_size_bytes":  8122983,
+                       "sha256":  "ba0d3c85b3cb9d004c32d6f209631a78d42de0fb9e6e63c75fc761e4ca9c607c",
+                       "time_start":  null,
+                       "time_end":  null,
+                       "metadata":  {
+                                        "local_path":  "wapor_v3_aeti_monthly_2018_2024/wapor_v3_l2_monthly_components_from_dekadal_294_syria_2018_2024.csv",
+                                        "inventory_note":  "Monthly components aggregated from dekadal WaPOR products; original downloaded dekadal raster files are not present in this inventory.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  6
+                   },
+                   {
+                       "dataset_code":  "ESA_WORLDCOVER_2021",
+                       "asset_role":  "intermediate",
+                       "asset_uri":  "relative://wapor_v3_aeti_monthly_2018_2024/cci_cell_worldcover2021_area_fractions.csv",
+                       "media_type":  "text/csv",
+                       "file_format":  "csv",
+                       "file_size_bytes":  14837,
+                       "sha256":  "132bed518b804571592ebd4ecaa2159139b49b592d12e3e29c82cc93f4a16a9e",
+                       "time_start":  null,
+                       "time_end":  null,
+                       "metadata":  {
+                                        "local_path":  "wapor_v3_aeti_monthly_2018_2024/cci_cell_worldcover2021_area_fractions.csv",
+                                        "inventory_note":  "Derived area fractions for WorldCover classes; original WorldCover raster not present in this inventory.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  8
+                   },
+                   {
+                       "dataset_code":  "ESA_WORLDCOVER_2021",
+                       "asset_role":  "metadata",
+                       "asset_uri":  "relative://wapor_v3_aeti_monthly_2018_2024/cci_cell_worldcover2021_area_fractions_metadata.json",
+                       "media_type":  "application/json",
+                       "file_format":  "json",
+                       "file_size_bytes":  1317,
+                       "sha256":  "576ecffb30ba70c3b03cd0610bb5f52b3361e9a2a325a28e16f78da894680b96",
+                       "time_start":  null,
+                       "time_end":  null,
+                       "metadata":  {
+                                        "local_path":  "wapor_v3_aeti_monthly_2018_2024/cci_cell_worldcover2021_area_fractions_metadata.json",
+                                        "inventory_note":  "Processing metadata sidecar for derived WorldCover area fractions.",
+                                        "inventory_date":  "2026-12-11",
+                                        "checksum_algorithm":  "SHA-256"
+                                    },
+                       "version_id":  8
+                   }
+               ],
+    "limitations":  [
+                        "Local files are inventoried only when present and their bytes can be hashed.",
+                        "Original HDF tile presence does not imply full temporal or spatial source coverage.",
+                        "Monthly/area-fraction CSVs are explicitly intermediate, not raw source products.",
+                        "No upstream provider checksum is asserted; SHA-256 values are local file integrity hashes.",
+                        "WaPOR original dekadal rasters and ESA WorldCover original raster are not in this inventory."
+                    ],
+    "dataset_version_ids":  {
+                                "CHIRPS_V3":  4,
+                                "ESA_CCI_SM_V09_2":  3,
+                                "ESA_WORLDCOVER_2021":  8,
+                                "FAO_WAPOR_V3_L2":  6,
+                                "MOD16A2GF_C061":  7,
+                                "OCHA_COD_AB_SYRIA":  9,
+                                "TERRACLIMATE_V1_1_ET0":  5
+                            }
+}

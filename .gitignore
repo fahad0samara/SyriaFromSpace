@@ -39,3 +39,17 @@ logs/
 
 # Large intermediate candidate-scene inventory; regenerate from the documented audit
 outputs/reports/winter_scene_inventory.csv
+
+# National database local data and runtime files (catalog metadata is tracked)
+national_database/data/rasters/
+national_database/data/postgres/
+national_database/data/backups/
+national_database/.env
+national_database/*.log
+national_database/api/*.log
+national_database/api/__pycache__/
+national_database/processing/__pycache__/
+national_database/**/__pycache__/
+national_database/**/*.bak
+national_database/**/*.part
+national_database/api/inline_check.js

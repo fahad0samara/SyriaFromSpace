@@ -1,0 +1,112 @@
+erDiagram
+    DATA_PROVIDER ||--o{ DATASET : produces
+    DATASET ||--o{ DATASET_VERSION : releases
+    DATASET_VERSION ||--o{ SOURCE_ASSET : contains
+    DATASET_VERSION ||--o{ OBSERVATION : supplies
+    DATASET_VERSION ||--o{ AREA_STATISTIC : supplies
+    PROCESSING_RUN ||--o{ SOURCE_ASSET : creates
+    PROCESSING_RUN ||--o{ OBSERVATION : computes
+    PROCESSING_RUN ||--o{ AREA_STATISTIC : computes
+    INDICATOR ||--o{ INDICATOR_VERSION : defines
+    INDICATOR_VERSION ||--o{ OBSERVATION : classifies
+    INDICATOR_VERSION ||--o{ AREA_STATISTIC : summarizes
+    SPATIAL_UNIT_SET ||--o{ SPATIAL_UNIT : groups
+    SPATIAL_UNIT ||--o{ OBSERVATION : locates
+    TIME_INTERVAL ||--o{ OBSERVATION : dates
+    SPATIAL_UNIT ||--o{ SPATIAL_RELATIONSHIP : from_unit
+    SPATIAL_UNIT ||--o{ SPATIAL_RELATIONSHIP : to_unit
+    SPATIAL_UNIT ||--o{ AREA_STATISTIC : administrative_area
+    TIME_INTERVAL ||--o{ AREA_STATISTIC : dates
+
+    DATA_PROVIDER {
+      bigint provider_id PK
+      text provider_code UK
+      text provider_name
+    }
+    DATASET {
+      bigint dataset_id PK
+      bigint provider_id FK
+      text dataset_code UK
+      text theme_code
+    }
+    DATASET_VERSION {
+      bigint version_id PK
+      bigint dataset_id FK
+      text version_label
+      date release_date
+    }
+    SOURCE_ASSET {
+      bigint asset_id PK
+      bigint version_id FK
+      bigint run_id FK
+      text asset_uri
+      char sha256
+      geometry footprint
+    }
+    PROCESSING_RUN {
+      bigint run_id PK
+      text run_code UK
+      text pipeline_version
+      jsonb parameters
+      text status
+    }
+    INDICATOR {
+      bigint indicator_id PK
+      text indicator_code UK
+      text theme_code
+    }
+    INDICATOR_VERSION {
+      bigint indicator_version_id PK
+      bigint indicator_id FK
+      text definition_version
+      text unit_code
+      text temporal_statistic
+      text spatial_statistic
+    }
+    SPATIAL_UNIT_SET {
+      bigint unit_set_id PK
+      text unit_set_code
+      text version_label
+      text unit_type
+    }
+    SPATIAL_UNIT {
+      bigint spatial_unit_id PK
+      bigint unit_set_id FK
+      text unit_code
+      geometry geom
+    }
+    TIME_INTERVAL {
+      bigint time_id PK
+      text interval_code UK
+      timestamptz start_at
+      timestamptz end_at
+    }
+    OBSERVATION {
+      bigint observation_id PK
+      bigint indicator_version_id FK
+      bigint version_id FK
+      bigint spatial_unit_id FK
+      bigint time_id FK
+      bigint run_id FK
+      double value_numeric
+      text qa_status
+      double valid_area_fraction
+    }
+    SPATIAL_RELATIONSHIP {
+      bigint relationship_id PK
+      bigint from_spatial_unit_id FK
+      bigint to_spatial_unit_id FK
+      double intersection_area_km2
+      double fraction_of_from
+    }
+    AREA_STATISTIC {
+      bigint area_statistic_id PK
+      bigint indicator_version_id FK
+      bigint version_id FK
+      bigint admin_spatial_unit_id FK
+      bigint time_id FK
+      bigint run_id FK
+      text statistic_code
+      double value_numeric
+      double coverage_fraction
+    }
