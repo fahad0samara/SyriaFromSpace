@@ -1,0 +1,61 @@
+{
+  "created_date": "2026-12-13",
+  "scope": "git ls-files --others --exclude-standard at inventory time",
+  "file_count": 400,
+  "total_bytes": 467459231,
+  "total_mb": 467.46,
+  "groups": {
+    "[root]": {
+      "files": 34,
+      "bytes": 52935
+    },
+    "data": {
+      "files": 333,
+      "bytes": 437062263
+    },
+    "outputs": {
+      "files": 23,
+      "bytes": 30294400
+    },
+    "src": {
+      "files": 10,
+      "bytes": 49633
+    }
+  },
+  "extensions": {
+    ".py": {
+      "files": 43,
+      "bytes": 102524
+    },
+    ".txt": {
+      "files": 1,
+      "bytes": 44
+    },
+    ".geoparquet": {
+      "files": 2,
+      "bytes": 776354
+    },
+    ".csv": {
+      "files": 42,
+      "bytes": 57565677
+    },
+    ".npy": {
+      "files": 2,
+      "bytes": 157652128
+    },
+    ".json": {
+      "files": 80,
+      "bytes": 438656
+    },
+    ".png": {
+      "files": 31,
+      "bytes": 12473670
+    },
+    ".tif": {
+      "files": 199,
+      "bytes": 238450178
+    }
+  },
+  "manifest_csv": "LOCAL_UNTRACKED_ASSET_INVENTORY_2026-12-13.csv",
+  "note": "Local integrity inventory only; does not copy, back up, or upload the listed assets."
+}

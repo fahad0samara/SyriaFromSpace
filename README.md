@@ -121,3 +121,8 @@ A companion national database workstream is now versioned under [`national_datab
 Current WaPOR coverage includes 1,008 dekadal national raster derivatives and 336 derived monthly rasters (AETI, E, I, T; 2018–2024), plus 116,928 administrative monthly statistics across ADM1/ADM2/ADM3. The latest documented milestone is v1.39. These monthly layers are derived from dekadal products and are not official FAO monthly products.
 
 **Large rasters and the live PostgreSQL data directory are not stored in GitHub.** They remain on the development workstation and require a verified external backup. See [the storage and recovery register](national_database/docs/DATA_STORAGE_AND_RECOVERY.md) before attempting migration or cleanup. The local API is not a public service and must remain bound to loopback unless a separate security deployment is designed.
+
+
+### Repository and local data inventory
+
+The 13 December 2026 release audit records the pushed national-database commits, the 4.568 GB persistent local workspace, the live PostGIS row counts, and a SHA-256 inventory of 400 other untracked local research assets. See [the repository worktree audit](docs/REPOSITORY_WORKTREE_AUDIT_2026-12-13.md) and its [CSV file inventory](docs/LOCAL_UNTRACKED_ASSET_INVENTORY_2026-12-13.csv). Large raster and database files remain outside GitHub and require an independent backup.
