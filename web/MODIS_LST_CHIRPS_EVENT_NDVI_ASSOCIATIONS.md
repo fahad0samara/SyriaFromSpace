@@ -49,9 +49,9 @@ Wet-day frequency and event count have negative associations with daytime LST in
 |---|---|---:|---:|---:|
 | Strict QA ? 23 complete winters | 322 governorate-seasons | -0.364 | +0.298 | -0.526 |
 | Strict QA ? all 24 winters | 336 governorate-seasons | -0.375 | +0.316 | -0.537 |
-| Detailed-review QA ? 23 complete winters | 322 governorate-seasons | +nan | +nan | +nan |
+| Detailed-review QA ? 23 complete winters | 322 governorate-seasons | -0.381 | +0.307 | -0.538 |
 
-The signs and broad magnitudes of the NDVI?LST associations are similar when the single incomplete winter is included and when detailed-review QA replaces strict QA. This supports measurement/coverage sensitivity, but does not resolve temporal dependence or unmeasured confounding.
+The signs and broad magnitudes of the NDVI?LST associations are similar when the single incomplete winter is included and when detailed-review QA replaces strict QA (daytime -0.381, nighttime +0.307, day?night difference -0.538). After seasonal-precipitation adjustment, the corresponding detailed-review correlations are -0.287, +0.311 and -0.453. This supports measurement/coverage sensitivity, but does not resolve temporal dependence or unmeasured confounding.
 
 ## Data quality
 

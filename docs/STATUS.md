@@ -485,3 +485,6 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - بدأت مراجعة 35 منتجاً من مجموعة `integrated_climate_vegetation_lst`؛ التقرير الأولي: `docs/INTEGRATED_CLIMATE_VEGETATION_LST_REVIEW_AR_2026-12-15.md`.
 - فحص AST لمسارات الملفات الحرفية رصد 15 منتجاً لها استدعاء كتابة مباشر و4 منتجات لها استدعاء قراءة مباشر؛ الفحص لا يحسم المسارات الديناميكية.
 - لم تتغير تصنيفات هذه المجموعة، ولم تُحذف/تؤرشف ملفات أو تُشغّل سكربتات كتابة على المخرجات الأصلية.
+
+- تمت مراجعة نتائج LST–CHIRPS–NDVI وربط موسم 2024–25 وتحليل التضاريس ضمن مجموعة الـ35؛ حُدّث تصنيف 15 منتجاً بأدوار تحليل/دعم/تحقق منفصلة.
+- صُحح صف detailed-review QA في `web/MODIS_LST_CHIRPS_EVENT_NDVI_ASSOCIATIONS.md` بعد مطابقة القيم مع CSV المنشور؛ اختبارات التحليل الخمسة نجحت.
