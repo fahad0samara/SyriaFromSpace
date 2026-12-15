@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-15T11:19:03.553726+00:00",
+  "generated_utc": "2026-12-15T11:22:58.257883+00:00",
   "files": 2670,
-  "total_bytes": 2539763932,
+  "total_bytes": 2539764213,
   "by_area": {
     "root": {
       "files": 100,
-      "bytes": 152591
+      "bytes": 152413
     },
     "data": {
       "files": 489,
@@ -13,7 +13,7 @@
     },
     "docs": {
       "files": 110,
-      "bytes": 796085
+      "bytes": 796544
     },
     "national_database": {
       "files": 73,
