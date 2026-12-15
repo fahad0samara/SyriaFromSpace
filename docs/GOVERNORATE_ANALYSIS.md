@@ -73,7 +73,7 @@ A separate sensitivity analysis is provided in `docs/GOVERNORATE_ROBUSTNESS.md`.
 - `outputs/reports/governorate_analysis_summary.json`: methods and processing summary.
 - `outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png`: latest-winter governorate maps.
 - `outputs/figures/syria_governorate_ndvi_trends.png`: descriptive NDVI trend chart.
-- `data/processed/modis_codab_winter/`: 48 COD-AB-clipped MOD13Q1 seasonal NDVI tile composites are present. The 48 companion `VALID_COUNT` rasters referenced by the processing manifest are missing from the current workspace; see `docs/MODIS_NDVI_WINTER_MIGRATION_READINESS.md`.
+- `data/processed/modis_codab_winter/`: all 48 COD-AB-clipped MOD13Q1 seasonal NDVI tile composites and all 48 companion `VALID_COUNT` rasters are present. Both sets are SHA-256 verified against the historical inventory; the count-only recovery completed on 2026-12-14. See `catalog/modis_ndvi_winter_product_manifest.csv` and `docs/MODIS_NDVI_WINTER_MIGRATION_READINESS.md`.
 - `data/processed/chirps_codab_winter/`: locally cached COD-AB-clipped seasonal CHIRPS rasters and valid-month counts (generated; not committed).
 
 ## Reproduction

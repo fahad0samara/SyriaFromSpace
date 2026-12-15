@@ -31,3 +31,10 @@
 
 - الأدلة التفصيلية: `catalog/other_unclassified_product_lineage_evidence_20261215.csv`.
 - سجل الفرز الشامل: `catalog/product_retention_triage.csv`.
+
+
+## تصحيح توثيقي: MODIS VALID_COUNT
+
+- تحقق مستقل من 48/48 ملف `VALID_COUNT_*.tif` و48/48 ملف NDVI في `data/processed/modis_codab_winter/`: كل الملفات موجودة، أحجامها وSHA-256 تطابق جرد 2026-11-28.
+- manifest الحالي `catalog/modis_ndvi_winter_product_manifest.csv` يضع 96/96 سجلاً في حالة `present_verified`.
+- عُثر على نص قديم في `docs/GOVERNORATE_ANALYSIS.md` وافتتاحية `docs/MODIS_NDVI_WINTER_MIGRATION_READINESS.md` ما زال يصف الملفات بأنها مفقودة رغم اكتمال الاستعادة في 2026-12-14؛ تم تصحيح النصوص وتوضيح أن مراحل 16/48 كانت نقاط تقدم تاريخية.

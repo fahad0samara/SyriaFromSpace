@@ -496,3 +496,7 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - اكتملت مراجعة الـ65 ملفاً المتبقية من `other_or_unclassified` عبر ربط التقارير وملفات QA والمصادر؛ أضيف `catalog/other_unclassified_product_lineage_evidence_20261215.csv` وتحديث التقرير العربي. لا حذف أو نقل.
 
 - اكتمل فرز مجموعة `other_or_unclassified` بالكامل (174/174): 102 بيانات مساندة، 50 أدلة تحقق، 20 مخرجاً تحليلياً حالياً، و2 تحقق حالي؛ لا توجد عناصر مراجعة علمية متبقية في هذه المجموعة. الأدلة: `catalog/other_unclassified_product_lineage_evidence_20261215.csv` و`catalog/other_unclassified_animation_frame_audit_20261215.csv`.
+
+- تم تصحيح توثيق MODIS winter counts: 48/48 NDVI و48/48 `VALID_COUNT` موجودة، والأحجام وSHA-256 تطابق الجرد التاريخي؛ manifest الحالي 96/96 `present_verified`. أزيلت العبارات القديمة التي كانت تصفها كمفقودة من `GOVERNORATE_ANALYSIS.md` و`MODIS_NDVI_WINTER_MIGRATION_READINESS.md`.
+
+- تمت مراجعة 15 منتجاً من مجموعة `vegetation_and_landcover`: 13 مخرجاً/بياناً مسانداً حُسمت، وبقي `governorate_specific_event_ndvi_correlations.csv` قيد تتبع المصدر لأنه لا يملك writer مطابقاً في السكربت الحالي رغم قراءته في اختبار قديم. التقرير: `docs/VEGETATION_LANDCOVER_LINEAGE_REVIEW_AR_2026-12-15.md`.
