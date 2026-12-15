@@ -1,0 +1,24 @@
+﻿script,purpose,risk_class,output_verification,recommended_action
+_build_syria_top10_sentinel2_seasonal_corrected.py,Sentinel-2 STAC acquisition + top-10 seasonal validation,REMOTE_READ_AND_LOCAL_WRITE,2/2 expected outputs exist,Do not rerun without explicit new validation objective; would query Microsoft Planetary Computer and overwrite/create outputs.
+analyze_relative_bias.py,Terrain-relative precipitation bias association,LOCAL_ANALYSIS_WRITE,1/1 expected output exists,Historical analysis output is present; rerun only in isolated output folder if methodology changes.
+bootstrap_relative_bias.py,Spatial block bootstrap of terrain-bias association,LOCAL_ANALYSIS_WRITE,1/1 expected output exists,"Computational (5,000 resamples per group); output exists; do not rerun during audit."
+build_lst_core_maps.py,Two LST/NDVI spatial maps,FIGURE_WRITE,2/2 expected figures exist,Already built; no refresh required.
+build_lst_histogram.py,Cellwise association histogram,FIGURE_WRITE,1/1 expected figure exists,Already built; no refresh required.
+build_lst_maps.py,Six-panel cellwise association maps,FIGURE_WRITE,1/1 expected figure exists,Already built; no refresh required.
+build_lst_spatial_publication.py,MODIS LST spatial publication assets/report/page integration,MULTI_FILE_PUBLICATION_WRITE,4/4 expected outputs exist,Already integrated; rerun would overwrite assets/report/page. Keep as historical build script.
+build_region_strata.py,Regional and land-cover strata figure,FIGURE_WRITE,1/1 expected figure exists,Already built; no refresh required.
+build_s2_comparison.py,Top-three Sentinel-2 seasonal comparison figure/report,MULTI_FILE_BUILD_WRITE,2/2 expected outputs exist,Already generated from precomputed summary; do not overwrite without a planned revision.
+cluster_lst_patterns.py,Exploratory multivariate LST/NDVI/rainfall pattern clustering,MULTI_FILE_ANALYSIS_WRITE,3/3 expected primary outputs exist,"Outputs already exist; descriptive exploratory analysis, not validated natural regimes."
+download_dem_tiles.py,Copernicus DEM 30 m tile acquisition (N35 tiles),NETWORK_DOWNLOAD,2/2 expected tile files exist,No download needed; do not rerun.
+download_more_dem.py,Copernicus DEM 30 m tile acquisition (N34 tiles),NETWORK_DOWNLOAD,2/2 expected tile files exist,No download needed; do not rerun.
+moran_lst_fields.py,Global rook-neighbour Moran statistics,LOCAL_ANALYSIS_WRITE,1/1 expected CSV exists,Result exists; source does not make network calls (AST .get was dictionary lookup).
+plot_chirps_imerg_spatial.py,CHIRPS/IMERG spatial comparison figure,FIGURE_WRITE,1/1 expected figure exists,Already built; no refresh required.
+plot_terrain_context.py,Terrain context figure,FIGURE_WRITE,1/1 expected figure exists,Already built; no refresh required.
+publish_governorate_comparison.py,Standalone governorate comparison page and assets,LEGACY_PUBLICATION_WRITE,3/3 expected outputs exist,"Page/assets are present. Do not rerun: would overwrite standalone HTML and main navigation, while current product uses unified explorer."
+publish_moran_lst.py,Moran report/CSV and rainfall-event page integration,LEGACY_PUBLICATION_WRITE,2/2 expected outputs exist,Report/assets exist; page integration should be checked against current unified page before any republish.
+publish_national_grid_evolution.py,Standalone 24-season national grid page and copied assets,LEGACY_PUBLICATION_WRITE,3/3 expected outputs exist,Page/assets exist. Do not rerun; old standalone navigation check is obsolete under unified map-first explorer.
+publish_temporal_animation_web.py,Standalone 24-season hotspot animation page,LEGACY_PUBLICATION_WRITE,2/2 expected outputs exist,Page/assets exist. Do not rerun; old standalone navigation is superseded by unified explorer.
+summarize_chirps_imerg_months.py,Monthly CHIRPS/IMERG ratio summary and figure,LOCAL_ANALYSIS_WRITE,2/2 expected outputs exist,Historical summary outputs exist; rerun only in an isolated folder if revising analysis.
+summarize_hotspot_temporal.py,Read-only hotspot temporal recurrence summary,READ_ONLY,2/2 inputs exist; execution passed,Safe read-only summary; execution in isolated workspace succeeded.
+summarize_lst_clusters.py,"LST cluster profiles, spatial components and web publication",MULTI_FILE_PUBLICATION_WRITE,2/2 primary outputs exist,"Already published; contains a dictionary .get call, not network access. Do not rerun."
+summarize_regions.py,Read-only macroregion/land-cover bootstrap summary,READ_ONLY,1/1 input exists; execution passed,Safe read-only summary; execution in isolated workspace succeeded.

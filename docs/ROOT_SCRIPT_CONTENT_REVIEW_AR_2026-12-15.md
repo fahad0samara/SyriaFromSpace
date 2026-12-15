@@ -154,3 +154,18 @@
 ## المرحلة الثالثة — مراجعة patch scripts
 
 تمت مراجعة أهداف سكربتات التعديل الـ18 والتحقق من علامات التغيير الحالية. راجع `docs/ROOT_PATCH_SCRIPT_REVIEW_AR_2026-12-15.md` والسجل `catalog/root_patch_script_target_review_20261215.csv`.
+
+
+## المرحلة الرابعة — QA scripts
+
+شُغّلت سكربتات QA/الاختبار الـ15 كلها قراءة فقط أو في بيئات معزولة؛ راجع `docs/ROOT_QA_SCRIPT_REVIEW_AR_2026-12-15.md` والسجل `catalog/root_qa_script_execution_review_20261215.csv`.
+
+
+## المرحلة الخامسة — سكربتات التحليل والبناء
+
+تمت مراجعة السكربتات الـ23 المتبقية وفحص 42 مخرجاً متوقعاً؛ شُغّلت سكربتات القراءة فقط في بيئة معزولة. راجع `docs/ROOT_ANALYSIS_SCRIPT_REVIEW_AR_2026-12-15.md` وسجلي `catalog/root_analysis_script_review_20261215.csv` و`catalog/root_analysis_script_output_verification_20261215.csv`.
+
+
+## المرحلة السادسة — سكربتات الاستكشاف
+
+تم فحص وتشغيل 36 سكربتاً: 34 نجحت أولياً، و`inspect_panel.py` نجح بعد عزل مساره، وسكربت واحد بقي محجوباً بملف إدخال غير موجود. راجع `docs/ROOT_INSPECTION_SCRIPT_REVIEW_AR_2026-12-15.md` والسجل `catalog/root_inspection_script_review_20261215.csv`.
