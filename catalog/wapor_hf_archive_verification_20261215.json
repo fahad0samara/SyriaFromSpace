@@ -1,0 +1,60 @@
+{
+  "verified_utc": "2026-12-15T16:38:00Z",
+  "hf_repo_id": "samara12s/syria-national-environmental-database",
+  "hf_repo_private": true,
+  "dekadal_raw": {
+    "AETI": {
+      "files": 252,
+      "bytes": 1343090118
+    },
+    "E": {
+      "files": 252,
+      "bytes": 609287306
+    },
+    "I": {
+      "files": 252,
+      "bytes": 65461614
+    },
+    "T": {
+      "files": 252,
+      "bytes": 768833406
+    }
+  },
+  "monthly_derived": {
+    "AETI": {
+      "files": 84,
+      "bytes": 793400530
+    },
+    "E": {
+      "files": 84,
+      "bytes": 477100648
+    },
+    "I": {
+      "files": 84,
+      "bytes": 48431590
+    },
+    "T": {
+      "files": 84,
+      "bytes": 514548880
+    }
+  },
+  "total_tiff_assets": 1344,
+  "total_bytes": 4620154092,
+  "remote_paths_present": 1344,
+  "remote_sizes_match_expected": 1344,
+  "sidecar_manifests_present": 1344,
+  "manifest_output_sha256_match_catalog": 1344,
+  "manifest_output_size_match_catalog": 1344,
+  "direct_download_sha256_samples": 8,
+  "direct_download_sha256_samples_passed": 8,
+  "exact_boundary_sha256": "6ca86a38e2cd2574cdb3c3ebcae4b73f0bac18670e93d6cab2fd6cc57a6ef924",
+  "independent_cog_reproduction": {
+    "asset": "WAPOR-3.L2-AETI-D.2018-01-D1",
+    "output_bytes": 2889787,
+    "output_sha256": "c52bd4c8f3babc0965f2d632655d638a3e044f146f302f5a2d3177733f4ff904",
+    "matches_archive": true,
+    "method": "HTTP range COG window read + exact OCHA Syria Admin0 polygon mask"
+  },
+  "full_tiff_content_sha256_recomputed": false,
+  "note": "All 1,344 TIFF paths and remote sizes match the local catalogs; all 1,344 sidecar manifests were downloaded and their recorded output SHA-256/size match the local catalogs. Eight TIFF samples were downloaded and hashed directly. No full 4.62 GB bulk download was performed."
+}

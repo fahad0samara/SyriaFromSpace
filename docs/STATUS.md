@@ -390,7 +390,7 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 
 ## ???? ????? ????? ? ??? ??????? CHIRPS/IMERG? 15 ?????? 2026
 
-- آخر جرد شامل: **3,049 ملفاً / 5,606,411,187 bytes (5.61 GB؛ 5.22 GiB)**، مع SHA-256 لكل ملف. مجلد `data/` يحتوي 810 ملفات بحجم 3,845,725,905 bytes؛ منها 168 ملف CHIRPS و168 ملف IMERG تمت استعادتها والتحقق منها سابقاً.
+- آخر جرد شامل: **3,049 ملفاً / 5,606,416,883 bytes (5.61 GB؛ 5.22 GiB)**، مع SHA-256 لكل ملف. مجلد `data/` يحتوي 810 ملفات بحجم 3,845,725,905 bytes؛ منها 168 ملف CHIRPS و168 ملف IMERG تمت استعادتها والتحقق منها سابقاً.
 - التطابقات الدقيقة: **129 مجموعة / 258 ملفاً**. التوفير النظري الأقصى بحذف نسخة زائدة واحدة من كل مجموعة هو **68,188,314 bytes (~68.19 MB)**؛ لم يُحذف أو يُنقل أي ملف. توجد نسخ نشر مقصودة بين `outputs/` و`web/assets/` يجب عدم حذفها آلياً.
 - سكربتات الجذر الـ92 أصبحت مصنفة حسب المحتوى في ست مجموعات مراجعة؛ لم تُرفع السكربتات غير المتتبعة ولم تُحذف. تقارير المراجعة وسجلاتها ضمن `docs/ROOT_*_REVIEW*` و`catalog/root_*_review*`.
 
@@ -449,3 +449,10 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 ## Inspection-script review — 2026-12-15
 - تمت مراجعة 36 سكربت استكشاف: 34 نجحت من أول تشغيل، و`inspect_panel.py` نجح بعد تصحيح المسار داخل sandbox؛ `_inspect_full_polygon.py` بقي محجوباً لأن ملف العينة المطلوب غير موجود. لم تُكتب نتائج هذه الاختبارات إلى المشروع الحي.
 - التفاصيل: `docs/ROOT_INSPECTION_SCRIPT_REVIEW_AR_2026-12-15.md` و`catalog/root_inspection_script_review_20261215.csv`.
+
+
+## WaPOR cloud archive correction — 2026-12-15
+- تصحيح نتيجة الفحص السابق: كل أصول WaPOR الـ1,344 (1,008 dekadal خام + 336 شهرية مشتقة؛ 4,620,154,092 bytes) موجودة في مستودع HF الخاص `samara12s/syria-national-environmental-database` تحت `reports/`، وليس مستودع المشروع `syria-from-space-full-project` الذي فُحص أولاً.
+- 1,344/1,344 TIFF موجودة وأحجامها مطابقة؛ 1,344/1,344 manifests موجودة وقيم SHA-256 والحجم المسجلة فيها تطابق الجرد. ثماني عينات TIFF نُزّلت وفُحص SHA-256 الفعلي لها ونجحت 8/8.
+- استعيد حد OCHA الأصلي ببصمة مطابقة، وأُعيد إنتاج AETI 2018-01-D1 من COG عبر HTTP range؛ الحجم وSHA-256 مطابقان تماماً للأرشيف. لم ننفذ استعادة محلية جماعية؛ مساحة C: الحرة (~4.50 GB) أقل من حجم الأرشيف.
+- الحالة: `CLOUD_ARCHIVED_VERIFIED / LOCAL_COPY_NOT_REQUIRED`. السجل المصحح: `catalog/wapor_missing_asset_recovery_20261215.csv` والتقرير: `docs/WAPOR_ARCHIVE_RECOVERY_AUDIT_AR_2026-12-15.md`.

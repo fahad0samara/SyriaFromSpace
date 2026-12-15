@@ -63,3 +63,7 @@
 ## GitHub
 
 ????? ????? ???????? ??????? ?????? ?? ??? `main`. ????? ??? Project QA ????? Python ???????????? ???? GitHub Actions ?????? ???????.
+
+
+## WaPOR cloud archive verification — 2026-12-15
+The earlier local scan did not include the separate private HF database repository. All 1,344 WaPOR TIFF assets (1,008 dekadal raw + 336 monthly derived; 4,620,154,092 bytes) are present in `samara12s/syria-national-environmental-database` under `reports/`. All 1,344 sidecar manifests are present; HF file sizes match the catalog, and each manifest's output SHA-256 and size match the local inventory. Eight downloaded TIFF samples (one per component × raw/monthly) matched SHA-256 directly. One AETI dekad was independently reprocessed from the official COG via HTTP range using the exact OCHA boundary restored from the same HF repository; output size and SHA-256 matched exactly. No bulk local restoration was performed because C: had ~4.50 GB free, less than the 4.62 GB archive. Cloud copy is the canonical backup; local restore is selective/on demand.
