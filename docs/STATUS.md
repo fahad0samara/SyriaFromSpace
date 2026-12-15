@@ -504,3 +504,5 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - اكتملت مراجعة مجموعة `agriculture_hotspots_and_validation` (36 منتجاً)؛ صُنفت الخرائط والجداول وملفات GeoPackage ونتائج Sentinel-2/OCHA/HOT حسب دورها. بقي ملف Sentinel-2 أولي مرشحاً للأرشفة مع الاحتفاظ بالأصل؛ ورُصد تقريران عربيان مشوهان يجب إصلاحهما قبل النشر. التقرير: `docs/AGRICULTURE_HOTSPOT_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
 
 - اكتملت مراجعة مجموعتي `drought_and_anomalies` (17) و`terrain` (15): حُسمت أدوار المنتجات مع توثيق حدود المناخ المرجعي، وقيود DEM 10m coverage (6/76)، واختلاف EGM96/EGM2008. التقرير: `docs/DROUGHT_TERRAIN_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
+
+- اكتملت مراجعة مجموعة `administrative_geography` (58 منتجاً): حُسمت أدوار 48 منتجاً، و9 كانت مخرجات حالية مسبقاً، وبقي `spatial_cellwise_governorate_summary.csv` قيد تتبع المصدر. التقرير: `docs/ADMINISTRATIVE_GEOGRAPHY_LINEAGE_REVIEW_AR_2026-12-15.md`.

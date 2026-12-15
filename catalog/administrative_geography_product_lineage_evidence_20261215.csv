@@ -1,0 +1,59 @@
+﻿product_path,size_bytes,lineage_status,disposition,rationale_ar,confidence
+outputs/figures/three_product_sample_governorate_coverage.png,458248,direct file reference,validation_evidence,خريطة تغطية عينة 76 نقطة حسب المحافظة؛ فحص للعينة وليس تمثيلاً كاملاً لكل المحافظات.,medium
+outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv,4224,direct file reference,retain_current_analysis_output,مخرج مرتبط مباشرة بتحليل CHIRPS v3 RNL؛ بعض المخرجات استكشافية وليست استدلالاً سببياً.,medium
+outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv,3001,directory reference only,retain_current_analysis_output,مخرج مرتبط مباشرة بتحليل CHIRPS v3 RNL؛ بعض المخرجات استكشافية وليست استدلالاً سببياً.,medium
+outputs/reports/chirps_v3_rnl_daily_events/governorate_event_profile_medians.csv,946,directory reference only,retain_current_analysis_output,مخرج مرتبط مباشرة بتحليل CHIRPS v3 RNL؛ بعض المخرجات استكشافية وليست استدلالاً سببياً.,medium
+outputs/reports/chirps_v3_rnl_daily_events/governorate_season_event_metrics.csv,603069,direct file reference,retain_current_analysis_output,مخرج مرتبط مباشرة بتحليل CHIRPS v3 RNL؛ بعض المخرجات استكشافية وليست استدلالاً سببياً.,medium
+outputs/reports/chirps_v3_rnl_daily_events/governorate_spatial_event_trend_concentration.csv,39036,direct file reference,retain_current_analysis_output,مخرج مرتبط مباشرة بتحليل CHIRPS v3 RNL؛ بعض المخرجات استكشافية وليست استدلالاً سببياً.,medium
+outputs/reports/chirps_v3_rnl_daily_events/governorate_temporal_event_trajectories.csv,41095,directory reference only,retain_current_analysis_output,مخرج مرتبط مباشرة بتحليل CHIRPS v3 RNL؛ بعض المخرجات استكشافية وليست استدلالاً سببياً.,medium
+outputs/reports/chirps_v3_rnl_daily_events/governorate_temporal_event_trends.csv,22535,direct file reference,retain_current_analysis_output,مخرج مرتبط مباشرة بتحليل CHIRPS v3 RNL؛ بعض المخرجات استكشافية وليست استدلالاً سببياً.,medium
+outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv,44714,direct file reference,retain_current_analysis_output,مخرج مرتبط مباشرة بتحليل CHIRPS v3 RNL؛ بعض المخرجات استكشافية وليست استدلالاً سببياً.,medium
+outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_sensitivity.csv,11988,direct file reference,retain_current_analysis_output,مخرج مرتبط مباشرة بتحليل CHIRPS v3 RNL؛ بعض المخرجات استكشافية وليست استدلالاً سببياً.,medium
+outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_governorate_summary.csv,1557,directory reference only,review_lineage_before_use,منتج في مجموعة CHIRPS/NDVI لم يُحسم builder/lineage الخاص به.,high
+outputs/reports/governorate_analysis_summary.json,2711,directory reference only,retain_current_analysis_output,ملخص 14 وحدة إدارية و24 موسماً ونتائج تحليل NDVI الشتوي؛ يرافق الجداول والخرائط الحالية.,high
+outputs/reports/governorate_boundary_qa.json,1533,directory reference only,validation_evidence,فحوص COD-AB ADM1 geometry/coverage/uniqueness؛ دليل سلامة حدود التجميع.,medium
+outputs/reports/governorate_raster_statistics/governorate_seasonal_raster_statistics.csv,127872,directory reference only,retain_supporting_data,336 سجل إحصاءات رستر (14 محافظة ×24 موسماً)؛ بيانات أساس للتجميع المكاني.,medium
+outputs/reports/governorate_spatial_trend_summary.csv,1971,direct file reference,retain_current_analysis_output,ملخص الاتجاهات المكانية لـNDVI حسب المحافظة من تحليل الخلايا عبر 24 موسماً.,high
+outputs/reports/governorate_spatial_trend_summary.json,7277,directory reference only,retain_current_analysis_output,بيانات وصفية وملخص نتائج governorate spatial trends، مكملة لجدول CSV.,high
+outputs/reports/governorate_trend_robustness.csv,3634,direct file reference,retain_current_validation,مقارنة حساسية اتجاهات المحافظات بين OLS وTheil–Sen/اختيارات QA؛ دليل متانة.,medium
+outputs/reports/governorate_trends.csv,2784,directory reference only,retain_current_analysis_output,جدول الاتجاهات الأساسية لـ14 محافظة؛ مخرج من build_governorate_analysis.,high
+outputs/reports/governorate_trends.json,6380,directory reference only,retain_current_analysis_output,نسخة JSON من نتائج الاتجاهات حسب المحافظة لتغذية واجهة التحليل.,high
+outputs/reports/governorate_winter_metrics.csv,65764,direct file reference,retain_supporting_data,لوحة 336 محافظة-موسم من متوسطات/تغطية NDVI وCHIRPS؛ مدخل لملخصات الانحرافات.,medium
+outputs/reports/governorate_winter_metrics.json,197915,directory reference only,retain_supporting_data,نسخة JSON كاملة من مؤشرات المحافظة-الموسم وتفاصيل التغطية.,medium
+outputs/reports/modis_codab_winter_acquisition_manifest.csv,365013,directory reference only,retain_supporting_data,manifest اقتناء 48 NDVI و48 VALID_COUNT عبر البلاطتين والمواسم؛ يربط المصدر بالملفات المحلية.,medium
+outputs/reports/modis_codab_winter_acquisition_manifest.json,1546,directory reference only,validation_evidence,ملخص manifest اقتناء MODIS الشتوي وحالة الملفات.,medium
+outputs/reports/modis_codab_winter_count_recovery_progress.json,25486,directory reference only,validation_evidence,سجل استعادة 48 VALID_COUNT؛ الحالة النهائية 48/48 موجودة ومطابقة SHA-256.,medium
+outputs/reports/modis_codab_winter_processing.json,19322,direct file reference,validation_evidence,ملخص إعداد/معالجة MODIS COD-AB الشتوي وقيود التغطية.,medium
+outputs/reports/monthly_governorate_analysis_series.csv,240113,directory reference only,retain_supporting_data,سلسلة شهرية طويلة حسب المحافظة؛ بيانات أساس لتحليلات التأخر والارتباط.,medium
+outputs/reports/monthly_governorate_lag_correlations.csv,5433,directory reference only,retain_current_analysis_output,جدول ارتباطات lag شهرية حسب المحافظة؛ نتيجة تحليل وصفية لا تعني السببية.,high
+outputs/reports/monthly_governorate_lag_summary.csv,1073,directory reference only,retain_current_analysis_output,ملخص 14 محافظة لارتباطات التأخر؛ مخرج مختصر للعرض والتحليل.,high
+outputs/reports/monthly_governorate_metrics.csv,258370,direct file reference,retain_supporting_data,لوحة شهرية تفصيلية لمؤشرات المحافظات؛ مصدر للسلاسل والملخصات اللاحقة.,medium
+outputs/reports/monthly_governorate_winter_seasons.csv,22060,direct file reference,retain_supporting_data,336 سجل محافظة-موسم مشتق من التجميع الشهري؛ بيانات دعم لملخصات الشتاء.,medium
+outputs/reports/monthly_governorate_winter_summary.csv,1545,directory reference only,retain_current_analysis_output,ملخص 14 محافظة لمؤشرات الشتاء الشهرية المجمعة.,high
+outputs/reports/syria_2024_25_governorate_crop_grass_severity.csv,2621,direct file reference,retain_current_analysis_output,ملخص 13 محافظة لشدة عجز المطر وانخفاض NDVI ضمن cropland/grassland؛ يراعي عدد الخلايا.,high
+outputs/reports/syria_2024_25_governorate_nearest_localities_summary.csv,688,direct file reference,retain_current_analysis_output,ملخص 13 محافظة لعدد/مسافات أقرب تجمعات HOT/OCHA إلى البؤر؛ القرب لا يعني الضرر.,high
+outputs/reports/syria_2024_25_governorate_spatial_screening_summary.csv,869,directory reference only,retain_current_analysis_output,ملخص الفحص المكاني للمحافظات في موسم 2024–25 مع أعداد الخلايا وتغطية NDVI.,high
+outputs/reports/syria_2024_25_national_grid_governorate_ranking.csv,3931,direct file reference,retain_current_analysis_output,ترتيب المحافظات بحسب مؤشرات شبكة الخلايا الوطنية للموسم 2024–25.,high
+outputs/reports/syria_2024_25_national_grid_governorate_summary.csv,3769,direct file reference,retain_current_analysis_output,ملخص 14 محافظة من الشبكة الوطنية؛ مخرج تجميعي موازٍ للترتيب.,high
+outputs/reports/syria_governorate_24season_summary.csv,2107,directory reference only,retain_current_analysis_output,ملخص 14 محافظة عبر 24 موسماً من متوسطات/تغيرات NDVI.,high
+outputs/reports/syria_governorate_24season_timeseries.csv,46247,direct file reference,retain_supporting_data,336 سجل محافظة-موسم للسلسلة الزمنية؛ بيانات مصدر للملخصات والرسوم.,medium
+outputs/reports/syria_governorate_extreme_seasons_summary.csv,1665,directory reference only,retain_current_analysis_output,ملخص المواسم المتطرفة حسب المحافظة؛ مخرج وصفي مع حدود baseline.,high
+outputs/reports/syria_governorate_extreme_seasons_timeseries.csv,46055,directory reference only,retain_supporting_data,336 سجل تفصيلي يربط كل محافظة بمؤشرات المواسم القصوى؛ بيانات دعم.,medium
+outputs/reports/three_product_sample_governorate_coverage.csv,673,direct file reference,validation_evidence,توزيع نقاط العينة الـ76 على المحافظات؛ فحص توازن العينة لا تقدير تغطية وطنية.,medium
+outputs/reports/unified_governorate_change_ranking_qa.json,844,directory reference only,validation_evidence,سجل QA لرتب التغير بين المحافظات داخل المستكشف الموحد.,medium
+outputs/reports/unified_governorate_change_ranking_qa.png,838476,directory reference only,validation_evidence,لقطة تحقق مرئية لترتيب التغير بين المحافظات.,medium
+outputs/reports/unified_governorate_clipped_raster_qa.png,486549,directory reference only,validation_evidence,لقطة تحقق من قص الرستر على حدود المحافظة.,medium
+outputs/reports/unified_governorate_comparison_qa.json,778,directory reference only,validation_evidence,سجل QA لمقارنة المحافظات والمؤشرات.,medium
+outputs/reports/unified_governorate_comparison_qa.png,726598,directory reference only,validation_evidence,لقطة مقارنة المحافظات داخل المستكشف.,medium
+outputs/reports/unified_governorate_long_term_trends_qa.json,845,directory reference only,validation_evidence,سجل QA للاتجاهات طويلة الأجل حسب المحافظة.,medium
+outputs/reports/unified_governorate_long_term_trends_qa.png,955252,directory reference only,validation_evidence,لقطة اتجاهات NDVI طويلة الأجل حسب المحافظة.,medium
+outputs/reports/unified_governorate_profile_qa.json,811,directory reference only,validation_evidence,سجل QA لملف المحافظة ومؤشراته.,medium
+outputs/reports/unified_governorate_profile_qa.png,637430,directory reference only,validation_evidence,لقطة ملف المحافظة في المستكشف.,medium
+outputs/reports/unified_governorate_season_comparison_qa.json,737,directory reference only,validation_evidence,سجل QA لمقارنة مواسم محافظة واحدة.,medium
+outputs/reports/unified_governorate_season_comparison_qa.png,750938,directory reference only,validation_evidence,لقطة مقارنة موسمية للمحافظة.,medium
+outputs/reports/unified_governorate_seasonal_comparison_qa.json,1658,directory reference only,validation_evidence,سجل QA للمقارنة الموسمية عبر المحافظات.,medium
+outputs/reports/unified_governorate_seasonal_comparison_qa.png,550548,directory reference only,validation_evidence,لقطة المقارنة الموسمية للمحافظات.,medium
+outputs/reports/unified_national_governorate_trend_map_qa.json,1052,directory reference only,validation_evidence,سجل QA لخريطة اتجاهات NDVI الوطنية حسب المحافظة.,medium
+outputs/reports/unified_national_governorate_trend_map_qa.png,863706,directory reference only,validation_evidence,لقطة خريطة الاتجاهات الوطنية حسب المحافظة.,medium
+outputs/reports/unified_two_season_governorate_delta_qa.json,1247,directory reference only,validation_evidence,سجل QA لمقارنة موسمين حسب المحافظة.,medium
+outputs/reports/unified_two_season_governorate_delta_qa.png,802337,directory reference only,validation_evidence,لقطة فرق موسمين بين المحافظات.,medium
