@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "name": "Tartous_2023_24_seasonal_zscores",
+      "rainfall_z": 0.109455,
+      "ndvi_z": 1.887706,
+      "history_series": [
+        {
+          "name": "Seasonal rainfall z-score",
+          "n": 24,
+          "first": "2001-02",
+          "last": "2024-25"
+        },
+        {
+          "name": "Seasonal NDVI z-score",
+          "n": 24,
+          "first": "2001-02",
+          "last": "2024-25"
+        }
+      ]
+    },
+    {
+      "name": "language_toggle_no_runtime_error",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

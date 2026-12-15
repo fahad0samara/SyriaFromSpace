@@ -1,0 +1,25 @@
+{
+  "test": "governorate seasonal change choropleth",
+  "date": "2026-12-14",
+  "polygons_rendered": 14,
+  "metrics": [
+    "CHIRPS rainfall mm",
+    "NDVI",
+    "seasonal rainfall z-score",
+    "seasonal NDVI z-score",
+    "daytime LST C",
+    "nighttime LST C"
+  ],
+  "difference_sign": "selected season minus comparison season",
+  "palette": "red decrease, neutral, green increase",
+  "popup_test": "Al-Hasakeh rainfall 150.6 mm vs 338.2 mm; difference -187.5 mm",
+  "comparison_season_selector_updates_map": true,
+  "metric_selector_updates_legend": true,
+  "arabic_labels": true,
+  "change_map_exit_restores_topic_legend": true,
+  "raster_overlay_in_change_mode": false,
+  "explicit_caveat": "Governorate-level indicator summaries; not pixel-level raster difference",
+  "page_errors": 0,
+  "console_errors": 0,
+  "source_data_modified": false
+}

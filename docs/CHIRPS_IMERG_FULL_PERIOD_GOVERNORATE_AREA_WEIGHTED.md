@@ -76,3 +76,8 @@ Governorate and macroregion statistics are area-weighted descriptive comparisons
 - `outputs/reports/chirps_imerg_full_period_macroregion_seasonal_area_weighted.csv`
 - `web/chirps-imerg-full-period-governorates.png`
 - Source: local CHIRPS monthly rasters and the 168-file IMERG V07B manifest.
+
+
+## Current local source availability (audit 2026-12-15)
+
+The historical 168-month results and their inventory hashes are retained. A fresh filesystem audit on 2026-12-15 found only 15 of the 168 IMERG HDF5 files listed in the full-period manifest; 153 files (about 2.84 GiB) are absent. The canonical `data/processed/chirps_codab_monthly/` folder currently contains no monthly GeoTIFF inputs. Therefore the 168-month products below are preserved historical derived outputs, not a full-period rerun reproduced from the source files currently present. Do not rerun this pipeline against production outputs until all source months are restored in an isolated workspace and outputs are compared. The separate 15-month native-grid reproduction does not validate the full-period series. See `outputs/work/imerg_recovery_20261215/FULL_PERIOD_SOURCE_DEPENDENCY_AUDIT_AR.md`.

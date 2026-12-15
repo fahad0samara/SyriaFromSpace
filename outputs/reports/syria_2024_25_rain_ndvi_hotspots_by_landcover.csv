@@ -1,0 +1,9 @@
+landcover_group,cells,valid_ndvi_cells,priority_hotspot_cells,hotspot_share_of_valid_pct,median_rain_anomaly_pct,median_ndvi_anomaly
+Cropland,2007,2004,1311,65.4192,-47.0548,-0.0366
+Grassland,1251,1250,608,48.6400,-36.9338,-0.0203
+Bare/sparse vegetation,3816,3811,282,7.3996,-46.7119,-0.0039
+Tree cover,149,149,39,26.1745,-23.3571,0.0058
+Built-up,88,87,38,43.6782,-43.4707,-0.0185
+Shrubland,52,52,14,26.9231,-22.6570,0.0096
+Water,64,30,9,30.0000,-40.9879,0.0174
+Wetland,1,1,0,0.0000,-43.3008,0.0726

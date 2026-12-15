@@ -1,0 +1,78 @@
+{
+  "feature": "Synchronized 24-winter seasonal atlas and playback",
+  "season_range": [
+    "2001-2002",
+    "2024-2025"
+  ],
+  "seasons": 24,
+  "governorates": 14,
+  "seasonal_rainfall_anomaly_valid_records": 306,
+  "seasonal_rainfall_anomaly_valid_share_pct": 91.07,
+  "anomaly_method_note": "Governorate seasonal rainfall z-score from the existing indicator registry. Values are compared to each governorate?s own qualifying-winter baseline; grey indicates unavailable value. The map uses a fixed symmetric ?2.5 display ramp. It is a governorate summary, not a gridded anomaly raster.",
+  "chart": "Three synchronized seasonal series for the selected governorate: CHIRPS rainfall (mm), MODIS NDVI, and rainfall seasonal anomaly z-score, with a marker on the currently selected winter. Each variable uses its own axis.",
+  "runtime_observations": {
+    "errors": [],
+    "mapReady": true,
+    "atlasMapCount": 4,
+    "atlasCardCount": 4,
+    "anomalyPolygons": 14,
+    "fixedSymmetricLegend": true,
+    "seasonSliderMax": "23",
+    "firstSeason": "2001-2002",
+    "firstChartAnnotation": "2001-2002",
+    "firstAnomalyColors": [
+      "rgb(246, 240, 232)",
+      "rgb(200, 216, 199)",
+      "rgb(190, 210, 192)",
+      "rgb(234, 210, 202)",
+      "rgb(211, 222, 208)"
+    ],
+    "lastSeason": "2024-2025",
+    "lastChartAnnotation": "2024-2025",
+    "lastAnomalyColors": [
+      "rgb(217, 223, 216)",
+      "rgb(217, 223, 216)",
+      "rgb(217, 166, 158)",
+      "rgb(194, 107, 98)",
+      "rgb(215, 162, 153)"
+    ],
+    "anomalyColorsChange": true,
+    "governorateFilter": true,
+    "arabicRTL": true,
+    "monthlyHidesSeasonalMaps": true,
+    "seasonalRestoresMaps": true,
+    "playbackAdvances": true,
+    "playbackPauses": true,
+    "chartTraceCount": 3,
+    "chartHasThreeIndicators": true
+  },
+  "runtime_checks": {
+    "application_and_four_atlas_maps": true,
+    "anomaly_map_contains_14_governorates": true,
+    "fixed_symmetric_zscore_legend": true,
+    "24_winter_seasons_in_timeline": true,
+    "chart_selected_season_marker_updates": true,
+    "anomaly_map_colors_change_by_season": true,
+    "governorate_filter_keeps_all_14_summary_features": true,
+    "Arabic_RTL_labels": true,
+    "monthly_mode_hides_seasonal_maps": true,
+    "seasonal_mode_restores_four_maps": true,
+    "seasonal_playback_advances": true,
+    "seasonal_playback_pauses": true,
+    "history_chart_has_rain_NDVI_and_rainfall_anomaly": true,
+    "zero_browser_errors": true
+  },
+  "screenshot": {
+    "path": "outputs\\reports\\unified_seasonal_playback_atlas.png",
+    "width": 1600,
+    "height": 1500,
+    "bytes": 535418
+  },
+  "integrity": {
+    "source_indicator_records": 336,
+    "unique_governorates": 14,
+    "unique_seasons": 24,
+    "source_dataset_modified": false
+  },
+  "all_passed": true
+}

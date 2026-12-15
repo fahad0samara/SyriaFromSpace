@@ -1,0 +1,82 @@
+{
+  "generated_utc": "2026-12-14T16:03:27.591240+00:00",
+  "source_product": "NASA Terra MOD13Q1.061",
+  "source_doi": "10.5067/MODIS/MOD13Q1.061",
+  "source_catalog": "Microsoft Planetary Computer STAC collection modis-13Q1-061",
+  "canonical_path": "data/processed/modis_codab_winter",
+  "boundary": "data/external/hdx_cod_ab_syr/syr_admin0.geojson",
+  "seasons": 24,
+  "tile_season_groups": 48,
+  "tiles": {
+    "h20v5": 24,
+    "h21v5": 24
+  },
+  "selected_acquisitions": 620,
+  "processed_acquisitions": 620,
+  "scene_errors": 0,
+  "scene_level_acquisition_manifest": {
+    "path": "outputs/reports/modis_codab_winter_acquisition_manifest.csv",
+    "records": 620,
+    "group_counts_match": true,
+    "missing_required_asset_hrefs": 0
+  },
+  "count_only_recovery_probe": {
+    "verified_utc": "2026-12-14T16:02:00Z",
+    "season": "2001-2002",
+    "tile": "h20v5",
+    "selected_scenes": 13,
+    "processed_scenes": 13,
+    "valid_pixel_count": 335743,
+    "median_valid_observations": 11.0,
+    "probe_size_bytes": 50040,
+    "historical_size_bytes": 50040,
+    "probe_sha256": "0642edfce0c21f0bc83691c942cd47513cc075a271defe659cb35a5779c60022",
+    "historical_sha256": "0642edfce0c21f0bc83691c942cd47513cc075a271defe659cb35a5779c60022",
+    "exact_match": true,
+    "destination_written": false,
+    "ndvi_files_modified": false
+  },
+  "recovery_script": "tools/audit/recover_modis_codab_valid_counts.py",
+  "ndvi_rasters": {
+    "expected": 48,
+    "present_verified": 48,
+    "hashes_matching_2026_11_28_inventory": 48,
+    "total_bytes": 249030906,
+    "pixel_sizes_m": [
+      [
+        231.656,
+        231.656
+      ]
+    ],
+    "shapes": {
+      "(471, 2403)": 24,
+      "(1858, 2403)": 24
+    }
+  },
+  "valid_count_rasters": {
+    "expected": 48,
+    "present_current": 48,
+    "missing_current": 0,
+    "hashes_matching_2026_11_28_historical_inventory": 48,
+    "total_bytes": 7520562
+  },
+  "checks": {
+    "48_manifest_groups_for_24_seasons_x_2_tiles": true,
+    "all_620_selected_acquisitions_processed_without_scene_errors": true,
+    "all_48_ndvi_rasters_exist_and_match_manifest_valid_pixel_counts": true,
+    "all_48_ndvi_hashes_match_2026-11-28_master_inventory": true,
+    "all_48_valid_count_rasters_missing_currently": false,
+    "ndvi_rasters_share_231_656m_pixel_grid": true,
+    "ndvi_rasters_have_single_float32_band_and_nodata_minus9999": true,
+    "scene_level_acquisition_manifest_matches_processing_manifest": true,
+    "count_only_probe_matches_historical_sha256": true,
+    "all_48_valid_count_rasters_present_and_match_historical_sha256": true,
+    "all_checks_pass": true
+  },
+  "all_checks_pass": true,
+  "limitations": [
+    "The original processing manifest did not retain scene IDs; a separate 620-row STAC acquisition manifest has now been captured and reconciled to all 48 group counts.",
+    "The count rasters cannot be reconstructed from seasonal median NDVI rasters alone; they require replaying the source acquisitions and QA screen. A one-group count-only probe exactly reproduced its historical SHA-256 without writing into the dataset folder.",
+    "All 48 VALID_COUNT rasters are now present and match the historical 2026-11-28 SHA-256 inventory exactly; 47 were restored and one was already present."
+  ]
+}

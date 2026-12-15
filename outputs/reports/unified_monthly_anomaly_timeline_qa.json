@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "season_filters_months",
+      "count": 7,
+      "first": "2024-10",
+      "last": "2025-04"
+    },
+    {
+      "name": "month_syncs_season",
+      "month": "2025-01",
+      "season": "2024-2025"
+    },
+    {
+      "name": "season_resets_month",
+      "month": "2023-10"
+    },
+    {
+      "name": "governorate_monthly_anomalies",
+      "governorate": "Tartous",
+      "month": "2024-02",
+      "rain_z": "0.378091",
+      "ndvi_z": "1.927723",
+      "chart": [
+        {
+          "name": "Rainfall z-score",
+          "n": 168,
+          "first": "2001-10",
+          "last": "2025-04"
+        },
+        {
+          "name": "NDVI z-score",
+          "n": 168,
+          "first": "2001-10",
+          "last": "2025-04"
+        }
+      ]
+    },
+    {
+      "name": "national_unweighted_governorate_mean",
+      "month": "2024-02",
+      "rain_z": 0.1707,
+      "ndvi_z": 1.7749
+    },
+    {
+      "name": "arabic_monthly_labels",
+      "passed": true
+    },
+    {
+      "name": "seasonal_event_mode_preserved",
+      "season": "2023-2024"
+    }
+  ],
+  "errors": []
+}

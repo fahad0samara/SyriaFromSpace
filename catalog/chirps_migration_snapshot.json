@@ -1,0 +1,83 @@
+{
+  "generated_utc": "2026-12-14T16:03:19.130066+00:00",
+  "canonical_path": "data/external/chirps_v3_daily_rnl_syria",
+  "pilot_path": "data/external/chirps_v3_daily_rnl_syria_pilot",
+  "canonical_files": [
+    {
+      "path": "data/external/chirps_v3_daily_rnl_syria/collection.geoparquet",
+      "size_bytes": 388177,
+      "sha256": "636538eb75b21e9211db6568b2d70b6a45846cd8001e2f1c2d036ddebbfebe3b"
+    },
+    {
+      "path": "data/external/chirps_v3_daily_rnl_syria/daily_dates.csv",
+      "size_bytes": 85504,
+      "sha256": "977664e056feaf109d5c5bb9da2223ffc9e717aa1f9bfa2724221c7205175c72"
+    },
+    {
+      "path": "data/external/chirps_v3_daily_rnl_syria/daily_manifest.csv",
+      "size_bytes": 891152,
+      "sha256": "d7293e7da694514cf4c2ab5300807b688b6d8bd7835f7a2c55ed95bcd6279ca4"
+    },
+    {
+      "path": "data/external/chirps_v3_daily_rnl_syria/daily_precipitation_mm.npy",
+      "size_bytes": 151353056,
+      "sha256": "c1142439dd10b0da17c187b76b2c35c3797aea7ed72e8dc7890bdc7062cfcb06"
+    },
+    {
+      "path": "data/external/chirps_v3_daily_rnl_syria/grid_cells.csv",
+      "size_bytes": 380865,
+      "sha256": "b39f7c25482555f4e4dd6dfe40c6e5d29c3d23e3b3d4d53cc30571f8be0fa98e"
+    },
+    {
+      "path": "data/external/chirps_v3_daily_rnl_syria/metadata.json",
+      "size_bytes": 2288,
+      "sha256": "bad67c17bbde96ae162001d3d0fbd40b033d7a55b2ded4872d32989bd1121627"
+    },
+    {
+      "path": "data/external/chirps_v3_daily_rnl_syria/README.md",
+      "size_bytes": 3027,
+      "sha256": "e71af22e661238226260da96b3511c6cc4ef29776d2ca9c886b66cae6ff6a786"
+    }
+  ],
+  "canonical_bytes": 153104069,
+  "array_shape": [
+    5094,
+    7428
+  ],
+  "array_dtype": "float32",
+  "dates": 5094,
+  "grid_cells": 7428,
+  "manifest_rows": 5094,
+  "pilot_date_index_rows": 212,
+  "pilot_valid_days": 3,
+  "pilot_nodata_rows": 209,
+  "impact_files": 42,
+  "impact_by_kind": {
+    "documentation": 10,
+    "script": 30,
+    "manifest_or_web": 2
+  },
+  "impact_by_area": {
+    "(root)": 9,
+    "docs": 7,
+    "src": 18,
+    "tools": 4,
+    "data": 4
+  },
+  "checks": {
+    "array_shape_matches_metadata": true,
+    "array_days_match_date_index": true,
+    "array_cells_match_grid": true,
+    "metadata_manifest_day_count_matches": true,
+    "pilot_three_slices_match_canonical": true,
+    "canonical_date_range_matches_metadata": true,
+    "no_partial_or_failed_manifest_days": true,
+    "pilot_metadata_valid_days_match_manifest": true
+  },
+  "all_checks_pass": true,
+  "empty_legacy_processed_folders": [
+    "data/processed/chirps_codab_monthly",
+    "data/processed/chirps_codab_winter",
+    "data/processed/chirps_winter"
+  ]
+}

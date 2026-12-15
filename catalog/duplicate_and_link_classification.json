@@ -1,0 +1,331 @@
+{
+  "generated_utc": "2026-12-14T15:44:11.276388+00:00",
+  "same_basename_different_content_groups": 28,
+  "same_basename_different_content_examples": [
+    {
+      "basename": "readme.md",
+      "files": 63,
+      "distinct_hashes": 63,
+      "paths": [
+        "README.md",
+        "data/README.md",
+        "data/external/README.md",
+        "data/external/chirps_v3_daily_rnl_syria/README.md",
+        "data/external/chirps_v3_daily_rnl_syria_pilot/README.md",
+        "data/external/chirps_v3_diagnostics/README.md",
+        "data/external/chirps_v3_diagnostics/country_counts/README.md",
+        "data/external/chirps_v3_diagnostics/country_maps/README.md",
+        "data/external/chirps_v3_diagnostics/fillmaps/README.md",
+        "data/external/chirps_v3_diagnostics/qc_maps/README.md",
+        "data/external/chirps_v3_diagnostics/station_density/README.md",
+        "data/external/chirps_v3_diagnostics/stations_used_monthly/README.md",
+        "data/external/copernicus_dem_glo30_extremes/README.md",
+        "data/external/gpm_imerg_final_v07b/README.md",
+        "data/external/hdx_cod_ab_syr/README.md",
+        "data/external/hdx_syria_populated_places/README.md",
+        "data/external/hotosm_syria_populated_places_2026/README.md",
+        "data/external/nasa_power_merra2_monthly_syria/README.md",
+        "data/processed/README.md",
+        "data/processed/chirps_codab_monthly/README.md",
+        "data/processed/chirps_codab_winter/README.md",
+        "data/processed/chirps_winter/README.md",
+        "data/processed/modis_codab_monthly/README.md",
+        "data/processed/modis_codab_winter/README.md",
+        "data/processed/modis_national/README.md",
+        "data/processed/modis_winter/README.md",
+        "data/processed/spatial_ndvi_trends/README.md",
+        "data/processed/worldcover2021_modis_grid/README.md",
+        "data/raw/README.md",
+        "data/raw/modis_lst_laads/README.md",
+        "data/raw/modis_lst_laads_test/README.md",
+        "docs/README.md",
+        "national_database/README.md",
+        "national_database/api/README.md",
+        "national_database/architecture_v1_0/README.md",
+        "national_database/data/README.md",
+        "national_database/data/catalog/README.md",
+        "national_database/docs/README.md",
+        "national_database/processing/README.md",
+        "outputs/README.md",
+        "outputs/animations/README.md",
+        "outputs/atlas/README.md",
+        "outputs/atlas/governorate_profiles/README.md",
+        "outputs/figures/README.md",
+        "outputs/figures/modis_lst/README.md",
+        "outputs/figures/monthly_climate_vegetation/README.md",
+        "outputs/maps/README.md",
+        "outputs/reports/README.md",
+        "outputs/reports/chirps_v3_rnl_daily_events/README.md",
+        "outputs/sentinel2_validation_2024_25/README.md",
+        "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/README.md",
+        "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/README.md",
+        "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/README.md",
+        "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/README.md",
+        "outputs/sentinel2_validation_2024_25/full_polygon_top3/README.md",
+        "outputs/sentinel2_validation_2024_25/scaleup_top10/README.md",
+        "outputs/social_linkedin/README.md",
+        "src/README.md",
+        "tests/README.md",
+        "tools/README.md",
+        "tools/audit/README.md",
+        "web/README.md",
+        "web/assets/README.md"
+      ]
+    },
+    {
+      "basename": "daily_dates.csv",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_daily_rnl_syria/daily_dates.csv",
+        "data/external/chirps_v3_daily_rnl_syria_pilot/daily_dates.csv"
+      ]
+    },
+    {
+      "basename": "daily_manifest.csv",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_daily_rnl_syria/daily_manifest.csv",
+        "data/external/chirps_v3_daily_rnl_syria_pilot/daily_manifest.csv"
+      ]
+    },
+    {
+      "basename": "daily_precipitation_mm.npy",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_daily_rnl_syria/daily_precipitation_mm.npy",
+        "data/external/chirps_v3_daily_rnl_syria_pilot/daily_precipitation_mm.npy"
+      ]
+    },
+    {
+      "basename": "metadata.json",
+      "files": 3,
+      "distinct_hashes": 3,
+      "paths": [
+        "data/external/chirps_v3_daily_rnl_syria/metadata.json",
+        "data/external/chirps_v3_daily_rnl_syria_pilot/metadata.json",
+        "data/external/hotosm_syria_populated_places_2026/metadata.json"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2002.10.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2002.10.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2002.10.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2002.11.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2002.11.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2002.11.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2002.12.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2002.12.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2002.12.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2003.01.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.01.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.01.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2003.02.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.02.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.02.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2003.03.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.03.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.03.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2003.04.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.04.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.04.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2012.12.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2012.12.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2012.12.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2018.10.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2018.10.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2018.10.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2018.11.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2018.11.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2018.11.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2018.12.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2018.12.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2018.12.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2019.01.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.01.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.01.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2019.02.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.02.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.02.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2019.03.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.03.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.03.tif"
+      ]
+    },
+    {
+      "basename": "v3.stn_density.2019.04.tif",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.04.tif",
+        "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.04.tif"
+      ]
+    },
+    {
+      "basename": "index.html",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "national_database/api/index.html",
+        "web/index.html"
+      ]
+    },
+    {
+      "basename": "terrain_0p5deg_cell_relative_bias_vs_slope.png",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "outputs/figures/terrain_0p5deg_cell_relative_bias_vs_slope.png",
+        "web/assets/terrain_0p5deg_cell_relative_bias_vs_slope.png"
+      ]
+    },
+    {
+      "basename": "terrain_0p5deg_cell_slope_p90_vs_precip_ratio.png",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "outputs/figures/terrain_0p5deg_cell_slope_p90_vs_precip_ratio.png",
+        "web/assets/terrain_0p5deg_cell_slope_p90_vs_precip_ratio.png"
+      ]
+    },
+    {
+      "basename": "terrain_0p5deg_cell_slope_seasonal_association.png",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "outputs/figures/terrain_0p5deg_cell_slope_seasonal_association.png",
+        "web/assets/terrain_0p5deg_cell_slope_seasonal_association.png"
+      ]
+    },
+    {
+      "basename": "terrain_0p5deg_cell_slope_vs_precip_ratio.png",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "outputs/figures/terrain_0p5deg_cell_slope_vs_precip_ratio.png",
+        "web/assets/terrain_0p5deg_cell_slope_vs_precip_ratio.png"
+      ]
+    },
+    {
+      "basename": "terrain_0p5deg_cell_tri_vs_precip_ratio.png",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "outputs/figures/terrain_0p5deg_cell_tri_vs_precip_ratio.png",
+        "web/assets/terrain_0p5deg_cell_tri_vs_precip_ratio.png"
+      ]
+    },
+    {
+      "basename": "terrain_0p5deg_copernicus_slope_median_deg_map.png",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "outputs/figures/terrain_0p5deg_copernicus_slope_median_deg_map.png",
+        "web/assets/terrain_0p5deg_copernicus_slope_median_deg_map.png"
+      ]
+    },
+    {
+      "basename": "terrain_0p5deg_nasadem_slope_median_deg_map.png",
+      "files": 2,
+      "distinct_hashes": 2,
+      "paths": [
+        "outputs/figures/terrain_0p5deg_nasadem_slope_median_deg_map.png",
+        "web/assets/terrain_0p5deg_nasadem_slope_median_deg_map.png"
+      ]
+    }
+  ],
+  "same_basename_exact_groups": 97,
+  "exact_hash_groups_by_area_combination": {
+    "data": 17,
+    "outputs+web": 88,
+    "outputs": 2
+  },
+  "missing_web_reference_breakdown": {},
+  "missing_non_markdown_assets": 0,
+  "missing_non_markdown_with_same_basename_elsewhere": 0,
+  "missing_non_markdown_without_same_basename": 0,
+  "no_same_name_asset_examples": []
+}

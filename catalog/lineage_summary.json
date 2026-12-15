@@ -1,0 +1,39 @@
+{
+  "generated_utc": "2026-12-15T11:04:02.976582+00:00",
+  "product_file_count": 835,
+  "product_lineage_status": {
+    "directory reference only": 662,
+    "direct file reference": 173
+  },
+  "product_files_with_direct_builder_candidates": 173,
+  "product_files_directory_only": 662,
+  "product_files_unmapped": 0,
+  "web_asset_rows": 233,
+  "unique_web_assets": 228,
+  "unique_assets_with_exact_hash_source_match": 72,
+  "unique_assets_with_source_candidate": 79,
+  "web_asset_mapping_status": {
+    "present web copy; exact source hash match": 74,
+    "present without source mapping": 152,
+    "present web copy; candidate source needs provenance": 7
+  },
+  "web_assets_exact_hash_source_matches": 74,
+  "web_assets_with_basename_candidates": 81,
+  "web_assets_without_basename_candidates": 152,
+  "python_scripts": 340,
+  "src_python_scripts": 247,
+  "root_python_scripts": 93,
+  "scripts_with_encoding_warnings": 2,
+  "script_role_counts": {
+    "utility_or_unclassified": 62,
+    "analysis": 110,
+    "product_or_visualization_build": 72,
+    "acquisition": 8,
+    "QA_or_discovery": 46,
+    "maintenance_or_documentation": 13,
+    "visualization": 24,
+    "preprocessing": 2,
+    "test_or_probe": 3
+  },
+  "scripts_without_static_path_references": 81
+}

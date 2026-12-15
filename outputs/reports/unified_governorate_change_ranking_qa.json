@@ -1,0 +1,29 @@
+{
+  "test": "governorate change ranking and CSV export",
+  "date": "2026-12-14",
+  "governorate_rows": 14,
+  "initial_metric": "CHIRPS rainfall",
+  "initial_season": "2024-2025",
+  "comparison_season": "2023-2024",
+  "sort": "largest decrease to largest increase",
+  "metric_change_test": "NDVI",
+  "season_change_test": "2021-2022",
+  "row_click_test": "SY06 selected",
+  "arabic_labels": true,
+  "csv": "outputs/reports/syria_governorate_change_ranking_rain_2024-2025_vs_2023-2024.csv",
+  "csv_encoding": "UTF-8 BOM",
+  "csv_rows_including_header": 15,
+  "csv_fields": [
+    "Rank",
+    "Governorate code",
+    "Governorate",
+    "Selected season",
+    "Comparison season",
+    "Selected value",
+    "Comparison value",
+    "Change"
+  ],
+  "page_errors": 0,
+  "console_errors": 0,
+  "source_data_modified": false
+}

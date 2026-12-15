@@ -1,0 +1,109 @@
+{
+  "comparison": {
+    "selected_season": "2024-2025",
+    "comparison_season": "2023-2024",
+    "difference_direction": "selected minus comparison (A-B)",
+    "metrics": {
+      "rain": {
+        "unit": "mm",
+        "paired_governorates": 14,
+        "minimum_difference": -314.36565582210005,
+        "maximum_difference": -70.14221299790002,
+        "all_differences_negative": true
+      },
+      "ndvi": {
+        "unit": "NDVI",
+        "paired_governorates": 14,
+        "minimum_difference": -0.16146248579999994,
+        "maximum_difference": -0.020480588100000002,
+        "all_differences_negative": true
+      },
+      "rainz": {
+        "unit": "z-score",
+        "paired_governorates": 12,
+        "minimum_difference": -2.8850550000000004,
+        "maximum_difference": -0.759575,
+        "all_differences_negative": true
+      },
+      "ndviz": {
+        "unit": "z-score",
+        "paired_governorates": 12,
+        "minimum_difference": -3.409331,
+        "maximum_difference": -0.810767,
+        "all_differences_negative": true
+      },
+      "day": {
+        "unit": "deg C",
+        "paired_governorates": 14,
+        "minimum_difference": -3.0411396733036753,
+        "maximum_difference": 0.0238841021502445,
+        "all_differences_negative": false
+      },
+      "night": {
+        "unit": "deg C",
+        "paired_governorates": 14,
+        "minimum_difference": -2.5651328078022715,
+        "maximum_difference": -1.328430072025017,
+        "all_differences_negative": true
+      }
+    },
+    "interpretation": "For this specific season pair, rainfall and NDVI are lower in all 14 governorates; seasonal anomaly z-scores have 12 valid paired governorates. LST strict-QA means have 14 paired governorates and are accompanied by their strict-QA share. A two-season comparison is descriptive and is not by itself a drought classification."
+  },
+  "runtime_observations": {
+    "comparison_rows": 14,
+    "metric_switch_header": "Difference (A-B) ? NDVI",
+    "day_lst_headers": [
+      "Governorate",
+      "2024-2025",
+      "QA A %",
+      "2023-2024",
+      "QA B %",
+      "Difference (A-B) ? Daytime land-surface temperature (├é┬░C)"
+    ],
+    "day_lst_sample_rows": [
+      [
+        "Deir-ez-Zor",
+        "23.3",
+        "84.8%",
+        "26.3",
+        "83.7%",
+        "-3.0"
+      ],
+      [
+        "Homs",
+        "21.9",
+        "83.7%",
+        "24.6",
+        "82.3%",
+        "-2.7"
+      ]
+    ],
+    "day_lst_csv_filename": "syria_governorate_season_comparison_day_2024-2025_vs_2023-2024.csv",
+    "day_lst_csv_contains_qa_fields": true,
+    "anomaly_pair_note": "Difference = selected season minus comparison season. Red means lower; green means higher. Values compare governorate summaries, not raster pixels. Valid paired governorates: 12/14.",
+    "Arabic_popup": "╪º┘ä╪¡╪│┘â╪⌐NDVI2024-2025: 0.1412023-2024: 0.256Change (A-B): -0.115",
+    "browser_errors": []
+  },
+  "runtime_checks": {
+    "national_map_ready": true,
+    "14_governorate_rows": true,
+    "all_24_seasons_available": true,
+    "difference_map_active": true,
+    "metric_switch_updates_table_and_legend": true,
+    "day_LST_includes_strict_QA_columns": true,
+    "day_LST_CSV_exports_QA_fields_and_values": true,
+    "anomaly_comparison_shows_12_of_14_pairs": true,
+    "Arabic_RTL_controls_and_popup": true,
+    "comparison_CSV_download_action": true,
+    "table_row_opens_governorate_profile": true,
+    "governorate_profile_retains_local_comparison_controls": true,
+    "zero_browser_errors": true
+  },
+  "data_integrity": {
+    "records": 336,
+    "unique_governorates": 14,
+    "unique_seasons": 24,
+    "original_indicator_dataset_modified": false
+  },
+  "all_passed": true
+}

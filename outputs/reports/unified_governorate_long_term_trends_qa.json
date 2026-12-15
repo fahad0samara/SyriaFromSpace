@@ -1,0 +1,30 @@
+{
+  "test": "governorate long-term seasonal trends",
+  "date": "2026-12-14",
+  "governorate": "Aleppo",
+  "governorate_code": "SY02",
+  "metrics": 6,
+  "valid_seasons": {
+    "rainfall": 24,
+    "ndvi": 24,
+    "rainfall_anomaly_z": 16,
+    "ndvi_anomaly_z": 16,
+    "day_lst": 24,
+    "night_lst": 24
+  },
+  "regression": "ordinary least squares on season start year",
+  "outputs": [
+    "valid season count",
+    "slope per year",
+    "fitted change over observed span",
+    "R squared",
+    "first and last observed values"
+  ],
+  "csv": "outputs/reports/syria_SY02_seasonal_trends_2001-2025.csv",
+  "csv_rows_including_header": 7,
+  "arabic_ui": true,
+  "page_errors": 0,
+  "console_errors": 0,
+  "source_data_modified": false,
+  "interpretation": "descriptive fit only; not significance or causal attribution"
+}

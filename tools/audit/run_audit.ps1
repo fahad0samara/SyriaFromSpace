@@ -1,0 +1,35 @@
+$ErrorActionPreference = 'Stop'
+Set-Location (Resolve-Path (Join-Path $PSScriptRoot '..\..'))
+$python = 'python'
+function Run-AuditStep([string]$script, [string]$label) {
+    & $python $script
+    if ($LASTEXITCODE -ne 0) { throw "$label failed." }
+}
+Run-AuditStep 'tools/audit/build_project_catalog.py' 'Initial inventory build'
+Run-AuditStep 'tools/audit/enrich_project_catalog.py' 'Dataset source registry enrichment'
+Run-AuditStep 'tools/audit/audit_empty_data_folders.py' 'Empty data folder lifecycle audit'
+Run-AuditStep 'tools/audit/build_dataset_source_details.py' 'Dataset source details register'
+Run-AuditStep 'tools/audit/audit_web_references.py' 'Web reference audit'
+Run-AuditStep 'tools/audit/build_web_asset_deployment.py' 'Canonical product to web deployment asset build'
+Run-AuditStep 'tools/audit/audit_text_encodings.py' 'Text encoding audit'
+Run-AuditStep 'tools/audit/build_product_lineage.py' 'Product/script/web lineage audit'
+Run-AuditStep 'tools/audit/build_dataset_processing_graph.py' 'Dataset processing graph build'
+Run-AuditStep 'tools/audit/build_product_catalog_index.py' 'Central product catalog build'
+Run-AuditStep 'tools/audit/build_reorganization_audit.py' 'Reorganization audit report'
+Run-AuditStep 'tools/audit/finalize_catalog_docs.py' 'Project documentation refresh'
+Run-AuditStep 'tools/audit/refresh_folder_readmes.py' 'Folder README refresh'
+# Final pass includes newly refreshed documentation and README files.
+Run-AuditStep 'tools/audit/build_project_catalog.py' 'Final inventory refresh'
+Run-AuditStep 'tools/audit/enrich_project_catalog.py' 'Final dataset registry refresh'
+Run-AuditStep 'tools/audit/audit_empty_data_folders.py' 'Final empty data folder lifecycle audit'
+Run-AuditStep 'tools/audit/build_dataset_source_details.py' 'Final dataset source details register'
+Run-AuditStep 'tools/audit/audit_web_references.py' 'Final web reference audit'
+Run-AuditStep 'tools/audit/audit_text_encodings.py' 'Final text encoding audit'
+Run-AuditStep 'tools/audit/build_product_lineage.py' 'Final product/script/web lineage audit'
+Run-AuditStep 'tools/audit/build_dataset_processing_graph.py' 'Final dataset processing graph build'
+Run-AuditStep 'tools/audit/build_product_catalog_index.py' 'Final central product catalog build'
+Run-AuditStep 'tools/audit/build_reorganization_audit.py' 'Final reorganization audit report'
+Run-AuditStep 'tools/audit/finalize_web_asset_report.py' 'Final web asset reconciliation report'
+Run-AuditStep 'tools/audit/finalize_catalog_docs.py' 'Final project documentation refresh'
+Run-AuditStep 'tools/audit/refresh_folder_readmes.py' 'Final folder README refresh'
+Write-Host 'Project audit completed. Review catalog/ and docs/ audit reports.'

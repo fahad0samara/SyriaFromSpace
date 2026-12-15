@@ -1,0 +1,61 @@
+{
+  "generated_utc": "2026-12-15T11:13:09.845464+00:00",
+  "files": 2671,
+  "total_bytes": 2539763775,
+  "by_area": {
+    "root": {
+      "files": 100,
+      "bytes": 152032
+    },
+    "data": {
+      "files": 489,
+      "bytes": 1004863242
+    },
+    "docs": {
+      "files": 110,
+      "bytes": 794773
+    },
+    "national_database": {
+      "files": 73,
+      "bytes": 5871367
+    },
+    "outputs": {
+      "files": 888,
+      "bytes": 1365649197
+    },
+    "src": {
+      "files": 248,
+      "bytes": 1455716
+    },
+    "tests": {
+      "files": 77,
+      "bytes": 155430
+    },
+    "tools": {
+      "files": 155,
+      "bytes": 775530
+    },
+    "web": {
+      "files": 531,
+      "bytes": 160046488
+    }
+  },
+  "exact_duplicate_groups": 111,
+  "files_in_exact_duplicate_groups": 222,
+  "scope_exclusions": [
+    ".cache",
+    ".git",
+    ".pytest_cache",
+    ".venv",
+    "__pycache__",
+    "node_modules"
+  ],
+  "excluded_extensions": [
+    ".bak",
+    ".incomplete",
+    ".part",
+    ".pyc",
+    ".tmp"
+  ],
+  "note": "Full SHA-256 computed for every inventoried file. Local backup, partial-download and cache files are excluded. Exact duplicates are classified only; no files were moved or deleted."
+}

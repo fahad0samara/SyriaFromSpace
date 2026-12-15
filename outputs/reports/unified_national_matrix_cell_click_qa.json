@@ -1,0 +1,33 @@
+{
+  "feature": "Click a national seasonal anomaly heatmap cell to synchronize governorate and season in the unified explorer",
+  "implementation": {
+    "event": "Plotly heatmap plotly_click",
+    "cell_mapping": "pointNumber [row,column] with pointIndex fallback; row maps to sorted governorate list and column maps to sorted season list",
+    "actions": [
+      "stop active timeline playback",
+      "switch to seasonal mode",
+      "set shared season state and main season selector",
+      "remember selected matrix season",
+      "clear seasonal change/trend map modes",
+      "select governorate using the shared application handler"
+    ],
+    "hint": "Bilingual click hint added below heatmap"
+  },
+  "static_checks": {
+    "heatmap_click_listener_registered": true,
+    "heatmap_listener_removed_before_registration": true,
+    "cell_row_and_column_indices_used": true,
+    "season_state_updated_from_cell": true,
+    "global_season_selector_synchronized": true,
+    "seasonal_timeline_restored_on_click": true,
+    "selected_governorate_opened_through_shared_handler": true,
+    "bilingual_click_hint_present": true,
+    "matrix_season_remembered": true
+  },
+  "static_checks_passed": true,
+  "browser_runtime_test": "NOT_COMPLETED: local Playwright-driven Edge launch did not return within the remote execution window; no browser pass is claimed.",
+  "source_data_modified": false,
+  "new_html_page_added": false,
+  "files_moved_or_deleted": false,
+  "git_commit_or_deploy": false
+}

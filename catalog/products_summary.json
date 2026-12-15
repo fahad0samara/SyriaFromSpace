@@ -1,0 +1,37 @@
+{
+  "generated_utc": "2026-12-15T11:04:03.322634+00:00",
+  "products": 835,
+  "theme_candidates": {
+    "vegetation_and_landcover": 74,
+    "other_or_unclassified": 174,
+    "integrated_climate_vegetation_lst": 35,
+    "national_climate_atlas": 2,
+    "drought_and_anomalies": 17,
+    "precipitation_and_climate": 299,
+    "terrain": 15,
+    "agriculture_hotspots_and_validation": 36,
+    "administrative_geography": 58,
+    "land_surface_temperature": 29,
+    "cross_sensor_validation": 96
+  },
+  "geography_candidates": {
+    "not inferable from filename": 431,
+    "grid/cell-level": 102,
+    "locality/cluster-level": 34,
+    "national and governorate-level": 2,
+    "national-level": 47,
+    "governorate-level": 123,
+    "governorate/cluster-level": 96
+  },
+  "lifecycle_status_counts": {
+    "unclassified_current_or_legacy": 737,
+    "publication_atlas_output": 2,
+    "deprecated_do_not_use": 8,
+    "current_validation_top3_full_polygon": 78,
+    "current_validation_top10_representative_cells": 10
+  },
+  "products_with_source_dataset_candidates": 831,
+  "products_with_web_consumers": 79,
+  "products_with_exact_hash_web_consumers": 72,
+  "products_requiring_metadata_verification": 835
+}

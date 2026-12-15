@@ -1,0 +1,53 @@
+{
+  "test": "Edge headless runtime smoke test plus source-style assertions",
+  "result": {
+    "maps": [
+      {
+        "id": "atlas-rain-map",
+        "leaflet": true
+      },
+      {
+        "id": "atlas-ndvi-map",
+        "leaflet": true
+      },
+      {
+        "id": "atlas-lst-map",
+        "leaflet": true
+      }
+    ],
+    "initialLayers": 2,
+    "rainOutline": "",
+    "ndviOutline": "",
+    "lstFill": "",
+    "season": "2023-2024",
+    "governorate": "SY02",
+    "atlasRasterLayers": 2,
+    "rtl": "rtl",
+    "arabicCodepoints": [
+      1575,
+      1604,
+      1605,
+      1591,
+      1585,
+      32,
+      183,
+      32
+    ],
+    "chart": true,
+    "runtimeError": false
+  },
+  "checks": {
+    "three_leaflet_maps_initialized": true,
+    "two_gridded_raster_overlays_present": true,
+    "season_selection_updates_atlas": true,
+    "governorate_selection_updates_atlas": true,
+    "governorate_raster_clipping_active": true,
+    "arabic_rtl_mode_activated": true,
+    "arabic_text_is_unicode": true,
+    "dual_axis_chart_rendered": true,
+    "no_dataset_load_error": true,
+    "rainfall_and_ndvi_boundaries_do_not_obscure_rasters": true,
+    "daytime_lst_uses_governorate_choropleth": true
+  },
+  "all_passed": true
+}

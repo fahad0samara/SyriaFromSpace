@@ -1,0 +1,23 @@
+{
+  "test": "unified seasonal time slider and playback",
+  "date": "2026-12-14",
+  "seasons": 24,
+  "range": [
+    "2001-2002",
+    "2024-2025"
+  ],
+  "slider_tests": {
+    "index_0": "2001-2002",
+    "index_12": "2013-2014",
+    "index_23": "2024-2025"
+  },
+  "playback": "advances one season every 1.1 seconds",
+  "pause": "stops timer",
+  "filter_change": "manual topic/governorate/season changes stop playback",
+  "vegetation_raster_at_last_season": true,
+  "arabic_labels": true,
+  "page_errors": 0,
+  "console_errors": 0,
+  "screenshot": "outputs/reports/unified_seasonal_timeline_playback_qa.png",
+  "source_data_modified": false
+}

@@ -1,0 +1,30 @@
+{
+  "test": "unified map theme synchronization",
+  "date": "2026-12-14",
+  "topics": [
+    "rainfall",
+    "vegetation",
+    "drought",
+    "lst_day",
+    "lst_night"
+  ],
+  "all_topic_legend_updates": true,
+  "raster_overlay_layers_monthly_before_topic_switch": 2,
+  "raster_overlay_layers_after_topic_switch": 0,
+  "english_legend": "Cooler / Warmer for LST",
+  "arabic_legend": "أبرد / أدفأ for LST",
+  "governorate_season_change": true,
+  "page_errors": 0,
+  "console_errors": 0,
+  "map_products": {
+    "rainfall": "existing CHIRPS raster overlay",
+    "vegetation": "existing MODIS NDVI raster overlay",
+    "drought": "governorate anomaly choropleth",
+    "lst_day": "governorate strict-QA seasonal mean choropleth",
+    "lst_night": "governorate strict-QA seasonal mean choropleth"
+  },
+  "limitations": [
+    "LST and rainfall anomaly are not presented as gridded raster maps",
+    "No source datasets modified"
+  ]
+}

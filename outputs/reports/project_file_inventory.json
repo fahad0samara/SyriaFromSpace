@@ -1,0 +1,6232 @@
+[
+  {
+    "path": "data/external/syria_boundary.geojson",
+    "bytes": 17925,
+    "ext": ".geojson"
+  },
+  {
+    "path": "data/processed/.gitkeep",
+    "bytes": 0,
+    "ext": ""
+  },
+  {
+    "path": "data/raw/.gitkeep",
+    "bytes": 0,
+    "ext": ""
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2001-2002_h20v5.tif",
+    "bytes": 1077195,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2001-2002_h21v5.tif",
+    "bytes": 9270455,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2002-2003_h20v5.tif",
+    "bytes": 1070173,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2002-2003_h21v5.tif",
+    "bytes": 9406987,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2003-2004_h20v5.tif",
+    "bytes": 1078919,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2003-2004_h21v5.tif",
+    "bytes": 9329661,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2004-2005_h20v5.tif",
+    "bytes": 1073377,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2004-2005_h21v5.tif",
+    "bytes": 9315649,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2005-2006_h20v5.tif",
+    "bytes": 1083599,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2005-2006_h21v5.tif",
+    "bytes": 9200467,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2006-2007_h20v5.tif",
+    "bytes": 1074703,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2006-2007_h21v5.tif",
+    "bytes": 9356869,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2007-2008_h20v5.tif",
+    "bytes": 1076263,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2007-2008_h21v5.tif",
+    "bytes": 9082511,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2008-2009_h20v5.tif",
+    "bytes": 1079779,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2008-2009_h21v5.tif",
+    "bytes": 9092959,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2009-2010_h20v5.tif",
+    "bytes": 1086097,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2009-2010_h21v5.tif",
+    "bytes": 9339881,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2010-2011_h20v5.tif",
+    "bytes": 1080485,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2010-2011_h21v5.tif",
+    "bytes": 9122381,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2011-2012_h20v5.tif",
+    "bytes": 1073161,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2011-2012_h21v5.tif",
+    "bytes": 9141435,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2012-2013_h20v5.tif",
+    "bytes": 1091805,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2012-2013_h21v5.tif",
+    "bytes": 9287357,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2013-2014_h20v5.tif",
+    "bytes": 1075875,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2013-2014_h21v5.tif",
+    "bytes": 9290481,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2014-2015_h20v5.tif",
+    "bytes": 1080263,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2014-2015_h21v5.tif",
+    "bytes": 9437287,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2015-2016_h20v5.tif",
+    "bytes": 1075677,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2015-2016_h21v5.tif",
+    "bytes": 9364521,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2016-2017_h20v5.tif",
+    "bytes": 1066683,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2016-2017_h21v5.tif",
+    "bytes": 9175323,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2017-2018_h20v5.tif",
+    "bytes": 1072747,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2017-2018_h21v5.tif",
+    "bytes": 9160089,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2018-2019_h20v5.tif",
+    "bytes": 1088285,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2018-2019_h21v5.tif",
+    "bytes": 9526957,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2019-2020_h20v5.tif",
+    "bytes": 1072739,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2019-2020_h21v5.tif",
+    "bytes": 9399137,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2020-2021_h20v5.tif",
+    "bytes": 1079137,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2020-2021_h21v5.tif",
+    "bytes": 9398275,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2021-2022_h20v5.tif",
+    "bytes": 1075113,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2021-2022_h21v5.tif",
+    "bytes": 9196803,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2022-2023_h20v5.tif",
+    "bytes": 1077713,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2022-2023_h21v5.tif",
+    "bytes": 9469997,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2023-2024_h20v5.tif",
+    "bytes": 1073667,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2023-2024_h21v5.tif",
+    "bytes": 9366551,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2024-2025_h20v5.tif",
+    "bytes": 1073805,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/modis_codab_winter/NDVI_2024-2025_h21v5.tif",
+    "bytes": 9441613,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/worldcover2021_modis_grid/ESA_WorldCover_2021_v200_modal_on_MODIS_grid.tif",
+    "bytes": 534391,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/processed/worldcover2021_modis_grid/worldcover_metadata.json",
+    "bytes": 857,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria/collection.geoparquet",
+    "bytes": 388177,
+    "ext": ".geoparquet"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria/daily_dates.csv",
+    "bytes": 85504,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria/daily_manifest.csv",
+    "bytes": 891152,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria/daily_precipitation_mm.npy",
+    "bytes": 151353056,
+    "ext": ".npy"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria/grid_cells.csv",
+    "bytes": 380865,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria/metadata.json",
+    "bytes": 1478,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria_pilot/collection.geoparquet",
+    "bytes": 388177,
+    "ext": ".geoparquet"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria_pilot/daily_dates.csv",
+    "bytes": 3298,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria_pilot/daily_manifest.csv",
+    "bytes": 639,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria_pilot/daily_precipitation_mm.npy",
+    "bytes": 6299072,
+    "ext": ".npy"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria_pilot/grid_cells.csv",
+    "bytes": 380865,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_daily_rnl_syria_pilot/metadata.json",
+    "bytes": 1314,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/copernicus_dem_glo30_extremes/Copernicus_DSM_COG_10_N34_00_E035_00_DEM.tif",
+    "bytes": 8742186,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/copernicus_dem_glo30_extremes/Copernicus_DSM_COG_10_N34_00_E036_00_DEM.tif",
+    "bytes": 40933837,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/copernicus_dem_glo30_extremes/Copernicus_DSM_COG_10_N35_00_E035_00_DEM.tif",
+    "bytes": 6854801,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/copernicus_dem_glo30_extremes/Copernicus_DSM_COG_10_N35_00_E036_00_DEM.tif",
+    "bytes": 42259842,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/hdx_cod_ab_syr/hdx_dataset_metadata.json",
+    "bytes": 1397,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/hdx_cod_ab_syr/syr_admin0.geojson",
+    "bytes": 226803,
+    "ext": ".geojson"
+  },
+  {
+    "path": "data/external/hdx_cod_ab_syr/syr_admin1.geojson",
+    "bytes": 1267822,
+    "ext": ".geojson"
+  },
+  {
+    "path": "data/external/hdx_cod_ab_syr/syr_admin_boundaries.geojson.zip",
+    "bytes": 5605326,
+    "ext": ".zip"
+  },
+  {
+    "path": "data/external/hdx_syria_populated_places/syr_humanitarian_locations_20200816.xlsx",
+    "bytes": 1130329,
+    "ext": ".xlsx"
+  },
+  {
+    "path": "data/external/hotosm_syria_populated_places_2026/config.yaml",
+    "bytes": 2134,
+    "ext": ".yaml"
+  },
+  {
+    "path": "data/external/hotosm_syria_populated_places_2026/hotosm_syr_populated_places_osm_gpkg.zip",
+    "bytes": 8499225,
+    "ext": ".zip"
+  },
+  {
+    "path": "data/external/hotosm_syria_populated_places_2026/metadata.json",
+    "bytes": 38265,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/hotosm_syria_populated_places_2026/populated_places.gpkg",
+    "bytes": 17506304,
+    "ext": ".gpkg"
+  },
+  {
+    "path": "data/external/hotosm_syria_populated_places_2026/README.txt",
+    "bytes": 1137,
+    "ext": ".txt"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/32.50_36.50.json",
+    "bytes": 5642,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/32.50_37.00.json",
+    "bytes": 5637,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.00_36.00.json",
+    "bytes": 5654,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.00_36.50.json",
+    "bytes": 5654,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.00_37.00.json",
+    "bytes": 5652,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.00_37.50.json",
+    "bytes": 5642,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.00_38.00.json",
+    "bytes": 5631,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.50_36.00.json",
+    "bytes": 5660,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.50_36.50.json",
+    "bytes": 5660,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.50_37.00.json",
+    "bytes": 5648,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.50_37.50.json",
+    "bytes": 5651,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.50_38.00.json",
+    "bytes": 5647,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.50_38.50.json",
+    "bytes": 5646,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/33.50_39.00.json",
+    "bytes": 5646,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.00_36.50.json",
+    "bytes": 5667,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.00_37.00.json",
+    "bytes": 5651,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.00_37.50.json",
+    "bytes": 5659,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.00_38.00.json",
+    "bytes": 5654,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.00_38.50.json",
+    "bytes": 5652,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.00_39.00.json",
+    "bytes": 5652,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.00_39.50.json",
+    "bytes": 5639,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.00_40.00.json",
+    "bytes": 5634,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_36.50.json",
+    "bytes": 5680,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_37.00.json",
+    "bytes": 5668,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_37.50.json",
+    "bytes": 5661,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_38.00.json",
+    "bytes": 5647,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_38.50.json",
+    "bytes": 5652,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_39.00.json",
+    "bytes": 5652,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_39.50.json",
+    "bytes": 5644,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_40.00.json",
+    "bytes": 5633,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_40.50.json",
+    "bytes": 5630,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/34.50_41.00.json",
+    "bytes": 5620,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_36.00.json",
+    "bytes": 5686,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_36.50.json",
+    "bytes": 5687,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_37.00.json",
+    "bytes": 5677,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_37.50.json",
+    "bytes": 5677,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_38.00.json",
+    "bytes": 5657,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_38.50.json",
+    "bytes": 5654,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_39.00.json",
+    "bytes": 5653,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_39.50.json",
+    "bytes": 5644,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_40.00.json",
+    "bytes": 5646,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_40.50.json",
+    "bytes": 5628,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.00_41.00.json",
+    "bytes": 5624,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_36.00.json",
+    "bytes": 5704,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_36.50.json",
+    "bytes": 5704,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_37.00.json",
+    "bytes": 5687,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_37.50.json",
+    "bytes": 5698,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_38.00.json",
+    "bytes": 5670,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_38.50.json",
+    "bytes": 5671,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_39.00.json",
+    "bytes": 5671,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_39.50.json",
+    "bytes": 5651,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_40.00.json",
+    "bytes": 5649,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_40.50.json",
+    "bytes": 5640,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/35.50_41.00.json",
+    "bytes": 5644,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_36.50.json",
+    "bytes": 5697,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_37.00.json",
+    "bytes": 5707,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_37.50.json",
+    "bytes": 5709,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_38.00.json",
+    "bytes": 5689,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_38.50.json",
+    "bytes": 5680,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_39.00.json",
+    "bytes": 5680,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_39.50.json",
+    "bytes": 5665,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_40.00.json",
+    "bytes": 5657,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_40.50.json",
+    "bytes": 5658,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.00_41.00.json",
+    "bytes": 5653,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.50_37.00.json",
+    "bytes": 5708,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.50_37.50.json",
+    "bytes": 5702,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.50_38.00.json",
+    "bytes": 5677,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.50_38.50.json",
+    "bytes": 5684,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.50_39.00.json",
+    "bytes": 5684,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.50_39.50.json",
+    "bytes": 5668,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.50_40.00.json",
+    "bytes": 5669,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.50_40.50.json",
+    "bytes": 5669,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/36.50_41.00.json",
+    "bytes": 5653,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/37.00_41.00.json",
+    "bytes": 5671,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/37.00_41.50.json",
+    "bytes": 5671,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/nasa_power_merra2_monthly_syria/37.00_42.00.json",
+    "bytes": 5684,
+    "ext": ".json"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_counts/Syria.231.station.count.CHIRPS-v3.0.png",
+    "bytes": 251094,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2002.10.png",
+    "bytes": 438509,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2002.11.png",
+    "bytes": 443445,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2002.12.png",
+    "bytes": 383215,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2003.01.png",
+    "bytes": 359836,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2003.02.png",
+    "bytes": 345962,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2003.03.png",
+    "bytes": 335139,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2003.04.png",
+    "bytes": 402264,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2012.12.png",
+    "bytes": 332830,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2018.10.png",
+    "bytes": 407158,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2018.11.png",
+    "bytes": 472605,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2018.12.png",
+    "bytes": 389519,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2019.01.png",
+    "bytes": 370247,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2019.02.png",
+    "bytes": 338562,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2019.03.png",
+    "bytes": 393307,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/country_maps/Syria.2019.04.png",
+    "bytes": 413980,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2002.10.tif",
+    "bytes": 828658,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2002.11.tif",
+    "bytes": 818930,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2002.12.tif",
+    "bytes": 791754,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2003.01.tif",
+    "bytes": 802184,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2003.02.tif",
+    "bytes": 821268,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2003.03.tif",
+    "bytes": 733078,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2003.04.tif",
+    "bytes": 827002,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2012.12.tif",
+    "bytes": 772664,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2018.10.tif",
+    "bytes": 715260,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2018.11.tif",
+    "bytes": 715468,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2018.12.tif",
+    "bytes": 715772,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.01.tif",
+    "bytes": 715140,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.02.tif",
+    "bytes": 714326,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.03.tif",
+    "bytes": 714328,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.04.tif",
+    "bytes": 714144,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2002.10.png",
+    "bytes": 424487,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2002.11.png",
+    "bytes": 424357,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2002.12.png",
+    "bytes": 426325,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2003.01.png",
+    "bytes": 425715,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2003.02.png",
+    "bytes": 428398,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2003.03.png",
+    "bytes": 426125,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2003.04.png",
+    "bytes": 427428,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2012.12.png",
+    "bytes": 423541,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2018.10.png",
+    "bytes": 427648,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2018.11.png",
+    "bytes": 423452,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2018.12.png",
+    "bytes": 429726,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2019.01.png",
+    "bytes": 429953,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2019.02.png",
+    "bytes": 422641,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2019.03.png",
+    "bytes": 427834,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/qc_maps/stn.gt.5xchirp.2019.04.png",
+    "bytes": 428368,
+    "ext": ".png"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2002.10.csv",
+    "bytes": 1879885,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2002.11.csv",
+    "bytes": 1871283,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2002.12.csv",
+    "bytes": 1856609,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2003.01.csv",
+    "bytes": 1873156,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2003.02.csv",
+    "bytes": 1842763,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2003.03.csv",
+    "bytes": 1863195,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2003.04.csv",
+    "bytes": 1860645,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2012.12.csv",
+    "bytes": 1742503,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2018.10.csv",
+    "bytes": 1554788,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2018.11.csv",
+    "bytes": 1517704,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2018.12.csv",
+    "bytes": 1552594,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2019.01.csv",
+    "bytes": 1551647,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2019.02.csv",
+    "bytes": 1529084,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2019.03.csv",
+    "bytes": 1529948,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/stations_used_monthly/global.stationsUsed.v3.2019.04.csv",
+    "bytes": 1508692,
+    "ext": ".csv"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2002.10.tif",
+    "bytes": 750978,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2002.11.tif",
+    "bytes": 750522,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2002.12.tif",
+    "bytes": 750032,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.01.tif",
+    "bytes": 750868,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.02.tif",
+    "bytes": 749510,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.03.tif",
+    "bytes": 750442,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2003.04.tif",
+    "bytes": 750204,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2012.12.tif",
+    "bytes": 742388,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2018.10.tif",
+    "bytes": 734726,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2018.11.tif",
+    "bytes": 732946,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2018.12.tif",
+    "bytes": 734514,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.01.tif",
+    "bytes": 734488,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.02.tif",
+    "bytes": 733668,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.03.tif",
+    "bytes": 733642,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p05/v3.stn_density.2019.04.tif",
+    "bytes": 732878,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2002.10.tif",
+    "bytes": 99396,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2002.11.tif",
+    "bytes": 99042,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2002.12.tif",
+    "bytes": 98842,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.01.tif",
+    "bytes": 99368,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.02.tif",
+    "bytes": 98634,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.03.tif",
+    "bytes": 99188,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2003.04.tif",
+    "bytes": 98990,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2012.12.tif",
+    "bytes": 95890,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2018.10.tif",
+    "bytes": 91768,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2018.11.tif",
+    "bytes": 90946,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2018.12.tif",
+    "bytes": 91784,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.01.tif",
+    "bytes": 91858,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.02.tif",
+    "bytes": 91384,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.03.tif",
+    "bytes": 91412,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/station_density/p25/v3.stn_density.2019.04.tif",
+    "bytes": 90920,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2001.10.tif",
+    "bytes": 830832,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2001.11.tif",
+    "bytes": 793822,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2001.12.tif",
+    "bytes": 808104,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.01.tif",
+    "bytes": 793308,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.02.tif",
+    "bytes": 816746,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.03.tif",
+    "bytes": 740872,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.04.tif",
+    "bytes": 813508,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.10.tif",
+    "bytes": 828658,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.11.tif",
+    "bytes": 818930,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.12.tif",
+    "bytes": 791754,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.01.tif",
+    "bytes": 802184,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.02.tif",
+    "bytes": 821268,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.03.tif",
+    "bytes": 733078,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.04.tif",
+    "bytes": 827002,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.10.tif",
+    "bytes": 772378,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.11.tif",
+    "bytes": 755504,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.12.tif",
+    "bytes": 761680,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2004.01.tif",
+    "bytes": 756242,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2004.02.tif",
+    "bytes": 755740,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2004.03.tif",
+    "bytes": 755582,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2004.04.tif",
+    "bytes": 769368,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2004.10.tif",
+    "bytes": 781646,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2004.11.tif",
+    "bytes": 757512,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2004.12.tif",
+    "bytes": 754968,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2005.01.tif",
+    "bytes": 756726,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2005.02.tif",
+    "bytes": 771898,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2005.03.tif",
+    "bytes": 702166,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2005.04.tif",
+    "bytes": 743378,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2005.10.tif",
+    "bytes": 780988,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2005.11.tif",
+    "bytes": 1237920,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2005.12.tif",
+    "bytes": 1136452,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2006.01.tif",
+    "bytes": 1206468,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2006.02.tif",
+    "bytes": 1300346,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2006.03.tif",
+    "bytes": 1250180,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2006.04.tif",
+    "bytes": 757302,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2006.10.tif",
+    "bytes": 803930,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2006.11.tif",
+    "bytes": 769010,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2006.12.tif",
+    "bytes": 767996,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2007.01.tif",
+    "bytes": 767454,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2007.02.tif",
+    "bytes": 790826,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2007.03.tif",
+    "bytes": 713998,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2007.04.tif",
+    "bytes": 760738,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2007.10.tif",
+    "bytes": 741984,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2007.11.tif",
+    "bytes": 768866,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2007.12.tif",
+    "bytes": 907642,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2008.01.tif",
+    "bytes": 766590,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2008.02.tif",
+    "bytes": 787540,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2008.03.tif",
+    "bytes": 710434,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2008.04.tif",
+    "bytes": 758064,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2008.10.tif",
+    "bytes": 800378,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2008.11.tif",
+    "bytes": 770902,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2008.12.tif",
+    "bytes": 767488,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2009.01.tif",
+    "bytes": 789662,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2009.02.tif",
+    "bytes": 799898,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2009.03.tif",
+    "bytes": 710402,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2009.04.tif",
+    "bytes": 764922,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2009.10.tif",
+    "bytes": 773404,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2009.11.tif",
+    "bytes": 768984,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2009.12.tif",
+    "bytes": 767520,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2010.01.tif",
+    "bytes": 770124,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2010.02.tif",
+    "bytes": 787960,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2010.03.tif",
+    "bytes": 725448,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2010.04.tif",
+    "bytes": 759496,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2010.10.tif",
+    "bytes": 760264,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2010.11.tif",
+    "bytes": 773008,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2010.12.tif",
+    "bytes": 772034,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2011.01.tif",
+    "bytes": 771906,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2011.02.tif",
+    "bytes": 812154,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2011.03.tif",
+    "bytes": 712034,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2011.04.tif",
+    "bytes": 758142,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2011.10.tif",
+    "bytes": 808838,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2011.11.tif",
+    "bytes": 773770,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2011.12.tif",
+    "bytes": 779034,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2012.01.tif",
+    "bytes": 772028,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2012.02.tif",
+    "bytes": 771928,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2012.03.tif",
+    "bytes": 797180,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2012.04.tif",
+    "bytes": 780686,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2012.10.tif",
+    "bytes": 963252,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2012.11.tif",
+    "bytes": 773956,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2012.12.tif",
+    "bytes": 772664,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2013.01.tif",
+    "bytes": 771380,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2013.02.tif",
+    "bytes": 771022,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2013.03.tif",
+    "bytes": 772258,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2013.04.tif",
+    "bytes": 770988,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2013.10.tif",
+    "bytes": 773356,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2013.11.tif",
+    "bytes": 773456,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2013.12.tif",
+    "bytes": 772672,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2014.01.tif",
+    "bytes": 772834,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2014.02.tif",
+    "bytes": 771394,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2014.03.tif",
+    "bytes": 773028,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2014.04.tif",
+    "bytes": 770802,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2014.10.tif",
+    "bytes": 877240,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2014.11.tif",
+    "bytes": 772776,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2014.12.tif",
+    "bytes": 772804,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2015.01.tif",
+    "bytes": 771712,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2015.02.tif",
+    "bytes": 771656,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2015.03.tif",
+    "bytes": 772750,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2015.04.tif",
+    "bytes": 774082,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2015.10.tif",
+    "bytes": 773544,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2015.11.tif",
+    "bytes": 774124,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2015.12.tif",
+    "bytes": 772940,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2016.01.tif",
+    "bytes": 772348,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2016.02.tif",
+    "bytes": 771312,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2016.03.tif",
+    "bytes": 771816,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2016.04.tif",
+    "bytes": 770812,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2016.10.tif",
+    "bytes": 773418,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2016.11.tif",
+    "bytes": 772358,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2016.12.tif",
+    "bytes": 772664,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2017.01.tif",
+    "bytes": 771574,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2017.02.tif",
+    "bytes": 771514,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2017.03.tif",
+    "bytes": 771614,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2017.04.tif",
+    "bytes": 771932,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2017.10.tif",
+    "bytes": 773266,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2017.11.tif",
+    "bytes": 773714,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2017.12.tif",
+    "bytes": 772680,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.01.tif",
+    "bytes": 709552,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.02.tif",
+    "bytes": 708538,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.03.tif",
+    "bytes": 708904,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.04.tif",
+    "bytes": 725850,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.10.tif",
+    "bytes": 715260,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.11.tif",
+    "bytes": 715468,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.12.tif",
+    "bytes": 715772,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.01.tif",
+    "bytes": 715140,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.02.tif",
+    "bytes": 714326,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.03.tif",
+    "bytes": 714328,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.04.tif",
+    "bytes": 714144,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.10.tif",
+    "bytes": 679852,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.11.tif",
+    "bytes": 679458,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.12.tif",
+    "bytes": 679096,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2020.01.tif",
+    "bytes": 678346,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2020.02.tif",
+    "bytes": 678998,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2020.03.tif",
+    "bytes": 677938,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2020.04.tif",
+    "bytes": 677582,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2020.10.tif",
+    "bytes": 680782,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2020.11.tif",
+    "bytes": 679764,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2020.12.tif",
+    "bytes": 679712,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2021.01.tif",
+    "bytes": 678830,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2021.02.tif",
+    "bytes": 678494,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2021.03.tif",
+    "bytes": 678864,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2021.04.tif",
+    "bytes": 677678,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2021.10.tif",
+    "bytes": 679158,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2021.11.tif",
+    "bytes": 679368,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2021.12.tif",
+    "bytes": 679196,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2022.01.tif",
+    "bytes": 678708,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2022.02.tif",
+    "bytes": 678470,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2022.03.tif",
+    "bytes": 678110,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2022.04.tif",
+    "bytes": 677316,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2022.10.tif",
+    "bytes": 679644,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2022.11.tif",
+    "bytes": 679844,
+    "ext": ".tif"
+  },
+  {
+    "path": "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2022.12.tif",
+    "bytes": 678930,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/animations/frame_00.png",
+    "bytes": 142016,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_01.png",
+    "bytes": 142383,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_02.png",
+    "bytes": 141697,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_03.png",
+    "bytes": 142206,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_04.png",
+    "bytes": 141687,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_05.png",
+    "bytes": 141908,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_06.png",
+    "bytes": 142324,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_07.png",
+    "bytes": 142931,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_08.png",
+    "bytes": 142066,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_09.png",
+    "bytes": 141252,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_10.png",
+    "bytes": 138868,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_11.png",
+    "bytes": 140282,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_12.png",
+    "bytes": 142612,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_13.png",
+    "bytes": 143018,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_14.png",
+    "bytes": 142616,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_15.png",
+    "bytes": 140954,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_16.png",
+    "bytes": 142568,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_17.png",
+    "bytes": 141320,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_18.png",
+    "bytes": 143469,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_19.png",
+    "bytes": 143075,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_20.png",
+    "bytes": 141439,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_21.png",
+    "bytes": 142343,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_22.png",
+    "bytes": 142415,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/frame_23.png",
+    "bytes": 142208,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_00.png",
+    "bytes": 157963,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_01.png",
+    "bytes": 158085,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_02.png",
+    "bytes": 159842,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_03.png",
+    "bytes": 157814,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_04.png",
+    "bytes": 155980,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_05.png",
+    "bytes": 156797,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_06.png",
+    "bytes": 156838,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_07.png",
+    "bytes": 158283,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_08.png",
+    "bytes": 158533,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_09.png",
+    "bytes": 156499,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_10.png",
+    "bytes": 157054,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_11.png",
+    "bytes": 157684,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_12.png",
+    "bytes": 156428,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_13.png",
+    "bytes": 161205,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_14.png",
+    "bytes": 156446,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_15.png",
+    "bytes": 154707,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_16.png",
+    "bytes": 155054,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_17.png",
+    "bytes": 162688,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_18.png",
+    "bytes": 163546,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_19.png",
+    "bytes": 162096,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_20.png",
+    "bytes": 155949,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_21.png",
+    "bytes": 161369,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_22.png",
+    "bytes": 160074,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/national_grid_23.png",
+    "bytes": 161408,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/animations/syria_cropland_hotspots_24_seasons_rain_ndvi.gif",
+    "bytes": 1248767,
+    "ext": ".gif"
+  },
+  {
+    "path": "outputs/animations/syria_national_grid_24seasons_rain_ndvi.gif",
+    "bytes": 1608960,
+    "ext": ".gif"
+  },
+  {
+    "path": "outputs/atlas/Syria_Climate_Atlas_2001-2025.pdf",
+    "bytes": 4896150,
+    "ext": ".pdf"
+  },
+  {
+    "path": "outputs/atlas/Syria_Climate_Atlas_Governorate_Profiles.pdf",
+    "bytes": 5451171,
+    "ext": ".pdf"
+  },
+  {
+    "path": "outputs/figures/.gitkeep",
+    "bytes": 0,
+    "ext": ""
+  },
+  {
+    "path": "outputs/figures/chirps_extreme_pixels_terrain_overlay.png",
+    "bytes": 2276059,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_extreme_pixel_recurrence_500mm.png",
+    "bytes": 168556,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_block_size_sensitivity.png",
+    "bytes": 93446,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_full_syria_regional_cell_ratio_map.png",
+    "bytes": 932560,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_full_syria_regional_episode_ratios.png",
+    "bytes": 195955,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_merra2_three_product_monthly_agreement.png",
+    "bytes": 531980,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_merra2_three_product_spatial_consensus.png",
+    "bytes": 205228,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_monthly_group_ratios.png",
+    "bytes": 231494,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_monthly_ratio_gap.png",
+    "bytes": 145786,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_spatial_15months.png",
+    "bytes": 1521435,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_syriawide_15months.png",
+    "bytes": 1729816,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_imerg_syriawide_ratio_groups.png",
+    "bytes": 77094,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_merra2_elevation_ratio_by_location.png",
+    "bytes": 243719,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_merra2_elevation_seasonal_association.png",
+    "bytes": 256111,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_merra2_roughness_vs_product_ratio.png",
+    "bytes": 266229,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_merra2_slope_seasonal_correlations.png",
+    "bytes": 279328,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_merra2_slope_vs_product_ratio.png",
+    "bytes": 260908,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_merra2_wet_season_diagnostics.png",
+    "bytes": 329951,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_nasa_power_merra2_monthly_series.png",
+    "bytes": 399087,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_nasa_power_merra2_spatial_scatter.png",
+    "bytes": 837811,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_terrain_grid_context.png",
+    "bytes": 190221,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_v3_stn_gt5xchirp_qc_montage.png",
+    "bytes": 480950,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/chirps_v3_syria_station_maps_montage.png",
+    "bytes": 2216237,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/copdem_glo30_common_sample_elevation_map.png",
+    "bytes": 351346,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/copdem_nasadem_elevation_crosscheck.png",
+    "bytes": 176173,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/copdem_nasadem_local_slope_agreement.png",
+    "bytes": 169323,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/imerg_chirps_extreme_pixel_comparison.png",
+    "bytes": 187558,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/imerg_interpolation_sensitivity_three_product.png",
+    "bytes": 219743,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/ndvi_trend_by_worldcover_class.png",
+    "bytes": 53069,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/sentinel2_hasakeh_C017_NDVI_delta_2024_25.png",
+    "bytes": 879508,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_cell_rainfall_ndvi_sensitivity.png",
+    "bytes": 481946,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_cropland_contiguous_hotspots.png",
+    "bytes": 226987,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_cropland_grassland_hotspots.png",
+    "bytes": 216350,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_governorate_cropland_priority.png",
+    "bytes": 208275,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_hasakeh_aleppo_cropland_hotspots_detail.png",
+    "bytes": 278740,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_hasakeh_aleppo_HOT_localities.png",
+    "bytes": 421306,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_hasakeh_aleppo_locality_links.png",
+    "bytes": 452462,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_national_cropland_hotspots_HOT_localities.png",
+    "bytes": 435250,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_national_cropland_hotspots_sentinel2_validated.png",
+    "bytes": 521556,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_observed_rain_ndvi_hotspots.png",
+    "bytes": 474586,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_rainfall_cropland_ndvi_linkage.png",
+    "bytes": 339886,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_rain_ndvi_hotspots_by_landcover.png",
+    "bytes": 215650,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_2024_25_wetseason_rainfall_anomaly.png",
+    "bytes": 274949,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_chirps_anomaly_2024_2025.png",
+    "bytes": 220075,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_cropland_hotspots_temporal_2024_25.png",
+    "bytes": 134717,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_governorate_ndvi_24season.png",
+    "bytes": 536465,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png",
+    "bytes": 429119,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_governorate_ndvi_trends.png",
+    "bytes": 104787,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_governorate_rainfall_24season.png",
+    "bytes": 507538,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_green_pulse_2001_2025.gif",
+    "bytes": 7891877,
+    "ext": ".gif"
+  },
+  {
+    "path": "outputs/figures/syria_green_watch_atlas.png",
+    "bytes": 5051219,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_national_grid_2024_25_rain_ndvi.png",
+    "bytes": 171362,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_pixelwise_ndvi_late5_vs_early5.png",
+    "bytes": 672194,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_pixelwise_ndvi_trend_per_decade.png",
+    "bytes": 673623,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_seasonal_ndvi_by_landcover_class.png",
+    "bytes": 300042,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_top3_sentinel2_NDVI_delta_comparison.png",
+    "bytes": 1469753,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_top3_sentinel2_seasonal_comparison.png",
+    "bytes": 188619,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_winter_vegetation_rainfall.png",
+    "bytes": 208724,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/syria_worldcover2021_landcover_modis_grid.png",
+    "bytes": 386859,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_cell_relative_bias_vs_slope.png",
+    "bytes": 269154,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_cell_slope_p90_vs_precip_ratio.png",
+    "bytes": 244708,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_cell_slope_seasonal_association.png",
+    "bytes": 244676,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_cell_slope_vs_precip_ratio.png",
+    "bytes": 246060,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_cell_tri_vs_precip_ratio.png",
+    "bytes": 251081,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_copernicus_ratio_of_medians_map.png",
+    "bytes": 311439,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_copernicus_relative_difference_pct_map.png",
+    "bytes": 317379,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_copernicus_slope_median_deg_map.png",
+    "bytes": 305335,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_nasadem_ratio_of_medians_map.png",
+    "bytes": 309495,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_nasadem_relative_difference_pct_map.png",
+    "bytes": 315403,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_0p5deg_nasadem_slope_median_deg_map.png",
+    "bytes": 302888,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_macroregion_event_period_stability.png",
+    "bytes": 228588,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_macroregion_three_product_comparison.png",
+    "bytes": 192109,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_precipitation_macroregions.png",
+    "bytes": 266903,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_scale_sensitivity_slope_median_deg.png",
+    "bytes": 140786,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_scale_sensitivity_slope_p90_deg.png",
+    "bytes": 138775,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/terrain_scale_sensitivity_tri_median_m.png",
+    "bytes": 139400,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/three_product_sample_governorate_coverage.png",
+    "bytes": 458248,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/figures/_atlas_qa_preview.jpg",
+    "bytes": 201744,
+    "ext": ".jpg"
+  },
+  {
+    "path": "outputs/figures/_qa_syria_chirps_anomaly_2024_2025.jpg",
+    "bytes": 93194,
+    "ext": ".jpg"
+  },
+  {
+    "path": "outputs/figures/_qa_syria_green_watch_atlas.jpg",
+    "bytes": 198574,
+    "ext": ".jpg"
+  },
+  {
+    "path": "outputs/figures/_rain_qa_preview.jpg",
+    "bytes": 94861,
+    "ext": ".jpg"
+  },
+  {
+    "path": "outputs/maps/.gitkeep",
+    "bytes": 0,
+    "ext": ""
+  },
+  {
+    "path": "outputs/maps/syria_2024_25_cropland_hotspots_localities_interactive.html",
+    "bytes": 916294,
+    "ext": ".html"
+  },
+  {
+    "path": "outputs/maps/syria_2024_25_cropland_hotspots_sentinel2_interactive.html",
+    "bytes": 933406,
+    "ext": ".html"
+  },
+  {
+    "path": "outputs/reports/.gitkeep",
+    "bytes": 0,
+    "ext": ""
+  },
+  {
+    "path": "outputs/reports/chirps_early_winter_summary.json",
+    "bytes": 5850,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_matched_pair_bootstrap_summary.csv",
+    "bytes": 503,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_matched_pair_spatial_block_bootstrap.csv",
+    "bytes": 818,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_nearest_controls_with_replacement.csv",
+    "bytes": 30226,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_pixel_cross_product_comparison.csv",
+    "bytes": 6378,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_pixel_dem_samples.csv",
+    "bytes": 20555,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_pixel_recurrence_thresholds.csv",
+    "bytes": 280,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_pixel_recurrence_top30.csv",
+    "bytes": 2388,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_pixel_spatial_records.csv",
+    "bytes": 12195,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_pixel_top30_dem.csv",
+    "bytes": 3501,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_spatial_cluster_assignments.csv",
+    "bytes": 14635,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_spatial_cluster_metrics.csv",
+    "bytes": 3588,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_extreme_spatial_matched_controls.csv",
+    "bytes": 13232,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_event_concordance_spatial_block_bootstrap.csv",
+    "bytes": 3599,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_event_episode_cell_metrics.csv",
+    "bytes": 6361001,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_event_episode_summary.csv",
+    "bytes": 1496,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_event_month_spatial_concordance.csv",
+    "bytes": 3064,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_fullgrid_terrain_associations.csv",
+    "bytes": 1688,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_fullgrid_terrain_cell_metrics.csv",
+    "bytes": 2020606,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_fullgrid_terrain_quintile_edges.csv",
+    "bytes": 822,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_fullgrid_terrain_quintile_summary.csv",
+    "bytes": 2502,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_fullgrid_terrain_spatial_block_bootstrap.csv",
+    "bytes": 2407,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_fullgrid_terrain_threshold_overlap.csv",
+    "bytes": 393,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_governorate_monthly_area_weighted.csv",
+    "bytes": 366415,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_governorate_pixel_overlap.csv",
+    "bytes": 816216,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_governorate_seasonal_area_weighted.csv",
+    "bytes": 52543,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_governorate_summary.csv",
+    "bytes": 3410,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_governorate_support_sensitivity.csv",
+    "bytes": 2607,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_macroregion_seasonal_area_weighted.csv",
+    "bytes": 9215,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_native_0p1deg_cell_summary.csv",
+    "bytes": 200377,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_native_0p1deg_monthly_metrics.csv",
+    "bytes": 31798,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_native_0p1deg_panel.csv.gz",
+    "bytes": 6066554,
+    "ext": ".gz"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_native_0p1deg_source_metadata.csv",
+    "bytes": 9916,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_native_0p1deg_summary.json",
+    "bytes": 1418,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_native_0p1deg_wet_season_cell_summary.csv",
+    "bytes": 164483,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_native_0p1deg_wet_season_cell_totals.csv.gz",
+    "bytes": 952918,
+    "ext": ".gz"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_native_0p1deg_wet_season_metrics.csv",
+    "bytes": 3153,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_native_cell_subcell_counts.csv",
+    "bytes": 66767,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_random_error_block_counts.csv",
+    "bytes": 71,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_random_error_leave_one_season_out.csv",
+    "bytes": 16424,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_random_error_leave_one_season_out_summary.csv",
+    "bytes": 1004,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_random_error_partial_rank.csv",
+    "bytes": 1035,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_random_error_phase_sensitivity.csv",
+    "bytes": 1587,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_random_error_spatial_bootstrap.csv",
+    "bytes": 1510,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_random_error_spatial_bootstrap_draws.csv",
+    "bytes": 176051,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_period_selection_bias_summary.csv",
+    "bytes": 777,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_extreme_cell_contribution.csv",
+    "bytes": 2615,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_grid_region_assignments.csv",
+    "bytes": 801201,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_interpolation_sensitivity_panel.csv",
+    "bytes": 28767945,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_interpolation_sensitivity_summary.csv",
+    "bytes": 4700,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_regional_15month_panel.csv",
+    "bytes": 24684791,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_regional_adm1_counts.csv",
+    "bytes": 908,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_regional_cell_summary.csv",
+    "bytes": 1378691,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_regional_episode_cells.csv",
+    "bytes": 4614674,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_regional_episode_summary.csv",
+    "bytes": 2195,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_regional_monthly_metrics.csv",
+    "bytes": 8374,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_regional_spatial_block_sensitivity.csv",
+    "bytes": 14634,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_full_syria_regional_summary.csv",
+    "bytes": 859,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_governorate_period_rank_correlations.csv",
+    "bytes": 286,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_governorate_period_stability.csv",
+    "bytes": 4604,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_governorate_ratio_trends.csv",
+    "bytes": 2837,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_intensity_definition_partial_rank.csv",
+    "bytes": 433,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_intensity_definition_spatial_bootstrap.csv",
+    "bytes": 1401,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_intensity_definition_strata.csv",
+    "bytes": 3308,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_macroregion_period_stability.csv",
+    "bytes": 794,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_macroregion_ratio_trends.csv",
+    "bytes": 496,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_bilinear_at_0p5deg_sample_monthly_metrics.csv",
+    "bytes": 1980,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_imerg_interpolation_sensitivity.csv",
+    "bytes": 201878,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_imerg_interpolation_sensitivity_summary.csv",
+    "bytes": 718,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_nearest_at_0p5deg_sample_monthly_metrics.csv",
+    "bytes": 1976,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_nearest_at_CHIRPS_cell_centre_monthly_metrics.csv",
+    "bytes": 1977,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_three_product_location_summary.csv",
+    "bytes": 6573,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_three_product_monthly_metrics.csv",
+    "bytes": 3924,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_three_product_pair_summary.csv",
+    "bytes": 644,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_three_product_point_month.csv",
+    "bytes": 366354,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_merra2_three_product_value_summary.csv",
+    "bytes": 205,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_monthly_contrast_full_syria.csv",
+    "bytes": 1944,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_monthly_group_summary.csv",
+    "bytes": 1734,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_monthly_group_summary_full_syria.csv",
+    "bytes": 2870,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_national_period_stability.csv",
+    "bytes": 202,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_national_period_temporal_bootstrap.csv",
+    "bytes": 373,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_0p1deg_cell_summary.csv",
+    "bytes": 163429,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_0p1deg_matched_panel.csv",
+    "bytes": 3353843,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_0p1deg_monthly_metrics.csv",
+    "bytes": 2979,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_0p1deg_scale_consistency.csv",
+    "bytes": 3728988,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_0p1deg_scale_consistency.json",
+    "bytes": 326,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_0p1deg_source_metadata.csv",
+    "bytes": 945,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_0p1deg_summary.json",
+    "bytes": 773,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_adm1_area_fraction_summary.csv",
+    "bytes": 1052,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_cell_adm1_area_fractions.csv",
+    "bytes": 181408,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_cell_governorate_exact_vs_nearest.csv",
+    "bytes": 150106,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_diagnostic_associations.csv",
+    "bytes": 821,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_diagnostic_monthly_correlations.csv",
+    "bytes": 12925,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_diagnostic_monthly_summary.csv",
+    "bytes": 1077,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_diagnostic_spatial_block_bootstrap.csv",
+    "bytes": 1257,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_episode_leave_one_month_out.csv",
+    "bytes": 1893,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_episode_monthly.csv",
+    "bytes": 1955,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_episode_spatial_bootstrap.csv",
+    "bytes": 965,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_episode_summary.csv",
+    "bytes": 673,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_event_episode_cells.csv",
+    "bytes": 1056672,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_event_episode_summary.csv",
+    "bytes": 1336,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_event_monthly_concordance.csv",
+    "bytes": 2879,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_event_scale_comparison.csv",
+    "bytes": 1211,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_event_spatial_block_bootstrap.csv",
+    "bytes": 3593,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_intensity_partial_rank.csv",
+    "bytes": 264,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_intensity_spatial_bootstrap.csv",
+    "bytes": 1274,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_intensity_strata.csv",
+    "bytes": 1052,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_mean_intensity_bootstrap_intervals.csv",
+    "bytes": 1713,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_mean_intensity_signed_disagreement.csv",
+    "bytes": 658,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_mean_intensity_spatial_bootstrap.csv",
+    "bytes": 134878,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_region_cell_counts.csv",
+    "bytes": 347,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_region_episode_monthly.csv",
+    "bytes": 8618,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_region_episode_spatial_bootstrap.csv",
+    "bytes": 3511,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_region_episode_summary.csv",
+    "bytes": 1546,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_season_phase_monthly.csv",
+    "bytes": 2588,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_season_phase_spatial_bootstrap.csv",
+    "bytes": 1609,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_native_season_phase_summary.csv",
+    "bytes": 985,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_bootstrap_point_estimates.csv",
+    "bytes": 1253,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_cell_contributions.csv",
+    "bytes": 544395,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_cell_contribution_summary.csv",
+    "bytes": 10117,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_counts.csv",
+    "bytes": 290,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_exact_polygon_block_counts.csv",
+    "bytes": 672,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_exact_polygon_bootstrap_draws.csv",
+    "bytes": 1399936,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_exact_polygon_intervals.csv",
+    "bytes": 5552,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_exact_polygon_pairwise_contrasts.csv",
+    "bytes": 9027,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_exact_polygon_point_estimates.csv",
+    "bytes": 1255,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_exact_polygon_vs_nearest.csv",
+    "bytes": 2161,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_fractional_area_block_counts.csv",
+    "bytes": 672,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_fractional_area_bootstrap_draws.csv",
+    "bytes": 223987,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_fractional_area_intervals.csv",
+    "bytes": 2196,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_fractional_area_pairwise.csv",
+    "bytes": 3494,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_fractional_area_point_estimates.csv",
+    "bytes": 640,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_fractional_vs_centre.csv",
+    "bytes": 1076,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_monthly.csv",
+    "bytes": 2884,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_pairwise_contrasts.csv",
+    "bytes": 9523,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_spatial_block_counts.csv",
+    "bytes": 672,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_spatial_bootstrap_draws.csv",
+    "bytes": 1400062,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_spatial_intervals.csv",
+    "bytes": 5557,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_summary.csv",
+    "bytes": 1575,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_governorate_top_contributing_cells.csv",
+    "bytes": 13438,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_north_leave_one_governorate_out.csv",
+    "bytes": 2365,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_per_cell_summary_full_syria.csv",
+    "bytes": 899801,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_spatial_block_bootstrap_summary.csv",
+    "bytes": 529,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_spatial_block_contrast_full_syria.csv",
+    "bytes": 753,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_spatial_block_size_sensitivity.csv",
+    "bytes": 602,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_spatial_comparison_15months.csv",
+    "bytes": 1415076,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_spatial_comparison_15months_full_syria.csv",
+    "bytes": 14769022,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_spatial_overlap_thresholds.csv",
+    "bytes": 496,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_terrain_cell_metrics.csv",
+    "bytes": 184724,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_terrain_partial_rank_associations.csv",
+    "bytes": 437,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_terrain_quintile_edges.csv",
+    "bytes": 502,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_terrain_quintile_summary.csv",
+    "bytes": 1867,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_terrain_rank_associations.csv",
+    "bytes": 658,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_imerg_terrain_threshold_overlap.csv",
+    "bytes": 4333,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_calendar_month_summary.csv",
+    "bytes": 744,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_elevation_association_summary.csv",
+    "bytes": 1015,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_elevation_quartile_summary.csv",
+    "bytes": 691,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_elevation_seasonal_association.csv",
+    "bytes": 2218,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_location_median_by_elevation.csv",
+    "bytes": 11072,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_monthly_spatial_diagnostics.csv",
+    "bytes": 29839,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_point_calendar_month_correlations.csv",
+    "bytes": 29232,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_point_season_terrain_panel.csv",
+    "bytes": 509654,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_point_temporal_metrics.csv",
+    "bytes": 9199,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_seasonal_year_metrics.csv",
+    "bytes": 2406,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_terrain_association_summary.csv",
+    "bytes": 1336,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_terrain_seasonal_associations.csv",
+    "bytes": 9808,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_terrain_seasonal_association_summary.csv",
+    "bytes": 2006,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_terrain_spatial_block_bootstrap.csv",
+    "bytes": 1798,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_wet_season_metrics.csv",
+    "bytes": 3504,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_merra2_wet_season_point_totals.csv",
+    "bytes": 151409,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_monthly_extreme_pixel_records_ge500.csv",
+    "bytes": 39853,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_nasa_power_merra2_monthly_group_summary.csv",
+    "bytes": 18058,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_nasa_power_merra2_monthly_metrics.csv",
+    "bytes": 18605,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_nasa_power_merra2_point_climatology.csv",
+    "bytes": 8280,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_nasa_power_merra2_point_month_comparison.csv",
+    "bytes": 1292879,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_spatial_cluster_morphology.csv",
+    "bytes": 2076,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_spatial_connectivity_sensitivity.csv",
+    "bytes": 397,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_syria_grid_copernicus_terrain.csv",
+    "bytes": 2570406,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_terrain_all_grid_cells.csv",
+    "bytes": 70960,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_threshold_terrain_spatial_block_sensitivity.csv",
+    "bytes": 2533,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_threshold_terrain_summary.csv",
+    "bytes": 1264,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_diagnostics_download_manifest.json",
+    "bytes": 30805,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_fillmap_full_errors.csv",
+    "bytes": 2929,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_fillmap_full_manifest.csv",
+    "bytes": 15024,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_fillmap_full_monthly.csv",
+    "bytes": 14936,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_fillmap_overlap_monthly.csv",
+    "bytes": 1551,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_nearest_stations.csv",
+    "bytes": 15391,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_seasonal_concentration_2026-12-14.csv",
+    "bytes": 5869,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_seasonal_concentration_2026-12-14_summary.json",
+    "bytes": 20924,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_governorate_wetseason_anomaly_2024_25_vs_23season_median.csv",
+    "bytes": 1567,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_governorate_wetseason_sen_trends_2001_2025.csv",
+    "bytes": 2571,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_governorate_wetseason_sen_trends_2001_2025_fdr.csv",
+    "bytes": 2971,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_station_support_monthly.csv",
+    "bytes": 6149,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_station_support_summary.csv",
+    "bytes": 800,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_winter_summary.json",
+    "bytes": 4187,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/copdem_nasadem_elevation_crosscheck_points.csv",
+    "bytes": 7428,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/copdem_nasadem_elevation_crosscheck_summary.csv",
+    "bytes": 863,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/copdem_nasadem_terrain_metrics_agreement.csv",
+    "bytes": 684,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/copdem_nasadem_terrain_metrics_paired.csv",
+    "bytes": 47862,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/copernicus_dem_extreme_pixel_tile_manifest.csv",
+    "bytes": 1184,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/drought_joint_events.csv",
+    "bytes": 3228,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/external_raster_sample_qa_2026-12-14.csv",
+    "bytes": 49348,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/external_raster_sample_qa_2026-12-14_summary.json",
+    "bytes": 4447,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/governorate_analysis_summary.json",
+    "bytes": 2711,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/governorate_anomaly_summary.csv",
+    "bytes": 1555,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/governorate_boundary_qa.json",
+    "bytes": 1533,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/governorate_monthly_anomalies.csv",
+    "bytes": 313639,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/governorate_spatial_trend_summary.csv",
+    "bytes": 1971,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/governorate_spatial_trend_summary.json",
+    "bytes": 7277,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/governorate_trends.csv",
+    "bytes": 2784,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/governorate_trends.json",
+    "bytes": 6380,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/governorate_trend_robustness.csv",
+    "bytes": 3634,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/governorate_winter_anomalies.csv",
+    "bytes": 54226,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/governorate_winter_metrics.csv",
+    "bytes": 65764,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/governorate_winter_metrics.json",
+    "bytes": 197915,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/imerg_chirps_extreme_pixel_comparison.csv",
+    "bytes": 2110,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/imerg_chirps_monthly_details.csv",
+    "bytes": 3789,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/imerg_v07b_download_manifest.json",
+    "bytes": 6010,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/imerg_v07b_download_manifest_full_period.json",
+    "bytes": 80604,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/landcover_seasonal_ndvi_by_governorate.csv",
+    "bytes": 399428,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/landcover_seasonal_ndvi_chirps_association.csv",
+    "bytes": 15160,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/landcover_seasonal_ndvi_country.csv",
+    "bytes": 7551,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/landcover_stratified_ndvi_summary.csv",
+    "bytes": 22372,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/master_data_inventory.csv",
+    "bytes": 402407,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/master_data_inventory_summary.json",
+    "bytes": 718,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/mod11a2_laads_inventory_2001_2025.csv",
+    "bytes": 271287,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/mod11a2_laads_inventory_2001_2025.json",
+    "bytes": 880,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/mod11a2_laads_inventory_cache.jsonl",
+    "bytes": 362739,
+    "ext": ".jsonl"
+  },
+  {
+    "path": "outputs/reports/modis_codab_winter_processing.json",
+    "bytes": 19322,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/modis_early_processing.json",
+    "bytes": 9631,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/modis_lst_2024_25_governorate_summary.csv",
+    "bytes": 3442,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_8day_governorate_metrics.csv",
+    "bytes": 3296114,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_8day_governorate_metrics_cache.csv",
+    "bytes": 3296114,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_8day_governorate_metrics_manifest.json",
+    "bytes": 1052,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/modis_lst_analysis_manifest.json",
+    "bytes": 773,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/modis_lst_chirps_event_ndvi_associations.csv",
+    "bytes": 5478,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_chirps_event_ndvi_full_test.log",
+    "bytes": 55255,
+    "ext": ".log"
+  },
+  {
+    "path": "outputs/reports/modis_lst_chirps_event_ndvi_governorate_bootstrap.csv",
+    "bytes": 1737,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_chirps_event_ndvi_joined.csv",
+    "bytes": 251576,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_chirps_event_ndvi_manifest.json",
+    "bytes": 914,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/modis_lst_chirps_event_ndvi_sensitivity.csv",
+    "bytes": 936,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_climate_association_sensitivity.csv",
+    "bytes": 12407,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_climate_vegetation_merged.csv",
+    "bytes": 178750,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_cluster_terrain_cloud_full_block_bootstrap.csv",
+    "bytes": 1316,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_cluster_terrain_cloud_full_cells.csv",
+    "bytes": 1082492,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_cluster_terrain_cloud_full_manifest.json",
+    "bytes": 4628,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/modis_lst_cluster_terrain_cloud_full_profiles.csv",
+    "bytes": 585,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_correlation_sensitivity.csv",
+    "bytes": 4981,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_divergence_pilot.csv",
+    "bytes": 1202,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_divergence_pilot_v2.csv",
+    "bytes": 1814,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_governorate_heterogeneity.csv",
+    "bytes": 20314,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_governorate_heterogeneity_test.log",
+    "bytes": 114114,
+    "ext": ".log"
+  },
+  {
+    "path": "outputs/reports/modis_lst_governorate_macroregion_summary.csv",
+    "bytes": 2824,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_governorate_trends.csv",
+    "bytes": 7420,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_governorate_winter_anomalies.csv",
+    "bytes": 245412,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_governorate_winter_summary.csv",
+    "bytes": 166020,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_ndvi_precip_correlations.csv",
+    "bytes": 17933,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2002_all14_daily.csv",
+    "bytes": 139802,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2002_all14_summary.csv",
+    "bytes": 7365,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2002_v2_daily.csv",
+    "bytes": 49551,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2002_v2_summary.csv",
+    "bytes": 3555,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2017_all14_daily.csv",
+    "bytes": 139997,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2017_all14_summary.csv",
+    "bytes": 7316,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2017_daily.csv",
+    "bytes": 42574,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2017_summary.csv",
+    "bytes": 3081,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2017_v2_daily.csv",
+    "bytes": 49689,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_2017_v2_summary.csv",
+    "bytes": 3546,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_two_winter_all14_comparison.csv",
+    "bytes": 6880,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_qa_clearsky_two_winter_comparison.csv",
+    "bytes": 1857,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_lst_trend_sensitivity.csv",
+    "bytes": 10833,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_monthly_temporal_weight_audit.csv",
+    "bytes": 20088,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_monthly_temporal_weight_audit_summary.json",
+    "bytes": 426,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/modis_scene_manifest.csv",
+    "bytes": 83035,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/modis_tile_qa.json",
+    "bytes": 48204,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/modis_winter_processing.json",
+    "bytes": 6879,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/monthly_climate_vegetation_manifest.json",
+    "bytes": 155067,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/monthly_governorate_analysis_series.csv",
+    "bytes": 240113,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/monthly_governorate_lag_correlations.csv",
+    "bytes": 5433,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/monthly_governorate_lag_summary.csv",
+    "bytes": 1073,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/monthly_governorate_metrics.csv",
+    "bytes": 258370,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/monthly_governorate_winter_seasons.csv",
+    "bytes": 22060,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/monthly_governorate_winter_summary.csv",
+    "bytes": 1545,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/monthly_joint_drought_events.csv",
+    "bytes": 973,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/monthly_joint_drought_events_sensitivity.csv",
+    "bytes": 38663,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/monthly_joint_drought_summary.csv",
+    "bytes": 215,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/nasa_power_merra2_monthly_syria_grid.csv",
+    "bytes": 886859,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/national_winter_metrics.csv",
+    "bytes": 3968,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/national_winter_metrics.json",
+    "bytes": 9407,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/raster_metadata_audit.csv",
+    "bytes": 1069990,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/raster_metadata_audit_restored_2026-12-14.csv",
+    "bytes": 56622,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/raster_metadata_audit_restored_2026-12-14_summary.json",
+    "bytes": 1299,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/raster_metadata_audit_summary.json",
+    "bytes": 6961,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/raster_pixel_value_audit.csv",
+    "bytes": 678927,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/raster_pixel_value_audit_summary.json",
+    "bytes": 295527,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/results_snapshot.json",
+    "bytes": 324,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/Sentinel2_Al-Hasakeh_C017_Preliminary_AR.md",
+    "bytes": 1403,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/stac_feasibility_scan.json",
+    "bytes": 11190,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/Syria_2007_08_vs_2024_25_Comparison_AR.md",
+    "bytes": 1633,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_2007_08_vs_2024_25_national_comparison.csv",
+    "bytes": 251,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cell_observed_ndvi_anomaly.csv",
+    "bytes": 1799689,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cell_rainfall_ndvi_sensitivity.csv",
+    "bytes": 1242746,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cell_rain_ndvi_worldcover.csv",
+    "bytes": 2066049,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cluster_footprint_nearest_localities.csv",
+    "bytes": 31262,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cluster_footprint_nearest_localities_comparison.csv",
+    "bytes": 20509,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cluster_locality_crosscheck_OCHA_HOT.csv",
+    "bytes": 24642,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Cropland_Clusters_AR.md",
+    "bytes": 1970,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cropland_cluster_cells.csv",
+    "bytes": 83825,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cropland_cluster_footprints.csv",
+    "bytes": 13641,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cropland_cluster_nearest_localities.csv",
+    "bytes": 54001,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cropland_contiguous_clusters.csv",
+    "bytes": 13388,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Cropland_Grassland_Hotspots_AR.md",
+    "bytes": 1651,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cropland_hotspots_HOT_OCHA_crosscheck.gpkg",
+    "bytes": 466944,
+    "ext": ".gpkg"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cropland_hotspots_Sentinel2_HOT_OCHA.gpkg",
+    "bytes": 471040,
+    "ext": ".gpkg"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cropland_hotspot_clusters.gpkg",
+    "bytes": 200704,
+    "ext": ".gpkg"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Cropland_Locality_Matching_AR.md",
+    "bytes": 3388,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_cropland_nearest_localities.gpkg",
+    "bytes": 204800,
+    "ext": ".gpkg"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Governorate_Comparison_AR.md",
+    "bytes": 1825,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_governorate_cropland_cluster_summary.csv",
+    "bytes": 916,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Governorate_Cropland_Priority_AR.md",
+    "bytes": 2796,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_governorate_cropland_priority_ranking.csv",
+    "bytes": 1414,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_governorate_crop_grass_severity.csv",
+    "bytes": 2621,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_governorate_landcover_hotspots.csv",
+    "bytes": 2373,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_governorate_nearest_localities_summary.csv",
+    "bytes": 688,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_governorate_rain_ndvi_hotspots.csv",
+    "bytes": 900,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_governorate_spatial_screening_summary.csv",
+    "bytes": 869,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Hasakeh_Aleppo_Detail_AR.md",
+    "bytes": 1617,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_hotspot_seasonal_timeseries.csv",
+    "bytes": 345815,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_hotspot_temporal_recurrence.csv",
+    "bytes": 18966,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Hotspot_Temporal_Recurrence_AR.md",
+    "bytes": 4621,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Integrated_Cropland_Hotspots_AR.md",
+    "bytes": 3420,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Locality_Crosscheck_OCHA_HOT_AR.md",
+    "bytes": 4074,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_locality_matches_manual_review.csv",
+    "bytes": 3306,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_national_grid_governorate_ranking.csv",
+    "bytes": 3931,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_national_grid_governorate_summary.csv",
+    "bytes": 3769,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_observed_ndvi_hotspots_summary.json",
+    "bytes": 635,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_rain_ndvi_hotspots_by_landcover.csv",
+    "bytes": 508,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_rain_ndvi_lst_governorate_linkage.csv",
+    "bytes": 5206,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Rain_NDVI_LST_Linkage_AR.md",
+    "bytes": 5033,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_2024_25_rain_ndvi_lst_linkage_metadata.json",
+    "bytes": 1112,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Spatial_Rainfall_NDVI_Screening_AR.md",
+    "bytes": 3836,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/Syria_2024_25_Wet_Season_Rainfall_Brief_AR.md",
+    "bytes": 5577,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_governorate_24season_summary.csv",
+    "bytes": 2107,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_governorate_24season_timeseries.csv",
+    "bytes": 46247,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_Governorate_Extreme_Seasons_AR.md",
+    "bytes": 4289,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_governorate_extreme_seasons_summary.csv",
+    "bytes": 1665,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_governorate_extreme_seasons_timeseries.csv",
+    "bytes": 46055,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_Governorate_Temporal_Analysis_AR.md",
+    "bytes": 1888,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/Syria_Green_Watch_Report.pdf",
+    "bytes": 6033479,
+    "ext": ".pdf"
+  },
+  {
+    "path": "outputs/reports/syria_landcover_class_summary.csv",
+    "bytes": 653,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/syria_national_grid_24season_timeseries.csv",
+    "bytes": 22906328,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_National_Grid_Temporal_Analysis_AR.md",
+    "bytes": 2322,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/Syria_Top3_Sentinel2_Comparison_AR.md",
+    "bytes": 3999,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/syria_top3_sentinel2_phase_comparison.csv",
+    "bytes": 1634,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/Syria_Top3_Sentinel2_Validation_AR.md",
+    "bytes": 4489,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_cross_dem_agreement.csv",
+    "bytes": 78256,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_cross_dem_agreement_summary.csv",
+    "bytes": 936,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_precipitation_association_copernicus.csv",
+    "bytes": 43640,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_precipitation_association_nasadem.csv",
+    "bytes": 43899,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_precipitation_association_summary.csv",
+    "bytes": 6194,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_relative_bias_partial_associations.csv",
+    "bytes": 3811,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_relative_bias_spatial_block_bootstrap.csv",
+    "bytes": 4790,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_seasonal_associations.csv",
+    "bytes": 71280,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_seasonal_association_summary.csv",
+    "bytes": 4991,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_slope_quartiles.csv",
+    "bytes": 1239,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_spatial_block_bootstrap.csv",
+    "bytes": 3731,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_syria_copernicus.csv",
+    "bytes": 39226,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_syria_nasadem.csv",
+    "bytes": 39485,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_0p5deg_cell_syria_paired.csv",
+    "bytes": 78256,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_event_period_leave_one_month_out.csv",
+    "bytes": 19104,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_event_period_leave_one_month_out_summary.csv",
+    "bytes": 3089,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_event_period_spatial_block_sensitivity.csv",
+    "bytes": 6860,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_imerg_interpolation_sensitivity.csv",
+    "bytes": 1098,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_three_product_15month_panel.csv",
+    "bytes": 544207,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_three_product_event_period_consistency.csv",
+    "bytes": 1223,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_three_product_event_period_monthly_correlations.csv",
+    "bytes": 17016,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_three_product_event_period_site.csv",
+    "bytes": 42400,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_three_product_event_period_summary.csv",
+    "bytes": 3570,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_three_product_monthly_metrics.csv",
+    "bytes": 18526,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_three_product_site_summary.csv",
+    "bytes": 12563,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_three_product_spatial_block_sensitivity.csv",
+    "bytes": 2610,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_macroregion_three_product_summary.csv",
+    "bytes": 1032,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_precipitation_region_admin1_counts.csv",
+    "bytes": 599,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_precipitation_region_associations.csv",
+    "bytes": 5971,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_precipitation_region_seasonal.csv",
+    "bytes": 9395,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_precipitation_region_site_assignments.csv",
+    "bytes": 12851,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_precipitation_region_site_summary.csv",
+    "bytes": 16804,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_precipitation_region_spatial_block_bootstrap.csv",
+    "bytes": 8961,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_precipitation_region_summary.csv",
+    "bytes": 4465,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_precipitation_location_responses.csv",
+    "bytes": 7499,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_sensitivity_all_sites.csv",
+    "bytes": 369808,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_sensitivity_associations.csv",
+    "bytes": 44582,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_sensitivity_rank_stability.csv",
+    "bytes": 3268,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_sensitivity_seasonal.csv",
+    "bytes": 82391,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_sensitivity_spatial_block_bootstrap.csv",
+    "bytes": 13033,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w025_r250_copernicus.csv",
+    "bytes": 36479,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w025_r250_nasadem.csv",
+    "bytes": 36781,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w050_r100_copernicus.csv",
+    "bytes": 38275,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w050_r100_nasadem.csv",
+    "bytes": 38425,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w050_r250_copernicus.csv",
+    "bytes": 36802,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w050_r250_nasadem.csv",
+    "bytes": 37097,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w050_r500_copernicus.csv",
+    "bytes": 36168,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w050_r500_nasadem.csv",
+    "bytes": 36495,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w075_r250_copernicus.csv",
+    "bytes": 38132,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/terrain_scale_w075_r250_nasadem.csv",
+    "bytes": 38376,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_copdem_glo30_coverage_summary.csv",
+    "bytes": 588,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_copdem_glo30_elevation.csv",
+    "bytes": 13503,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_copdem_local_overlap_check.csv",
+    "bytes": 646,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_copernicus_terrain_metrics.csv",
+    "bytes": 26062,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_dem_coverage_summary.csv",
+    "bytes": 447,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_dem_tile_coverage.csv",
+    "bytes": 2275,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_governorate_coverage.csv",
+    "bytes": 673,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_location_spacing.csv",
+    "bytes": 2231,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_nasadem_coverage_summary.csv",
+    "bytes": 549,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_nasadem_elevation.csv",
+    "bytes": 9645,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/three_product_sample_nasadem_terrain_metrics.csv",
+    "bytes": 22465,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/vegetation_rainfall_association.json",
+    "bytes": 173,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/winter_inventory_summary.csv",
+    "bytes": 1899,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/winter_inventory_summary.json",
+    "bytes": 5519,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/winter_scene_inventory.csv",
+    "bytes": 7221150,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/winter_spatial_coverage.csv",
+    "bytes": 894,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/winter_spatial_coverage.json",
+    "bytes": 3849,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/worldcover2021_metadata.json",
+    "bytes": 1382,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/al-hasakeh_2024_ndvi.tif",
+    "bytes": 895817,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/al-hasakeh_2025_ndvi.tif",
+    "bytes": 862977,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/aleppo_2024_ndvi.tif",
+    "bytes": 899109,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/aleppo_2025_ndvi.tif",
+    "bytes": 892310,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/syria_2024_25_sentinel2_scene_metrics.csv",
+    "bytes": 1735,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/Syria_2024_25_Sentinel2_Validation_AR.md",
+    "bytes": 2507,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/syria_2024_25_sentinel2_validation_atlas.png",
+    "bytes": 7063036,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/syria_2024_25_sentinel2_validation_atlas_preview.jpg",
+    "bytes": 684883,
+    "ext": ".jpg"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/deprecated_uncorrected_offset/syria_2024_25_sentinel2_validation_metadata.json",
+    "bytes": 4078,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/syria_top3_full_polygon_metadata.json",
+    "bytes": 1629,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/syria_top3_full_polygon_phase_summary.csv",
+    "bytes": 1682,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/syria_top3_full_polygon_phase_tile_pixel_deltas.csv",
+    "bytes": 9802,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/syria_top3_full_polygon_pixelwise_summary.csv",
+    "bytes": 555,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/syria_top3_full_polygon_seasonal_summary.csv",
+    "bytes": 468,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/syria_top3_full_polygon_selected_scenes.csv",
+    "bytes": 17928,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_previous_spotcheck_corrected_metrics.csv",
+    "bytes": 849,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_cross_sensor_summary.csv",
+    "bytes": 2004,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_hotspot_sites_interactive.html",
+    "bytes": 105697,
+    "ext": ".html"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_hotspot_sites_map.png",
+    "bytes": 92639,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_phase_comparison.png",
+    "bytes": 453856,
+    "ext": ".png"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_phase_comparison_preview.jpg",
+    "bytes": 415206,
+    "ext": ".jpg"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_phase_scene_metrics.csv",
+    "bytes": 17978,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_seasonal_comparison.csv",
+    "bytes": 1728,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_seasonal_metrics.csv",
+    "bytes": 3528,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/Syria_Top10_Sentinel2_Seasonal_Validation_AR.md",
+    "bytes": 5520,
+    "ext": ".md"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_validation_metadata.json",
+    "bytes": 29461,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Autumn_37SEA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 4586833,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Autumn_37SFA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 8983421,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Autumn_37SFB_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 4097201,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Autumn_37SGA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 12956705,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Autumn_37SGB_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 7584367,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Autumn_38SKF_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 6617285,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Autumn_38SKG_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 6035837,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_seasonal_median_NDVI_delta_37SEA.tif",
+    "bytes": 5085254,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_seasonal_median_NDVI_delta_37SFA.tif",
+    "bytes": 8789642,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_seasonal_median_NDVI_delta_37SFB.tif",
+    "bytes": 4203610,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_seasonal_median_NDVI_delta_37SGA.tif",
+    "bytes": 12441788,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_seasonal_median_NDVI_delta_37SGB.tif",
+    "bytes": 7303898,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_seasonal_median_NDVI_delta_38SKF.tif",
+    "bytes": 6278502,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_seasonal_median_NDVI_delta_38SKG.tif",
+    "bytes": 5798778,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Spring_37SEA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 5013987,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Spring_37SFA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 8603413,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Spring_37SFB_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 4056215,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Spring_37SGA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 12259825,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Spring_37SGB_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 7203711,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Spring_38SKF_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 6228089,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Spring_38SKG_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 5722819,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Winter_37SEA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 5109761,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Winter_37SFA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 8838443,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Winter_37SFB_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 4104589,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Winter_37SGA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 12410403,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Winter_37SGB_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 7218585,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Winter_38SKF_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 6231303,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Al-Hasakeh_C017/Al-Hasakeh_C017_Winter_38SKG_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 5727455,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Autumn_37SBA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 1999763,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Autumn_37SBV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 225807,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Autumn_37SCA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 17326479,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Autumn_37SCV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 6227913,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Autumn_37SDA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 2183943,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Autumn_37SDV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 203753,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_seasonal_median_NDVI_delta_37SBA.tif",
+    "bytes": 2008628,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_seasonal_median_NDVI_delta_37SBV.tif",
+    "bytes": 226382,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_seasonal_median_NDVI_delta_37SCA.tif",
+    "bytes": 18014718,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_seasonal_median_NDVI_delta_37SCV.tif",
+    "bytes": 6225836,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_seasonal_median_NDVI_delta_37SDA.tif",
+    "bytes": 2253252,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_seasonal_median_NDVI_delta_37SDV.tif",
+    "bytes": 222434,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Spring_37SBA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 1950507,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Spring_37SBV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 211347,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Spring_37SCA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 13958253,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Spring_37SCV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 5904375,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Spring_37SDA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 2083549,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Spring_37SDV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 213305,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Winter_37SBA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 2009123,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Winter_37SBV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 223193,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Winter_37SCA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 14423327,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Winter_37SCV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 5594375,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Winter_37SDA_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 2259563,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Aleppo_C002/Aleppo_C002_Winter_37SDV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 224047,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Autumn_36SYE_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 2058045,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Autumn_37SBU_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 316347,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Autumn_37SBV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 5047433,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Autumn_37SCU_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 2053303,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Autumn_37SCV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 1652759,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_seasonal_median_NDVI_delta_36SYE.tif",
+    "bytes": 2057416,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_seasonal_median_NDVI_delta_37SBU.tif",
+    "bytes": 320174,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_seasonal_median_NDVI_delta_37SBV.tif",
+    "bytes": 5104142,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_seasonal_median_NDVI_delta_37SCU.tif",
+    "bytes": 2068864,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_seasonal_median_NDVI_delta_37SCV.tif",
+    "bytes": 1672896,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Spring_36SYE_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 2012747,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Spring_37SBU_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 300259,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Spring_37SBV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 4988737,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Spring_37SCU_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 1966037,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Spring_37SCV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 1589763,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Winter_36SYE_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 2040569,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Winter_37SBU_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 320137,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Winter_37SBV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 5085911,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Winter_37SCU_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 2066119,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/sentinel2_validation_2024_25/full_polygon_top3/Hama_C003/Hama_C003_Winter_37SCV_NDVI_delta_2024_25_minus_2023_24.tif",
+    "bytes": 1597823,
+    "ext": ".tif"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/analysis_metadata.json",
+    "bytes": 1085,
+    "ext": ".json"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv",
+    "bytes": 4224,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv",
+    "bytes": 3001,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_event_profile_medians.csv",
+    "bytes": 946,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_rainfall_event_ndvi_panel.csv",
+    "bytes": 170466,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_season_event_metrics.csv",
+    "bytes": 603069,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_spatial_event_trend_concentration.csv",
+    "bytes": 39027,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_specific_event_ndvi_correlations.csv",
+    "bytes": 6692,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_temporal_event_trajectories.csv",
+    "bytes": 41294,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_temporal_event_trends.csv",
+    "bytes": 22553,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_trend_slope_correlations.csv",
+    "bytes": 835,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/governorate_trend_slope_matrix.csv",
+    "bytes": 1596,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/landcover_stratified_event_ndvi_associations.csv",
+    "bytes": 16481,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/landcover_stratified_event_ndvi_bootstrap.csv",
+    "bytes": 3840,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/landcover_stratified_event_ndvi_panel.csv",
+    "bytes": 349631,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories.csv",
+    "bytes": 7265,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories_summary.csv",
+    "bytes": 895,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv",
+    "bytes": 44714,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_sensitivity.csv",
+    "bytes": 11988,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/macroregion_spatial_event_trend_concentration.csv",
+    "bytes": 11467,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/national_season_event_metrics.csv",
+    "bytes": 42920,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/rainfall_event_ndvi_associations.csv",
+    "bytes": 5411,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/rainfall_event_ndvi_governorate_bootstrap.csv",
+    "bytes": 742,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_robustness.csv",
+    "bytes": 120981,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_summary.csv",
+    "bytes": 4189,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_trajectories.csv",
+    "bytes": 213152,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out.csv",
+    "bytes": 1232137,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out_summary.csv",
+    "bytes": 71117,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trajectories.csv",
+    "bytes": 47106,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trends.csv",
+    "bytes": 26889,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_governorate_summary.csv",
+    "bytes": 1557,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv",
+    "bytes": 724343,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv",
+    "bytes": 1113,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_block_bootstrap.csv",
+    "bytes": 444452,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_block_bootstrap_summary.csv",
+    "bytes": 917,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv",
+    "bytes": 1361087,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out_summary.csv",
+    "bytes": 464,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv",
+    "bytes": 17650,
+    "ext": ".csv"
+  },
+  {
+    "path": "outputs/reports/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_metadata.json",
+    "bytes": 7087,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/chirps_imerg_full_syria_regional_cell_ratio_map.png",
+    "bytes": 932560,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/chirps_imerg_full_syria_regional_episode_ratios.png",
+    "bytes": 195955,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/cropland_hotspots_2024_25.geojson",
+    "bytes": 464859,
+    "ext": ".geojson"
+  },
+  {
+    "path": "web/assets/drought_joint_events.csv",
+    "bytes": 3228,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/drought_watch.json",
+    "bytes": 1402374,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/governorate_spatial_trend_summary.csv",
+    "bytes": 1971,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/governorate_trends.csv",
+    "bytes": 2784,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/governorate_trend_robustness.csv",
+    "bytes": 3634,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/governorate_winter_metrics.csv",
+    "bytes": 65764,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/governorate_winter_metrics.json",
+    "bytes": 197915,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/landcover_stratified_ndvi_summary.csv",
+    "bytes": 22372,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis-lst-multivariate-pattern-clusters.csv",
+    "bytes": 2187444,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis-lst-pattern-cluster-landcover-share.csv",
+    "bytes": 344,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis-lst-pattern-cluster-macroregion-share.csv",
+    "bytes": 190,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis-lst-pattern-cluster-profiles.csv",
+    "bytes": 1777,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis-lst-pattern-cluster-selection.csv",
+    "bytes": 204,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis-lst-pattern-cluster-spatial-components.csv",
+    "bytes": 188,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/monthly_events.json",
+    "bytes": 77981,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/national_winter_metrics.csv",
+    "bytes": 3968,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/ndvi_trend_by_worldcover_class.png",
+    "bytes": 53069,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/syria_2007_08_vs_2024_25_grid.geojson",
+    "bytes": 1801891,
+    "ext": ".geojson"
+  },
+  {
+    "path": "web/assets/syria_2024_25_governorate_grid_anomalies.geojson",
+    "bytes": 1277354,
+    "ext": ".geojson"
+  },
+  {
+    "path": "web/assets/syria_chirps_anomaly_2024_2025.png",
+    "bytes": 220075,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/syria_cropland_hotspots_24_seasons_rain_ndvi.gif",
+    "bytes": 1248767,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/syria_governorate_ndvi_rainfall_2024_2025.png",
+    "bytes": 429119,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/syria_governorate_ndvi_trends.png",
+    "bytes": 104787,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/syria_governorate_temporal_latest.geojson",
+    "bytes": 1273534,
+    "ext": ".geojson"
+  },
+  {
+    "path": "web/assets/syria_governorate_temporal_series.json",
+    "bytes": 84012,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/syria_green_pulse_2001_2025.gif",
+    "bytes": 7891877,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/syria_green_watch_atlas.png",
+    "bytes": 5051219,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/Syria_Green_Watch_Report.pdf",
+    "bytes": 6033479,
+    "ext": ".pdf"
+  },
+  {
+    "path": "web/assets/syria_landcover_class_summary.csv",
+    "bytes": 653,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/syria_national_grid_2024_25_rain_ndvi.png",
+    "bytes": 171362,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/syria_national_grid_24seasons_rain_ndvi.gif",
+    "bytes": 1608960,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/syria_pixelwise_ndvi_late5_vs_early5.png",
+    "bytes": 672194,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/syria_pixelwise_ndvi_trend_per_decade.png",
+    "bytes": 673623,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/syria_worldcover2021_landcover_modis_grid.png",
+    "bytes": 386859,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_0p5deg_cell_relative_bias_vs_slope.png",
+    "bytes": 263787,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_0p5deg_cell_slope_p90_vs_precip_ratio.png",
+    "bytes": 244386,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_0p5deg_cell_slope_seasonal_association.png",
+    "bytes": 246097,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_0p5deg_cell_slope_vs_precip_ratio.png",
+    "bytes": 242536,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_0p5deg_cell_tri_vs_precip_ratio.png",
+    "bytes": 251283,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_0p5deg_copernicus_ratio_of_medians_map.png",
+    "bytes": 311439,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_0p5deg_copernicus_relative_difference_pct_map.png",
+    "bytes": 317379,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_0p5deg_copernicus_slope_median_deg_map.png",
+    "bytes": 305138,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_0p5deg_nasadem_slope_median_deg_map.png",
+    "bytes": 302447,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_macroregion_event_period_stability.png",
+    "bytes": 228588,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_macroregion_three_product_comparison.png",
+    "bytes": 192109,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_precipitation_macroregions.png",
+    "bytes": 266903,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_scale_sensitivity_slope_median_deg.png",
+    "bytes": 140786,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_scale_sensitivity_slope_p90_deg.png",
+    "bytes": 138775,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/terrain_scale_sensitivity_tri_median_m.png",
+    "bytes": 139400,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/anomalies/governorate_anomaly_summary.csv",
+    "bytes": 1555,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/anomalies/governorate_monthly_anomalies.csv",
+    "bytes": 313639,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/anomalies/governorate_winter_anomalies.csv",
+    "bytes": 47962,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/anomalies/governorate_winter_anomaly_heatmap.png",
+    "bytes": 146807,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/anomalies/latest_winter_ndvi_anomaly.png",
+    "bytes": 217282,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/anomalies/latest_winter_precipitation_anomaly.png",
+    "bytes": 217829,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv",
+    "bytes": 1361087,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_governorate_heterogeneity.csv",
+    "bytes": 2314,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_heterogeneity.csv",
+    "bytes": 2466,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_heterogeneity_min30cells.csv",
+    "bytes": 1651,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_landcover_block_bootstrap.csv",
+    "bytes": 55071,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_landcover_fixed_effects.csv",
+    "bytes": 15858,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_components.csv",
+    "bytes": 777,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_moran.csv",
+    "bytes": 517,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/climate_intelligence/climate_intelligence.json",
+    "bytes": 302500,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/lst/lst_climate_vegetation_correlation_maps.png",
+    "bytes": 965591,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/lst/lst_day_anomaly_heatmap.png",
+    "bytes": 189828,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/lst/lst_governorate_spatial_atlas.png",
+    "bytes": 882568,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/lst/lst_qa_acceptance_governorates.png",
+    "bytes": 145341,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/lst/lst_strict_qa_acceptance_maps.png",
+    "bytes": 524756,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/lst/lst_theil_sen_trends_governorates.png",
+    "bytes": 113239,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/lst/lst_trend_sensitivity.png",
+    "bytes": 208438,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/lst/modis_lst_climate_association_sensitivity.csv",
+    "bytes": 12407,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/lst/modis_lst_climate_vegetation_merged.csv",
+    "bytes": 178750,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/lst/modis_lst_correlation_sensitivity.csv",
+    "bytes": 4981,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/lst/modis_lst_governorate_trends.csv",
+    "bytes": 7420,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/lst/modis_lst_governorate_winter_anomalies.csv",
+    "bytes": 245412,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/lst/modis_lst_governorate_winter_summary.csv",
+    "bytes": 166020,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/lst/modis_lst_ndvi_precip_correlations.csv",
+    "bytes": 17933,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/lst/modis_lst_trend_sensitivity.csv",
+    "bytes": 10833,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_chirps_event_ndvi/associations.csv",
+    "bytes": 5478,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_chirps_event_ndvi/governorate_bootstrap.csv",
+    "bytes": 1737,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_chirps_event_ndvi/qa_missing_season_sensitivity.csv",
+    "bytes": 936,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv",
+    "bytes": 20314,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv",
+    "bytes": 2824,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/cluster_climate_predictors.csv",
+    "bytes": 1889723,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_block_bootstrap.csv",
+    "bytes": 553434,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_fold_metrics.csv",
+    "bytes": 7586,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_manifest.json",
+    "bytes": 3669,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_oof_predictions.csv",
+    "bytes": 3556232,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_summary.csv",
+    "bytes": 3323,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_block_bootstrap.csv",
+    "bytes": 537559,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_fold_metrics.csv",
+    "bytes": 7314,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_manifest.json",
+    "bytes": 3807,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_oof_predictions.csv",
+    "bytes": 919221,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_purity_sensitivity.csv",
+    "bytes": 3267,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_summary.csv",
+    "bytes": 3435,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/imerg_native_cell_predictors_and_labels.csv",
+    "bytes": 381067,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/merra2_cluster_period_sensitivity.csv",
+    "bytes": 1449,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/merra2_cluster_site_mapping.csv",
+    "bytes": 6092,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/merra2_cluster_site_season_panel.csv",
+    "bytes": 275129,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/merra2_cluster_site_summary.csv",
+    "bytes": 13146,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_dominant_class_label.csv",
+    "bytes": 665,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_macroregion.csv",
+    "bytes": 449,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_raw_cluster.csv",
+    "bytes": 306,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/merra2_cluster_summary_stability_cluster.csv",
+    "bytes": 314,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/raw_vs_stability_cell_assignments.csv",
+    "bytes": 628011,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/raw_vs_stability_cluster_profiles.csv",
+    "bytes": 532,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/raw_vs_stability_conditional_agreement.csv",
+    "bytes": 2121,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/raw_vs_stability_crosswalk.csv",
+    "bytes": 42,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/raw_vs_stability_geography.csv",
+    "bytes": 6364,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/raw_vs_stability_governorate.csv",
+    "bytes": 2788,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/raw_vs_stability_macroregion.csv",
+    "bytes": 446,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/sensitivity.csv",
+    "bytes": 1523,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/sensitivity_landcover.csv",
+    "bytes": 4781,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_cluster_associations.csv",
+    "bytes": 1318,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_cluster_matched_cells.csv",
+    "bytes": 132196,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_cluster_profiles.csv",
+    "bytes": 729,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_cell_assignments.csv",
+    "bytes": 1082492,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_cluster_profiles.csv",
+    "bytes": 585,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_manifest.json",
+    "bytes": 4628,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_native_overlap_validation.csv",
+    "bytes": 340,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_partial_associations.csv",
+    "bytes": 505,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap.csv",
+    "bytes": 1316,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap_replicates.csv",
+    "bytes": 366281,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_block_bootstrap.csv",
+    "bytes": 144877,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_fold_metrics.csv",
+    "bytes": 4604,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_manifest.json",
+    "bytes": 1365,
+    "ext": ".json"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_oof_predictions.csv",
+    "bytes": 2476328,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_summary.csv",
+    "bytes": 1350,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_multivariate_patterns/terrain_national_strata_profiles.csv",
+    "bytes": 2350,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_spatial/cellwise_associations.csv",
+    "bytes": 7967286,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_spatial/macroregion_landcover_block_bootstrap.csv",
+    "bytes": 12578,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/modis_lst_spatial/relationship_summary.csv",
+    "bytes": 647,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/monthly_analysis/governorate_winter_ndvi_timeseries.png",
+    "bytes": 308306,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/monthly_analysis/map_mean_winter_ndvi.png",
+    "bytes": 225907,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/monthly_analysis/map_mean_winter_precipitation.png",
+    "bytes": 222217,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/monthly_analysis/monthly_governorate_lag_correlations.csv",
+    "bytes": 5433,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/monthly_analysis/monthly_governorate_lag_summary.csv",
+    "bytes": 1073,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/monthly_analysis/monthly_governorate_metrics.csv",
+    "bytes": 258370,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/monthly_analysis/monthly_governorate_winter_seasons.csv",
+    "bytes": 22060,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/monthly_analysis/monthly_governorate_winter_summary.csv",
+    "bytes": 1545,
+    "ext": ".csv"
+  },
+  {
+    "path": "web/assets/monthly_analysis/rainfall_ndvi_lag_heatmap.png",
+    "bytes": 160878,
+    "ext": ".png"
+  },
+  {
+    "path": "web/assets/social_linkedin/linkedin_modis_day_lst_23winters_map_only.gif",
+    "bytes": 2315934,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/social_linkedin/linkedin_modis_day_night_difference_23winters_map_only.gif",
+    "bytes": 2264857,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/social_linkedin/linkedin_modis_day_night_side_by_side_23winters.gif",
+    "bytes": 9275130,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/social_linkedin/linkedin_modis_day_night_white_timeline_23winters.gif",
+    "bytes": 7692855,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/social_linkedin/linkedin_modis_night_lst_23winters_map_only.gif",
+    "bytes": 2262336,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/social_linkedin/linkedin_option_A_day_night_lst.gif",
+    "bytes": 721034,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/social_linkedin/linkedin_option_B_satellite_data_pitfalls.gif",
+    "bytes": 561661,
+    "ext": ".gif"
+  },
+  {
+    "path": "web/assets/social_linkedin/linkedin_syria_ndvi_map_only_2001_2025.gif",
+    "bytes": 5441835,
+    "ext": ".gif"
+  }
+]

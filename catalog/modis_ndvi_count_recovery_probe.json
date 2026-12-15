@@ -1,0 +1,16 @@
+{
+  "verified_utc": "2026-12-14T16:02:00Z",
+  "season": "2001-2002",
+  "tile": "h20v5",
+  "selected_scenes": 13,
+  "processed_scenes": 13,
+  "valid_pixel_count": 335743,
+  "median_valid_observations": 11.0,
+  "probe_size_bytes": 50040,
+  "historical_size_bytes": 50040,
+  "probe_sha256": "0642edfce0c21f0bc83691c942cd47513cc075a271defe659cb35a5779c60022",
+  "historical_sha256": "0642edfce0c21f0bc83691c942cd47513cc075a271defe659cb35a5779c60022",
+  "exact_match": true,
+  "destination_written": false,
+  "ndvi_files_modified": false
+}

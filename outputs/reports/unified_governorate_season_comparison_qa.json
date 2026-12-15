@@ -1,0 +1,24 @@
+{
+  "test": "same-governorate season comparison",
+  "date": "2026-12-14",
+  "governorate": "Aleppo",
+  "selected_season_initial": "2024-2025",
+  "default_comparison_season": "2023-2024",
+  "comparison_season_changed_to": "2021-2022",
+  "selected_season_changed_to": "2023-2024",
+  "metrics": [
+    "CHIRPS rainfall mm",
+    "NDVI",
+    "seasonal rainfall z-score",
+    "seasonal NDVI z-score",
+    "daytime LST C",
+    "nighttime LST C"
+  ],
+  "difference": "comparison season minus selected season",
+  "arabic_label": true,
+  "arabic_table_headers": true,
+  "missing_anomalies": "Shown unavailable when qualification rules are not met",
+  "page_errors": 0,
+  "console_errors": 0,
+  "source_data_modified": false
+}

@@ -1,0 +1,28 @@
+macroregion,relationship,governorates,median_raw_spearman,median_partial_rank_precip_year,positive_raw_governorates,negative_raw_governorates,median_raw_loso_same_sign_pct,median_adjusted_loso_same_sign_pct
+North/northeast,Day?night LST difference ? NDVI,4,-0.75741107,-0.62528272,0,4,100.00000000,100.00000000
+North/northeast,Daytime LST ? NDVI,4,-0.39920949,-0.36768398,0,4,100.00000000,100.00000000
+North/northeast,Nighttime LST ? NDVI,4,0.43231225,0.36015322,4,0,100.00000000,100.00000000
+North/northeast,Wet-day frequency ? daytime LST,4,-0.25296443,-0.13953310,0,4,100.00000000,100.00000000
+North/northeast,Longest dry spell ? daytime LST,4,0.13142292,-0.16398792,3,1,93.47826087,100.00000000
+North/northeast,Event count ? daytime LST,4,-0.24703557,-0.03815757,0,4,100.00000000,76.08695652
+North/northeast,Day?night LST difference ? NDVI (NDVI ?5 months),4,-0.75741107,-0.62528272,0,4,,
+North/northeast,Daytime LST ? NDVI (NDVI ?5 months),4,-0.39920949,-0.36768398,0,4,,
+North/northeast,Nighttime LST ? NDVI (NDVI ?5 months),4,0.43231225,0.36015322,4,0,,
+South/Damascus,Day?night LST difference ? NDVI,5,-0.64525692,-0.50583925,0,5,100.00000000,100.00000000
+South/Damascus,Daytime LST ? NDVI,5,-0.25098814,-0.16712459,0,5,100.00000000,95.65217391
+South/Damascus,Nighttime LST ? NDVI,5,0.37450593,0.13385552,5,0,100.00000000,100.00000000
+South/Damascus,Wet-day frequency ? daytime LST,5,-0.18379447,-0.18887280,1,4,100.00000000,100.00000000
+South/Damascus,Longest dry spell ? daytime LST,5,0.21442688,0.25308423,4,1,100.00000000,100.00000000
+South/Damascus,Event count ? daytime LST,5,-0.27272727,-0.17222446,0,5,100.00000000,100.00000000
+South/Damascus,Day?night LST difference ? NDVI (NDVI ?5 months),5,-0.64525692,-0.50583925,0,5,,
+South/Damascus,Daytime LST ? NDVI (NDVI ?5 months),5,-0.25098814,-0.16943429,0,5,,
+South/Damascus,Nighttime LST ? NDVI (NDVI ?5 months),5,0.37450593,0.13385552,4,1,,
+West/coastal/upland,Day?night LST difference ? NDVI,5,-0.68181818,-0.57093678,0,5,100.00000000,100.00000000
+West/coastal/upland,Daytime LST ? NDVI,5,-0.12055336,-0.28741469,1,4,100.00000000,100.00000000
+West/coastal/upland,Nighttime LST ? NDVI,5,0.50098814,0.35946723,5,0,100.00000000,100.00000000
+West/coastal/upland,Wet-day frequency ? daytime LST,5,-0.30632411,-0.25923392,1,4,100.00000000,100.00000000
+West/coastal/upland,Longest dry spell ? daytime LST,5,0.26284585,0.02632169,4,1,100.00000000,100.00000000
+West/coastal/upland,Event count ? daytime LST,5,-0.21245059,-0.09176659,0,5,100.00000000,95.65217391
+West/coastal/upland,Day?night LST difference ? NDVI (NDVI ?5 months),5,-0.68379447,-0.57093678,0,5,,
+West/coastal/upland,Daytime LST ? NDVI (NDVI ?5 months),5,-0.12055336,-0.28741469,1,4,,
+West/coastal/upland,Nighttime LST ? NDVI (NDVI ?5 months),5,0.50098814,0.35946723,5,0,,

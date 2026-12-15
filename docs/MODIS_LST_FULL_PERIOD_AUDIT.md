@@ -70,9 +70,13 @@ OLS slopes are also provided in the trend output; method agreement/disagreement 
 - `outputs/reports/modis_lst_analysis_manifest.json`
 - `outputs/reports/modis_lst_trend_sensitivity.csv`
 - `outputs/reports/modis_lst_correlation_sensitivity.csv`
-- `outputs/figures/modis_lst/lst_trend_sensitivity.png`
-- `outputs/figures/modis_lst/lst_governorate_spatial_atlas.png`
-- `outputs/figures/modis_lst/lst_strict_qa_acceptance_maps.png`
+- `web/assets/lst/lst_trend_sensitivity.png` (web delivery copy; source builder not yet mapped)
+- `web/assets/lst/lst_governorate_spatial_atlas.png` (web delivery copy; source builder not yet mapped)
+- `web/assets/lst/lst_strict_qa_acceptance_maps.png` (web delivery copy; source builder not yet mapped)
+- `web/assets/lst/lst_theil_sen_trends_governorates.png` (web delivery copy; source builder not yet mapped)
+- `web/assets/lst/lst_climate_vegetation_correlation_maps.png` (web delivery copy; source builder not yet mapped)
+
+The expected `outputs/figures/modis_lst/` directory currently contains only its README; the three figures above are present under `web/assets/lst/` and are not yet linked to their original builder script.
 - `docs/MODIS_LST_SPATIAL_ATLAS.md`
 - `outputs/reports/modis_lst_climate_association_sensitivity.csv`
 - `outputs/figures/modis_lst/lst_climate_vegetation_correlation_maps.png`

@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "name": "national_governorate_comparison",
+      "chart_series": [
+        {
+          "name": "Seasonal rainfall z-score",
+          "n": 14,
+          "labels": [
+            "Damascus",
+            "Rural Damascus",
+            "Dar'a",
+            "Deir-ez-Zor",
+            "Quneitra",
+            "Homs",
+            "Al-Hasakeh",
+            "Lattakia",
+            "Hama",
+            "Tartous",
+            "Ar-Raqqa",
+            "As-Sweida",
+            "Idleb",
+            "Aleppo"
+          ]
+        },
+        {
+          "name": "Seasonal NDVI z-score",
+          "n": 14,
+          "labels": [
+            "Damascus",
+            "Rural Damascus",
+            "Dar'a",
+            "Deir-ez-Zor",
+            "Quneitra",
+            "Homs",
+            "Al-Hasakeh",
+            "Lattakia",
+            "Hama",
+            "Tartous",
+            "Ar-Raqqa",
+            "As-Sweida",
+            "Idleb",
+            "Aleppo"
+          ]
+        }
+      ],
+      "ranked_governorate_rows": 13,
+      "map_layers": 33
+    },
+    {
+      "name": "arabic_comparison_title",
+      "title": "\u0645\u0642\u0627\u0631\u0646\u0629 \u0627\u0644\u0645\u062d\u0627\u0641\u0638\u0627\u062a \u2014 \u0627\u0644\u0634\u0630\u0648\u0630 \u0627\u0644\u0645\u0648\u0633\u0645\u064a"
+    },
+    {
+      "name": "governorate_profile_restored",
+      "series": [
+        {
+          "name": "Seasonal rainfall z-score",
+          "n": 24
+        },
+        {
+          "name": "Seasonal NDVI z-score",
+          "n": 24
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

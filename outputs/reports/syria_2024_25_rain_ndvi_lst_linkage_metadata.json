@@ -1,0 +1,23 @@
+{
+  "period": "wet season 2024-2025 (Oct 2024-Apr 2025)",
+  "rainfall_baseline": "median 2001-02 through 2023-24 (CHIRPS v3 RNL daily-derived seasonal totals)",
+  "lst_baseline": "governorate median of complete MOD11A2 strict-QA seasons before 2024-25; incomplete winters excluded",
+  "ndvi_baseline": "governorate and land-cover-class median of seasons before 2024-25; class-season rows with >=100 valid pixels only",
+  "ndvi_classes": [
+    "Cropland",
+    "Grassland"
+  ],
+  "governorates": 14,
+  "lst_previous_complete_n_range": [
+    22,
+    22
+  ],
+  "limitations": [
+    "Governorate averages conceal within-governorate differences",
+    "LST is land-surface skin temperature, not 2-m air temperature",
+    "MODIS clear-sky and strict-QA sampling can vary by date and governorate",
+    "NDVI values are land-cover stratified seasonal summaries; not a direct crop-yield measure",
+    "CHIRPS daily timing is disaggregated from pentadal totals using ERA5; seasonal totals are the more defensible rainfall signal",
+    "Associations are descriptive and do not establish causality"
+  ]
+}

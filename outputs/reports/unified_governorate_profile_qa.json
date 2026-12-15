@@ -1,0 +1,30 @@
+{
+  "test": "unified governorate profile table",
+  "date": "2026-12-14",
+  "national_rows": 14,
+  "selected_governorate_rows": 1,
+  "selected_governorate": "Damascus",
+  "season": "2023-2024",
+  "damascus_values": {
+    "chirps_mm": 268.9,
+    "ndvi_mean": 0.203,
+    "rainfall_seasonal_zscore": 1.38,
+    "ndvi_seasonal_zscore": 1.97,
+    "day_lst_strict_c": 21.6,
+    "night_lst_strict_c": 10.4,
+    "day_strict_qa_pct": 6.3,
+    "night_strict_qa_pct": 4.2
+  },
+  "includes": [
+    "paired valid months",
+    "CHIRPS valid-cell share",
+    "MODIS valid-pixel share",
+    "per-governorate seasonal z-scores",
+    "day/night strict-QA LST",
+    "day/night strict-QA share"
+  ],
+  "arabic_headers": true,
+  "page_errors": 0,
+  "console_errors": 0,
+  "no_source_data_modified": true
+}

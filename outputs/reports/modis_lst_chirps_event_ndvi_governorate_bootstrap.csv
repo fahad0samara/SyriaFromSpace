@@ -1,0 +1,8 @@
+predictor,predictor_label,outcome,outcome_label,n_governorate_seasons,point_rank_correlation,cluster_bootstrap_ci_low,cluster_bootstrap_ci_high,precip_adjusted_rank_correlation,precip_adjusted_cluster_ci_low,precip_adjusted_cluster_ci_high,clusters,bootstrap_replicates,seed,resampling_unit
+day_lst_strict_mean_c,Daytime LST (°C),ndvi_winter_mean,Winter mean NDVI,322,-0.36384078,-0.54357086,-0.09173683,-0.27524224,-0.43234090,-0.04995435,14,1000,20261201,governorate clusters
+night_lst_strict_mean_c,Nighttime LST (°C),ndvi_winter_mean,Winter mean NDVI,322,0.29751774,0.00582570,0.39185957,0.28985838,-0.00409670,0.39124638,14,1000,20261201,governorate clusters
+day_night_strict_difference_c,Day–night LST difference (°C),ndvi_winter_mean,Winter mean NDVI,322,-0.52594898,-0.65116524,-0.29790143,-0.44116428,-0.54601038,-0.24921819,14,1000,20261201,governorate clusters
+wet_day_frequency_pct_area_weighted_mean,Wet-day frequency (%),day_lst_strict_mean_c,Daytime LST (°C),322,-0.30605431,-0.45322689,-0.11351337,-0.13257974,-0.27277023,0.00953516,14,1000,20261201,governorate clusters
+longest_dry_spell_days_area_weighted_mean,Longest dry spell (days),day_lst_strict_mean_c,Daytime LST (°C),322,0.10473939,0.02470894,0.19834511,0.01999076,-0.05643452,0.15075357,14,1000,20261201,governorate clusters
+event_count_area_weighted_mean,Event count,day_lst_strict_mean_c,Daytime LST (°C),322,-0.24120328,-0.32817239,-0.12926157,-0.12138527,-0.23871677,-0.03375257,14,1000,20261201,governorate clusters
+mean_event_duration_days_area_weighted_mean,Mean event duration (days),day_lst_strict_mean_c,Daytime LST (°C),322,-0.11534189,-0.26353697,0.03626106,-0.00271226,-0.11036594,0.11328986,14,1000,20261201,governorate clusters

@@ -1,0 +1,19 @@
+{
+  "grid_cells": 7428,
+  "valid_ndvi_anomaly_cells": 7384,
+  "missing_ndvi_cells": 44,
+  "baseline_seasons": 23,
+  "baseline_valid_seasons_min": 0,
+  "baseline_valid_seasons_median": 23.0,
+  "current_season": "2024-2025",
+  "rainfall_deficit_threshold_pct": -20,
+  "ndvi_decline_threshold": -0.02,
+  "class_counts": {
+    "Rain deficit without NDVI decline": 4750,
+    "Rain deficit + observed NDVI decline": 2301,
+    "No material decline": 292,
+    "Insufficient NDVI coverage": 44,
+    "NDVI decline without >=20% rain deficit": 41
+  },
+  "map": "outputs\\figures\\syria_2024_25_observed_rain_ndvi_hotspots.png"
+}

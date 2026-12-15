@@ -1,0 +1,26 @@
+{
+  "test": "interactive governorate selection and comparison",
+  "date": "2026-12-14",
+  "national_governorate_rows": 14,
+  "click_row": "Aleppo",
+  "selected_code": "SY02",
+  "comparison_governorate": "Damascus",
+  "comparison_rows": 6,
+  "comparison_metrics": [
+    "CHIRPS rainfall mm",
+    "NDVI",
+    "seasonal rainfall z-score",
+    "seasonal NDVI z-score",
+    "daytime LST C",
+    "nighttime LST C"
+  ],
+  "difference": "B minus A",
+  "season_change_test": "2022-2023",
+  "missing_anomalies": "Shown as unavailable where paired valid months do not meet qualification",
+  "arabic_label": true,
+  "arabic_table_headers": true,
+  "keyboard_activation_implemented": true,
+  "page_errors": 0,
+  "console_errors": 0,
+  "source_data_modified": false
+}

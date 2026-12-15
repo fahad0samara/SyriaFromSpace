@@ -1,0 +1,209 @@
+{
+  "generated_utc": "2026-12-14T09:45:35.737500Z",
+  "raster_count": 199,
+  "groups": {
+    "fillmap": {
+      "count": 165,
+      "crs": {
+        "EPSG:4326": 165
+      },
+      "resolutions": {
+        "0.05000000074505806": 165
+      },
+      "nodata": {
+        "None": 165
+      },
+      "sample_min_range": [
+        0.0,
+        0.0
+      ],
+      "sample_max_range": [
+        0.0,
+        6.0
+      ],
+      "zero_fraction_range": [
+        0.8653645833333333,
+        1.0
+      ],
+      "date_count": 150,
+      "date_first": "2001-10",
+      "date_last": "2022-12",
+      "date_gaps": [
+        {
+          "from": "2002-04",
+          "to": "2002-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2003-04",
+          "to": "2003-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2004-04",
+          "to": "2004-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2005-04",
+          "to": "2005-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2006-04",
+          "to": "2006-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2007-04",
+          "to": "2007-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2008-04",
+          "to": "2008-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2009-04",
+          "to": "2009-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2010-04",
+          "to": "2010-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2011-04",
+          "to": "2011-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2012-04",
+          "to": "2012-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2013-04",
+          "to": "2013-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2014-04",
+          "to": "2014-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2015-04",
+          "to": "2015-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2016-04",
+          "to": "2016-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2017-04",
+          "to": "2017-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2018-04",
+          "to": "2018-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2019-04",
+          "to": "2019-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2020-04",
+          "to": "2020-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2021-04",
+          "to": "2021-10",
+          "missing_months": 5
+        },
+        {
+          "from": "2022-04",
+          "to": "2022-10",
+          "missing_months": 5
+        }
+      ]
+    },
+    "station_density": {
+      "count": 30,
+      "crs": {
+        "EPSG:4326": 30
+      },
+      "resolutions": {
+        "0.05000000074505806": 15,
+        "0.25": 15
+      },
+      "nodata": {
+        "None": 30
+      },
+      "sample_min_range": [
+        0.0,
+        0.0
+      ],
+      "sample_max_range": [
+        2.0,
+        7.0
+      ],
+      "zero_fraction_range": [
+        0.9713541666666666,
+        0.99828125
+      ],
+      "date_count": 15,
+      "date_first": "2002-10",
+      "date_last": "2019-04",
+      "date_gaps": [
+        {
+          "from": "2003-04",
+          "to": "2012-12",
+          "missing_months": 115
+        },
+        {
+          "from": "2012-12",
+          "to": "2018-10",
+          "missing_months": 69
+        }
+      ]
+    },
+    "copernicus_dem": {
+      "count": 4,
+      "crs": {
+        "EPSG:4326": 4
+      },
+      "resolutions": {
+        "0.0002777777777777778": 4
+      },
+      "nodata": {
+        "None": 4
+      },
+      "sample_min_range": [
+        -0.054693322628736496,
+        79.01387786865234
+      ],
+      "sample_max_range": [
+        1495.047607421875,
+        3046.715087890625
+      ],
+      "zero_fraction_range": [
+        0.0,
+        0.8659722222222223
+      ],
+      "date_count": 0,
+      "date_first": null,
+      "date_last": null,
+      "date_gaps": []
+    }
+  },
+  "files_with_invalid_sample": 0
+}

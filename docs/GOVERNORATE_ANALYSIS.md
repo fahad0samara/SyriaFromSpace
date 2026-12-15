@@ -73,7 +73,7 @@ A separate sensitivity analysis is provided in `docs/GOVERNORATE_ROBUSTNESS.md`.
 - `outputs/reports/governorate_analysis_summary.json`: methods and processing summary.
 - `outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png`: latest-winter governorate maps.
 - `outputs/figures/syria_governorate_ndvi_trends.png`: descriptive NDVI trend chart.
-- `data/processed/modis_codab_winter/`: COD-AB-clipped MODIS seasonal tile composites and valid-observation counts (generated; not committed).
+- `data/processed/modis_codab_winter/`: 48 COD-AB-clipped MOD13Q1 seasonal NDVI tile composites are present. The 48 companion `VALID_COUNT` rasters referenced by the processing manifest are missing from the current workspace; see `docs/MODIS_NDVI_WINTER_MIGRATION_READINESS.md`.
 - `data/processed/chirps_codab_winter/`: locally cached COD-AB-clipped seasonal CHIRPS rasters and valid-month counts (generated; not committed).
 
 ## Reproduction
@@ -93,7 +93,7 @@ The measured symmetric difference between the COD-AB ADM0 polygon and the earlie
 ## Boundary-harmonization QA note
 The first pilot reused MODIS tile composites that had been clipped to the Natural Earth national outline. That produced an artificial low MODIS valid-pixel share in Quneitra because only about 35.3% of the COD-AB Quneitra polygon overlaps the Natural Earth outline. Those pilot governorate metrics are superseded. The final workflow rebuilds all MODIS winter tile composites from the original MOD13Q1.061 NDVI and DetailedQA COG assets using COD-AB ADM0 clipping before calculating governorate statistics.
 
-The MODIS acquisition manifest is saved as `outputs/reports/modis_codab_winter_processing.json`; it records selected/processed acquisition counts and any scene-level errors for each of the 48 tile-season groups.
+The processing manifest is saved as `outputs/reports/modis_codab_winter_processing.json`; it records selected/processed acquisition counts and scene-level errors for each of the 48 tile-season groups. The exact 620 STAC items and their NDVI/DetailedQA asset references are recorded in `outputs/reports/modis_codab_winter_acquisition_manifest.csv`.
 
 
 ### MODIS quality screening details

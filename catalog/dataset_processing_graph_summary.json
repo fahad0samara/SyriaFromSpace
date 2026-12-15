@@ -1,0 +1,130 @@
+{
+  "generated_utc": "2026-12-15T10:56:27.235702+00:00",
+  "data_files_with_registry_mapping": 457,
+  "data_files_without_registry_mapping": 0,
+  "data_files": 457,
+  "data_files_with_source_url": 457,
+  "data_files_with_license_terms": 457,
+  "dataset_source_details_rows": 22,
+  "dataset_source_details_missing_url": 0,
+  "dataset_processing_graph_rows": 406,
+  "datasets_with_script_links": 20,
+  "dataset_graph": {
+    "data__external__chirps_v3_daily_rnl_syria": {
+      "scripts": 17,
+      "output_reference_candidates": 16,
+      "rows": 36
+    },
+    "data__external__hdx_cod_ab_syr": {
+      "scripts": 57,
+      "output_reference_candidates": 61,
+      "rows": 124
+    },
+    "data__external__copernicus_dem_glo30_extremes": {
+      "scripts": 4,
+      "output_reference_candidates": 8,
+      "rows": 9
+    },
+    "data__processed__chirps_codab_monthly": {
+      "scripts": 15,
+      "output_reference_candidates": 19,
+      "rows": 41
+    },
+    "data__external__chirps_v3_diagnostics": {
+      "scripts": 4,
+      "output_reference_candidates": 4,
+      "rows": 6
+    },
+    "data__external__gpm_imerg_final_v07b": {
+      "scripts": 9,
+      "output_reference_candidates": 11,
+      "rows": 23
+    },
+    "data__processed__modis_national": {
+      "scripts": 3,
+      "output_reference_candidates": 12,
+      "rows": 15
+    },
+    "data__processed__worldcover2021_modis_grid": {
+      "scripts": 4,
+      "output_reference_candidates": 12,
+      "rows": 20
+    },
+    "data__processed__chirps_codab_winter": {
+      "scripts": 2,
+      "output_reference_candidates": 9,
+      "rows": 10
+    },
+    "data__processed__modis_codab_winter": {
+      "scripts": 8,
+      "output_reference_candidates": 17,
+      "rows": 34
+    },
+    "data__processed__spatial_ndvi_trends": {
+      "scripts": 3,
+      "output_reference_candidates": 10,
+      "rows": 16
+    },
+    "data__processed__modis_codab_monthly": {
+      "scripts": 2,
+      "output_reference_candidates": 5,
+      "rows": 6
+    },
+    "data__processed__modis_winter": {
+      "scripts": 2,
+      "output_reference_candidates": 8,
+      "rows": 9
+    },
+    "data__processed__chirps_winter": {
+      "scripts": 3,
+      "output_reference_candidates": 6,
+      "rows": 8
+    },
+    "syria_boundary_geojson": {
+      "scripts": 10,
+      "output_reference_candidates": 17,
+      "rows": 25
+    },
+    "data__external__hotosm_syria_populated_places_2026": {
+      "scripts": 3,
+      "output_reference_candidates": 5,
+      "rows": 7
+    },
+    "data__external__hdx_syria_populated_places": {
+      "scripts": 3,
+      "output_reference_candidates": 4,
+      "rows": 6
+    },
+    "data__external__nasa_power_merra2_monthly_syria": {
+      "scripts": 2,
+      "output_reference_candidates": 3,
+      "rows": 5
+    },
+    "data__raw__modis_lst_laads": {
+      "scripts": 2,
+      "output_reference_candidates": 3,
+      "rows": 4
+    },
+    "sentinel2_l2a_mpc": {
+      "scripts": 2,
+      "output_reference_candidates": 2,
+      "rows": 2
+    }
+  },
+  "datasets_without_script_links": [
+    "data__external__chirps_v3_daily_rnl_syria_pilot",
+    "data__raw__modis_lst_laads_test"
+  ],
+  "datasets_with_empty_source_folders": [
+    "data__processed__chirps_codab_monthly",
+    "data__processed__chirps_codab_winter",
+    "data__processed__chirps_winter",
+    "data__processed__modis_codab_monthly",
+    "data__processed__modis_national",
+    "data__processed__modis_winter",
+    "data__processed__spatial_ndvi_trends",
+    "data__raw__modis_lst_laads",
+    "data__raw__modis_lst_laads_test"
+  ],
+  "empty_source_folder_count": 9
+}

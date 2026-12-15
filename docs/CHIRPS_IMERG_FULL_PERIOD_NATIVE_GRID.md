@@ -121,3 +121,8 @@ This is a full available wet-season extension of the earlier 15-month selected-e
 - The 300,384-row cell-month panel and 42,912-row cell-season panel are generated locally as compressed CSV intermediates and intentionally excluded from Git by the repository's `outputs/reports` ignore rule; rerun the analysis script to regenerate them from the 168 source HDF5 files in the download manifest.
 - `outputs/reports/chirps_imerg_full_period_native_0p1deg_summary.json` - machine-readable summary.
 - `web/chirps-imerg-full-period-native-grid.png` - full-period diagnostic figure.
+
+
+## Current local source availability (audit 2026-12-15)
+
+The historical 168-month results and their inventory hashes are retained. A fresh filesystem audit on 2026-12-15 found only 15 of the 168 IMERG HDF5 files listed in the full-period manifest; 153 files (about 2.84 GiB) are absent. The canonical `data/processed/chirps_codab_monthly/` folder currently contains no monthly GeoTIFF inputs. Therefore the 168-month products below are preserved historical derived outputs, not a full-period rerun reproduced from the source files currently present. Do not rerun this pipeline against production outputs until all source months are restored in an isolated workspace and outputs are compared. The separate 15-month native-grid reproduction does not validate the full-period series. See `outputs/work/imerg_recovery_20261215/FULL_PERIOD_SOURCE_DEPENDENCY_AUDIT_AR.md`.

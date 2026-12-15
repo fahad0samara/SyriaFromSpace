@@ -1,0 +1,30 @@
+{
+  "test": "national governorate seasonal trend ranking and map",
+  "date": "2026-12-14",
+  "governorates": 14,
+  "metrics": 6,
+  "tested_metrics": [
+    "rain",
+    "ndvi"
+  ],
+  "national_rain_slope_range": "all 14 governorates negative in displayed ranking; −5.8 to −0.5 mm/year",
+  "ranking_sort": "ascending slope (most negative to most positive)",
+  "metric_switch_rows": 14,
+  "row_navigation_test": "SY09 selected; governorate profile showed six trend metrics",
+  "trend_map_legend": "Annual trend · Rainfall (mm)",
+  "popup_test": {
+    "governorate": "Al-Hasakeh",
+    "valid_seasons": 24,
+    "slope_mm_per_year": -1.4,
+    "r_squared": 0.01,
+    "first_value_mm": 301.4,
+    "last_value_mm": 150.6
+  },
+  "csv": "outputs/reports/syria_national_governorate_trends_ndvi_2001-2025.csv",
+  "csv_data_rows": 14,
+  "arabic_ui": true,
+  "page_errors": 0,
+  "console_errors": 0,
+  "source_data_modified": false,
+  "interpretation": "governorate-summary OLS; not pixel-level, significance, or causal attribution"
+}

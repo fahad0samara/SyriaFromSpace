@@ -53,3 +53,20 @@ national_database/**/__pycache__/
 national_database/**/*.bak
 national_database/**/*.part
 national_database/api/inline_check.js
+# Local-only external source downloads: keep provenance/manifest notes, not bulk source files.
+data/external/**/*
+!data/external/**/README.md
+!data/external/**/manifest*.csv
+!data/external/**/manifest*.json
+!data/external/**/LICENSE*
+
+# Local work products, partial downloads and backup copies
+outputs/work/
+*.part
+*.incomplete
+*.tmp
+*.bak
+.pytest_cache/
+.cache/
+__pycache__/
+node_modules/

@@ -1,0 +1,24 @@
+{
+  "joined_rows": 336,
+  "governorates": 14,
+  "seasons": 24,
+  "complete_modis_rows": 322,
+  "complete_seasons": 23,
+  "incomplete_rows": 14,
+  "incomplete_seasons": [
+    "2022-23"
+  ],
+  "day_lst_valid_dates_min_complete": 18,
+  "night_lst_valid_dates_min_complete": 21,
+  "ndvi_valid_months_min": 2,
+  "event_definition": "t1_consecutive, threshold 1 mm/day",
+  "lst_product": "MOD11A2.061 8-day 1 km; strict QA only in primary analysis",
+  "limitations": [
+    "LST is land-surface skin temperature, not 2-m air temperature",
+    "one missing MODIS composite date makes one winter incomplete for all governorates",
+    "governorate aggregation masks within-governorate spatial heterogeneity",
+    "24 winters and temporal dependence limit inference",
+    "CHIRPS v3 RNL daily timing is disaggregated from pentadal totals using ERA5 daily precipitation",
+    "no causal inference"
+  ]
+}

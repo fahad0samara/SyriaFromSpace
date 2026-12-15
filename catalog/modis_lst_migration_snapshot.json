@@ -1,0 +1,94 @@
+{
+  "generated_utc": "2026-12-14T16:03:19.624960+00:00",
+  "source_product": "Terra MODIS MOD11A2.061",
+  "source_doi": "10.5067/MODIS/MOD11A2.061",
+  "source_archive": "NASA LAADS DAAC Collection 6.1",
+  "raw_granule_counts": {
+    "data/raw/modis_lst_laads": 0,
+    "data/raw/modis_lst_laads_test": 0
+  },
+  "archive_inventory": {
+    "rows": 1296,
+    "status_counts": {
+      "FOUND": 1294,
+      "MISSING": 2
+    },
+    "found_granules": 1294,
+    "missing_records": 2,
+    "unique_dates": 648,
+    "unique_winter_seasons": 24,
+    "missing_dates": [
+      "2022-10-16"
+    ]
+  },
+  "processed_metrics": {
+    "rows": 9072,
+    "status_counts": {
+      "COMPLETE": 9058,
+      "MISSING_BOTH_TILES": 14
+    },
+    "dates": 648,
+    "seasons": 24,
+    "governorates": 14,
+    "seasonal_rows": 336,
+    "trend_rows": 84
+  },
+  "deliverables": {
+    "report_files": 43,
+    "report_bytes": 9876555,
+    "figures_in_outputs_figures": 0,
+    "figures_in_web_assets_lst": 15,
+    "multivariate_web_assets": 46,
+    "manifested_files": 104,
+    "figure_state": {
+      "lst_trend_sensitivity.png": {
+        "in_outputs_figures": false,
+        "in_web_assets": true
+      },
+      "lst_governorate_spatial_atlas.png": {
+        "in_outputs_figures": false,
+        "in_web_assets": true
+      },
+      "lst_strict_qa_acceptance_maps.png": {
+        "in_outputs_figures": false,
+        "in_web_assets": true
+      },
+      "lst_theil_sen_trends_governorates.png": {
+        "in_outputs_figures": false,
+        "in_web_assets": true
+      },
+      "lst_climate_vegetation_correlation_maps.png": {
+        "in_outputs_figures": false,
+        "in_web_assets": true
+      }
+    }
+  },
+  "separate_modis_ndvi": {
+    "path": "data/processed/modis_codab_winter",
+    "tif_files": 48,
+    "bytes": 249030906,
+    "product": "MOD13Q1 NDVI; not MOD11A2 LST"
+  },
+  "checks": {
+    "raw_laads_folder_has_no_granules": true,
+    "raw_test_folder_has_no_granules": true,
+    "inventory_rows_match_expected_tile_granules": true,
+    "inventory_found_count_is_1294": true,
+    "inventory_missing_count_is_two": true,
+    "metrics_rows_match_648_dates_x_14_governorates": true,
+    "metrics_status_counts_reconcile": true,
+    "seasonal_rows_match_24_x_14": true,
+    "trend_rows_match_14_governorates_x_6_metrics": true,
+    "ndvi_tiles_remain_a_separate_derived_product": true,
+    "all_five_climate_atlas_and_web_figures_exist_in_web_delivery": true
+  },
+  "all_checks_pass": true,
+  "climate_atlas_pdf_exists": true,
+  "limitations": [
+    "Raw MOD11A2 HDF granules are not archived locally; processor streams and deletes temporary downloads.",
+    "Archive inventory documents two missing tile records on 2022-10-16; no replacement date was inserted.",
+    "Five LST figures exist under web/assets/lst but not under outputs/figures/modis_lst; catalog marks them as present without source mapping.",
+    "The climate atlas builder expects four of these figures under outputs/figures/modis_lst, so its current figure inputs are not present at the expected source path.",
+    "The 48 MOD13Q1 NDVI GeoTIFFs in data/processed/modis_codab_winter are a separate product and must not be mixed with MOD11A2 LST."
+  ]
+}

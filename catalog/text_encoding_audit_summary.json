@@ -1,0 +1,35 @@
+{
+  "generated_utc": "2026-12-14T15:43:59.330194+00:00",
+  "text_files_scanned": 658,
+  "clean_utf8": 655,
+  "non_utf8_or_anomalous": 3,
+  "issues": [
+    {
+      "path": "update_terrain_doc.py",
+      "extension": ".py",
+      "encoding_detected": "cp1252 fallback",
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "bytes": 1944,
+      "status": "legacy non-UTF-8 text"
+    },
+    {
+      "path": "docs/CHIRPS_EXTREME_PIXEL_INVESTIGATION.md",
+      "extension": ".md",
+      "encoding_detected": "cp1252 fallback",
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "bytes": 17216,
+      "status": "legacy non-UTF-8 text"
+    },
+    {
+      "path": "src/repair_dashboard_bugs.py",
+      "extension": ".py",
+      "encoding_detected": "utf-8",
+      "replacement_char_count": 7,
+      "control_char_count": 0,
+      "bytes": 4031,
+      "status": "contains replacement characters"
+    }
+  ]
+}

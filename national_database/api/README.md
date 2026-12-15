@@ -1,4 +1,4 @@
-﻿# Syria National Environmental Data API and Map UI v1.3
+# Syria National Environmental Data API and Map UI v1.3
 
 Local read-only national environmental data service and first interactive map interface.
 
@@ -17,7 +17,9 @@ Local read-only national environmental data service and first interactive map in
 - GET /api/grid.geojson?indicator=CHIRPS_PRECIP_TOTAL&month=2020-01 — monthly grid GeoJSON.`n- GET /api/grid.geojson?indicator=WORLDCOVER_CROPLAND_FRACTION&year=2021 — annual snapshot grid GeoJSON.
 - GET /api/series?indicator=CHIRPS_PRECIP_TOTAL&start=2001-01&end=2024-12 — monthly national area-weighted series.
 
-- GET /api/grid.geojson?indicator=WORLDCOVER_CROPLAND_FRACTION&year=2021 — annual snapshot grid GeoJSON.`r`n`r`n## Time-series methodology
+- GET /api/grid.geojson?indicator=WORLDCOVER_CROPLAND_FRACTION&year=2021 — annual snapshot grid GeoJSON.
+
+## Time-series methodology
 The series endpoint aggregates monthly observations over the candidate 0.25-degree grid using spatial-unit area (km²) as weights. It returns the weighted mean, valid cell count, missing cell count, record count, and unit. Only non-null numeric observations with positive area contribute to the weighted mean and denominator. Missing values are not treated as zero. The result is a descriptive grid-weighted national summary, not an independent field-validated estimate.
 
 ## Map interface
@@ -33,7 +35,9 @@ Run `start_local.ps1` in PowerShell. It starts either service only if its port i
 - Monthly series: 288 months for CHIRPS, January 2001 through December 2024.
 - Series endpoint input validation tested; invalid date string rejected.
 - UI static server: HTTP 200.
-- Inline UI JavaScript: Node.js syntax check passed.`r`n- API role `syria_api_readonly` is SELECT-only; attempted INSERT was denied.`r`n- Annual WorldCover 2021 grid query and same-unit comparison query tested.
+- Inline UI JavaScript: Node.js syntax check passed.
+- API role `syria_api_readonly` is SELECT-only; attempted INSERT was denied.
+- Annual WorldCover 2021 grid query and same-unit comparison query tested.
 
 ## Limits and safety
 - Read-only API; no write routes. Uses `syria_api_readonly` (SELECT-only on platform schema), not the database superuser.
@@ -45,12 +49,12 @@ Run `start_local.ps1` in PowerShell. It starts either service only if its port i
 
 
 ## Administrative boundary reference data
-OCHA Syria COD-AB V02 was downloaded from the current HDX resource (2026-12-08 modification), SHA-256 recorded, and imported into PostGIS schemas dmin_staging (unaltered raw layers) and dmin_ref (derived valid geometries plus provenance). Counts: ADM0=1, ADM1=14, ADM2=62, ADM3=272. Source self-intersection in Dar'a was retained in raw tables and repaired only in geom_valid using ST_MakeValid. See dmin_boundaries_staging\ocha_codab_v02\OCHA_CODAB_V02_IMPORT_QA_v1.md. These boundaries are not yet exposed through the API or map and are not yet used for administrative aggregation.
+OCHA Syria COD-AB V02 was downloaded from the current HDX resource (2026-12-08 modification), SHA-256 recorded, and imported into PostGIS schemas admin_staging (unaltered raw layers) and admin_ref (derived valid geometries plus provenance). Counts: ADM0=1, ADM1=14, ADM2=62, ADM3=272. Source self-intersection in Dar'a was retained in raw tables and repaired only in geom_valid using ST_MakeValid. See admin_boundaries_staging\ocha_codab_v02\OCHA_CODAB_V02_IMPORT_QA_v1.md. These boundaries are not yet exposed through the API or map and are not yet used for administrative aggregation.
 
 - Administrative reconciliation: the new OCHA shapefile geometries match existing candidate spatial units (14 ADM1, 62 ADM2, 272 ADM3) after documented validity repair; existing candidate status remains 
 eview_required.
 - Topology checks found no positive-area same-level overlaps and zero reported parent/child symmetric-difference area.
-- Grid/admin area-weight bridge: dmin_ref.grid_admin_area_weights (2,406 intersections). Six ADM3 units have no intersection with the current 294-cell candidate grid; administrative statistics must expose this coverage gap.
+- Grid/admin area-weight bridge: admin_ref.grid_admin_area_weights (2,406 intersections). Six ADM3 units have no intersection with the current 294-cell candidate grid; administrative statistics must expose this coverage gap.
 
 ## Administrative selection and statistics (v1.4)
 The API and map now support administrative selection using the OCHA COD-AB candidate spatial unit sets, whose codes and geometries were reconciled against the downloaded COD-AB V02 source. Existing unit-set validation status remains `review_required`.

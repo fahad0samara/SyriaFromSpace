@@ -1,0 +1,82 @@
+adm1_name,landcover_group,cells,valid_ndvi_cells,priority_hotspot_cells
+Al-Hasakeh,Bare/sparse vegetation,237,237,71
+Al-Hasakeh,Built-up,1,1,0
+Al-Hasakeh,Cropland,624,623,459
+Al-Hasakeh,Grassland,64,64,43
+Al-Hasakeh,Water,7,7,2
+Aleppo,Bare/sparse vegetation,60,60,27
+Aleppo,Built-up,23,22,14
+Aleppo,Cropland,401,400,340
+Aleppo,Grassland,282,281,219
+Aleppo,Shrubland,2,2,2
+Aleppo,Tree cover,7,7,4
+Aleppo,Water,25,7,3
+Ar-Raqqa,Bare/sparse vegetation,314,314,69
+Ar-Raqqa,Built-up,8,8,0
+Ar-Raqqa,Cropland,222,222,92
+Ar-Raqqa,Grassland,131,131,30
+Ar-Raqqa,Tree cover,2,2,0
+Ar-Raqqa,Water,22,6,2
+As-Sweida,Bare/sparse vegetation,123,122,3
+As-Sweida,Built-up,2,2,2
+As-Sweida,Cropland,73,73,36
+As-Sweida,Grassland,48,48,40
+As-Sweida,Tree cover,1,1,1
+Damascus,Built-up,3,3,0
+Damascus,Grassland,1,1,1
+Damascus,Tree cover,1,1,1
+Dar'a,Bare/sparse vegetation,6,5,0
+Dar'a,Built-up,7,7,6
+Dar'a,Cropland,109,109,54
+Dar'a,Grassland,22,22,22
+Dar'a,Tree cover,2,2,2
+Deir-ez-Zor,Bare/sparse vegetation,829,829,59
+Deir-ez-Zor,Built-up,8,8,4
+Deir-ez-Zor,Cropland,104,104,26
+Deir-ez-Zor,Grassland,53,53,7
+Deir-ez-Zor,Water,4,4,0
+Hama,Bare/sparse vegetation,63,63,2
+Hama,Built-up,7,7,3
+Hama,Cropland,153,153,99
+Hama,Grassland,189,189,75
+Hama,Shrubland,10,10,4
+Hama,Tree cover,18,18,9
+Hama,Water,1,1,0
+Homs,Bare/sparse vegetation,1342,1342,22
+Homs,Built-up,11,11,4
+Homs,Cropland,93,93,70
+Homs,Grassland,232,232,74
+Homs,Tree cover,9,9,3
+Homs,Water,1,1,1
+Homs,Wetland,1,1,0
+Idleb,Bare/sparse vegetation,4,4,3
+Idleb,Built-up,6,6,4
+Idleb,Cropland,130,129,75
+Idleb,Grassland,59,59,38
+Idleb,Shrubland,6,6,4
+Idleb,Tree cover,9,9,4
+Idleb,Water,1,1,0
+Lattakia,Bare/sparse vegetation,1,1,1
+Lattakia,Built-up,2,2,0
+Lattakia,Cropland,2,2,0
+Lattakia,Grassland,22,22,5
+Lattakia,Shrubland,16,16,2
+Lattakia,Tree cover,51,51,10
+Quneitra,Built-up,1,1,0
+Quneitra,Cropland,32,32,29
+Quneitra,Grassland,26,26,17
+Quneitra,Shrubland,1,1,0
+Quneitra,Tree cover,3,3,0
+Quneitra,Water,2,2,1
+Rural Damascus,Bare/sparse vegetation,837,834,25
+Rural Damascus,Built-up,6,6,1
+Rural Damascus,Cropland,56,56,29
+Rural Damascus,Grassland,113,113,37
+Rural Damascus,Shrubland,2,2,1
+Rural Damascus,Tree cover,9,9,5
+Tartous,Built-up,3,3,0
+Tartous,Cropland,8,8,2
+Tartous,Grassland,9,9,0
+Tartous,Shrubland,15,15,1
+Tartous,Tree cover,37,37,0
+Tartous,Water,1,1,0

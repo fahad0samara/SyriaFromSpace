@@ -1,0 +1,11 @@
+﻿from pathlib import Path
+p=Path('tools/audit/build_precipitation_product_lineage_review.py');s=p.read_text(encoding='utf-8-sig')
+s=s.replace("'all_months_300':len(vals)==300 and min(vals)== '200101' and max(vals)=='202512'", "'monthly_records_300':sum(1 for k in vals if len(k)==6 and k[4:6].isdigit() and 1<=int(k[4:6])<=12)==300,'annual_records_25':sum(1 for k in vals if len(k)==6 and k[4:]=='13')==25,'all_months_300':sum(1 for k in vals if len(k)==6 and k[4:6].isdigit() and 1<=int(k[4:6])<=12)==300 and sum(1 for k in vals if len(k)==6 and k[4:]=='13')==25")
+s=s.replace("assert len(jfiles)==76 and all(x['all_months_300'] and x['parameter']==['PRECTOTCORR'] and x['source']==['MERRA2'] for x in jqa)","assert len(jfiles)==76 and all(x['all_months_300'] and x['parameter']==['PRECTOTCORR'] and x['source']==['MERRA2'] for x in jqa)")
+s=s.replace("'power_json_all_300_months':all(x['all_months_300'] for x in jqa)","'power_json_all_300_months_plus_25_annual_keys':all(x['all_months_300'] for x in jqa)")
+s=s.replace("76 JSON؛ كل ملف يحمل 300 شهر (2001-01 إلى 2025-12)","76 JSON؛ كل ملف يحمل 300 مفتاحاً شهرياً (2001-01 إلى 2025-12) إضافة إلى 25 مفتاحاً سنوياً بصيغة YYYY13")
+s=s.replace("كل ملف يحمل 300 شهر (2001-01 إلى 2025-12)، والـheader", "كل ملف يحمل 300 شهراً تقويمياً (2001-01 إلى 2025-12) و25 قيمة سنوية إضافية بصيغة YYYY13؛ استبعدها سكربت التجميع لأنها ليست أشهراً. والـheader")
+s=s.replace("76 JSON، كل ملف 300 شهر (2001-01 إلى 2025-12)، المتغير", "76 JSON، كل ملف يحمل 300 شهر تقويمي (2001-01 إلى 2025-12) و25 قيمة سنوية إضافية بصيغة YYYY13، المتغير")
+s=s.replace("76 استجابة خام و300 شهر لكل نقطة", "76 استجابة خام و300 شهر تقويمي لكل نقطة مع 25 مفتاحاً سنوياً إضافياً مستبعداً")
+p.write_text(s,encoding='utf-8')
+print('patched annual YYYY13 handling')

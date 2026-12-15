@@ -1,0 +1,128 @@
+{
+  "feature": "National 14-governorate ? 24-winter seasonal anomaly matrix, ranking table, and rank trajectories",
+  "period": [
+    "2001-2002",
+    "2024-2025"
+  ],
+  "governorates": 14,
+  "seasons": 24,
+  "valid_values": {
+    "precipitation_seasonal_zscore": 306,
+    "ndvi_seasonal_zscore": 306
+  },
+  "valid_coverage_pct": {
+    "precipitation_seasonal_zscore": 91.07,
+    "ndvi_seasonal_zscore": 91.07
+  },
+  "valid_rainfall_anomaly_governorates_per_season": {
+    "minimum": 11,
+    "maximum": 14,
+    "counts": {
+      "2001-2002": 14,
+      "2002-2003": 12,
+      "2003-2004": 11,
+      "2004-2005": 14,
+      "2005-2006": 13,
+      "2006-2007": 14,
+      "2007-2008": 12,
+      "2008-2009": 12,
+      "2009-2010": 13,
+      "2010-2011": 12,
+      "2011-2012": 13,
+      "2012-2013": 13,
+      "2013-2014": 13,
+      "2014-2015": 13,
+      "2015-2016": 14,
+      "2016-2017": 13,
+      "2017-2018": 13,
+      "2018-2019": 13,
+      "2019-2020": 13,
+      "2020-2021": 12,
+      "2021-2022": 12,
+      "2022-2023": 11,
+      "2023-2024": 14,
+      "2024-2025": 12
+    }
+  },
+  "ranking_definition": "For each selected winter, governorates are ranked ascending by the selected seasonal anomaly Z-score. Rank 1 is the most negative anomaly (driest relative to that governorate?s own baseline) among valid governorates. Invalid records are excluded, never imputed. The trajectory chart shows each governorate?s rank across all winters; rank 1 is at the top.",
+  "display": "Heatmap rows are governorates and columns are winters. Both anomaly metrics use a fixed symmetric display range ?2.5 to +2.5; values beyond this range are clipped for colour display only. Missing cells are grey. Hover shows the original un-clipped Z-score and per-season rank.",
+  "baseline_note": "Each governorate?s Z-score is relative to its own qualifying-winter baseline, not a shared national climate-normal baseline. Cross-governorate ranks compare relative departures, not absolute rainfall totals.",
+  "browser_observations": {
+    "errors": [],
+    "matrixExists": true,
+    "heatmapRows": 14,
+    "heatmapSeasons": 24,
+    "heatmapValid": 306,
+    "heatmapMissingGrey": true,
+    "heatmapScale": true,
+    "rankTraceCount": 14,
+    "rankChartSvg": true,
+    "rankRange": [
+      14.938197767145136,
+      0.0618022328548643
+    ],
+    "rankOneAtTop": false,
+    "rankPoints": 306,
+    "seasonUpdatesRanking": true,
+    "rankTableRows": 12,
+    "rankTableSorted": true,
+    "ndviSwitch": true,
+    "clickOpensProfile": true,
+    "arabicRTL": true
+  },
+  "checks": {
+    "national_matrix_panel_renders": true,
+    "14_governorates_by_24_winter_heatmap": true,
+    "306_valid_rainfall_anomaly_cells": true,
+    "30_missing_cells_are_grey": true,
+    "fixed_symmetric_zscore_display_scale": true,
+    "14_governorate_rank_trajectories": true,
+    "306_valid_rank_points": true,
+    "rank_1_positioned_at_top": true,
+    "season_selector_updates_rank_table": true,
+    "ranking_sorted_lowest_anomaly_first": true,
+    "NDVI_anomaly_metric_switch": true,
+    "governorate_rank_row_opens_profile": true,
+    "Arabic_RTL_supported": true,
+    "zero_browser_runtime_errors": true
+  },
+  "all_passed": true,
+  "source_data_modified": false,
+  "new_html_page_added": false,
+  "git_commit_or_deploy": false,
+  "exploratory_rank_summary": {
+    "most_frequent_rank_1_driest_governorate": {
+      "governorate": "Quneitra",
+      "winters": 4,
+      "out_of": 24
+    },
+    "most_frequent_bottom_three": [
+      {
+        "governorate": "Al-Hasakeh",
+        "winters": 8,
+        "out_of": 24
+      },
+      {
+        "governorate": "Deir-ez-Zor",
+        "winters": 7,
+        "out_of": 24
+      },
+      {
+        "governorate": "Rural Damascus",
+        "winters": 7,
+        "out_of": 24
+      },
+      {
+        "governorate": "Quneitra",
+        "winters": 7,
+        "out_of": 24
+      },
+      {
+        "governorate": "Dar'a",
+        "winters": 7,
+        "out_of": 24
+      }
+    ],
+    "interpretation": "Ranks are relative seasonal Z-score departures from each governorate?s own baseline, not a ranking of absolute rainfall totals or a national drought declaration."
+  }
+}

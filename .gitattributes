@@ -1,0 +1,15 @@
+
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.tif binary
+*.tiff binary
+*.gpkg binary
+*.h5 binary
+*.hdf5 binary
+*.npy binary
+*.npz binary
+*.zip binary
+*.parquet binary
