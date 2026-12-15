@@ -524,3 +524,9 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - نتائج QA: 633/633 سجل شهر-خلية متطابق المفتاح مع CHIRPS daily RNL (أقصى فرق 0.0001831 مم)؛ connectivity 12/12 مطابق تماماً؛ ارتباطات المحافظات 70/70 (أقصى فرق rho 9.71e-17)؛ ملخص المحافظات 14/14 (أقصى فرق 4.95e-7)؛ Unified Explorer 15/15 runtime checks ناجحة.
 - التوزيع المحدّث لفرز المنتجات الـ835: 258 supporting data، 221 current analysis output، 182 current validation، 160 validation evidence، 10 archive candidate keep original، 1 review_lineage_before_use، و3 publication outputs.
 - لم تُشغّل سكربتات كتابة على المخرجات الأصلية، ولم يُحذف أو يُنقل أو يُؤرشف أي ملف. الأدلة: `catalog/lineage_resolution_followup_20261215.csv` و`catalog/lineage_resolution_qa_20261215.json`.
+
+## مراجعة محتوى السكربتات الجذرية الـ92 — 15 ديسمبر 2026
+
+اكتملت مراجعة AST لكل السكربتات الـ92 غير المتتبعة. جميعها سليمة نحوياً، وبصماتها SHA-256 تطابق سجل الجرد السابق. التصنيف المستند إلى المحتوى: 52 سكربت فحص/قراءة فقط؛ 16 تعديل لمرة واحدة/صيانة؛ 18 منشئ مخرجات تحليلية/خرائط؛ سكربت QA واحد يكتب JavaScript مؤقتاً؛ سكربت Sentinel-2 واحد يتصل بـ Microsoft Planetary Computer ويكتب نتائج؛ سكربتا تنزيل Copernicus DEM؛ سكربت اختبار HTTP محلي يعدّل `web/index.html`؛ وسكربت QA واحد يكتب JS ويشغّل `node --check`.
+
+لم يُعثر على `eval/exec/compile` أو استدعاءات حذف/نقل تدميرية ضمن APIs التي فُحصت. لا يعني ذلك ضمان السلامة التنفيذية؛ التحليل ساكن فقط. لم نشغّل أي سكربت ولم نعدّل أو نحذف أو ننقل أي سكربت من المجموعة. تفاصيل كل استدعاء ومسار في `catalog/root_script_content_audit_20261215.csv`، والشرح في `docs/ROOT_PYTHON_SCRIPTS_CONTENT_REVIEW_AR_2026-12-15.md`.

@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T18:20:31.855703+00:00",
-  "files": 3049,
-  "total_bytes": 5606444577,
+  "generated_utc": "2026-12-15T18:25:22.206831+00:00",
+  "files": 3050,
+  "total_bytes": 5606453572,
   "by_area": {
     "root": {
       "files": 99,
@@ -12,8 +12,8 @@
       "bytes": 3845725905
     },
     "docs": {
-      "files": 120,
-      "bytes": 899485
+      "files": 121,
+      "bytes": 908480
     },
     "national_database": {
       "files": 73,
@@ -52,5 +52,5 @@
     "__pycache__",
     "node_modules"
   ],
-  "note": "Full SHA-256 computed for every inventoried file. Exact duplicates are classified only; no files were moved or deleted."
+  "note": "Full SHA-256 computed for every inventoried file. Exact duplicates are classified only; no files were moved or deleted. Catalog control files are excluded by design."
 }
