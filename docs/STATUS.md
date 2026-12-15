@@ -502,3 +502,5 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - تمت مراجعة 15 منتجاً من مجموعة `vegetation_and_landcover`: 13 مخرجاً/بياناً مسانداً حُسمت، وبقي `governorate_specific_event_ndvi_correlations.csv` قيد تتبع المصدر لأنه لا يملك writer مطابقاً في السكربت الحالي رغم قراءته في اختبار قديم. التقرير: `docs/VEGETATION_LANDCOVER_LINEAGE_REVIEW_AR_2026-12-15.md`.
 
 - اكتملت مراجعة مجموعة `agriculture_hotspots_and_validation` (36 منتجاً)؛ صُنفت الخرائط والجداول وملفات GeoPackage ونتائج Sentinel-2/OCHA/HOT حسب دورها. بقي ملف Sentinel-2 أولي مرشحاً للأرشفة مع الاحتفاظ بالأصل؛ ورُصد تقريران عربيان مشوهان يجب إصلاحهما قبل النشر. التقرير: `docs/AGRICULTURE_HOTSPOT_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
+
+- اكتملت مراجعة مجموعتي `drought_and_anomalies` (17) و`terrain` (15): حُسمت أدوار المنتجات مع توثيق حدود المناخ المرجعي، وقيود DEM 10m coverage (6/76)، واختلاف EGM96/EGM2008. التقرير: `docs/DROUGHT_TERRAIN_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
