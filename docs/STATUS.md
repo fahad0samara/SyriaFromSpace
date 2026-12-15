@@ -508,3 +508,5 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - اكتملت مراجعة مجموعة `administrative_geography` (58 منتجاً): حُسمت أدوار 48 منتجاً، و9 كانت مخرجات حالية مسبقاً، وبقي `spatial_cellwise_governorate_summary.csv` قيد تتبع المصدر. التقرير: `docs/ADMINISTRATIVE_GEOGRAPHY_LINEAGE_REVIEW_AR_2026-12-15.md`.
 
 - اكتملت مراجعة 71 منتجاً من عائلة CHIRPS–IMERG: الفترة الكاملة 168 شهراً/24 موسماً، التجميع الإداري، تحليل الأحداث المنتقاة، والحساسية الشمالية. التقرير: `docs/CHIRPS_IMERG_FULLPERIOD_NATIVE_LINEAGE_REVIEW_AR_2026-12-15.md`.
+
+- اكتملت مراجعة 55 منتجاً من تحليلات التضاريس المرتبطة بالهطول: 16 مخرجاً تحليلياً، 17 اختبار حساسية/تحقق، و22 بيانات مساندة. التقرير: `docs/TERRAIN_PRECIPITATION_LINEAGE_REVIEW_AR_2026-12-15.md`.
