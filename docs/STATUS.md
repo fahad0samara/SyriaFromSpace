@@ -490,3 +490,5 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - صُحح صف detailed-review QA في `web/MODIS_LST_CHIRPS_EVENT_NDVI_ASSOCIATIONS.md` بعد مطابقة القيم مع CSV المنشور؛ اختبارات التحليل الخمسة نجحت.
 
 - اكتملت مراجعة منتجات `land_surface_temperature` وعددها 29: 5 مخرجات تحليلية، 1 بيانات مساندة، 3 حساسية/تحقق حالي، 19 أدلة تحقق، ومرشح أرشفة واحد مع إبقاء الأصل. لا حذف أو نقل. التقرير: `docs/MODIS_LST_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
+
+- بدأت مراجعة مجموعة `other_or_unclassified` (174 منتجاً)؛ الدفعة الأولى: تصنيف 48 إطار PNG وسيط كبيانات مساندة بعد مطابقتها بإطارات GIF، مع بقاء 48 ملف MODIS valid-count مصنفة بيانات مساندة. التقرير: `docs/OTHER_UNCLASSIFIED_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
