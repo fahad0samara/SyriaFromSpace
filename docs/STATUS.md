@@ -514,3 +514,5 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - اكتملت مراجعة 14 منتجاً من CHIRPS v3 RNL ودعم المحطات، مع توثيق أن daily RNL توزيع مشتق من مجاميع pentadal باستخدام ERA5 وليس رصداً يومياً مستقلاً. التقرير: `docs/CHIRPS_V3_RNL_STATION_LINEAGE_REVIEW_AR_2026-12-15.md`.
 
 - اكتملت مراجعة 22 منتجاً من مقارنة CHIRPS–NASA POWER/MERRA-2: 76 موقعاً، 168 شهراً أكتوبر–أبريل، 24 موسماً، وفحوص DEM/terrain. التقرير: `docs/CHIRPS_MERRA2_POINTGRID_LINEAGE_REVIEW_AR_2026-12-15.md`.
+
+- اكتملت مراجعة 79 منتجاً من المقارنة القديمة والخلايا القصوى والخرائط الموحدة: حُسم 74 منتجاً، وبقيت 5 عناصر `review_lineage_before_use` مع منع استخدامها/أرشفتها حتى التتبع. التقرير: `docs/PRECIP_SELECTED_EXTREME_LEGACY_LINEAGE_REVIEW_AR_2026-12-15.md`.
