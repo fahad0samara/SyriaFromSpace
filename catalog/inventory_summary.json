@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-12-15T11:22:58.257883+00:00",
+  "generated_utc": "2026-12-15T11:29:36.234952+00:00",
   "files": 2670,
-  "total_bytes": 2539764213,
+  "total_bytes": 2539767924,
   "by_area": {
     "root": {
-      "files": 100,
-      "bytes": 152413
+      "files": 99,
+      "bytes": 149110
     },
     "data": {
       "files": 489,
       "bytes": 1004863242
     },
     "docs": {
-      "files": 110,
-      "bytes": 796544
+      "files": 111,
+      "bytes": 803558
     },
     "national_database": {
       "files": 73,
@@ -57,5 +57,11 @@
     ".pyc",
     ".tmp"
   ],
-  "note": "Full SHA-256 computed for every inventoried file. Local backup, partial-download and cache files are excluded. Exact duplicates are classified only; no files were moved or deleted."
+  "excluded_control_files": [
+    "catalog/exact_duplicate_groups.json",
+    "catalog/file_inventory.csv",
+    "catalog/github_release_manifest.csv",
+    "catalog/inventory_summary.json"
+  ],
+  "note": "Full SHA-256 computed for every inventoried file. The catalog directory is maintained as the inventory/control plane and is not recursively inventoried; four control artifacts are excluded to avoid self-referential hashes. Backup, partial-download and cache files are excluded. Exact duplicates are classified only; no files were moved or deleted."
 }

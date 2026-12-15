@@ -347,3 +347,11 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 3. Decide whether to restore or formally deprecate the nine empty/manifest-only source folders.
 4. Recover the 153 missing IMERG months and the 168 CHIRPS monthly inputs only if the long-period cross-product analysis is still required.
 5. The audited code/catalog/portal release is now on GitHub and the curated static web demo is live on Hugging Face. Keep raw source archives and database files out of public repositories.
+
+## فرز الاحتفاظ والأرشفة — 15 ديسمبر 2026
+
+- أُنشئ `catalog/product_retention_triage.csv` لكل المنتجات الـ835، و`catalog/root_script_retention_triage.csv` لكل سكربتات الجذر الـ92 غير المتتبعة.
+- أُنشئ `catalog/duplicate_file_triage.csv` لمجموعات التطابق الثنائي. 88 مجموعة تبدو نسخ نشر مقصودة بين outputs وweb/assets؛ 15 مجموعة تتطلب مراجعة تخطيط مصدر؛ 4 نسخ مساحة عمل/استعادة؛ و4 مجموعات مراجعة يدوية.
+- الحجم النظري الأقصى القابل للاسترداد من إزالة نسخة مكررة من كل مجموعة يقارب 64.26 MB؛ لم يُحذف أو يُنقل أي ملف.
+- فحصت البصمات والمسارات: 835/835 منتجاً و92/92 سكربتاً موجودة وبصماتها مطابقة للفهرس.
+- القرار: لا تنظيف فعلي قبل نسخة احتياطية مستقلة واختبار الاستعادة، ثم مراجعة المستهلكين والمنتجات حسب الموضوع.

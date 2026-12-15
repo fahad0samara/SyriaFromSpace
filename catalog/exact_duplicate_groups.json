@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T11:22:58.257883+00:00",
+  "generated_utc": "2026-12-15T11:29:36.234952+00:00",
   "groups": 111,
   "files_in_groups": 222,
   "items": [
@@ -1002,5 +1002,6 @@
         "outputs/reports/terrain_0p5deg_cell_syria_paired.csv"
       ]
     }
-  ]
+  ],
+  "note": "Control files (file_inventory, inventory_summary, exact_duplicate_groups, github_release_manifest) are excluded to avoid self-referential hashes."
 }
