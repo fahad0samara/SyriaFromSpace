@@ -10,51 +10,36 @@ SFS is a national remote-sensing and geospatial research platform for Syria. It 
 
 ## Fresh filesystem inventory
 
-Generated 2026-12-15 from the current workstation. The scan covers `data/`, `outputs/`, `src/`, `docs/`, `web/`, `tests/`, `national_database/` and selected root scripts/configuration, while excluding `.git`, `.venv`, `.cache`, `.pytest_cache` and `__pycache__`.
+Generated 2026-12-15 from the current workstation. The scan covers `data/`, `outputs/`, `src/`, `docs/`, `web/`, `tests/`, `national_database/`, `tools/` and selected root scripts/configuration, while excluding `.git`, `.venv`, `.cache`, `.pytest_cache`, `node_modules` and `__pycache__`.
 
-- Files inventoried: **2,670**
-- Total inventoried size: **2.37 GiB (2.54 GB)**
+- Files inventoried: **3,045**
+- Total inventoried size: **5.22 GiB (5.61 GB)**
 - Full SHA-256 hashes: **all inventoried files**
-- Exact duplicate groups: **111** (222 file instances)
+- Exact duplicate groups: **129** (258 file instances)
 - HTML pages scanned: **22**
 - Dataset-folder records: **22**
 
 | Area | Files | Size (MiB) |
 |---|---:|---:|
-| data | 489 | 958.50 |
-| outputs | 888 | 1,302.62 |
+| data | 810 | 3,667.57 |
+| outputs | 937 | 1,517.65 |
 | src | 247 | 1.39 |
-| docs | 108 | 0.74 |
+| docs | 116 | 0.81 |
 | web | 531 | 152.63 |
 | tests | 77 | 0.15 |
 | national_database | 73 | 5.60 |
 | tools | 155 | 0.74 |
-| root | 100 | 0.15 |
+| root | 99 | 0.14 |
 
 Detailed artifacts:
 - `catalog/file_inventory.csv` - file-level inventory and SHA-256.
 - `catalog/inventory_summary.json` - scan date, area counts and exclusions.
 - `catalog/datasets.csv` - dataset-family registry, source and provenance status.
-- `catalog/dataset_source_details.csv` - source URL/DOI, license/terms, product version, coverage, resolution, CRS and cadence for 22 dataset families.
-- `catalog/dataset_source_details_summary.json` - source metadata completeness; 0 family lacks a recorded upstream URL.
-- `catalog/empty_data_folders.csv` - 9 empty/manifest-only data folders; these are not active local data inputs.
-- `catalog/text_encoding_audit.csv` - 658 Markdown/Python files scanned; 3 encoding exceptions flagged, without automatic modification.
-- `catalog/data_file_provenance.csv` - provider/source/license mapping for 457 data files.
-- `catalog/dataset_processing_graph.csv` - 406 dataset-to-script-to-output candidate links.
-- `catalog/products.csv` - central index of 835 non-work processed/output files, with explicit uncertainty fields.
-- `catalog/product_script_lineage.csv` - product-to-script candidate links; 173 direct references, 662 directory-only, 0 unmapped.
-- `catalog/web_asset_manifest.csv` - 228 unique page data/media assets; 72 have exact SHA-256 matches to output candidates.
-- `catalog/web_asset_build_manifest.csv` - 85 canonical-product to web-delivery mappings; statuses: {'already_present_exact': 65, 'refreshed_from_canonical_after_schema_check': 2, 'refreshed_from_canonical_after_numeric_equivalence_check': 11, 'pixel_identical_png_metadata_only': 7}.
-- `catalog/exact_duplicate_groups.json` - identical-content groups; not a deletion list.
-- `catalog/script_data_links.csv` - 817 static code path references; 28 unresolved as written.
-- `catalog/web_reference_resolution.csv` - 317 local page references checked; 0 unresolved after the web-asset repair. Local Markdown references remain in web/ when the report is part of the site; docs-only references link to tracked repository documents.
-- Detailed reports: `docs/REORGANIZATION_AUDIT_2026-12-14.md`, `docs/DATA_PRODUCT_LINEAGE_AUDIT_2026-12-14.md`, `docs/DATASET_TO_PRODUCT_TRACEABILITY_2026-12-14.md`, `docs/WEB_ASSET_RECONCILIATION_2026-12-14.md`, `docs/CHIRPS_DAILY_RNL_PACKAGE_RECONCILIATION.md`, `docs/CHIRPS_MIGRATION_READINESS.md`, `docs/MODIS_LST_MIGRATION_READINESS.md`, and `docs/MODIS_NDVI_WINTER_MIGRATION_READINESS.md`.
-- Same-basename collision review: `docs/SAME_BASENAME_COLLISION_REVIEW_2026-12-14.md` explains all 28 groups; none is approved for deletion.
-- Static code-path exceptions: see `docs/UNRESOLVED_CODE_PATH_REVIEW_2026-12-14.md`; 28 scanner findings have been classified and none was repaired by inventing missing products.
-- Initial common indicator registry: `catalog/indicator_registry.csv` defines shared theme, indicator, unit, time semantics, geography, grid, QA, baseline status and limitations for ten curated indicators. This is the first verified subset, not a complete catalog of all 725 products.
-- Web consolidation crosswalk: `catalog/web_page_consolidation_map.csv` maps all 22 current HTML pages into seven functional modules under a single future map-first explorer. No HTML pages have been moved or rewritten in this pass.
-- MODIS NDVI count-raster recovery checkpoint: 48/48 verified against historical SHA-256 inventory; all completed records have exact historical hashes and no failures. The 48 NDVI source rasters remain untouched. Live progress: `outputs/reports/modis_codab_winter_count_recovery_progress.json`.
-
+- `catalog/exact_duplicate_groups.json` - exact-content groups; classification only, not a deletion list.
+- `catalog/root_script_content_review_20261215.csv` - static content classification for the 92 root scripts.
+- `catalog/root_script_reproducibility_review_20261215.csv` - input/output lineage and runtime evidence for 21 analytical/output candidates.
+- `docs/ROOT_SCRIPT_REPRODUCIBILITY_AUDIT_AR_2026-12-15.md` - detailed isolated reproduction results and decisions.
+- `outputs/reports/chirps_v3_rnl_daily_events/modis_lst_restore_manifest_20261215.csv` - verification record for 19 restored MODIS LST bundle files.
 
 ## Unified map-first web explorer ? implementation checkpoint
 
@@ -427,3 +412,13 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 - Added `catalog/root_script_content_review_20261215.csv` and `docs/ROOT_SCRIPT_CONTENT_REVIEW_AR_2026-12-15.md`. Per-script SHA-256, size, line count, syntax result, I/O operation signatures and recommended disposition are recorded.
 - No root scripts were executed, moved, deleted, committed or uploaded. The 92 files remain untracked pending workflow-level lineage and reproduction review. The detailed static artifacts remain under ignored `outputs/work/root_script_content_audit_20261215/`.
 - Next: trace the 21 analytical candidates to their canonical inputs, outputs and existing source scripts; separately validate the 18 patch scripts' target changes before deciding whether to archive them. Then review the two DEM downloaders and their checksum/completion evidence.
+
+
+## Root script reproducibility review — 2026-12-15
+- Static content review completed for all 92 previously untracked root Python scripts (all parse successfully); 21 analytical/output candidates then received input/output lineage review.
+- 16 of those 21 candidates were executed in isolated workspaces or read-only mode. Five were not run because one performs live STAC/Sentinel-2 retrieval and four directly mutate published web pages/index navigation.
+- Restored 19 missing MODIS LST cell-season and derived-analysis files from the private Hugging Face project repository to `outputs/reports/chirps_v3_rnl_daily_events/` (217,690,658 bytes); every restored file passed size and SHA-256/Git-blob verification. Restore manifest: `outputs/reports/chirps_v3_rnl_daily_events/modis_lst_restore_manifest_20261215.csv`.
+- Reproduced the 42,039-row six-relationship MODIS LST association table and 96-row spatial-block bootstrap exactly (matching archived SHA-256); cluster assignment/profile/component/share tables also match existing web assets exactly.
+- Verified Copernicus DEM tile hashes against the tile manifest. Existing top-10 Sentinel-2 output bundle contains 10 sites, 60 phase-scene records, 20 seasonal rows and 10 comparisons; live STAC retrieval was not repeated.
+- Detailed results and script-by-script dispositions: `docs/ROOT_SCRIPT_REPRODUCIBILITY_AUDIT_AR_2026-12-15.md`; `catalog/root_script_reproducibility_review_20261215.csv`.
+- No root scripts were deleted, moved, committed or uploaded. The 18 one-off patch scripts and 51 QA/inspection scripts remain for the next review phase.

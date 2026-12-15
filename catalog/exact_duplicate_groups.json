@@ -1,177 +1,51 @@
 {
-  "generated_utc": "2026-12-15T12:37:22.145730+00:00",
-  "groups": 119,
-  "files_in_groups": 241,
+  "generated_utc": "2026-12-15T16:07:28.760247+00:00",
+  "groups": 129,
+  "files_in_groups": 258,
   "items": [
     {
-      "sha256": "0224071839f8c1f9bfe96a509cd0024355fc706e4bbd9344b82d56e69d25e6fc",
+      "sha256": "636538eb75b21e9211db6568b2d70b6a45846cd8001e2f1c2d036ddebbfebe3b",
       "copies": 2,
-      "size_bytes": 715468,
+      "size_bytes": 388177,
       "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2018.11.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.11.tif"
+        "data/external/chirps_v3_daily_rnl_syria/collection.geoparquet",
+        "data/external/chirps_v3_daily_rnl_syria_pilot/collection.geoparquet"
       ]
     },
     {
-      "sha256": "0299e4b34953d387892a32d9aa19844adc1b0e72df40bb7bbf6388d14754b914",
+      "sha256": "b39f7c25482555f4e4dd6dfe40c6e5d29c3d23e3b3d4d53cc30571f8be0fa98e",
       "copies": 2,
-      "size_bytes": 724343,
+      "size_bytes": 380865,
       "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv",
-        "web/assets/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv"
+        "data/external/chirps_v3_daily_rnl_syria/grid_cells.csv",
+        "data/external/chirps_v3_daily_rnl_syria_pilot/grid_cells.csv"
       ]
     },
     {
-      "sha256": "035b4fe7d22088a778a3f2f8013852dc545f8a38f16fe88478836f9886d94892",
+      "sha256": "e8368bcd8b0977209f43ffee6320458a5d1f3d97eec094b45c548cf268764c9a",
       "copies": 2,
-      "size_bytes": 65764,
+      "size_bytes": 828658,
       "paths": [
-        "outputs/reports/governorate_winter_metrics.csv",
-        "web/assets/governorate_winter_metrics.csv"
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2002.10.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.10.tif"
       ]
     },
     {
-      "sha256": "047d853897f0267931be5e1e6cb81a009aca4df6346ec24ad0a03ba5402c7e24",
+      "sha256": "ab908a825404c6022b97926cfe03e408a08e37955f2e2bedf962aee88bcb4584",
       "copies": 2,
-      "size_bytes": 821268,
+      "size_bytes": 818930,
       "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2003.02.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.02.tif"
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2002.11.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.11.tif"
       ]
     },
     {
-      "sha256": "0684ddb42880e7aa70759a5574783baef7990d67c008c029381a2546cc59d5bd",
+      "sha256": "7c2e7f2ad4d2a48aa808b9fc91ed80f3faa0acaf84da7e93913dc840a841610b",
       "copies": 2,
-      "size_bytes": 3153,
+      "size_bytes": 791754,
       "paths": [
-        "outputs/reports/chirps_imerg_full_period_native_0p1deg_wet_season_metrics.csv",
-        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_wet_season_metrics.csv"
-      ]
-    },
-    {
-      "sha256": "07a10467e406dfdf696435ca8630f6d5c46343dbd93fa550b3cda23c430b9557",
-      "copies": 2,
-      "size_bytes": 386859,
-      "paths": [
-        "outputs/figures/syria_worldcover2021_landcover_modis_grid.png",
-        "web/assets/syria_worldcover2021_landcover_modis_grid.png"
-      ]
-    },
-    {
-      "sha256": "09ab3d3fe62a3c8e6c1f64036f41f87a88b6e4a135c95c3fda042daac021c5c1",
-      "copies": 2,
-      "size_bytes": 41095,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/governorate_temporal_event_trajectories.csv",
-        "web/assets/chirps_v3_rnl_daily_events/governorate_temporal_event_trajectories.csv"
-      ]
-    },
-    {
-      "sha256": "0bd9abc6f8bfd1dc2630ab2d50b5c704520ad8ee0b24d124396203457505fc8b",
-      "copies": 2,
-      "size_bytes": 653,
-      "paths": [
-        "outputs/reports/syria_landcover_class_summary.csv",
-        "web/assets/syria_landcover_class_summary.csv"
-      ]
-    },
-    {
-      "sha256": "0e8771a0bc795f7204290a9dfa71b88e1bd82fe542e88efaa4483edfe67658ff",
-      "copies": 2,
-      "size_bytes": 140786,
-      "paths": [
-        "outputs/figures/terrain_scale_sensitivity_slope_median_deg.png",
-        "web/assets/terrain_scale_sensitivity_slope_median_deg.png"
-      ]
-    },
-    {
-      "sha256": "13972219167b20c7e3e06b2f404b3e80e7a213f9cda424b7a603e3a1e298971b",
-      "copies": 2,
-      "size_bytes": 772664,
-      "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2012.12.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2012.12.tif"
-      ]
-    },
-    {
-      "sha256": "18444312065e33b76545d956efb80392ed33a40aab69aef6bcf952f069498e6b",
-      "copies": 2,
-      "size_bytes": 178750,
-      "paths": [
-        "outputs/reports/modis_lst_climate_vegetation_merged.csv",
-        "web/assets/lst/modis_lst_climate_vegetation_merged.csv"
-      ]
-    },
-    {
-      "sha256": "1ba76b59a4764dad4cc8d67ab7c2fc0ba1406907a0917c463e711857ae5f3127",
-      "copies": 2,
-      "size_bytes": 1113,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv",
-        "web/assets/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv"
-      ]
-    },
-    {
-      "sha256": "201d6462cb5a39c242c12185796c8555a51ec5c1e7969096bb72e64f63abd2ec",
-      "copies": 2,
-      "size_bytes": 39036,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/governorate_spatial_event_trend_concentration.csv",
-        "web/assets/chirps_v3_rnl_daily_events/governorate_spatial_event_trend_concentration.csv"
-      ]
-    },
-    {
-      "sha256": "2337a35e135738187722f8c2e2586787fbc556fa08b14e50ff2e990daf3c8e5d",
-      "copies": 2,
-      "size_bytes": 1073,
-      "paths": [
-        "outputs/reports/monthly_governorate_lag_summary.csv",
-        "web/assets/monthly_analysis/monthly_governorate_lag_summary.csv"
-      ]
-    },
-    {
-      "sha256": "263a8a5954369a97172ed3ee0a91f61b09df05a6e08c74126b1491f6655cb73e",
-      "copies": 2,
-      "size_bytes": 3968,
-      "paths": [
-        "outputs/reports/national_winter_metrics.csv",
-        "web/assets/national_winter_metrics.csv"
-      ]
-    },
-    {
-      "sha256": "27f87843be385083982d89b59a05d02b3cb894dff2508c2c372c85984d0fcac8",
-      "copies": 2,
-      "size_bytes": 936,
-      "paths": [
-        "outputs/reports/modis_lst_chirps_event_ndvi_sensitivity.csv",
-        "web/assets/modis_lst_chirps_event_ndvi/qa_missing_season_sensitivity.csv"
-      ]
-    },
-    {
-      "sha256": "2850d5262227673fd830e81e1469b140d0b1f6f44dcb02b2106e1a3db78f2fb6",
-      "copies": 2,
-      "size_bytes": 9916,
-      "paths": [
-        "outputs/reports/chirps_imerg_full_period_native_0p1deg_source_metadata.csv",
-        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_source_metadata.csv"
-      ]
-    },
-    {
-      "sha256": "2a630f7e8189532e8088f33be973f9769f9e99066b6372bcf5c1379a2a2613b4",
-      "copies": 2,
-      "size_bytes": 715260,
-      "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2018.10.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.10.tif"
-      ]
-    },
-    {
-      "sha256": "2ac7aded8681422ed8221962d678c9d078f314b3b1e53ee71210cfaa728bb022",
-      "copies": 2,
-      "size_bytes": 5478,
-      "paths": [
-        "outputs/reports/modis_lst_chirps_event_ndvi_associations.csv",
-        "web/assets/modis_lst_chirps_event_ndvi/associations.csv"
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2002.12.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.12.tif"
       ]
     },
     {
@@ -184,75 +58,21 @@
       ]
     },
     {
-      "sha256": "329dcfcb66095211ce5ff62de08be541af6ef8428953c7abec5e42d92f6ee44f",
+      "sha256": "047d853897f0267931be5e1e6cb81a009aca4df6346ec24ad0a03ba5402c7e24",
       "copies": 2,
-      "size_bytes": 163429,
+      "size_bytes": 821268,
       "paths": [
-        "outputs/reports/chirps_imerg_native_0p1deg_cell_summary.csv",
-        "outputs/work/imerg_recovery_20261215/reports/chirps_imerg_native_0p1deg_cell_summary.csv"
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2003.02.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.02.tif"
       ]
     },
     {
-      "sha256": "340dbe896858aadf39e109ecf2259e9d5e96d49ee3191aa3264b5a5680b0e352",
+      "sha256": "c7588605f8c168ccb2cd80a0e8f0134f6a3d3f22c3e12220466a9150d4617a3c",
       "copies": 2,
-      "size_bytes": 714144,
+      "size_bytes": 733078,
       "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.04.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.04.tif"
-      ]
-    },
-    {
-      "sha256": "3746d266bc5262d5fb01e455ebc1dba410402f0b9c60a5dc4e9f2b50638e23f1",
-      "copies": 2,
-      "size_bytes": 1555,
-      "paths": [
-        "outputs/reports/governorate_anomaly_summary.csv",
-        "web/assets/anomalies/governorate_anomaly_summary.csv"
-      ]
-    },
-    {
-      "sha256": "3855f1a8d9d5c03d246b1c65649882765bd1a9ada358cdc272edd901c5f22cc0",
-      "copies": 2,
-      "size_bytes": 585,
-      "paths": [
-        "outputs/reports/modis_lst_cluster_terrain_cloud_full_profiles.csv",
-        "web/assets/modis_lst_multivariate_patterns/terrain_national_cluster_profiles.csv"
-      ]
-    },
-    {
-      "sha256": "39d4d2c83f536d81fb0a75921043a7be8878803735b17275a3478c2aa660ae82",
-      "copies": 2,
-      "size_bytes": 220075,
-      "paths": [
-        "outputs/figures/syria_chirps_anomaly_2024_2025.png",
-        "web/assets/syria_chirps_anomaly_2024_2025.png"
-      ]
-    },
-    {
-      "sha256": "3f6e82fba8fe84ba1025d8928da62bb4865ffbf3dd6ed8e5df2c5194b910b1e9",
-      "copies": 2,
-      "size_bytes": 7420,
-      "paths": [
-        "outputs/reports/modis_lst_governorate_trends.csv",
-        "web/assets/lst/modis_lst_governorate_trends.csv"
-      ]
-    },
-    {
-      "sha256": "41098866aeb789fb69935df96fcbca689238469adaff87a3612f7973d047a98a",
-      "copies": 2,
-      "size_bytes": 1971,
-      "paths": [
-        "outputs/reports/governorate_spatial_trend_summary.csv",
-        "web/assets/governorate_spatial_trend_summary.csv"
-      ]
-    },
-    {
-      "sha256": "4745e9338eb31e1355898091f802ddd9ee9474ab9d7745bb49cce51fe63f72ea",
-      "copies": 2,
-      "size_bytes": 932560,
-      "paths": [
-        "outputs/figures/chirps_imerg_full_syria_regional_cell_ratio_map.png",
-        "web/assets/chirps_imerg_full_syria_regional_cell_ratio_map.png"
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2003.03.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.03.tif"
       ]
     },
     {
@@ -265,66 +85,30 @@
       ]
     },
     {
-      "sha256": "4e953f6a8eff55d1581d47676e167e66ff683303df1ffb3e5cef85f069c437c7",
+      "sha256": "13972219167b20c7e3e06b2f404b3e80e7a213f9cda424b7a603e3a1e298971b",
       "copies": 2,
-      "size_bytes": 164483,
+      "size_bytes": 772664,
       "paths": [
-        "outputs/reports/chirps_imerg_full_period_native_0p1deg_wet_season_cell_summary.csv",
-        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_wet_season_cell_summary.csv"
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2012.12.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2012.12.tif"
       ]
     },
     {
-      "sha256": "4fe0c0a1694d96470612e797db45c00c43b260f7961a2b895ab10c824e263d28",
+      "sha256": "2a630f7e8189532e8088f33be973f9769f9e99066b6372bcf5c1379a2a2613b4",
       "copies": 2,
-      "size_bytes": 171362,
+      "size_bytes": 715260,
       "paths": [
-        "outputs/figures/syria_national_grid_2024_25_rain_ndvi.png",
-        "web/assets/syria_national_grid_2024_25_rain_ndvi.png"
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2018.10.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.10.tif"
       ]
     },
     {
-      "sha256": "50f8f4c94846fe3ae29acda14012d8cc17b0b6ad0502bc857a2ac79cf617cab1",
+      "sha256": "0224071839f8c1f9bfe96a509cd0024355fc706e4bbd9344b82d56e69d25e6fc",
       "copies": 2,
-      "size_bytes": 3634,
+      "size_bytes": 715468,
       "paths": [
-        "outputs/reports/governorate_trend_robustness.csv",
-        "web/assets/governorate_trend_robustness.csv"
-      ]
-    },
-    {
-      "sha256": "50fcee35b723ea740c75210d50cd4d14be47709f9a4588fb8437668bc92ce5a1",
-      "copies": 2,
-      "size_bytes": 22535,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/governorate_temporal_event_trends.csv",
-        "web/assets/chirps_v3_rnl_daily_events/governorate_temporal_event_trends.csv"
-      ]
-    },
-    {
-      "sha256": "51ee5e73899be16114a97bd60cdeaec8588442b83605bdaa38ee5dd86f231c7b",
-      "copies": 2,
-      "size_bytes": 3001,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv",
-        "web/assets/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv"
-      ]
-    },
-    {
-      "sha256": "51fd0c51e2f8842a1256a563138f2c9f7317d00b0837be7fa740436b54dbe818",
-      "copies": 2,
-      "size_bytes": 4981,
-      "paths": [
-        "outputs/reports/modis_lst_correlation_sensitivity.csv",
-        "web/assets/lst/modis_lst_correlation_sensitivity.csv"
-      ]
-    },
-    {
-      "sha256": "53b3c4da3535e07c770fc9a4a758c3c6d28d26d57288153b6686a5a2c5658d38",
-      "copies": 2,
-      "size_bytes": 166020,
-      "paths": [
-        "outputs/reports/modis_lst_governorate_winter_summary.csv",
-        "web/assets/lst/modis_lst_governorate_winter_summary.csv"
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2018.11.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2018.11.tif"
       ]
     },
     {
@@ -337,12 +121,129 @@
       ]
     },
     {
-      "sha256": "59ee4743d2356fa34aeb21525d6cf049d5f1dcc35513795b125ff48b9ed45663",
+      "sha256": "9e34dd01f542eafaa3b30524b23677d1ac03dd536803f0ac84ae6b942bebefa3",
       "copies": 2,
-      "size_bytes": 22372,
+      "size_bytes": 715140,
       "paths": [
-        "outputs/reports/landcover_stratified_ndvi_summary.csv",
-        "web/assets/landcover_stratified_ndvi_summary.csv"
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.01.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.01.tif"
+      ]
+    },
+    {
+      "sha256": "93f0d6ec4e6c45a4685bf645df8241f366ae065f7276834bc3ce7924aae31cf4",
+      "copies": 2,
+      "size_bytes": 714326,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.02.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.02.tif"
+      ]
+    },
+    {
+      "sha256": "82a0fc9fcd1c56d62119e4f770fa8ae3582d756ab84c63091ba210deff8cefda",
+      "copies": 2,
+      "size_bytes": 714328,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.03.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.03.tif"
+      ]
+    },
+    {
+      "sha256": "340dbe896858aadf39e109ecf2259e9d5e96d49ee3191aa3264b5a5680b0e352",
+      "copies": 2,
+      "size_bytes": 714144,
+      "paths": [
+        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.04.tif",
+        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.04.tif"
+      ]
+    },
+    {
+      "sha256": "ca05bc351cb85b2e28919c751d8ed24c76fb1f7b4cc722f8dd0c7fcbaffcf7bb",
+      "copies": 2,
+      "size_bytes": 1248767,
+      "paths": [
+        "outputs/animations/syria_cropland_hotspots_24_seasons_rain_ndvi.gif",
+        "web/assets/syria_cropland_hotspots_24_seasons_rain_ndvi.gif"
+      ]
+    },
+    {
+      "sha256": "da22acd5bff0c09d0ed0ad6fb344a900d7474332c6ab56657c0b73d3408d1750",
+      "copies": 2,
+      "size_bytes": 1608960,
+      "paths": [
+        "outputs/animations/syria_national_grid_24seasons_rain_ndvi.gif",
+        "web/assets/syria_national_grid_24seasons_rain_ndvi.gif"
+      ]
+    },
+    {
+      "sha256": "c54c5908f76f34d85bb0432a4da21f32b5fff10a7df25043fb08cb3e78bf8b17",
+      "copies": 2,
+      "size_bytes": 4896150,
+      "paths": [
+        "outputs/atlas/Syria_Climate_Atlas_2001-2025.pdf",
+        "web/assets/atlas/Syria_Climate_Atlas_2001-2025.pdf"
+      ]
+    },
+    {
+      "sha256": "b18d2e5b9da0aae7fbebb60e486d659d0948496978b15914ecc6d23a273bb374",
+      "copies": 2,
+      "size_bytes": 5451171,
+      "paths": [
+        "outputs/atlas/Syria_Climate_Atlas_Governorate_Profiles.pdf",
+        "web/assets/atlas/Syria_Climate_Atlas_Governorate_Profiles.pdf"
+      ]
+    },
+    {
+      "sha256": "4745e9338eb31e1355898091f802ddd9ee9474ab9d7745bb49cce51fe63f72ea",
+      "copies": 2,
+      "size_bytes": 932560,
+      "paths": [
+        "outputs/figures/chirps_imerg_full_syria_regional_cell_ratio_map.png",
+        "web/assets/chirps_imerg_full_syria_regional_cell_ratio_map.png"
+      ]
+    },
+    {
+      "sha256": "aef2a5a76e171cef12f4940474f3cc4c47716caf5664b73efab59fc00e4c4965",
+      "copies": 2,
+      "size_bytes": 195955,
+      "paths": [
+        "outputs/figures/chirps_imerg_full_syria_regional_episode_ratios.png",
+        "web/assets/chirps_imerg_full_syria_regional_episode_ratios.png"
+      ]
+    },
+    {
+      "sha256": "c20e99fd639d02420723059655dadbb75db0b58f2c82084d11975f0aefc3932e",
+      "copies": 2,
+      "size_bytes": 53069,
+      "paths": [
+        "outputs/figures/ndvi_trend_by_worldcover_class.png",
+        "web/assets/ndvi_trend_by_worldcover_class.png"
+      ]
+    },
+    {
+      "sha256": "39d4d2c83f536d81fb0a75921043a7be8878803735b17275a3478c2aa660ae82",
+      "copies": 2,
+      "size_bytes": 220075,
+      "paths": [
+        "outputs/figures/syria_chirps_anomaly_2024_2025.png",
+        "web/assets/syria_chirps_anomaly_2024_2025.png"
+      ]
+    },
+    {
+      "sha256": "9bc68e070d980c0a4f6621027b6bd04e294a88a87a309e825f95e88448e98ce6",
+      "copies": 2,
+      "size_bytes": 429119,
+      "paths": [
+        "outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png",
+        "web/assets/syria_governorate_ndvi_rainfall_2024_2025.png"
+      ]
+    },
+    {
+      "sha256": "98f2defd33aca3df26596d8eec02ff1ba330a7920ea9beb9fb1cea2cb0cf3088",
+      "copies": 2,
+      "size_bytes": 104787,
+      "paths": [
+        "outputs/figures/syria_governorate_ndvi_trends.png",
+        "web/assets/syria_governorate_ndvi_trends.png"
       ]
     },
     {
@@ -352,6 +253,483 @@
       "paths": [
         "outputs/figures/syria_green_pulse_2001_2025.gif",
         "web/assets/syria_green_pulse_2001_2025.gif"
+      ]
+    },
+    {
+      "sha256": "af61bd1092acd8a21f76df53d176120d53867ecb7547b9349745ad95cc1e01e1",
+      "copies": 2,
+      "size_bytes": 5051219,
+      "paths": [
+        "outputs/figures/syria_green_watch_atlas.png",
+        "web/assets/syria_green_watch_atlas.png"
+      ]
+    },
+    {
+      "sha256": "4fe0c0a1694d96470612e797db45c00c43b260f7961a2b895ab10c824e263d28",
+      "copies": 2,
+      "size_bytes": 171362,
+      "paths": [
+        "outputs/figures/syria_national_grid_2024_25_rain_ndvi.png",
+        "web/assets/syria_national_grid_2024_25_rain_ndvi.png"
+      ]
+    },
+    {
+      "sha256": "d99e34131c549cffaf397cb7b9f26b181861fb5a5c875c0e43e7629b280fda82",
+      "copies": 2,
+      "size_bytes": 672194,
+      "paths": [
+        "outputs/figures/syria_pixelwise_ndvi_late5_vs_early5.png",
+        "web/assets/syria_pixelwise_ndvi_late5_vs_early5.png"
+      ]
+    },
+    {
+      "sha256": "dbc0ffec6c07ef8be99aa1e480a38ec92e5d54866cdf70b4dfa0574c1f9871e5",
+      "copies": 2,
+      "size_bytes": 673623,
+      "paths": [
+        "outputs/figures/syria_pixelwise_ndvi_trend_per_decade.png",
+        "web/assets/syria_pixelwise_ndvi_trend_per_decade.png"
+      ]
+    },
+    {
+      "sha256": "07a10467e406dfdf696435ca8630f6d5c46343dbd93fa550b3cda23c430b9557",
+      "copies": 2,
+      "size_bytes": 386859,
+      "paths": [
+        "outputs/figures/syria_worldcover2021_landcover_modis_grid.png",
+        "web/assets/syria_worldcover2021_landcover_modis_grid.png"
+      ]
+    },
+    {
+      "sha256": "b87b5d6229a2b30d1f8588e17973805c0898856aff3fd7939a5ff1039ff2e928",
+      "copies": 2,
+      "size_bytes": 311439,
+      "paths": [
+        "outputs/figures/terrain_0p5deg_copernicus_ratio_of_medians_map.png",
+        "web/assets/terrain_0p5deg_copernicus_ratio_of_medians_map.png"
+      ]
+    },
+    {
+      "sha256": "d9a7c9428f94e9966a179a961cfde352551245f334a3bd70587ee49322a66686",
+      "copies": 2,
+      "size_bytes": 317379,
+      "paths": [
+        "outputs/figures/terrain_0p5deg_copernicus_relative_difference_pct_map.png",
+        "web/assets/terrain_0p5deg_copernicus_relative_difference_pct_map.png"
+      ]
+    },
+    {
+      "sha256": "9c94f012456132d1820f2f9b4b94411c5f66a0b4cc8f0fbf11e0dbb671292c31",
+      "copies": 2,
+      "size_bytes": 228588,
+      "paths": [
+        "outputs/figures/terrain_macroregion_event_period_stability.png",
+        "web/assets/terrain_macroregion_event_period_stability.png"
+      ]
+    },
+    {
+      "sha256": "6e700d2b360e088a9595e4754efd2790e9272d78b459019f3d3b64d141fe42a6",
+      "copies": 2,
+      "size_bytes": 192109,
+      "paths": [
+        "outputs/figures/terrain_macroregion_three_product_comparison.png",
+        "web/assets/terrain_macroregion_three_product_comparison.png"
+      ]
+    },
+    {
+      "sha256": "7b140c7cd9fc90b4d656e6af65e1025ecec9dc6e53227fb10c40abcb1e78d031",
+      "copies": 2,
+      "size_bytes": 266903,
+      "paths": [
+        "outputs/figures/terrain_precipitation_macroregions.png",
+        "web/assets/terrain_precipitation_macroregions.png"
+      ]
+    },
+    {
+      "sha256": "0e8771a0bc795f7204290a9dfa71b88e1bd82fe542e88efaa4483edfe67658ff",
+      "copies": 2,
+      "size_bytes": 140786,
+      "paths": [
+        "outputs/figures/terrain_scale_sensitivity_slope_median_deg.png",
+        "web/assets/terrain_scale_sensitivity_slope_median_deg.png"
+      ]
+    },
+    {
+      "sha256": "d342a15ce3cf8cc61d037ada06677f8d7d7d3a6c50346f6a004864099bb6af17",
+      "copies": 2,
+      "size_bytes": 138775,
+      "paths": [
+        "outputs/figures/terrain_scale_sensitivity_slope_p90_deg.png",
+        "web/assets/terrain_scale_sensitivity_slope_p90_deg.png"
+      ]
+    },
+    {
+      "sha256": "9fc55f2a01255f024cfbc7ce463dc6e3545417f21ec9a4f66b99472701d7d77c",
+      "copies": 2,
+      "size_bytes": 139400,
+      "paths": [
+        "outputs/figures/terrain_scale_sensitivity_tri_median_m.png",
+        "web/assets/terrain_scale_sensitivity_tri_median_m.png"
+      ]
+    },
+    {
+      "sha256": "8d2a85f71b8c5a61dfe54dafcd8133c6d733023439fb3a374298742ea04fb12f",
+      "copies": 2,
+      "size_bytes": 200377,
+      "paths": [
+        "outputs/reports/chirps_imerg_full_period_native_0p1deg_cell_summary.csv",
+        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_cell_summary.csv"
+      ]
+    },
+    {
+      "sha256": "bd35baee3ac21d608051cadf107c3dc53f50a384540fe5d113ab12c90ebc20b1",
+      "copies": 2,
+      "size_bytes": 31798,
+      "paths": [
+        "outputs/reports/chirps_imerg_full_period_native_0p1deg_monthly_metrics.csv",
+        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_monthly_metrics.csv"
+      ]
+    },
+    {
+      "sha256": "2850d5262227673fd830e81e1469b140d0b1f6f44dcb02b2106e1a3db78f2fb6",
+      "copies": 2,
+      "size_bytes": 9916,
+      "paths": [
+        "outputs/reports/chirps_imerg_full_period_native_0p1deg_source_metadata.csv",
+        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_source_metadata.csv"
+      ]
+    },
+    {
+      "sha256": "87c4df48f55132dbf8ca789a6d91e6036ff29df7bdea06f8891fe29bf31bfcbb",
+      "copies": 2,
+      "size_bytes": 1418,
+      "paths": [
+        "outputs/reports/chirps_imerg_full_period_native_0p1deg_summary.json",
+        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_summary.json"
+      ]
+    },
+    {
+      "sha256": "4e953f6a8eff55d1581d47676e167e66ff683303df1ffb3e5cef85f069c437c7",
+      "copies": 2,
+      "size_bytes": 164483,
+      "paths": [
+        "outputs/reports/chirps_imerg_full_period_native_0p1deg_wet_season_cell_summary.csv",
+        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_wet_season_cell_summary.csv"
+      ]
+    },
+    {
+      "sha256": "0684ddb42880e7aa70759a5574783baef7990d67c008c029381a2546cc59d5bd",
+      "copies": 2,
+      "size_bytes": 3153,
+      "paths": [
+        "outputs/reports/chirps_imerg_full_period_native_0p1deg_wet_season_metrics.csv",
+        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_wet_season_metrics.csv"
+      ]
+    },
+    {
+      "sha256": "329dcfcb66095211ce5ff62de08be541af6ef8428953c7abec5e42d92f6ee44f",
+      "copies": 2,
+      "size_bytes": 163429,
+      "paths": [
+        "outputs/reports/chirps_imerg_native_0p1deg_cell_summary.csv",
+        "outputs/work/imerg_recovery_20261215/reports/chirps_imerg_native_0p1deg_cell_summary.csv"
+      ]
+    },
+    {
+      "sha256": "aa6ea311e764814763618dc88f6675868fe1222df574a253a294a8e8c8f7344e",
+      "copies": 2,
+      "size_bytes": 3353843,
+      "paths": [
+        "outputs/reports/chirps_imerg_native_0p1deg_matched_panel.csv",
+        "outputs/work/imerg_recovery_20261215/reports/chirps_imerg_native_0p1deg_matched_panel.csv"
+      ]
+    },
+    {
+      "sha256": "dfb27fa28f7bcf23effdbf94ad8b3f2276097001a3c5789d0a89671db7fe35d3",
+      "copies": 2,
+      "size_bytes": 945,
+      "paths": [
+        "outputs/reports/chirps_imerg_native_0p1deg_source_metadata.csv",
+        "outputs/work/imerg_recovery_20261215/reports/chirps_imerg_native_0p1deg_source_metadata.csv"
+      ]
+    },
+    {
+      "sha256": "9dab3bc733e8c0c207d508e2ce6bd898bd96cba664c6b4aa04c7ddb47d27c19a",
+      "copies": 2,
+      "size_bytes": 3228,
+      "paths": [
+        "outputs/reports/drought_joint_events.csv",
+        "web/assets/drought_joint_events.csv"
+      ]
+    },
+    {
+      "sha256": "3746d266bc5262d5fb01e455ebc1dba410402f0b9c60a5dc4e9f2b50638e23f1",
+      "copies": 2,
+      "size_bytes": 1555,
+      "paths": [
+        "outputs/reports/governorate_anomaly_summary.csv",
+        "web/assets/anomalies/governorate_anomaly_summary.csv"
+      ]
+    },
+    {
+      "sha256": "f8fcda26a6ad02b78d5bd9524ff6858c2001777bff4823d7db7d1908b423c8c2",
+      "copies": 2,
+      "size_bytes": 313639,
+      "paths": [
+        "outputs/reports/governorate_monthly_anomalies.csv",
+        "web/assets/anomalies/governorate_monthly_anomalies.csv"
+      ]
+    },
+    {
+      "sha256": "41098866aeb789fb69935df96fcbca689238469adaff87a3612f7973d047a98a",
+      "copies": 2,
+      "size_bytes": 1971,
+      "paths": [
+        "outputs/reports/governorate_spatial_trend_summary.csv",
+        "web/assets/governorate_spatial_trend_summary.csv"
+      ]
+    },
+    {
+      "sha256": "6cfb917086c266bc0e6615ff825742ee46887c6d31f4f8647ff593132f0be44c",
+      "copies": 2,
+      "size_bytes": 2784,
+      "paths": [
+        "outputs/reports/governorate_trends.csv",
+        "web/assets/governorate_trends.csv"
+      ]
+    },
+    {
+      "sha256": "87916e67dab015d49fa9e09a05a9fd1d13664835a34b79e07394927aea255f63",
+      "copies": 2,
+      "size_bytes": 6380,
+      "paths": [
+        "outputs/reports/governorate_trends.json",
+        "web/assets/governorate_trends.json"
+      ]
+    },
+    {
+      "sha256": "50f8f4c94846fe3ae29acda14012d8cc17b0b6ad0502bc857a2ac79cf617cab1",
+      "copies": 2,
+      "size_bytes": 3634,
+      "paths": [
+        "outputs/reports/governorate_trend_robustness.csv",
+        "web/assets/governorate_trend_robustness.csv"
+      ]
+    },
+    {
+      "sha256": "c1caa97557b088c66b533c6f9d9b3b12b2dfd94514e54de8b080141c95407875",
+      "copies": 2,
+      "size_bytes": 54226,
+      "paths": [
+        "outputs/reports/governorate_winter_anomalies.csv",
+        "web/assets/anomalies/governorate_winter_anomalies.csv"
+      ]
+    },
+    {
+      "sha256": "035b4fe7d22088a778a3f2f8013852dc545f8a38f16fe88478836f9886d94892",
+      "copies": 2,
+      "size_bytes": 65764,
+      "paths": [
+        "outputs/reports/governorate_winter_metrics.csv",
+        "web/assets/governorate_winter_metrics.csv"
+      ]
+    },
+    {
+      "sha256": "b60a1f6bf91b12e05ae8434804c41cc13cc2e309baa5b775d0b7a0a48f996bfb",
+      "copies": 2,
+      "size_bytes": 197915,
+      "paths": [
+        "outputs/reports/governorate_winter_metrics.json",
+        "web/assets/governorate_winter_metrics.json"
+      ]
+    },
+    {
+      "sha256": "59ee4743d2356fa34aeb21525d6cf049d5f1dcc35513795b125ff48b9ed45663",
+      "copies": 2,
+      "size_bytes": 22372,
+      "paths": [
+        "outputs/reports/landcover_stratified_ndvi_summary.csv",
+        "web/assets/landcover_stratified_ndvi_summary.csv"
+      ]
+    },
+    {
+      "sha256": "af668f03e99232afba423d9bbb67fc74f9424bdf551fcd626becc3f01250037b",
+      "copies": 2,
+      "size_bytes": 3296114,
+      "paths": [
+        "outputs/reports/modis_lst_8day_governorate_metrics.csv",
+        "outputs/reports/modis_lst_8day_governorate_metrics_cache.csv"
+      ]
+    },
+    {
+      "sha256": "2ac7aded8681422ed8221962d678c9d078f314b3b1e53ee71210cfaa728bb022",
+      "copies": 2,
+      "size_bytes": 5478,
+      "paths": [
+        "outputs/reports/modis_lst_chirps_event_ndvi_associations.csv",
+        "web/assets/modis_lst_chirps_event_ndvi/associations.csv"
+      ]
+    },
+    {
+      "sha256": "7ef90d06e3890591e900df99ad9ffd3f804be58fa69dbecbb8dfba2456c875e0",
+      "copies": 2,
+      "size_bytes": 1737,
+      "paths": [
+        "outputs/reports/modis_lst_chirps_event_ndvi_governorate_bootstrap.csv",
+        "web/assets/modis_lst_chirps_event_ndvi/governorate_bootstrap.csv"
+      ]
+    },
+    {
+      "sha256": "27f87843be385083982d89b59a05d02b3cb894dff2508c2c372c85984d0fcac8",
+      "copies": 2,
+      "size_bytes": 936,
+      "paths": [
+        "outputs/reports/modis_lst_chirps_event_ndvi_sensitivity.csv",
+        "web/assets/modis_lst_chirps_event_ndvi/qa_missing_season_sensitivity.csv"
+      ]
+    },
+    {
+      "sha256": "8d832e65a0b6b37a2d31c465bee13f790103bab90995a4b10610c273153d6e1b",
+      "copies": 2,
+      "size_bytes": 12407,
+      "paths": [
+        "outputs/reports/modis_lst_climate_association_sensitivity.csv",
+        "web/assets/lst/modis_lst_climate_association_sensitivity.csv"
+      ]
+    },
+    {
+      "sha256": "18444312065e33b76545d956efb80392ed33a40aab69aef6bcf952f069498e6b",
+      "copies": 2,
+      "size_bytes": 178750,
+      "paths": [
+        "outputs/reports/modis_lst_climate_vegetation_merged.csv",
+        "web/assets/lst/modis_lst_climate_vegetation_merged.csv"
+      ]
+    },
+    {
+      "sha256": "e36725f786a8bcf871d33049fff0427ccf7176c8e05779d02628d69b8bf0ee52",
+      "copies": 2,
+      "size_bytes": 1316,
+      "paths": [
+        "outputs/reports/modis_lst_cluster_terrain_cloud_full_block_bootstrap.csv",
+        "web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap.csv"
+      ]
+    },
+    {
+      "sha256": "9cda270026087c31dd8c1a7e688b9d84e33031dd3eba302572b9d3ad7d688f2e",
+      "copies": 2,
+      "size_bytes": 1082492,
+      "paths": [
+        "outputs/reports/modis_lst_cluster_terrain_cloud_full_cells.csv",
+        "web/assets/modis_lst_multivariate_patterns/terrain_national_cell_assignments.csv"
+      ]
+    },
+    {
+      "sha256": "c7636ed4e629aa97ba0613eb8c23c94ae584779ce4463d7bfc6dc096e0f87d17",
+      "copies": 2,
+      "size_bytes": 4628,
+      "paths": [
+        "outputs/reports/modis_lst_cluster_terrain_cloud_full_manifest.json",
+        "web/assets/modis_lst_multivariate_patterns/terrain_national_manifest.json"
+      ]
+    },
+    {
+      "sha256": "3855f1a8d9d5c03d246b1c65649882765bd1a9ada358cdc272edd901c5f22cc0",
+      "copies": 2,
+      "size_bytes": 585,
+      "paths": [
+        "outputs/reports/modis_lst_cluster_terrain_cloud_full_profiles.csv",
+        "web/assets/modis_lst_multivariate_patterns/terrain_national_cluster_profiles.csv"
+      ]
+    },
+    {
+      "sha256": "51fd0c51e2f8842a1256a563138f2c9f7317d00b0837be7fa740436b54dbe818",
+      "copies": 2,
+      "size_bytes": 4981,
+      "paths": [
+        "outputs/reports/modis_lst_correlation_sensitivity.csv",
+        "web/assets/lst/modis_lst_correlation_sensitivity.csv"
+      ]
+    },
+    {
+      "sha256": "7622e801465ef7f0aeb8dab4958b6542744b3997719e6f060d1c42e79f134d76",
+      "copies": 2,
+      "size_bytes": 20314,
+      "paths": [
+        "outputs/reports/modis_lst_governorate_heterogeneity.csv",
+        "web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv"
+      ]
+    },
+    {
+      "sha256": "a89d3535d4eb968a706e0ff72dc7f51840100984554e6dc9b0616a77e3d2b501",
+      "copies": 2,
+      "size_bytes": 2824,
+      "paths": [
+        "outputs/reports/modis_lst_governorate_macroregion_summary.csv",
+        "web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv"
+      ]
+    },
+    {
+      "sha256": "3f6e82fba8fe84ba1025d8928da62bb4865ffbf3dd6ed8e5df2c5194b910b1e9",
+      "copies": 2,
+      "size_bytes": 7420,
+      "paths": [
+        "outputs/reports/modis_lst_governorate_trends.csv",
+        "web/assets/lst/modis_lst_governorate_trends.csv"
+      ]
+    },
+    {
+      "sha256": "b3faf16ec0e16ca6a7b0b24a73d83a3ba44ed1d27b7feee1b418a90198b40b5f",
+      "copies": 2,
+      "size_bytes": 245412,
+      "paths": [
+        "outputs/reports/modis_lst_governorate_winter_anomalies.csv",
+        "web/assets/lst/modis_lst_governorate_winter_anomalies.csv"
+      ]
+    },
+    {
+      "sha256": "53b3c4da3535e07c770fc9a4a758c3c6d28d26d57288153b6686a5a2c5658d38",
+      "copies": 2,
+      "size_bytes": 166020,
+      "paths": [
+        "outputs/reports/modis_lst_governorate_winter_summary.csv",
+        "web/assets/lst/modis_lst_governorate_winter_summary.csv"
+      ]
+    },
+    {
+      "sha256": "a754efead8ccc0f8deed456b3e414c0e2c77166f3754df5223e8387e281726af",
+      "copies": 2,
+      "size_bytes": 17933,
+      "paths": [
+        "outputs/reports/modis_lst_ndvi_precip_correlations.csv",
+        "web/assets/lst/modis_lst_ndvi_precip_correlations.csv"
+      ]
+    },
+    {
+      "sha256": "73092172db8dc7f2ba367862ca473c93e14f66b66f74dc39cb6be609d143ded2",
+      "copies": 2,
+      "size_bytes": 10833,
+      "paths": [
+        "outputs/reports/modis_lst_trend_sensitivity.csv",
+        "web/assets/lst/modis_lst_trend_sensitivity.csv"
+      ]
+    },
+    {
+      "sha256": "da58b6b60f822cab0d29ae6cba14c3e4feaa1cf2f7fd1c0e079d03afd023fecb",
+      "copies": 2,
+      "size_bytes": 5433,
+      "paths": [
+        "outputs/reports/monthly_governorate_lag_correlations.csv",
+        "web/assets/monthly_analysis/monthly_governorate_lag_correlations.csv"
+      ]
+    },
+    {
+      "sha256": "2337a35e135738187722f8c2e2586787fbc556fa08b14e50ff2e990daf3c8e5d",
+      "copies": 2,
+      "size_bytes": 1073,
+      "paths": [
+        "outputs/reports/monthly_governorate_lag_summary.csv",
+        "web/assets/monthly_analysis/monthly_governorate_lag_summary.csv"
       ]
     },
     {
@@ -373,30 +751,12 @@
       ]
     },
     {
-      "sha256": "60e72b3bc699a487373b5b15f42b581e2c70a11569c6265ea2aa952d6736065b",
+      "sha256": "7c5a132ad999eef488a3b503926dc8dbad3b0ab3c3d8328b360035648e3a8238",
       "copies": 2,
-      "size_bytes": 17650,
+      "size_bytes": 1545,
       "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv",
-        "web/assets/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv"
-      ]
-    },
-    {
-      "sha256": "636538eb75b21e9211db6568b2d70b6a45846cd8001e2f1c2d036ddebbfebe3b",
-      "copies": 2,
-      "size_bytes": 388177,
-      "paths": [
-        "data/external/chirps_v3_daily_rnl_syria/collection.geoparquet",
-        "data/external/chirps_v3_daily_rnl_syria_pilot/collection.geoparquet"
-      ]
-    },
-    {
-      "sha256": "63932d96f8444b784338e497600514db9f6caf532919ee970c1685bc329ef326",
-      "copies": 2,
-      "size_bytes": 212232,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_trajectories.csv",
-        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_trajectories.csv"
+        "outputs/reports/monthly_governorate_winter_summary.csv",
+        "web/assets/monthly_analysis/monthly_governorate_winter_summary.csv"
       ]
     },
     {
@@ -409,597 +769,12 @@
       ]
     },
     {
-      "sha256": "6cfb917086c266bc0e6615ff825742ee46887c6d31f4f8647ff593132f0be44c",
-      "copies": 2,
-      "size_bytes": 2784,
-      "paths": [
-        "outputs/reports/governorate_trends.csv",
-        "web/assets/governorate_trends.csv"
-      ]
-    },
-    {
-      "sha256": "6e700d2b360e088a9595e4754efd2790e9272d78b459019f3d3b64d141fe42a6",
-      "copies": 2,
-      "size_bytes": 192109,
-      "paths": [
-        "outputs/figures/terrain_macroregion_three_product_comparison.png",
-        "web/assets/terrain_macroregion_three_product_comparison.png"
-      ]
-    },
-    {
-      "sha256": "704f67a40ea094bc09fd601d865e7097571ff2b8a14c399a3e0ab41edacd559c",
-      "copies": 2,
-      "size_bytes": 5391,
-      "paths": [
-        "docs/CHIRPS_IMERG_NATIVE_GRID.md",
-        "outputs/work/imerg_recovery_20261215/docs/CHIRPS_IMERG_NATIVE_GRID.md"
-      ]
-    },
-    {
-      "sha256": "73092172db8dc7f2ba367862ca473c93e14f66b66f74dc39cb6be609d143ded2",
-      "copies": 2,
-      "size_bytes": 10833,
-      "paths": [
-        "outputs/reports/modis_lst_trend_sensitivity.csv",
-        "web/assets/lst/modis_lst_trend_sensitivity.csv"
-      ]
-    },
-    {
-      "sha256": "7622e801465ef7f0aeb8dab4958b6542744b3997719e6f060d1c42e79f134d76",
-      "copies": 2,
-      "size_bytes": 20314,
-      "paths": [
-        "outputs/reports/modis_lst_governorate_heterogeneity.csv",
-        "web/assets/modis_lst_governorate_heterogeneity/governorate_associations.csv"
-      ]
-    },
-    {
-      "sha256": "7a5e465d898827e34f5102b65d5ab762ce3056769727b48c40276befa292499b",
-      "copies": 2,
-      "size_bytes": 7265,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories.csv",
-        "web/assets/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories.csv"
-      ]
-    },
-    {
-      "sha256": "7b140c7cd9fc90b4d656e6af65e1025ecec9dc6e53227fb10c40abcb1e78d031",
-      "copies": 2,
-      "size_bytes": 266903,
-      "paths": [
-        "outputs/figures/terrain_precipitation_macroregions.png",
-        "web/assets/terrain_precipitation_macroregions.png"
-      ]
-    },
-    {
-      "sha256": "7b75f6c5c3d467e08a069e9c5a7cbd09fa33de22870f9cd8f818281192ee78d2",
-      "copies": 2,
-      "size_bytes": 6033479,
-      "paths": [
-        "outputs/reports/Syria_Green_Watch_Report.pdf",
-        "web/assets/Syria_Green_Watch_Report.pdf"
-      ]
-    },
-    {
-      "sha256": "7c2e7f2ad4d2a48aa808b9fc91ed80f3faa0acaf84da7e93913dc840a841610b",
-      "copies": 2,
-      "size_bytes": 791754,
-      "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2002.12.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.12.tif"
-      ]
-    },
-    {
-      "sha256": "7c5a132ad999eef488a3b503926dc8dbad3b0ab3c3d8328b360035648e3a8238",
-      "copies": 2,
-      "size_bytes": 1545,
-      "paths": [
-        "outputs/reports/monthly_governorate_winter_summary.csv",
-        "web/assets/monthly_analysis/monthly_governorate_winter_summary.csv"
-      ]
-    },
-    {
       "sha256": "7d0ed1a612872c4aabc7e40629cd30d5b26167f2262828b085b1974ccd529d82",
       "copies": 2,
       "size_bytes": 38663,
       "paths": [
         "outputs/reports/monthly_joint_drought_events_sensitivity.csv",
         "web/assets/monthly_joint_drought_events_sensitivity.csv"
-      ]
-    },
-    {
-      "sha256": "7ef90d06e3890591e900df99ad9ffd3f804be58fa69dbecbb8dfba2456c875e0",
-      "copies": 2,
-      "size_bytes": 1737,
-      "paths": [
-        "outputs/reports/modis_lst_chirps_event_ndvi_governorate_bootstrap.csv",
-        "web/assets/modis_lst_chirps_event_ndvi/governorate_bootstrap.csv"
-      ]
-    },
-    {
-      "sha256": "7fceb144454ad1c44a226eff449079f45e9165eb41608b2de85fdd01848b1c9a",
-      "copies": 2,
-      "size_bytes": 1085,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/analysis_metadata.json",
-        "web/assets/chirps_v3_rnl_daily_events/analysis_metadata.json"
-      ]
-    },
-    {
-      "sha256": "82a0fc9fcd1c56d62119e4f770fa8ae3582d756ab84c63091ba210deff8cefda",
-      "copies": 2,
-      "size_bytes": 714328,
-      "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.03.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.03.tif"
-      ]
-    },
-    {
-      "sha256": "8657b2deb6c3755fc63eea162d2e2824a55ec6d91cc335ee362d5ab44a94c6cf",
-      "copies": 2,
-      "size_bytes": 78256,
-      "paths": [
-        "outputs/reports/terrain_0p5deg_cell_cross_dem_agreement.csv",
-        "outputs/reports/terrain_0p5deg_cell_syria_paired.csv"
-      ]
-    },
-    {
-      "sha256": "87916e67dab015d49fa9e09a05a9fd1d13664835a34b79e07394927aea255f63",
-      "copies": 2,
-      "size_bytes": 6380,
-      "paths": [
-        "outputs/reports/governorate_trends.json",
-        "web/assets/governorate_trends.json"
-      ]
-    },
-    {
-      "sha256": "87b038ce0fe8e497a5f20d2819b8fe1c0ec8259e31b9ca3dc09869b568bd58d3",
-      "copies": 2,
-      "size_bytes": 44714,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv",
-        "web/assets/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv"
-      ]
-    },
-    {
-      "sha256": "87c4df48f55132dbf8ca789a6d91e6036ff29df7bdea06f8891fe29bf31bfcbb",
-      "copies": 2,
-      "size_bytes": 1418,
-      "paths": [
-        "outputs/reports/chirps_imerg_full_period_native_0p1deg_summary.json",
-        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_summary.json"
-      ]
-    },
-    {
-      "sha256": "8d2a85f71b8c5a61dfe54dafcd8133c6d733023439fb3a374298742ea04fb12f",
-      "copies": 2,
-      "size_bytes": 200377,
-      "paths": [
-        "outputs/reports/chirps_imerg_full_period_native_0p1deg_cell_summary.csv",
-        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_cell_summary.csv"
-      ]
-    },
-    {
-      "sha256": "8d832e65a0b6b37a2d31c465bee13f790103bab90995a4b10610c273153d6e1b",
-      "copies": 2,
-      "size_bytes": 12407,
-      "paths": [
-        "outputs/reports/modis_lst_climate_association_sensitivity.csv",
-        "web/assets/lst/modis_lst_climate_association_sensitivity.csv"
-      ]
-    },
-    {
-      "sha256": "93f0d6ec4e6c45a4685bf645df8241f366ae065f7276834bc3ce7924aae31cf4",
-      "copies": 2,
-      "size_bytes": 714326,
-      "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.02.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.02.tif"
-      ]
-    },
-    {
-      "sha256": "98f2defd33aca3df26596d8eec02ff1ba330a7920ea9beb9fb1cea2cb0cf3088",
-      "copies": 2,
-      "size_bytes": 104787,
-      "paths": [
-        "outputs/figures/syria_governorate_ndvi_trends.png",
-        "web/assets/syria_governorate_ndvi_trends.png"
-      ]
-    },
-    {
-      "sha256": "9bc68e070d980c0a4f6621027b6bd04e294a88a87a309e825f95e88448e98ce6",
-      "copies": 2,
-      "size_bytes": 429119,
-      "paths": [
-        "outputs/figures/syria_governorate_ndvi_rainfall_2024_2025.png",
-        "web/assets/syria_governorate_ndvi_rainfall_2024_2025.png"
-      ]
-    },
-    {
-      "sha256": "9c94f012456132d1820f2f9b4b94411c5f66a0b4cc8f0fbf11e0dbb671292c31",
-      "copies": 2,
-      "size_bytes": 228588,
-      "paths": [
-        "outputs/figures/terrain_macroregion_event_period_stability.png",
-        "web/assets/terrain_macroregion_event_period_stability.png"
-      ]
-    },
-    {
-      "sha256": "9cda270026087c31dd8c1a7e688b9d84e33031dd3eba302572b9d3ad7d688f2e",
-      "copies": 2,
-      "size_bytes": 1082492,
-      "paths": [
-        "outputs/reports/modis_lst_cluster_terrain_cloud_full_cells.csv",
-        "web/assets/modis_lst_multivariate_patterns/terrain_national_cell_assignments.csv"
-      ]
-    },
-    {
-      "sha256": "9cf0c120b519ca0892081c1d4498d29a9f8445c1a5d0f012bd8d390d1921b832",
-      "copies": 2,
-      "size_bytes": 1361087,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv",
-        "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv"
-      ]
-    },
-    {
-      "sha256": "9d41adef5c5f30a3010dbc4a629d3546bc039bb7efc83df1e6a9ba30b7dc83eb",
-      "copies": 2,
-      "size_bytes": 42920,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/national_season_event_metrics.csv",
-        "web/assets/chirps_v3_rnl_daily_events/national_season_event_metrics.csv"
-      ]
-    },
-    {
-      "sha256": "9dab3bc733e8c0c207d508e2ce6bd898bd96cba664c6b4aa04c7ddb47d27c19a",
-      "copies": 2,
-      "size_bytes": 3228,
-      "paths": [
-        "outputs/reports/drought_joint_events.csv",
-        "web/assets/drought_joint_events.csv"
-      ]
-    },
-    {
-      "sha256": "9e181e93da6dd67b86a2313d25eb7f7652f47d42196b2eef1aea0933973db1f5",
-      "copies": 2,
-      "size_bytes": 11487,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/macroregion_spatial_event_trend_concentration.csv",
-        "web/assets/chirps_v3_rnl_daily_events/macroregion_spatial_event_trend_concentration.csv"
-      ]
-    },
-    {
-      "sha256": "9e34dd01f542eafaa3b30524b23677d1ac03dd536803f0ac84ae6b942bebefa3",
-      "copies": 2,
-      "size_bytes": 715140,
-      "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2019.01.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2019.01.tif"
-      ]
-    },
-    {
-      "sha256": "9fc55f2a01255f024cfbc7ce463dc6e3545417f21ec9a4f66b99472701d7d77c",
-      "copies": 2,
-      "size_bytes": 139400,
-      "paths": [
-        "outputs/figures/terrain_scale_sensitivity_tri_median_m.png",
-        "web/assets/terrain_scale_sensitivity_tri_median_m.png"
-      ]
-    },
-    {
-      "sha256": "a3c085ce400f832b1a3d89481d238ff4f96f78da71a20bbaee213a345480210b",
-      "copies": 2,
-      "size_bytes": 895,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories_summary.csv",
-        "web/assets/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories_summary.csv"
-      ]
-    },
-    {
-      "sha256": "a6ebd64f4dcf1e4baa3e26fa3caa10437dc329391b44ab850f4674bde73d7165",
-      "copies": 2,
-      "size_bytes": 1232324,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out.csv",
-        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out.csv"
-      ]
-    },
-    {
-      "sha256": "a754efead8ccc0f8deed456b3e414c0e2c77166f3754df5223e8387e281726af",
-      "copies": 2,
-      "size_bytes": 17933,
-      "paths": [
-        "outputs/reports/modis_lst_ndvi_precip_correlations.csv",
-        "web/assets/lst/modis_lst_ndvi_precip_correlations.csv"
-      ]
-    },
-    {
-      "sha256": "a89d3535d4eb968a706e0ff72dc7f51840100984554e6dc9b0616a77e3d2b501",
-      "copies": 2,
-      "size_bytes": 2824,
-      "paths": [
-        "outputs/reports/modis_lst_governorate_macroregion_summary.csv",
-        "web/assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv"
-      ]
-    },
-    {
-      "sha256": "aa6ea311e764814763618dc88f6675868fe1222df574a253a294a8e8c8f7344e",
-      "copies": 2,
-      "size_bytes": 3353843,
-      "paths": [
-        "outputs/reports/chirps_imerg_native_0p1deg_matched_panel.csv",
-        "outputs/work/imerg_recovery_20261215/reports/chirps_imerg_native_0p1deg_matched_panel.csv"
-      ]
-    },
-    {
-      "sha256": "ab908a825404c6022b97926cfe03e408a08e37955f2e2bedf962aee88bcb4584",
-      "copies": 2,
-      "size_bytes": 818930,
-      "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2002.11.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.11.tif"
-      ]
-    },
-    {
-      "sha256": "aca158114a744d95ec656379d3aa941bce4005f6fb46b7ecf1c5b7241f883418",
-      "copies": 2,
-      "size_bytes": 4189,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_summary.csv",
-        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_summary.csv"
-      ]
-    },
-    {
-      "sha256": "aef2a5a76e171cef12f4940474f3cc4c47716caf5664b73efab59fc00e4c4965",
-      "copies": 2,
-      "size_bytes": 195955,
-      "paths": [
-        "outputs/figures/chirps_imerg_full_syria_regional_episode_ratios.png",
-        "web/assets/chirps_imerg_full_syria_regional_episode_ratios.png"
-      ]
-    },
-    {
-      "sha256": "af1e67d9f2b94767b907ca8806b1f5ef552b93bad076d3fa97b11c8ab16ca594",
-      "copies": 2,
-      "size_bytes": 120906,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_robustness.csv",
-        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_robustness.csv"
-      ]
-    },
-    {
-      "sha256": "af61bd1092acd8a21f76df53d176120d53867ecb7547b9349745ad95cc1e01e1",
-      "copies": 2,
-      "size_bytes": 5051219,
-      "paths": [
-        "outputs/figures/syria_green_watch_atlas.png",
-        "web/assets/syria_green_watch_atlas.png"
-      ]
-    },
-    {
-      "sha256": "af668f03e99232afba423d9bbb67fc74f9424bdf551fcd626becc3f01250037b",
-      "copies": 2,
-      "size_bytes": 3296114,
-      "paths": [
-        "outputs/reports/modis_lst_8day_governorate_metrics.csv",
-        "outputs/reports/modis_lst_8day_governorate_metrics_cache.csv"
-      ]
-    },
-    {
-      "sha256": "b18d2e5b9da0aae7fbebb60e486d659d0948496978b15914ecc6d23a273bb374",
-      "copies": 2,
-      "size_bytes": 5451171,
-      "paths": [
-        "outputs/atlas/Syria_Climate_Atlas_Governorate_Profiles.pdf",
-        "web/assets/atlas/Syria_Climate_Atlas_Governorate_Profiles.pdf"
-      ]
-    },
-    {
-      "sha256": "b39f7c25482555f4e4dd6dfe40c6e5d29c3d23e3b3d4d53cc30571f8be0fa98e",
-      "copies": 2,
-      "size_bytes": 380865,
-      "paths": [
-        "data/external/chirps_v3_daily_rnl_syria/grid_cells.csv",
-        "data/external/chirps_v3_daily_rnl_syria_pilot/grid_cells.csv"
-      ]
-    },
-    {
-      "sha256": "b3faf16ec0e16ca6a7b0b24a73d83a3ba44ed1d27b7feee1b418a90198b40b5f",
-      "copies": 2,
-      "size_bytes": 245412,
-      "paths": [
-        "outputs/reports/modis_lst_governorate_winter_anomalies.csv",
-        "web/assets/lst/modis_lst_governorate_winter_anomalies.csv"
-      ]
-    },
-    {
-      "sha256": "b4b651d75e0f916fbdf5f5780bd24febe13ed440044ba4699bae05204980e9c5",
-      "copies": 2,
-      "size_bytes": 603069,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/governorate_season_event_metrics.csv",
-        "web/assets/chirps_v3_rnl_daily_events/governorate_season_event_metrics.csv"
-      ]
-    },
-    {
-      "sha256": "b60a1f6bf91b12e05ae8434804c41cc13cc2e309baa5b775d0b7a0a48f996bfb",
-      "copies": 2,
-      "size_bytes": 197915,
-      "paths": [
-        "outputs/reports/governorate_winter_metrics.json",
-        "web/assets/governorate_winter_metrics.json"
-      ]
-    },
-    {
-      "sha256": "b87b5d6229a2b30d1f8588e17973805c0898856aff3fd7939a5ff1039ff2e928",
-      "copies": 2,
-      "size_bytes": 311439,
-      "paths": [
-        "outputs/figures/terrain_0p5deg_copernicus_ratio_of_medians_map.png",
-        "web/assets/terrain_0p5deg_copernicus_ratio_of_medians_map.png"
-      ]
-    },
-    {
-      "sha256": "bc3bc9215a69f03dc4236b7a4a9d5315f54d8e9956102f729bc13a1b50c9be14",
-      "copies": 2,
-      "size_bytes": 71134,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out_summary.csv",
-        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out_summary.csv"
-      ]
-    },
-    {
-      "sha256": "bcdd0b0ecf385854b2841327b8eda3380975e2459f538284ac3f1753909674ab",
-      "copies": 2,
-      "size_bytes": 4224,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv",
-        "web/assets/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv"
-      ]
-    },
-    {
-      "sha256": "bd35baee3ac21d608051cadf107c3dc53f50a384540fe5d113ab12c90ebc20b1",
-      "copies": 2,
-      "size_bytes": 31798,
-      "paths": [
-        "outputs/reports/chirps_imerg_full_period_native_0p1deg_monthly_metrics.csv",
-        "outputs/work/chirps_imerg_reproduction_20261215/chirps_imerg_full_period_native_0p1deg_monthly_metrics.csv"
-      ]
-    },
-    {
-      "sha256": "bed8fe7dff06ea918c95923445ebd943db021c67048bbbeb82a94dc80724d7ee",
-      "copies": 2,
-      "size_bytes": 46873,
-      "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trajectories.csv",
-        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trajectories.csv"
-      ]
-    },
-    {
-      "sha256": "c1caa97557b088c66b533c6f9d9b3b12b2dfd94514e54de8b080141c95407875",
-      "copies": 2,
-      "size_bytes": 54226,
-      "paths": [
-        "outputs/reports/governorate_winter_anomalies.csv",
-        "web/assets/anomalies/governorate_winter_anomalies.csv"
-      ]
-    },
-    {
-      "sha256": "c20e99fd639d02420723059655dadbb75db0b58f2c82084d11975f0aefc3932e",
-      "copies": 2,
-      "size_bytes": 53069,
-      "paths": [
-        "outputs/figures/ndvi_trend_by_worldcover_class.png",
-        "web/assets/ndvi_trend_by_worldcover_class.png"
-      ]
-    },
-    {
-      "sha256": "c54c5908f76f34d85bb0432a4da21f32b5fff10a7df25043fb08cb3e78bf8b17",
-      "copies": 2,
-      "size_bytes": 4896150,
-      "paths": [
-        "outputs/atlas/Syria_Climate_Atlas_2001-2025.pdf",
-        "web/assets/atlas/Syria_Climate_Atlas_2001-2025.pdf"
-      ]
-    },
-    {
-      "sha256": "c7588605f8c168ccb2cd80a0e8f0134f6a3d3f22c3e12220466a9150d4617a3c",
-      "copies": 2,
-      "size_bytes": 733078,
-      "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2003.03.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2003.03.tif"
-      ]
-    },
-    {
-      "sha256": "c7636ed4e629aa97ba0613eb8c23c94ae584779ce4463d7bfc6dc096e0f87d17",
-      "copies": 2,
-      "size_bytes": 4628,
-      "paths": [
-        "outputs/reports/modis_lst_cluster_terrain_cloud_full_manifest.json",
-        "web/assets/modis_lst_multivariate_patterns/terrain_national_manifest.json"
-      ]
-    },
-    {
-      "sha256": "ca05bc351cb85b2e28919c751d8ed24c76fb1f7b4cc722f8dd0c7fcbaffcf7bb",
-      "copies": 2,
-      "size_bytes": 1248767,
-      "paths": [
-        "outputs/animations/syria_cropland_hotspots_24_seasons_rain_ndvi.gif",
-        "web/assets/syria_cropland_hotspots_24_seasons_rain_ndvi.gif"
-      ]
-    },
-    {
-      "sha256": "d0291ae033375448a733602bf1c8e7c3fb2fa4b2fb6452aea886f441f531e0cf",
-      "copies": 2,
-      "size_bytes": 547554,
-      "paths": [
-        "outputs/work/chirps_imerg_reproduction_20261215/chirps-imerg-full-period-native-grid.png",
-        "web/chirps-imerg-full-period-native-grid.png"
-      ]
-    },
-    {
-      "sha256": "d342a15ce3cf8cc61d037ada06677f8d7d7d3a6c50346f6a004864099bb6af17",
-      "copies": 2,
-      "size_bytes": 138775,
-      "paths": [
-        "outputs/figures/terrain_scale_sensitivity_slope_p90_deg.png",
-        "web/assets/terrain_scale_sensitivity_slope_p90_deg.png"
-      ]
-    },
-    {
-      "sha256": "d99e34131c549cffaf397cb7b9f26b181861fb5a5c875c0e43e7629b280fda82",
-      "copies": 2,
-      "size_bytes": 672194,
-      "paths": [
-        "outputs/figures/syria_pixelwise_ndvi_late5_vs_early5.png",
-        "web/assets/syria_pixelwise_ndvi_late5_vs_early5.png"
-      ]
-    },
-    {
-      "sha256": "d9a7c9428f94e9966a179a961cfde352551245f334a3bd70587ee49322a66686",
-      "copies": 2,
-      "size_bytes": 317379,
-      "paths": [
-        "outputs/figures/terrain_0p5deg_copernicus_relative_difference_pct_map.png",
-        "web/assets/terrain_0p5deg_copernicus_relative_difference_pct_map.png"
-      ]
-    },
-    {
-      "sha256": "da22acd5bff0c09d0ed0ad6fb344a900d7474332c6ab56657c0b73d3408d1750",
-      "copies": 2,
-      "size_bytes": 1608960,
-      "paths": [
-        "outputs/animations/syria_national_grid_24seasons_rain_ndvi.gif",
-        "web/assets/syria_national_grid_24seasons_rain_ndvi.gif"
-      ]
-    },
-    {
-      "sha256": "da58b6b60f822cab0d29ae6cba14c3e4feaa1cf2f7fd1c0e079d03afd023fecb",
-      "copies": 2,
-      "size_bytes": 5433,
-      "paths": [
-        "outputs/reports/monthly_governorate_lag_correlations.csv",
-        "web/assets/monthly_analysis/monthly_governorate_lag_correlations.csv"
-      ]
-    },
-    {
-      "sha256": "dbc0ffec6c07ef8be99aa1e480a38ec92e5d54866cdf70b4dfa0574c1f9871e5",
-      "copies": 2,
-      "size_bytes": 673623,
-      "paths": [
-        "outputs/figures/syria_pixelwise_ndvi_trend_per_decade.png",
-        "web/assets/syria_pixelwise_ndvi_trend_per_decade.png"
-      ]
-    },
-    {
-      "sha256": "de96ecf40e311fe61b9ad3d5cb978e14febc52307d6405ef1965ee5072484d86",
-      "copies": 2,
-      "size_bytes": 9407,
-      "paths": [
-        "outputs/reports/national_winter_metrics.json",
-        "web/assets/national_winter_metrics.json"
       ]
     },
     {
@@ -1012,51 +787,165 @@
       ]
     },
     {
-      "sha256": "dfb27fa28f7bcf23effdbf94ad8b3f2276097001a3c5789d0a89671db7fe35d3",
+      "sha256": "263a8a5954369a97172ed3ee0a91f61b09df05a6e08c74126b1491f6655cb73e",
       "copies": 2,
-      "size_bytes": 945,
+      "size_bytes": 3968,
       "paths": [
-        "outputs/reports/chirps_imerg_native_0p1deg_source_metadata.csv",
-        "outputs/work/imerg_recovery_20261215/reports/chirps_imerg_native_0p1deg_source_metadata.csv"
+        "outputs/reports/national_winter_metrics.csv",
+        "web/assets/national_winter_metrics.csv"
       ]
     },
     {
-      "sha256": "e36725f786a8bcf871d33049fff0427ccf7176c8e05779d02628d69b8bf0ee52",
+      "sha256": "de96ecf40e311fe61b9ad3d5cb978e14febc52307d6405ef1965ee5072484d86",
       "copies": 2,
-      "size_bytes": 1316,
+      "size_bytes": 9407,
       "paths": [
-        "outputs/reports/modis_lst_cluster_terrain_cloud_full_block_bootstrap.csv",
-        "web/assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap.csv"
+        "outputs/reports/national_winter_metrics.json",
+        "web/assets/national_winter_metrics.json"
       ]
     },
     {
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "copies": 5,
-      "size_bytes": 0,
+      "sha256": "7b75f6c5c3d467e08a069e9c5a7cbd09fa33de22870f9cd8f818281192ee78d2",
+      "copies": 2,
+      "size_bytes": 6033479,
       "paths": [
-        "data/processed/.gitkeep",
-        "data/raw/.gitkeep",
-        "outputs/figures/.gitkeep",
-        "outputs/maps/.gitkeep",
-        "outputs/reports/.gitkeep"
+        "outputs/reports/Syria_Green_Watch_Report.pdf",
+        "web/assets/Syria_Green_Watch_Report.pdf"
       ]
     },
     {
-      "sha256": "e8368bcd8b0977209f43ffee6320458a5d1f3d97eec094b45c548cf268764c9a",
+      "sha256": "0bd9abc6f8bfd1dc2630ab2d50b5c704520ad8ee0b24d124396203457505fc8b",
       "copies": 2,
-      "size_bytes": 828658,
+      "size_bytes": 653,
       "paths": [
-        "data/external/chirps_v3_diagnostics/fillmaps/era5-fill.mask.2002.10.tif",
-        "data/external/chirps_v3_diagnostics/fillmaps/full_series/era5-fill.mask.2002.10.tif"
+        "outputs/reports/syria_landcover_class_summary.csv",
+        "web/assets/syria_landcover_class_summary.csv"
       ]
     },
     {
-      "sha256": "f1569cf5f033c9ff242119ea228da7629611456465f52c3d458a5e8076fd35c7",
+      "sha256": "8657b2deb6c3755fc63eea162d2e2824a55ec6d91cc335ee362d5ab44a94c6cf",
       "copies": 2,
-      "size_bytes": 26875,
+      "size_bytes": 78256,
       "paths": [
-        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trends.csv",
-        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trends.csv"
+        "outputs/reports/terrain_0p5deg_cell_cross_dem_agreement.csv",
+        "outputs/reports/terrain_0p5deg_cell_syria_paired.csv"
+      ]
+    },
+    {
+      "sha256": "d0291ae033375448a733602bf1c8e7c3fb2fa4b2fb6452aea886f441f531e0cf",
+      "copies": 2,
+      "size_bytes": 547554,
+      "paths": [
+        "outputs/work/chirps_imerg_reproduction_20261215/chirps-imerg-full-period-native-grid.png",
+        "web/chirps-imerg-full-period-native-grid.png"
+      ]
+    },
+    {
+      "sha256": "1149f5b112c810cedd14852379bb94fa07d5841d01c0b840d681db2157a03b31",
+      "copies": 2,
+      "size_bytes": 147449,
+      "paths": [
+        "outputs/work/chirps_v3_rnl_rebuild_20261215/cell_governorate_lookup.csv",
+        "outputs/reports/chirps_v3_rnl_daily_events/cell_governorate_lookup.csv"
+      ]
+    },
+    {
+      "sha256": "704f67a40ea094bc09fd601d865e7097571ff2b8a14c399a3e0ab41edacd559c",
+      "copies": 2,
+      "size_bytes": 5391,
+      "paths": [
+        "outputs/work/imerg_recovery_20261215/docs/CHIRPS_IMERG_NATIVE_GRID.md",
+        "docs/CHIRPS_IMERG_NATIVE_GRID.md"
+      ]
+    },
+    {
+      "sha256": "7fceb144454ad1c44a226eff449079f45e9165eb41608b2de85fdd01848b1c9a",
+      "copies": 2,
+      "size_bytes": 1085,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/analysis_metadata.json",
+        "web/assets/chirps_v3_rnl_daily_events/analysis_metadata.json"
+      ]
+    },
+    {
+      "sha256": "bcdd0b0ecf385854b2841327b8eda3380975e2459f538284ac3f1753909674ab",
+      "copies": 2,
+      "size_bytes": 4224,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv",
+        "web/assets/chirps_v3_rnl_daily_events/governorate_event_pattern_classes.csv"
+      ]
+    },
+    {
+      "sha256": "51ee5e73899be16114a97bd60cdeaec8588442b83605bdaa38ee5dd86f231c7b",
+      "copies": 2,
+      "size_bytes": 3001,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv",
+        "web/assets/chirps_v3_rnl_daily_events/governorate_event_pattern_metric_directions.csv"
+      ]
+    },
+    {
+      "sha256": "b4b651d75e0f916fbdf5f5780bd24febe13ed440044ba4699bae05204980e9c5",
+      "copies": 2,
+      "size_bytes": 603069,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/governorate_season_event_metrics.csv",
+        "web/assets/chirps_v3_rnl_daily_events/governorate_season_event_metrics.csv"
+      ]
+    },
+    {
+      "sha256": "201d6462cb5a39c242c12185796c8555a51ec5c1e7969096bb72e64f63abd2ec",
+      "copies": 2,
+      "size_bytes": 39036,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/governorate_spatial_event_trend_concentration.csv",
+        "web/assets/chirps_v3_rnl_daily_events/governorate_spatial_event_trend_concentration.csv"
+      ]
+    },
+    {
+      "sha256": "09ab3d3fe62a3c8e6c1f64036f41f87a88b6e4a135c95c3fda042daac021c5c1",
+      "copies": 2,
+      "size_bytes": 41095,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/governorate_temporal_event_trajectories.csv",
+        "web/assets/chirps_v3_rnl_daily_events/governorate_temporal_event_trajectories.csv"
+      ]
+    },
+    {
+      "sha256": "50fcee35b723ea740c75210d50cd4d14be47709f9a4588fb8437668bc92ce5a1",
+      "copies": 2,
+      "size_bytes": 22535,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/governorate_temporal_event_trends.csv",
+        "web/assets/chirps_v3_rnl_daily_events/governorate_temporal_event_trends.csv"
+      ]
+    },
+    {
+      "sha256": "7a5e465d898827e34f5102b65d5ab762ce3056769727b48c40276befa292499b",
+      "copies": 2,
+      "size_bytes": 7265,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories.csv",
+        "web/assets/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories.csv"
+      ]
+    },
+    {
+      "sha256": "a3c085ce400f832b1a3d89481d238ff4f96f78da71a20bbaee213a345480210b",
+      "copies": 2,
+      "size_bytes": 895,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories_summary.csv",
+        "web/assets/chirps_v3_rnl_daily_events/macroregion_event_concentration_trajectories_summary.csv"
+      ]
+    },
+    {
+      "sha256": "87b038ce0fe8e497a5f20d2819b8fe1c0ec8259e31b9ca3dc09869b568bd58d3",
+      "copies": 2,
+      "size_bytes": 44714,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv",
+        "web/assets/chirps_v3_rnl_daily_events/macroregion_governorate_omission_influence.csv"
       ]
     },
     {
@@ -1069,14 +958,211 @@
       ]
     },
     {
-      "sha256": "f8fcda26a6ad02b78d5bd9524ff6858c2001777bff4823d7db7d1908b423c8c2",
+      "sha256": "9e181e93da6dd67b86a2313d25eb7f7652f47d42196b2eef1aea0933973db1f5",
       "copies": 2,
-      "size_bytes": 313639,
+      "size_bytes": 11487,
       "paths": [
-        "outputs/reports/governorate_monthly_anomalies.csv",
-        "web/assets/anomalies/governorate_monthly_anomalies.csv"
+        "outputs/reports/chirps_v3_rnl_daily_events/macroregion_spatial_event_trend_concentration.csv",
+        "web/assets/chirps_v3_rnl_daily_events/macroregion_spatial_event_trend_concentration.csv"
+      ]
+    },
+    {
+      "sha256": "4952e926a71f4af34a9af0b10debd0aa7f89816fc2b4ba4f3b6579a6e39c43ed",
+      "copies": 2,
+      "size_bytes": 2187444,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_multivariate_pattern_clusters.csv",
+        "web/assets/modis-lst-multivariate-pattern-clusters.csv"
+      ]
+    },
+    {
+      "sha256": "e1d31fc171fb6c361b1a641227b2b8676c47ffd1e0b27d4f43b735dc4b497c8e",
+      "copies": 2,
+      "size_bytes": 1523,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_multivariate_sensitivity.csv",
+        "web/assets/modis_lst_multivariate_patterns/sensitivity.csv"
+      ]
+    },
+    {
+      "sha256": "8f8d1447e7eda92a441337bc2feb48075a680c8dcba57fc7a260c05bb7470eef",
+      "copies": 2,
+      "size_bytes": 4781,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_multivariate_sensitivity_landcover.csv",
+        "web/assets/modis_lst_multivariate_patterns/sensitivity_landcover.csv"
+      ]
+    },
+    {
+      "sha256": "012d4eb709313ce181564fb86b552ebed1dfab1f5f6f8baa93966df2599e5a6c",
+      "copies": 2,
+      "size_bytes": 344,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_pattern_cluster_landcover_share.csv",
+        "web/assets/modis-lst-pattern-cluster-landcover-share.csv"
+      ]
+    },
+    {
+      "sha256": "a64f531dd9c8c695a94ea1c44465314528498b68c94f1be134bf509ef631bd2e",
+      "copies": 2,
+      "size_bytes": 190,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_pattern_cluster_macroregion_share.csv",
+        "web/assets/modis-lst-pattern-cluster-macroregion-share.csv"
+      ]
+    },
+    {
+      "sha256": "b42e45e49d41680fa42d87609b4301299084b4292d9cc72fe92584cc9e46385b",
+      "copies": 2,
+      "size_bytes": 1777,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_pattern_cluster_profiles.csv",
+        "web/assets/modis-lst-pattern-cluster-profiles.csv"
+      ]
+    },
+    {
+      "sha256": "3999781775c7d3dafde4e07838a88cebf4e087d2e048b735ede6417483e1c106",
+      "copies": 2,
+      "size_bytes": 204,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_pattern_cluster_selection.csv",
+        "web/assets/modis-lst-pattern-cluster-selection.csv"
+      ]
+    },
+    {
+      "sha256": "f08746a3d04f218b24e00bd1c6835a8c5455d59d009e151a12ede1d208af8c5e",
+      "copies": 2,
+      "size_bytes": 188,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_pattern_cluster_spatial_components.csv",
+        "web/assets/modis-lst-pattern-cluster-spatial-components.csv"
+      ]
+    },
+    {
+      "sha256": "00a954a318911dcbe46a54633516840651c10e6c04c072c6640542517d0d5465",
+      "copies": 2,
+      "size_bytes": 628011,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_raw_vs_stability_cell_assignments.csv",
+        "web/assets/modis_lst_multivariate_patterns/raw_vs_stability_cell_assignments.csv"
+      ]
+    },
+    {
+      "sha256": "0403970976805e58dc7c38dc44d556ef6121f59700452e41926bbb7b23eae71c",
+      "copies": 2,
+      "size_bytes": 2169,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/modis_lst_spatial_association_moran.csv",
+        "web/modis-lst-spatial-association-moran.csv"
+      ]
+    },
+    {
+      "sha256": "9d41adef5c5f30a3010dbc4a629d3546bc039bb7efc83df1e6a9ba30b7dc83eb",
+      "copies": 2,
+      "size_bytes": 42920,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/national_season_event_metrics.csv",
+        "web/assets/chirps_v3_rnl_daily_events/national_season_event_metrics.csv"
+      ]
+    },
+    {
+      "sha256": "af1e67d9f2b94767b907ca8806b1f5ef552b93bad076d3fa97b11c8ab16ca594",
+      "copies": 2,
+      "size_bytes": 120906,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_robustness.csv",
+        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_robustness.csv"
+      ]
+    },
+    {
+      "sha256": "aca158114a744d95ec656379d3aa941bce4005f6fb46b7ecf1c5b7241f883418",
+      "copies": 2,
+      "size_bytes": 4189,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_summary.csv",
+        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_summary.csv"
+      ]
+    },
+    {
+      "sha256": "63932d96f8444b784338e497600514db9f6caf532919ee970c1685bc329ef326",
+      "copies": 2,
+      "size_bytes": 212232,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_trajectories.csv",
+        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_definition_trajectories.csv"
+      ]
+    },
+    {
+      "sha256": "a6ebd64f4dcf1e4baa3e26fa3caa10437dc329391b44ab850f4674bde73d7165",
+      "copies": 2,
+      "size_bytes": 1232324,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out.csv",
+        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out.csv"
+      ]
+    },
+    {
+      "sha256": "bc3bc9215a69f03dc4236b7a4a9d5315f54d8e9956102f729bc13a1b50c9be14",
+      "copies": 2,
+      "size_bytes": 71134,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out_summary.csv",
+        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_leave_one_season_out_summary.csv"
+      ]
+    },
+    {
+      "sha256": "bed8fe7dff06ea918c95923445ebd943db021c67048bbbeb82a94dc80724d7ee",
+      "copies": 2,
+      "size_bytes": 46873,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trajectories.csv",
+        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trajectories.csv"
+      ]
+    },
+    {
+      "sha256": "f1569cf5f033c9ff242119ea228da7629611456465f52c3d458a5e8076fd35c7",
+      "copies": 2,
+      "size_bytes": 26875,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trends.csv",
+        "web/assets/chirps_v3_rnl_daily_events/seasonal_total_adjusted_event_trends.csv"
+      ]
+    },
+    {
+      "sha256": "0299e4b34953d387892a32d9aa19844adc1b0e72df40bb7bbf6388d14754b914",
+      "copies": 2,
+      "size_bytes": 724343,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv",
+        "web/assets/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv"
+      ]
+    },
+    {
+      "sha256": "1ba76b59a4764dad4cc8d67ab7c2fc0ba1406907a0917c463e711857ae5f3127",
+      "copies": 2,
+      "size_bytes": 1113,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv",
+        "web/assets/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv"
+      ]
+    },
+    {
+      "sha256": "9cf0c120b519ca0892081c1d4498d29a9f8445c1a5d0f012bd8d390d1921b832",
+      "copies": 2,
+      "size_bytes": 1361087,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv",
+        "web/assets/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv"
+      ]
+    },
+    {
+      "sha256": "60e72b3bc699a487373b5b15f42b581e2c70a11569c6265ea2aa952d6736065b",
+      "copies": 2,
+      "size_bytes": 17650,
+      "paths": [
+        "outputs/reports/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv",
+        "web/assets/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv"
       ]
     }
-  ],
-  "note": "Exact SHA-256 duplicates only. No files were moved or deleted; reclaimable bytes are hypothetical and do not imply a deletion recommendation."
+  ]
 }

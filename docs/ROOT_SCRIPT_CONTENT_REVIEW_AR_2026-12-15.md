@@ -144,3 +144,8 @@
 - سجل تفصيلي: `catalog/root_script_content_review_20261215.csv`
 - ملخص المراجعة: `docs/ROOT_SCRIPT_CONTENT_REVIEW_AR_2026-12-15.md`
 - مخرجات AST المؤقتة: `outputs/work/root_script_content_audit_20261215/`
+
+
+## المرحلة الثانية — تتبّع قابلية إعادة الإنتاج
+
+اكتملت مراجعة تشغيلية معزولة للمرشحين التحليليين الـ21، واستُعيدت حزمة MODIS LST المفقودة من Hugging Face مع التحقق من البصمات. راجع `docs/ROOT_SCRIPT_REPRODUCIBILITY_AUDIT_AR_2026-12-15.md` والجدول `catalog/root_script_reproducibility_review_20261215.csv`. لا تزال مراجعة سكربتات patch وQA والاستكشاف مفتوحة.

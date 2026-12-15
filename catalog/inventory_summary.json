@@ -1,47 +1,49 @@
 {
-  "generated_utc": "2026-12-15T12:51:33.541770+00:00",
-  "files": 3004,
-  "total_bytes": 5388639056,
+  "generated_utc": "2026-12-15T16:07:28.760247+00:00",
+  "files": 3045,
+  "total_bytes": 5606391701,
   "by_area": {
     "data": {
       "files": 810,
       "bytes": 3845725905
     },
-    "docs": {
-      "files": 114,
-      "bytes": 826777
-    },
-    "national_database": {
-      "files": 73,
-      "bytes": 5871887
-    },
     "outputs": {
-      "files": 898,
-      "bytes": 1373633927
-    },
-    "root": {
-      "files": 99,
-      "bytes": 149110
+      "files": 937,
+      "bytes": 1591366894
     },
     "src": {
       "files": 247,
       "bytes": 1454002
     },
+    "docs": {
+      "files": 116,
+      "bytes": 846455
+    },
+    "web": {
+      "files": 531,
+      "bytes": 160046488
+    },
     "tests": {
       "files": 77,
       "bytes": 155430
+    },
+    "national_database": {
+      "files": 73,
+      "bytes": 5871887
     },
     "tools": {
       "files": 155,
       "bytes": 775530
     },
-    "web": {
-      "files": 531,
-      "bytes": 160046488
+    "root": {
+      "files": 99,
+      "bytes": 149110
     }
   },
-  "exact_duplicate_groups": 119,
-  "files_in_exact_duplicate_groups": 241,
+  "exact_duplicate_groups": 129,
+  "files_in_exact_duplicate_groups": 258,
+  "dataset_folder_records": 22,
+  "web_pages_scanned": 22,
   "scope_exclusions": [
     ".cache",
     ".git",
@@ -50,18 +52,5 @@
     "__pycache__",
     "node_modules"
   ],
-  "excluded_extensions": [
-    ".bak",
-    ".incomplete",
-    ".part",
-    ".pyc",
-    ".tmp"
-  ],
-  "excluded_control_files": [
-    "catalog/exact_duplicate_groups.json",
-    "catalog/file_inventory.csv",
-    "catalog/github_release_manifest.csv",
-    "catalog/inventory_summary.json"
-  ],
-  "note": "Full SHA-256 computed for every inventoried file. The catalog directory is maintained as the inventory/control plane and is not recursively inventoried; four control artifacts are excluded to avoid self-referential hashes. Backup, partial-download and cache files are excluded. Exact duplicates are classified only; no files were moved or deleted."
+  "note": "Full SHA-256 computed for every inventoried file. Exact duplicates are classified only; no files were moved or deleted."
 }
