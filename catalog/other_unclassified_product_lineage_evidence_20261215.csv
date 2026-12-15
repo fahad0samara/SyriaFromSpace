@@ -1,0 +1,66 @@
+﻿product_path,size_bytes,lineage_status,disposition,rationale_ar,confidence
+outputs/figures/_atlas_qa_preview.jpg,201744,directory reference only,validation_evidence,معاينة QA للـatlas قبل التسليم؛ تحفظ كدليل بصري تاريخي.,medium
+outputs/figures/_qa_syria_green_watch_atlas.jpg,198574,directory reference only,validation_evidence,لقطة QA للـGreen Watch atlas وليست مخرجاً علمياً مستقلاً.,medium
+outputs/figures/syria_2024_25_hasakeh_aleppo_HOT_localities.png,421306,direct file reference,retain_current_analysis_output,خريطة إخراجية من تدقيق HOT/OSM المحليّات؛ السكربت يكتبها ويضع تنبيهاً أن القرب الجغرافي ليس إسناد ضرر.,high
+outputs/figures/syria_green_watch_atlas.png,5051219,direct file reference,retain_current_analysis_output,الأطلس المكاني المستخدم مباشرة داخل تقرير Syria Green Watch ومادة الواجهة.,high
+outputs/reports/Syria_Green_Watch_Report.pdf,6033479,direct file reference,retain_current_analysis_output,تقرير ميداني من 5 صفحات و24 موسماً؛ مصدره `src/build_report.py` ويقرأ national_winter_metrics ويضم Green Watch atlas.,high
+outputs/reports/external_raster_sample_qa_2026-12-14.csv,49348,directory reference only,validation_evidence,فحص عينة 199 رستراً خارجياً (CRS/الدقة/NoData/قيم عينة)؛ تقرير QA وليس منتجاً علمياً.,medium
+outputs/reports/external_raster_sample_qa_2026-12-14_summary.json,4447,directory reference only,validation_evidence,ملخص تجميعي لفحص العينة الخارجية ذي 199 رستراً.,medium
+outputs/reports/governorate_raster_statistics/metadata.json,12504,directory reference only,validation_evidence,بيانات وصفية لمجموعة إحصاءات الرستر حسب المحافظة؛ لا تمثل طبقة تحليل مستقلة.,medium
+outputs/reports/master_data_inventory.csv,402407,direct file reference,retain_supporting_data,جرد تاريخي مفصل ما زال أداة استرجاع/مرجعاً في `tools/audit/recover_modis_codab_valid_counts.py`؛ لا يستبدل بالجرد الحالي.,medium
+outputs/reports/master_data_inventory_summary.json,718,direct file reference,validation_evidence,ملخص جرد 2026-11-29 المرتبط بتقرير MASTER_DATA_AUDIT؛ لقطة تاريخية وليست عدّاً حالياً.,medium
+outputs/reports/mod11a2_laads_inventory_2001_2025.csv,271287,direct file reference,retain_supporting_data,"سجل 1,296 granule من NASA LAADS مع روابط/حالة HTTP والأحجام؛ أساس لتتبع اكتمال سلسلة MOD11A2.",medium
+outputs/reports/mod11a2_laads_inventory_2001_2025.json,880,directory reference only,validation_evidence,ملخص جرد LAADS ونتائج الاكتمال للفترة 2001–2025.,medium
+outputs/reports/mod11a2_laads_inventory_cache.jsonl,362739,directory reference only,retain_supporting_data,cache metadata لاستجابات LAADS؛ يحتفظ بأثر طلبات الجرد ولا يحل محل الملفات المصدرية.,medium
+outputs/reports/modis_early_processing.json,9631,directory reference only,validation_evidence,ملخص معالجة MODIS للفترة المبكرة من سكربت build_modis_early_composites.,medium
+outputs/reports/modis_monthly_temporal_weight_audit.csv,20088,directory reference only,retain_current_validation,تدقيق بعد الإصلاح لكل 336 رستر VALID_DAYS شهري؛ max=31 يوم، صفر over-month وmissing pairs.,high
+outputs/reports/modis_monthly_temporal_weight_audit_summary.json,426,directory reference only,retain_current_validation,ملخص PASS لتدقيق الأوزان الزمنية بعد إعادة بناء 23 شهر يناير المتأثرة.,high
+outputs/reports/modis_scene_manifest.csv,83035,direct file reference,retain_supporting_data,manifest مشاهد/بلاطات MODIS المستخدمة في تكوين منتجات NDVI.,medium
+outputs/reports/modis_tile_qa.json,48204,direct file reference,validation_evidence,QA لمشاهد وبلاطات MODIS؛ سجل بنيوي/تغطية وليس مخرجاً علمياً.,medium
+outputs/reports/modis_winter_processing.json,6879,directory reference only,validation_evidence,ملخص تنفيذ معالجة MODIS الشتوية وسجل المدخلات/النتائج.,medium
+outputs/reports/national_winter_metrics.csv,3968,direct file reference,retain_current_analysis_output,الجدول الوطني الأساسي لـ24 موسماً (NDVI وCHIRPS) المستخدم في التقرير والرسوم.,high
+outputs/reports/national_winter_metrics.json,9407,direct file reference,retain_current_analysis_output,نسخة JSON من مؤشرات المواسم الوطنية نفسها لتغذية واجهة/تقرير Green Watch.,high
+outputs/reports/project_file_inventory.json,171986,directory reference only,validation_evidence,لقطة جرد ملفات المشروع لاختبار اكتمال المسارات؛ ليست جرداً حياً بعد تغييرات ديسمبر.,medium
+outputs/reports/raster_metadata_audit.csv,1069990,direct file reference,validation_evidence,"فحص بنية وmetadata لـ1,546 GeoTIFF؛ جميعها فتحت، دون إثبات صحة القيم الجيوفيزيائية.",medium
+outputs/reports/raster_metadata_audit_restored_2026-12-14.csv,56622,directory reference only,validation_evidence,فحص metadata بعد استعادة الملفات في 2026-12-14؛ دليل QA للاستعادة.,medium
+outputs/reports/raster_metadata_audit_restored_2026-12-14_summary.json,1299,directory reference only,validation_evidence,ملخص فحص metadata بعد الاستعادة بتاريخ 2026-12-14.,medium
+outputs/reports/raster_metadata_audit_summary.json,6961,directory reference only,validation_evidence,"ملخص فحص raster metadata البنيوي لـ1,546 ملفاً.",medium
+outputs/reports/raster_pixel_value_audit.csv,678927,directory reference only,validation_evidence,فحص قيم شامل سابق لإصلاح MODIS temporal weights؛ baseline تدقيق لا يثبت صحة المصدر.,medium
+outputs/reports/raster_pixel_value_audit_summary.json,295527,directory reference only,validation_evidence,ملخص نتائج pixel-value screening؛ يتضمن قيود CHIRPS cross-product discrepancy.,medium
+outputs/reports/results_snapshot.json,324,direct file reference,validation_evidence,لقطة مؤشرات نتائج للمقارنة مع إعادة الإنتاج؛ أثر تدقيق وليس بيانات مصدر.,medium
+outputs/reports/stac_feasibility_scan.json,11190,directory reference only,validation_evidence,فحص جدوى/تغطية STAC؛ بيانات كتالوج مرشحة لا تثبت وجود مشاهد صالحة بعد pixel QA.,medium
+outputs/reports/syria_2007_08_vs_2024_25_national_comparison.csv,245,direct file reference,retain_current_analysis_output,جدول مقارنة موسمي 2007–08 و2024–25 مستخدم في صفحة drought-season-comparison.,high
+outputs/reports/syria_SY02_seasonal_trends_2001-2025.csv,1180,directory reference only,retain_current_analysis_output,جدول اتجاهات ستة مؤشرات لمحافظة حلب؛ صفحة المستكشف الموحد تختبر تنزيله وعرضه.,high
+outputs/reports/syria_national_grid_24season_timeseries.csv,22906328,direct file reference,retain_supporting_data,"لوحة 7,428 خلية ×24 موسماً التي تولد منها رسوم GIF الوطنية والمقارنة الموسمية.",high
+outputs/reports/three_product_sample_location_spacing.csv,2231,direct file reference,validation_evidence,توزيع مسافات نقاط العينة بين المنتجات الثلاثة لدعم تصميم العينة المكانية/الاستقلال المكاني.,medium
+outputs/reports/unified_explorer_monthly_event_map_qa.png,755171,directory reference only,validation_evidence,لقطة اختبار خريطة الأحداث الشهرية في Unified Explorer.,medium
+outputs/reports/unified_explorer_visual_qa.png,767682,directory reference only,validation_evidence,لقطة QA مرئية عامة للمستكشف الموحد.,medium
+outputs/reports/unified_explorer_visual_qa_debug.png,331284,directory reference only,validation_evidence,لقطة debug لاختبار العرض والتفاعل؛ دليل تشخيصي تاريخي.,medium
+outputs/reports/unified_monthly_stats_all_qa.html,115929,directory reference only,validation_evidence,تقرير/صفحة اختبار QA لوحدة الإحصاءات الشهرية.,medium
+outputs/reports/unified_monthly_stats_debug.html,115595,directory reference only,validation_evidence,صفحة debug لإحصاءات المستكشف الشهرية.,medium
+outputs/reports/unified_monthly_stats_interaction_qa.html,141925,directory reference only,validation_evidence,اختبار تفاعل وحدة الإحصاءات الشهرية.,medium
+outputs/reports/unified_monthly_stats_load_qa.html,115930,directory reference only,validation_evidence,اختبار تحميل بيانات الإحصاءات الشهرية.,medium
+outputs/reports/unified_monthly_stats_national_qa.html,147194,directory reference only,validation_evidence,اختبار عرض الإحصاءات الشهرية الوطنية.,medium
+outputs/reports/unified_national_matrix_cell_click_qa.json,1525,directory reference only,validation_evidence,سجل QA للنقر على خلايا المصفوفة الوطنية وتفاعلها.,medium
+outputs/reports/unified_national_season_comparison.png,717401,directory reference only,validation_evidence,لقطة مقارنة موسمية وطنية في المستكشف الموحد.,medium
+outputs/reports/unified_national_season_comparison_qa.json,3836,directory reference only,validation_evidence,نتائج QA لجدول/خريطة المقارنة الموسمية الوطنية.,medium
+outputs/reports/unified_national_seasonal_matrix_qa.json,4291,directory reference only,validation_evidence,سجل QA للمصفوفة الموسمية الوطنية.,medium
+outputs/reports/unified_raster_overlay_qa.png,699684,directory reference only,validation_evidence,لقطة اختبار طبقات الرستر فوق خريطة المحافظات.,medium
+outputs/reports/unified_raster_stats_dom_qa.html,115295,directory reference only,validation_evidence,اختبار DOM لعرض إحصاءات الرستر.,medium
+outputs/reports/unified_raster_stats_interaction_qa.html,142097,directory reference only,validation_evidence,اختبار التفاعل مع إحصاءات الرستر.,medium
+outputs/reports/unified_seasonal_change_map_qa.json,873,directory reference only,validation_evidence,سجل QA لخريطة التغير الموسمي.,medium
+outputs/reports/unified_seasonal_change_map_qa.png,777356,directory reference only,validation_evidence,لقطة خريطة التغير الموسمي.,medium
+outputs/reports/unified_seasonal_playback_atlas.png,535418,directory reference only,validation_evidence,لقطة أطلس التشغيل الزمني للمستكشف الموحد.,medium
+outputs/reports/unified_seasonal_playback_qa.json,2872,directory reference only,validation_evidence,سجل QA للتحكم بالتشغيل الزمني الموسمي.,medium
+outputs/reports/unified_seasonal_timeline_playback_qa.json,660,directory reference only,validation_evidence,سجل QA للخط الزمني والتشغيل الموسمي.,medium
+outputs/reports/unified_seasonal_timeline_playback_qa.png,902258,directory reference only,validation_evidence,لقطة تحقق للخط الزمني والتشغيل الموسمي.,medium
+outputs/reports/unified_synchronized_atlas_qa.html,182677,directory reference only,validation_evidence,صفحة QA لمزامنة الأطلس مع المحددات المشتركة.,medium
+outputs/reports/unified_synchronized_atlas_qa.json,1283,directory reference only,validation_evidence,نتيجة QA آلية لمزامنة الأطلس.,medium
+outputs/reports/unified_theme_map_sync_qa.json,963,directory reference only,validation_evidence,سجل QA لتزامن موضوع الخريطة ومفتاح الألوان.,medium
+outputs/reports/unified_theme_map_sync_qa.png,552498,directory reference only,validation_evidence,لقطة مرئية لاختبار تزامن موضوع الخريطة ومفتاح الألوان.,medium
+outputs/reports/web_page_inventory.json,4192,directory reference only,validation_evidence,جرد صفحات الويب المنشورة للتحقق من الصفحات/العناوين والروابط المحلية.,medium
+outputs/reports/winter_inventory_summary.csv,1899,direct file reference,validation_evidence,ملخص جرد مشاهد Sentinel-2/Landsat المرشحة لكل شتاء؛ cloud metadata ليس pixel-level QA.,medium
+outputs/reports/winter_inventory_summary.json,5519,direct file reference,validation_evidence,ملخص JSON لجرد مشاهد الشتاء المرشحة.,medium
+outputs/reports/winter_scene_inventory.csv,7221150,direct file reference,retain_supporting_data,"كتالوج 19,184 سجلاً لمشاهد Sentinel-2/Landsat المرشحة عبر 10 مواسم؛ مشاهد مرشحة وليست تغطية فريدة أو ملفات معالجة.",medium
+outputs/reports/winter_spatial_coverage.csv,894,direct file reference,validation_evidence,ملخص تقاطع بصمات المشاهد مع حدود سوريا؛ التغطية المكانية للكتالوج لا تعني صلاحية البكسلات.,medium
+outputs/reports/winter_spatial_coverage.json,3849,direct file reference,validation_evidence,ملخص JSON لتغطية المشاهد المكانية حسب الموسم والمجموعة.,medium
