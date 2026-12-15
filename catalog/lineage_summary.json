@@ -46,6 +46,9 @@
     "dynamic_writer_pattern_products": 24,
     "documented_external_chc_products": 2,
     "client_side_export_products": 1,
-    "unresolved_manual_provenance_products": 5
+    "unresolved_manual_provenance_products": 5,
+    "reference_only_reference_count": 239,
+    "reference_only_named_unique_scripts": 92,
+    "reference_only_products_without_clear_script_name": 42
   }
 }

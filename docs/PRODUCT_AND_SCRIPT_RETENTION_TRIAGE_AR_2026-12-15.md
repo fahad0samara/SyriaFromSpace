@@ -83,3 +83,7 @@
 - تمت مراجعة 299 منتجاً من مجموعة المطر/المناخ. يوجد 143 منتجاً لها استدعاء كتابة مباشر، و124 لها مراجع كود فقط. فحص أنماط f-string أضاف 24 مخرجاً مرتبطاً بكُتّاب ديناميكيين، كما وُثّق مصدر CHC لمنتجي montage وتصدير المتصفح لملف governorate ranking. بقيت خمسة ملفات فقط بلا مصدر إنشاء حاسم.
 - تم تحليل 41 سكربتاً مرتبطاً بالكتابة؛ صياغة Python سليمة في 41/41، وسُجلت 161 إحالة/سطر دليل كتابة مباشر عبر 143 منتجاً. ثلاثة سكربتات تتضمن اتصالات HTTP (اثنان STAC POST وواحد CHC GET)، ولم تُشغّل أي منها خلال هذه المراجعة.
 - التفاصيل: `docs/PRECIP_CLIMATE_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`، `catalog/precip_climate_dynamic_writer_evidence_20261215.csv`، و`catalog/precip_climate_script_io_audit_20261215.csv`.
+
+
+## Reference-only precipitation products — 2026-12-15
+The remaining 124 reference-only precipitation/climate products have 239 reference-only citations across 92 named scripts; 42 products still lack a clear script name in the reference field. Many references are audit/test consumers, so this is not yet proof of a production dependency. They remain preserved and pending input-vs-test-vs-documentation classification; no archive/delete action was taken. See `docs/PRECIP_CLIMATE_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
