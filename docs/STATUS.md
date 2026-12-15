@@ -419,3 +419,11 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 - ?????? WaPOR ???? `reports/` ????? ?? ????????.
 - ????? ??????? ??????? `C:\Users\fahad\AppData\Local\Temp\sfs_chirps3_pentad_validation\esa_cci_soil_moisture_syria_national_2001_2024`: 603 ?????? 646,619,943 bytes? ??? ???? ????? raster/HDF5. ???? `wapor_v3_aeti_monthly_2018_2024` ????? 163 ??? ????? (CSV/JSON/PNG/PY)? ???? ?????? ??????.
 - ??????? ??? ????? 4.568 GB ?? ??? 13 ?????? ???? ???? ????? ?????? ??????. ?? ????? `national_database/docs/DATA_STORAGE_AND_RECOVERY.md` ?????? WaPOR ???? ????????? ?????? ???.
+
+## Root script content review — 2026-12-15
+
+- Completed a static content/AST review of all 92 previously untracked Python scripts in the repository root. All 92 parse successfully. This is not a runtime or scientific-validation result.
+- Preliminary content groups: 36 inspection/exploration tools, 15 QA/test scripts, 18 one-off maintenance/patch scripts, 21 analytical/output scripts, and 2 data-download scripts.
+- Added `catalog/root_script_content_review_20261215.csv` and `docs/ROOT_SCRIPT_CONTENT_REVIEW_AR_2026-12-15.md`. Per-script SHA-256, size, line count, syntax result, I/O operation signatures and recommended disposition are recorded.
+- No root scripts were executed, moved, deleted, committed or uploaded. The 92 files remain untracked pending workflow-level lineage and reproduction review. The detailed static artifacts remain under ignored `outputs/work/root_script_content_audit_20261215/`.
+- Next: trace the 21 analytical candidates to their canonical inputs, outputs and existing source scripts; separately validate the 18 patch scripts' target changes before deciding whether to archive them. Then review the two DEM downloaders and their checksum/completion evidence.
