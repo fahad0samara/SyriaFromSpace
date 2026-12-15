@@ -1,0 +1,886 @@
+{
+  "audit_date": "2026-12-15",
+  "project": "SyriaFromSpace",
+  "sandbox_path": "C:\\Users\\fahad\\AppData\\Local\\SyriaFromSpaceAudit\\reproduction_sandbox_20261215",
+  "scripts_total": 18,
+  "scripts_successful_final": 18,
+  "scripts_requiring_backend_rerun": [
+    "cluster_lst_patterns.py"
+  ],
+  "outputs_total": 64,
+  "sha256_identical": 48,
+  "sha256_different": 16,
+  "original_files_overwritten": 0,
+  "original_files_deleted": 0,
+  "original_files_moved": 0,
+  "outputs": [
+    {
+      "path": "web\\governorate-comparison.html",
+      "bytes": 6180,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\index.html",
+      "bytes": 8385,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\modis-lst-chirps-cellwise-association-maps.png",
+      "bytes": 3166005,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\modis-lst-chirps-cellwise-associations.png",
+      "bytes": 181720,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\modis-lst-multivariate-pattern-cluster-profiles.png",
+      "bytes": 162337,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\modis-lst-multivariate-pattern-clusters.png",
+      "bytes": 653144,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\modis-lst-ndvi-loso-stability-maps.png",
+      "bytes": 804708,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\modis-lst-ndvi-regional-strata.png",
+      "bytes": 119740,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\modis-lst-ndvi-spatial-patterns.png",
+      "bytes": 1793015,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\modis-lst-spatial-association-moran.csv",
+      "bytes": 2063,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md",
+      "bytes": 3100,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\MODIS_LST_MULTIVARIATE_PATTERN_CLUSTERS.md",
+      "bytes": 7061,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\MODIS_LST_SPATIAL_AUTOCORRELATION.md",
+      "bytes": 3926,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\national-grid-evolution.html",
+      "bytes": 2934,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\rainfall-event-vegetation.html",
+      "bytes": 33760,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "web\\temporal-evolution.html",
+      "bytes": 1898,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\modis-lst-multivariate-pattern-clusters.csv",
+      "bytes": 2187444,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\modis-lst-pattern-cluster-landcover-share.csv",
+      "bytes": 344,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\modis-lst-pattern-cluster-macroregion-share.csv",
+      "bytes": 190,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\modis-lst-pattern-cluster-profiles.csv",
+      "bytes": 1777,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\modis-lst-pattern-cluster-spatial-components.csv",
+      "bytes": 188,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\syria_2024_25_governorate_grid_anomalies.geojson",
+      "bytes": 1277354,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\syria_cropland_hotspots_24_seasons_rain_ndvi.gif",
+      "bytes": 1248767,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\syria_national_grid_2024_25_rain_ndvi.png",
+      "bytes": 171362,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\syria_national_grid_24seasons_rain_ndvi.gif",
+      "bytes": 1608960,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\modis_lst_spatial\\cellwise_associations.csv",
+      "bytes": 7967286,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\modis_lst_spatial\\macroregion_landcover_block_bootstrap.csv",
+      "bytes": 12578,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "web\\assets\\modis_lst_spatial\\relationship_summary.csv",
+      "bytes": 647,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\animations\\syria_cropland_hotspots_24_seasons_rain_ndvi.gif",
+      "bytes": 1248767,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\animations\\syria_national_grid_24seasons_rain_ndvi.gif",
+      "bytes": 1608960,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\figures\\chirps_imerg_monthly_group_ratios.png",
+      "bytes": 210318,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "outputs\\figures\\chirps_imerg_spatial_15months.png",
+      "bytes": 1520193,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "outputs\\figures\\chirps_terrain_grid_context.png",
+      "bytes": 199487,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "outputs\\figures\\syria_national_grid_2024_25_rain_ndvi.png",
+      "bytes": 171362,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\figures\\syria_top3_sentinel2_seasonal_comparison.png",
+      "bytes": 188619,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_imerg_monthly_group_summary.csv",
+      "bytes": 1737,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "outputs\\reports\\chirps_imerg_spatial_comparison_15months.csv",
+      "bytes": 1415076,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_merra2_location_median_by_elevation.csv",
+      "bytes": 11072,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_terrain_all_grid_cells.csv",
+      "bytes": 70960,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\Syria_2024_25_Governorate_Comparison_AR.md",
+      "bytes": 1825,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\syria_2024_25_national_grid_governorate_ranking.csv",
+      "bytes": 3931,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\syria_2024_25_national_grid_governorate_summary.csv",
+      "bytes": 3769,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\syria_national_grid_24season_timeseries.csv",
+      "bytes": 22906328,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\Syria_National_Grid_Temporal_Analysis_AR.md",
+      "bytes": 2322,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\Syria_Top3_Sentinel2_Comparison_AR.md",
+      "bytes": 3999,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\syria_top3_sentinel2_phase_comparison.csv",
+      "bytes": 1634,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\terrain_0p5deg_cell_relative_bias_partial_associations.csv",
+      "bytes": 3651,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "outputs\\reports\\terrain_0p5deg_cell_relative_bias_spatial_block_bootstrap.csv",
+      "bytes": 4790,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\terrain_0p5deg_cell_syria_copernicus.csv",
+      "bytes": 39226,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\terrain_0p5deg_cell_syria_nasadem.csv",
+      "bytes": 39485,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\sentinel2_validation_2024_25\\full_polygon_top3\\syria_top3_full_polygon_phase_summary.csv",
+      "bytes": 1682,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_multivariate_pattern_clusters.csv",
+      "bytes": 2187444,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_pattern_cluster_landcover_share.csv",
+      "bytes": 344,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_pattern_cluster_macroregions.csv",
+      "bytes": 181,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_pattern_cluster_macroregion_share.csv",
+      "bytes": 190,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_pattern_cluster_profiles.csv",
+      "bytes": 1777,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_pattern_cluster_selection.csv",
+      "bytes": 204,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_pattern_cluster_spatial_components.csv",
+      "bytes": 188,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_spatial_association_moran.csv",
+      "bytes": 2168,
+      "original_exists": true,
+      "same_sha256": false
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_spatial_cellwise_associations.csv",
+      "bytes": 8702986,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_spatial_macroregion_landcover_bootstrap.csv",
+      "bytes": 14116,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "data\\external\\syria_boundary.geojson",
+      "bytes": 17925,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "data\\external\\chirps_v3_daily_rnl_syria\\grid_cells.csv",
+      "bytes": 380865,
+      "original_exists": true,
+      "same_sha256": true
+    },
+    {
+      "path": "data\\external\\hdx_cod_ab_syr\\syr_admin1.geojson",
+      "bytes": 1267822,
+      "original_exists": true,
+      "same_sha256": true
+    }
+  ],
+  "image_pixel_comparison": [
+    {
+      "path": "web\\modis-lst-chirps-cellwise-association-maps.png",
+      "shape": [
+        2640,
+        3740,
+        3
+      ],
+      "mean_abs_pixel_diff": 6.7365290944201375,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.8387196159455518,
+      "fraction_pixels_any_diff": 0.16128038405444822,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "9ed4afcf3ba117e7876f87519bb68a51c4a7cf019eeced11d0be20fee96f457c",
+      "sandbox_sha": "d37f90d06b2b01f4bd30f26d1af691b96cada9c35c4cd338fbb2ac32db020c13"
+    },
+    {
+      "path": "web\\modis-lst-chirps-cellwise-associations.png",
+      "shape": [
+        1800,
+        3200,
+        3
+      ],
+      "mean_abs_pixel_diff": 6.299068807870371,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.9592649305555555,
+      "fraction_pixels_any_diff": 0.040735069444444445,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "ea8b3cb8dece58c5812a7d75cca9c17ed7a6208ba34b49b33081adc4dc5f5c84",
+      "sandbox_sha": "b8a10737fb5898fa5bf7cb7d36838bab3bb5340b1fae40a006d958b95f38e324"
+    },
+    {
+      "path": "web\\modis-lst-multivariate-pattern-cluster-profiles.png",
+      "shape": [
+        880,
+        3520,
+        3
+      ],
+      "mean_abs_pixel_diff": 7.6297527117768595,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.9458509814049587,
+      "fraction_pixels_any_diff": 0.05414901859504132,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "be5ca748e420757f4487fe95b8663770b194e110db5e8c99784cce4f8ad9800e",
+      "sandbox_sha": "69705a9890a9ad8ed047c1efdc624dbe625071d4420b314d964021ce472f5846"
+    },
+    {
+      "path": "web\\modis-lst-multivariate-pattern-clusters.png",
+      "shape": [
+        1980,
+        2200,
+        3
+      ],
+      "mean_abs_pixel_diff": 5.393449418426691,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.9114370982552801,
+      "fraction_pixels_any_diff": 0.08856290174471992,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "d1d4617b831d6db8b66fbb658f50bb62781f5544cfa8e6b3ea33e97b8a9e6561",
+      "sandbox_sha": "5b6e97753984bebad3ecec9f0debbbcb60b735cc0cb5494a95f9c0f5d92023ae"
+    },
+    {
+      "path": "web\\modis-lst-ndvi-loso-stability-maps.png",
+      "shape": [
+        1540,
+        3740,
+        3
+      ],
+      "mean_abs_pixel_diff": 14.66716861124615,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.7979132231404958,
+      "fraction_pixels_any_diff": 0.20208677685950413,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "9774c116c5d64e27656591c82ebfb55a30b9d0fa45025b744a4c6a5fde6403fe",
+      "sandbox_sha": "daea54ea3278a9ec95bdc367bbb2ba5e80f59d1f685e8b4f4b2de92df4a42004"
+    },
+    {
+      "path": "web\\modis-lst-ndvi-regional-strata.png",
+      "shape": [
+        1540,
+        3740,
+        3
+      ],
+      "mean_abs_pixel_diff": 6.289079276338635,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.9577889089520105,
+      "fraction_pixels_any_diff": 0.042211091047989445,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "af6505e00b8bbc033113850e404029a3a37f89648d3559ff87dfc60804a61b52",
+      "sandbox_sha": "0f17a4fb81d94d6cf00ff4837a83c35090702a0b7890a72f779e2f7714d9bf83"
+    },
+    {
+      "path": "web\\modis-lst-ndvi-spatial-patterns.png",
+      "shape": [
+        1540,
+        3740,
+        3
+      ],
+      "mean_abs_pixel_diff": 15.870780551890178,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.730735294117647,
+      "fraction_pixels_any_diff": 0.26926470588235296,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "7638aaaa16a27975935635e6d3852117fe8da415b50244e31c0f9b86959696bd",
+      "sandbox_sha": "1e56fc399fbd2fab74b78852cf6c34288885776ad2f5b1e80181c85bd63f8cf2"
+    },
+    {
+      "path": "outputs\\figures\\chirps_imerg_monthly_group_ratios.png",
+      "shape": [
+        1500,
+        3300,
+        3
+      ],
+      "mean_abs_pixel_diff": 5.986438383838384,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.9558157575757575,
+      "fraction_pixels_any_diff": 0.044184242424242424,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "0ee77e53fb0e7556d1fcc58fc1b971a12d2bc45d8fdbb78b55e7dcc80f317d53",
+      "sandbox_sha": "1abfe1b37c1bf26348bacad5e1078a221a2ff9bda1ec34c8eb1ea7a7f02d7102"
+    },
+    {
+      "path": "outputs\\figures\\chirps_imerg_spatial_15months.png",
+      "shape": [
+        1500,
+        3900,
+        3
+      ],
+      "mean_abs_pixel_diff": 10.66205133903134,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.8497979487179487,
+      "fraction_pixels_any_diff": 0.15020205128205127,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "7c75f81aa33654f408b9abd6827eaa8ea39d7a57359869416ea325d1ec60b621",
+      "sandbox_sha": "196c1fc9340a2831548b555ff96e355e7866f8e691b453e9e55fe573a5317747"
+    },
+    {
+      "path": "outputs\\figures\\chirps_terrain_grid_context.png",
+      "shape": [
+        1500,
+        3600,
+        3
+      ],
+      "mean_abs_pixel_diff": 6.907025061728395,
+      "median_abs_pixel_diff": 0.0,
+      "fraction_exact_pixels": 0.9539014814814815,
+      "fraction_pixels_any_diff": 0.04609851851851852,
+      "max_abs_channel_diff": 255,
+      "orig_sha": "2bd271e3d56f7dbed927243d306587c2f3d8f0e227150589980423c12ee6a17c",
+      "sandbox_sha": "101d1e6c1f6a2da5415306133268c782fcd3cc40fc757e59eb5c9fec117396b4"
+    }
+  ],
+  "textual_output_comparison": [
+    {
+      "path": "web\\modis-lst-spatial-association-moran.csv",
+      "orig_bytes": 2169,
+      "sandbox_bytes": 2063,
+      "orig_sha": "0403970976805e58dc7c38dc44d556ef6121f59700452e41926bbb7b23eae71c",
+      "sandbox_sha": "7c39c3fe180db921ace26f5a16f3f61487c6032913ea9f2ec082eb9153b6234c",
+      "orig_shape": [
+        12,
+        12
+      ],
+      "sandbox_shape": [
+        12,
+        12
+      ],
+      "columns_equal": true,
+      "dataframe_equal": false,
+      "orig_columns": [
+        "relationship",
+        "field",
+        "cells",
+        "rook_pairs",
+        "moran_I",
+        "permutation_p_two_sided",
+        "null_mean",
+        "null_sd",
+        "null_q025",
+        "null_q975",
+        "permutations",
+        "seed"
+      ],
+      "sandbox_columns": [
+        "relationship",
+        "field",
+        "cells",
+        "rook_pairs",
+        "moran_I",
+        "permutation_p_two_sided",
+        "null_mean",
+        "null_sd",
+        "null_q025",
+        "null_q975",
+        "permutations",
+        "seed"
+      ],
+      "column_diffs": {
+        "relationship": {
+          "different": 0
+        },
+        "field": {
+          "different": 0
+        },
+        "cells": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "rook_pairs": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "moran_I": {
+          "max_abs_diff": 1.1102230246251565e-16,
+          "different": 4
+        },
+        "permutation_p_two_sided": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "null_mean": {
+          "max_abs_diff": 8.131516293641283e-20,
+          "different": 2
+        },
+        "null_sd": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "null_q025": {
+          "max_abs_diff": 1.0061396160665481e-16,
+          "different": 1
+        },
+        "null_q975": {
+          "max_abs_diff": 1.0061396160665481e-16,
+          "different": 1
+        },
+        "permutations": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "seed": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        }
+      }
+    },
+    {
+      "path": "outputs\\reports\\chirps_imerg_monthly_group_summary.csv",
+      "orig_bytes": 1734,
+      "sandbox_bytes": 1737,
+      "orig_sha": "63b98d60a414f984029bd8e0a97fa3ec305ab8a7ee9e7159ccbcf43e4d826172",
+      "sandbox_sha": "5c9c916ba93159eb004b91d168cde4cf512ef41264924d0213240b5ce9d4085f",
+      "orig_shape": [
+        30,
+        5
+      ],
+      "sandbox_shape": [
+        30,
+        5
+      ],
+      "columns_equal": true,
+      "dataframe_equal": false,
+      "orig_columns": [
+        "month",
+        "ever_chirps_ge500",
+        "median_ratio",
+        "median_difference_mm",
+        "n"
+      ],
+      "sandbox_columns": [
+        "month",
+        "ever_chirps_ge500",
+        "median_ratio",
+        "median_difference_mm",
+        "n"
+      ],
+      "column_diffs": {
+        "month": {
+          "different": 0
+        },
+        "ever_chirps_ge500": {
+          "different": 0
+        },
+        "median_ratio": {
+          "max_abs_diff": 4.440892098500626e-16,
+          "different": 1
+        },
+        "median_difference_mm": {
+          "max_abs_diff": 1.7763568394002505e-15,
+          "different": 1
+        },
+        "n": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        }
+      }
+    },
+    {
+      "path": "outputs\\reports\\terrain_0p5deg_cell_relative_bias_partial_associations.csv",
+      "orig_bytes": 3811,
+      "sandbox_bytes": 3651,
+      "orig_sha": "72b02346fbe83a8f51360a2421753abb7d62ba99ae1af19ba20b275d3ec0360f",
+      "sandbox_sha": "a64a7c79bb40efd869b4e067e413772f61ea970c8532c1c68c9f3a472640fcb0",
+      "orig_shape": [
+        50,
+        6
+      ],
+      "sandbox_shape": [
+        50,
+        5
+      ],
+      "columns_equal": false,
+      "dataframe_equal": false,
+      "orig_columns": [
+        "dem_product",
+        "terrain_metric",
+        "response",
+        "n_locations",
+        "spearman_rho",
+        "partial_spearman_control_mean_precip"
+      ],
+      "sandbox_columns": [
+        "dem_product",
+        "terrain_metric",
+        "response",
+        "spearman_rho",
+        "partial_spearman_control_mean_precip"
+      ]
+    },
+    {
+      "path": "outputs\\reports\\chirps_v3_rnl_daily_events\\modis_lst_spatial_association_moran.csv",
+      "orig_bytes": 2169,
+      "sandbox_bytes": 2168,
+      "orig_sha": "0403970976805e58dc7c38dc44d556ef6121f59700452e41926bbb7b23eae71c",
+      "sandbox_sha": "a258f52a4962dfda0e5c16b6ebcebf305f7a397d2a61cb80daf2dc564f207a1a",
+      "orig_shape": [
+        12,
+        12
+      ],
+      "sandbox_shape": [
+        12,
+        12
+      ],
+      "columns_equal": true,
+      "dataframe_equal": false,
+      "orig_columns": [
+        "relationship",
+        "field",
+        "cells",
+        "rook_pairs",
+        "moran_I",
+        "permutation_p_two_sided",
+        "null_mean",
+        "null_sd",
+        "null_q025",
+        "null_q975",
+        "permutations",
+        "seed"
+      ],
+      "sandbox_columns": [
+        "relationship",
+        "field",
+        "cells",
+        "rook_pairs",
+        "moran_I",
+        "permutation_p_two_sided",
+        "null_mean",
+        "null_sd",
+        "null_q025",
+        "null_q975",
+        "permutations",
+        "seed"
+      ],
+      "column_diffs": {
+        "relationship": {
+          "different": 0
+        },
+        "field": {
+          "different": 0
+        },
+        "cells": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "rook_pairs": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "moran_I": {
+          "max_abs_diff": 1.1102230246251565e-16,
+          "different": 4
+        },
+        "permutation_p_two_sided": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "null_mean": {
+          "max_abs_diff": 8.131516293641283e-20,
+          "different": 2
+        },
+        "null_sd": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "null_q025": {
+          "max_abs_diff": 1.0061396160665481e-16,
+          "different": 1
+        },
+        "null_q975": {
+          "max_abs_diff": 1.0061396160665481e-16,
+          "different": 1
+        },
+        "permutations": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        },
+        "seed": {
+          "max_abs_diff": 0.0,
+          "different": 0
+        }
+      }
+    },
+    {
+      "path": "web\\MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md",
+      "orig_bytes": 4242,
+      "sandbox_bytes": 3100,
+      "orig_sha": "5eba446bf06c617b7eb1d069b742ae33e50078b3c869a955773f32ba651c502e",
+      "sandbox_sha": "6a83f739720f68540039bd66cfc17554b667b5698e47f6ad8f58b932ca92e938",
+      "orig_lines": 34,
+      "sandbox_lines": 21,
+      "diff_lines": 18,
+      "diff_preview": [
+        "--- \n",
+        "+++ \n",
+        "@@ -20,15 +20,2 @@\n",
+        " ## Limitations",
+        " MODIS LST is land-surface skin temperature, not 2-m air temperature. Aggregation to CHIRPS footprints reduces scale mismatch but does not produce independent observations or resolve within-cell land-cover contrasts. Partial-rank control for seasonal precipitation and linear time does not address irrigation, elevation, land-cover change, soil moisture, phenology, or other confounders. Daily CHIRPS v3 RNL event timing is partitioned using ERA5 daily precipitation and is not independently validated by local daily gauges. Spatial bootstrap is not temporal uncertainty estimation. Results are descriptive and non-causal.",
+        "-",
+        "-",
+        "-## Geographic visualization",
+        "-",
+        "-A six-panel map of the raw cellwise temporal Spearman coefficient fields is available as modis-lst-chirps-cellwise-association-maps.png. These are descriptive coefficient maps; they are not local significance maps and do not show independent observations.",
+        "-",
+        "-",
+        "-Additional map products: modis-lst-ndvi-spatial-patterns.png maps the three LST–NDVI coefficients; modis-lst-ndvi-loso-stability-maps.png maps their raw coefficient sign-persistence percentages across leave-one-winter-out reruns. Persistence maps do not imply significance.",
+        "-",
+        "-",
+        "-## Macroregion and dominant land-cover strata",
+        "-",
+        "-The regional-strata figure summarizes partial rank correlations controlling same-cell seasonal precipitation and linear year, across three macroregions and dominant land-cover classes (cropland, grassland, bare/sparse vegetation). 0.5-degree spatial-block bootstrap intervals are displayed only for strata with at least 10 spatial blocks (500 replicates). Cells/classes are not independent; intervals characterize spatial-block resampling of coefficient fields, not causal effects or temporal sampling uncertainty."
+      ]
+    },
+    {
+      "path": "web\\rainfall-event-vegetation.html",
+      "orig_bytes": 32477,
+      "sandbox_bytes": 33760,
+      "orig_sha": "8347a446e3634b656987397a92e8ee16a4538e7873bc400d35e9744e8705f824",
+      "sandbox_sha": "1652842f221073656ca0a9a341904c9d27318ace7036b049368689dd31190a74",
+      "orig_lines": 1,
+      "sandbox_lines": 1,
+      "diff_lines": 5,
+      "diff_preview": [
+        "--- \n",
+        "+++ \n",
+        "@@ -1 +1 @@\n",
+        "-<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Rainfall Events and Vegetation | Syria From Space</title><style>body{margin:0;background:#f3f5ef;color:#20352b;font:16px/1.65 system-ui}header{background:#17382b;color:#fff;padding:42px max(22px,calc((100vw - 1080px)/2))}h1{font-size:clamp(32px,5vw,54px);line-height:1.1;margin:.3em 0}main{max-width:1080px;margin:auto;padding:28px 22px 60px}.card{background:white;border:1px solid #dce4da;border-radius:14px;padding:22px;margin:18px 0}.fig{width:100%;height:auto;border-radius:8px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.note{background:#f8f0e5;border-left:4px solid #b98c4d;padding:16px}.stat{font-size:28px;font-weight:700;color:#276044}a{color:#246444}@media(max-width:700px){.grid{grid-template-columns:1fr}}</style></head><body><header><div>SYRIA FROM SPACE ? SCIENTIFIC ANALYSIS</div><h1>Rainfall Events<br>and Vegetation</h1><p>How seasonal rainfall-event structure co-varies with MODIS winter vegetation greenness across Syria's governorates.</p></header><main><div class=\"card grid\"><div><div class=\"stat\">336</div>governorate-season pairs</div><div><div class=\"stat\">14 ? 24</div>governorates ? wet seasons</div><div><div class=\"stat\">322</div>MODIS-complete pairs</div><div><div class=\"stat\">1,000</div>governorate-cluster bootstrap resamples</div></div><div class=\"card\"><h2>Seasonal co-variation</h2><img class=\"fig\" src=\"chirps-v3-rnl-event-ndvi-association.png\" alt=\"Associations between rainfall event metrics and MODIS winter NDVI\"></div><div class=\"card\"><h2>Governorate-level wet-day frequency association</h2><img class=\"fig\" src=\"syria-governorate-wetday-ndvi-correlation-map.png\" alt=\"Map of within-governorate Spearman correlations between wet-day frequency and NDVI\"></div><div class=\"card\"><h2>Key findings</h2><ul><li>Within-governorate wet-day frequency and NDVI: Spearman rho +0.391.</li><li>Longest dry spell and NDVI: rho -0.345.</li><li>Top-event share and NDVI: rho -0.090, with cluster-bootstrap interval spanning zero.</li><li>After controlling for changes in seasonal precipitation, first-difference associations are smaller: +0.265 for wet-day frequency and -0.244 for longest dry spell.</li><li>One-season lag associations within governorates are near zero; no robust lagged response is established.</li></ul><p>href=\"https://github.com/fahad0samara/SyriaFromSpace/blob/main/docs/CHIRPS_V3_RNL_EVENT_NDVI_ASSOCIATION.md\" ? <a href=\"spatial-clusters.html\">Rainfall event analysis</a> ? <a href=\"rainfall-event-atlas.html\">Rainfall Event Regime Atlas</a></p></div><div class=\"card\"><h2>Spatial block-bootstrap stability audit</h2><p>Cellwise temporal correlation medians retained their signs under spatial-block resampling at 0.25?, 0.5? and 1? block widths (500 replicates each). The precipitation-controlled median correlations remain small and negative. This tests spatial sampling stability, not temporal uncertainty or causality.</p><p>href=\"https://github.com/fahad0samara/SyriaFromSpace/blob/main/docs/CHIRPS_V3_RNL_SPATIAL_NDVI_BLOCK_BOOTSTRAP.md\"</p></div><div class=\"card\"><h2>Spatially co-located rainfall and vegetation analysis</h2><p>We aggregated MODIS winter NDVI pixels to the native 0.05-degree CHIRPS cell footprints, then compared cell-level rainfall-event metrics with NDVI across 24 seasons. This preserves the rainfall grid support and avoids implying that rainfall is known at MODIS pixel resolution.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-cell-correlations.png\" alt=\"Cellwise temporal correlations between rainfall events and MODIS NDVI across Syria\"><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-landcover-fixed-effects.png\" alt=\"Fixed-effect partial rank associations by land-cover class\"><p>href=\"https://github.com/fahad0samara/SyriaFromSpace/blob/main/docs/CHIRPS_V3_RNL_SPATIAL_EVENT_NDVI.md\"<br><a href=\"assets/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv\">Download cell-season fixed-effect association table</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv\">Download cellwise temporal correlations</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv\">Download MODIS spatial coverage audit</a></p><p><strong>Main finding:</strong> Cell- and season-adjusted associations are small; after additionally controlling cell-season rainfall totals, the all-pixel wet-day-frequency association is approximately zero (rho = -0.010). Cellwise raw correlations are stronger but attenuate or change sign after precipitation-total control. Sensitivity results across all four event definitions are included in the technical report.</p></div><div class=\"card\"><h2>Does the relationship differ by land cover?</h2><p>We compared class-stratified MODIS NDVI with the same governorate-wide rainfall-event metrics, using fixed 2021 WorldCover strata. The broad pattern is similar across tree cover, shrubland, grassland, cropland, built-up and bare/sparse vegetation.</p><img class=\"fig\" src=\"chirps-v3-rnl-landcover-event-ndvi-heatmap.png\" alt=\"Heatmap of rainfall event and NDVI correlations by land cover class\"><p>href=\"https://github.com/fahad0samara/SyriaFromSpace/blob/main/docs/CHIRPS_V3_RNL_LANDCOVER_EVENT_NDVI.md\"</p><p><strong>Important:</strong> Rainfall metrics are governorate-wide, not class-specific. The heatmap does not establish that rain falling on a given land-cover class caused its NDVI response. Built-up is included only as a contextual mixed-pixel stratum.</p></div><div class=\"note\"><strong>Critical caveat.</strong> CHIRPS v3 RNL daily rainfall is a temporal disaggregation of pentadal CHIRPS totals using ERA5 daily precipitation. Daily event timing is not independent daily gauge observation. These governorate-season associations are descriptive, not causal, not a crop-impact assessment and not a drought forecast. Fourteen MODIS governorate-seasons are flagged incomplete; complete-only sensitivity is included in the report.</div><div class=\"card\"><h2>Do macroregional rainfall?vegetation patterns survive spatial block resampling?</h2><p>A spatial-block bootstrap resamples neighbouring CHIRPS cells together rather than treating every cell as independent. The analysis uses 24 winters, cellwise temporal correlations, and 1,000 resamples at 0.25?, 0.5? and 1.0? block widths. North/northeast and west/coastal/upland raw associations remain directionally stable; all-pixel southern estimates are much less certain and their intervals include zero. Land-cover strata with fewer than 10 spatial blocks are not interpreted.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-macroregion-landcover-block-bootstrap.png\" alt=\"Spatial block bootstrap intervals for macroregion and land-cover rainfall vegetation associations\"><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_MACROREGION_LANDCOVER_BLOCK_BOOTSTRAP.md\">Methods, results and uncertainty limitations</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_landcover_block_bootstrap.csv\">Complete 252-row bootstrap summary CSV</a></p></div><div class=\"card\"><h2>Do land-cover associations differ by macroregion?</h2><p>A macroregion-by-WorldCover analysis uses the primary CHIRPS event definition and 24 winters. It estimates within-cell and within-season rank associations for class-specific NDVI, with and without controlling same-season total precipitation. The heatmap shows wet-day frequency and longest dry-spell results. Importantly, rainfall exposure remains cell-wide and is repeated across land-cover strata; this is not a class-specific rainfall measurement.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-macroregion-landcover.png\" alt=\"Heatmaps of macroregion and land-cover fixed-effect associations between rainfall events and winter NDVI\"><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_MACROREGION_LANDCOVER.md\">Methods, results and limitations</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_landcover_fixed_effects.csv\">Complete macroregion-by-class results CSV</a></p></div><div class=\"card\"><h2>How do rainfall?vegetation associations vary across Syria?</h2><p>Cellwise 24-winter correlations show geographic heterogeneity. To avoid letting large governorates dominate, each governorate is first summarized by its median across matched CHIRPS cells; macroregional summaries then give each governorate equal weight. The north/northeast and west/coastal/upland groupings show consistently positive raw wet-day associations and negative raw dry-spell associations, while southern/Damascus patterns are more heterogeneous. Controlling same-season total rainfall changes the picture and weakens regional consistency.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-governorate-heterogeneity.png\" alt=\"Four governorate maps of raw and precipitation-adjusted rainfall event and winter NDVI correlations\"><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_MACROREGIONS.md\">Macroregional methods, results and small-governorate sensitivity</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_heterogeneity.csv\">Macroregion table</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_governorate_heterogeneity.csv\">Governorate table</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_heterogeneity_min30cells.csv\">Minimum-30-cell sensitivity</a></p></div><div class=\"card\"><h2>Do rainfall?vegetation associations form spatial clusters?</h2><p>A rook-neighbour audit on the native 0.05? CHIRPS grid finds strong global spatial autocorrelation in all four cellwise association fields. The map distinguishes raw sign-stable patterns from precipitation-controlled sign-stable patterns. Component permutation tests identify unusually large contiguous groups under a spatially random label null; these are exploratory spatial patterns, not local significance tests or causal hotspots.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-clusters.png\" alt=\"Four maps of contiguous spatial patterns in rainfall event and winter NDVI associations\"><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_CLUSTERS.md\">Methods, spatial autocorrelation and cluster results</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_moran.csv\">Moran statistics CSV</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_components.csv\">Component statistics CSV</a></p></div><div class=\"card\"><h2>Where are the spatial associations stable?</h2><p>This map shows cell-level sign stability when each of the 24 winters is omitted in turn. The upper panels identify cells whose raw correlation direction survives every omission; the lower panels flag precipitation-controlled partial-rank ranges that cross zero. The maps describe sensitivity, not statistical significance or causal response.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-loso-stability.png\" alt=\"Maps of leave-one-season-out sign stability and partial-rank zero crossing across Syria\"><p><a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv\">Download cellwise leave-one-season-out results (14,750 cell-metric records)</a> ? <a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_LOSO.md\">Methods and interpretation</a></p></div><div class=\"card\"><h2>Single-season influence audit</h2><p>Cellwise temporal correlations were recomputed after omitting each of the 24 winters in turn. Raw wet-day-frequency and longest-dry-spell signs remained consistent in all omissions for about 84% of cells. After controlling seasonal precipitation totals, only 57?59% of cells maintained the partial-rank sign across every omission, and 41?43% of partial-rank ranges crossed zero. This reinforces the descriptive nature of the precipitation-adjusted associations.</p><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_LOSO.md\">Read the leave-one-season-out stability audit</a>.</p></div><div class=\"card\"><h2>How do land-surface temperature, rainfall events and vegetation vary together?</h2><p>A matched governorate-season analysis links strict-QA MODIS Terra daytime and nighttime LST (MOD11A2.061), CHIRPS v3 RNL daily-event metrics and winter NDVI. The primary balanced panel includes 322 governorate-seasons (14 governorates ? 23 complete winters). Two-way fixed-effect partial rank correlations remove governorate and winter means; precipitation-adjusted estimates additionally control same-season CHIRPS total. Governorate-cluster bootstrap intervals use 1,000 resamples across 14 governorates.</p><img class=\"fig\" src=\"modis-lst-chirps-events-ndvi-associations.png\" alt=\"Two-way fixed-effect partial rank associations linking MODIS land-surface temperature, rainfall events and NDVI, with governorate-cluster bootstrap intervals\"><p><img class=\"fig\" src=\"modis-lst-ndvi-qa-sensitivity.png\" alt=\"Sensitivity of MODIS land-surface temperature and NDVI associations to strict versus detailed-review quality flags and the incomplete winter\"></p><p><a href=\"MODIS_LST_CHIRPS_EVENT_NDVI_ASSOCIATIONS.md\">Read methods, results and limitations</a> ? <a href=\"assets/modis_lst_chirps_event_ndvi/associations.csv\">Association table</a> ? <a href=\"assets/modis_lst_chirps_event_ndvi/governorate_bootstrap.csv\">Governorate-cluster bootstrap</a> ? <a href=\"assets/modis_lst_chirps_event_ndvi/qa_missing_season_sensitivity.csv\">QA and missing-season sensitivity</a></p></div><div class=\"card\"><h2>Where do surface-temperature and vegetation relationships differ across Syria?</h2><p>A governorate-specific temporal analysis estimates six relationships over 23 complete winters (2001?02 to 2024?25) in all 14 COD-AB governorates. Each coefficient is calculated within a governorate, with a partial-rank sensitivity controlling same-season total precipitation and linear time. These are administrative-scale temporal associations, not pixel-level effects.</p><img class=\"fig\" src=\"modis-lst-governorate-ndvi-heterogeneity.png\" alt=\"Three governorate maps of partial rank associations between daytime and nighttime land surface temperature metrics and winter NDVI\"><img class=\"fig\" src=\"modis-lst-governorate-association-dotplot.png\" alt=\"Dot plot of six temperature, rainfall event and vegetation associations across 14 Syrian governorates\"><p><a href=\"MODIS_LST_GOVERNORATE_HETEROGENEITY.md\">Read the geographic heterogeneity report</a> ? <a href=\"assets/modis_lst_governorate_heterogeneity/governorate_associations.csv\">Governorate association data</a> ? <a href=\"assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv\">Macroregion summary</a></p></div><div class=\"card\"><h2>Cellwise LSTâ€“rainfall eventâ€“vegetation analysis</h2><p>Strict-QA MODIS day/night land-surface temperature was aggregated to CHIRPS 0.05-degree cells, enabling matched cellwise temporal associations over 23 complete winters and 7,051 cells with at least one relationship. Six metrics include LSTâ€“NDVI and rainfall-eventâ€“daytime-LST associations, leave-one-season-out sensitivity and spatial-block bootstrap summaries by macroregion and dominant footprint land-cover class.</p><img class=\"fig\" src=\"modis-lst-ndvi-regional-strata.png\" alt=\"Regional and land-cover partial LST vegetation coefficients with spatial block intervals\"><img class=\"fig\" src=\"modis-lst-ndvi-spatial-patterns.png\" alt=\"Three maps of cellwise LST and NDVI relationships\"><img class=\"fig\" src=\"modis-lst-ndvi-loso-stability-maps.png\" alt=\"Three maps of sign persistence under leave one winter out\"><img class=\"fig\" src=\"modis-lst-chirps-cellwise-association-maps.png\" alt=\"Six geographic maps of cellwise LST, NDVI and rainfall-event associations\"><img class=\"fig\" src=\"modis-lst-chirps-cellwise-associations.png\" alt=\"Cellwise spatial association summary for MODIS land surface temperature, rainfall events and vegetation\"><p><a href=\"MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md\">Methods, results and limitations</a> | <a href=\"assets/modis_lst_spatial/relationship_summary.csv\">Summary table</a> | <a href=\"assets/modis_lst_spatial/cellwise_associations.csv\">Cellwise correlations</a> | <a href=\"assets/modis_lst_spatial/macroregion_landcover_block_bootstrap.csv\">Bootstrap results</a></p><p><strong>Interpretation:</strong> Pervasive negative associations between dayâ€“night LST difference and NDVI, and positive associations between nighttime LST and NDVI, are descriptive temporal patterns, not causal responses.</p></div><div class=\"card\"><h2>Are cellwise LSTâ€“NDVI and rainfallâ€“LST association fields spatially clustered?</h2><p>A global rook-neighbour Moran audit on the native CHIRPS grid finds strong positive spatial autocorrelation across all six raw and precipitation/time-adjusted association fields. The permutation test (999 shuffles) assesses clustering of coefficient fields globally, not local significance or causality.</p><p><a href=\"MODIS_LST_SPATIAL_AUTOCORRELATION.md\">Methods, results and limitations</a> | <a href=\"modis-lst-spatial-association-moran.csv\">Download Moran results CSV</a></p></div><section><h2>Do raw association magnitudes and seasonal stability identify the same places?</h2><p>We fitted two separate two-cluster models on the same 6,967 CHIRPS grid cells: one uses six raw cellwise Spearman associations; the other uses 12 leave-one-season-out sign-persistence features. The adjusted Rand index is 0.018, showing that the two feature families produce substantially different cell partitions. Cluster 1 is labelled after fitting as the group with the more negative median raw day-night LST-difference/NDVI association; this shared naming rule is for comparison only and is not an input to the stability-only fit.</p><img class=\"fig\" src=\"modis-lst-raw-vs-stability-clusters.png\" alt=\"Side-by-side raw-association and leave-one-season-out stability-only spatial partitions\"><img class=\"fig\" src=\"modis-lst-raw-vs-stability-governorates.png\" alt=\"Within-governorate shares of the more-negative-association cluster under each model\"><p><a href=\"MODIS_LST_RAW_VS_STABILITY_GEOGRAPHY.md\">Methods, geographic comparison and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_cell_assignments.csv\">Cell assignments</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_governorate.csv\">Governorate composition</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_macroregion.csv\">Macroregion composition</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_cluster_profiles.csv\">Cluster profiles</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_crosswalk.csv\">Cross-tabulation</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_conditional_agreement.csv\">Within-stratum agreement</a></p><p><strong>Interpretation:</strong> Within the north/northeast, 54.8% of cells fall in cluster 1 under the raw-only model, compared with 81.3% under the stability-only model. The corresponding within-region shares are 26.9% versus 65.1% in the west/coastal/upland region, and 21.8% versus 64.9% in the south/Damascus region. The divergence also persists within strata: median within-governorate ARI is 0.028 across the 12 governorates with at least 30 cells; within-class ARI is -0.046 for bare/sparse vegetation and 0.171 for cropland. This is not a validated environmental boundary; spatial autocorrelation and only 23 winters limit interpretation.</p></section><section><h2>Terrain context across the full Syria grid</h2><p>Cloud-based Copernicus DEM GLO-30 sampling now covers all 6,967 CHIRPS grid cells used in the two alternative LST association partitions. A STAC inventory returned 48 one-degree DEM tile items for the study bounding box; the analysis reads the public COG mosaic through a remote GTI index rather than downloading all tiles. Elevation and slope are sampled from an average-resampled 9-arcsecond grid (about 276.4 m north-south and 228.7 m east-west at mid-latitude), so the slope values are smoother than native 30-m terrain derivatives.</p><figure><img class=\"fig\" src=\"modis-lst-cluster-terrain-national-map.png\" alt=\"Full-grid raw-only and LOSO-stability partitions with Copernicus DEM elevation and slope\"><figcaption>All 6,967 CHIRPS cell centres, with terrain sampled from the 9-arcsecond resampled Copernicus DEM surface.</figcaption></figure><figure><img class=\"fig\" src=\"modis-lst-cluster-terrain-national-profiles.png\" alt=\"Elevation and slope distributions by cluster for raw-only and LOSO-stability partitions\"><figcaption>Broad terrain distributions overlap in both alternative partitions.</figcaption></figure><p>Overall median elevation is 399 m versus 514 m between raw-only clusters 1 and 2, but the difference changes direction among macroregions. For the LOSO-stability partition, overall medians are 419 m versus 543 m, yet the adjusted partial rank associations after controlling macroregion and dominant land cover are close to zero (elevation rho = +0.018; slope rho = +0.012). A macroregion-stratified spatial block bootstrap (500 replicates at 0.25, 0.5 and 1.0 degree block widths) gives intervals crossing zero for both LOSO terrain associations at all three block widths. Raw-only associations are weakly negative after adjustment and less stable at the largest block width.</p><p><strong>Interpretation:</strong> Terrain does not independently separate the LOSO-stability clusters in this analysis. The overall median differences are sensitive to geographic composition and land-cover mix; neither partition is a mountain/lowland classification or a validated environmental boundary. Copernicus DEM GLO-30 is a digital surface model (DSM), and the resampled slope should not be equated with native 30-m slope.</p><p><a href=\"MODIS_LST_CLUSTER_TERRAIN_NATIONAL.md\">Read the full-coverage terrain methods, results and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_cell_assignments.csv\">All 6,967 cell assignments and terrain samples</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_cluster_profiles.csv\">Cluster profiles</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_strata_profiles.csv\">Macroregion and land-cover profiles</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_partial_associations.csv\">Adjusted partial associations</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap.csv\">Spatial block bootstrap summary</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap_replicates.csv\">Bootstrap replicate records</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_native_overlap_validation.csv\">Native-resolution overlap validation</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_manifest.json\">Processing manifest</a></p></section><section><h2>Does terrain add predictive information beyond geography and land cover?</h2><p>A five-fold spatially blocked cross-validation compares ridge-logistic models using macroregion and dominant land cover against models that also include elevation and slope. Every cell in a 0.5-degree or 1-degree block is held out together. The test is applied separately to the raw-only and LOSO-stability partitions; it evaluates whether terrain helps predict these exploratory labels, not whether terrain causes the observed LST/NDVI patterns.</p><img class=\"fig\" src=\"modis-lst-cluster-terrain-spatial-cv.png\" alt=\"Change in spatially blocked out-of-fold AUC after adding elevation and slope to geography and land cover\"><p>Adding terrain changes raw-only AUC by only +0.006 at 0.5-degree blocks and +0.005 at 1-degree blocks; both block-bootstrap intervals include zero. For the LOSO-stability partition, the 0.5-degree AUC gain is +0.013 (interval +0.001 to +0.026), but at 1-degree blocks it is effectively zero (-0.000; interval -0.014 to +0.012). The raw-only Brier score worsens slightly at 0.5-degree blocks (delta +0.0020; interval +0.0001 to +0.0041); other Brier intervals include zero. The isolated small-scale stability gain is not consistent across block widths and does not support a terrain-defined regional classification.</p><p><a href=\"MODIS_LST_CLUSTER_TERRAIN_SPATIAL_CV.md\">Read the spatially blocked predictive test and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_summary.csv\">Summary metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_fold_metrics.csv\">Fold metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_oof_predictions.csv\">Out-of-fold cell predictions</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_block_bootstrap.csv\">Bootstrap replicates</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_manifest.json\">Method manifest</a></p></section><section><h2>Do long-term climate summaries help distinguish the exploratory patterns?</h2><p>We compared spatially blocked five-fold models using macroregion and dominant land cover alone against models adding 23-winter CHIRPS wet-season precipitation summaries, strict-QA MODIS daytime/nighttime land-surface temperature summaries, or both. The incomplete 2022?23 MODIS winter is excluded so all climate predictors use the same 23 complete seasons as the association labels.</p><img class=\"fig\" src=\"modis-lst-cluster-climate-spatial-cv.png\" alt=\"Incremental spatial cross-validated AUC from long-term precipitation and thermal summaries\"><p>For the raw-only partition, precipitation summaries improve AUC by about +0.048 at both 0.5? and 1.0? blocks. For the LOSO-stability partition, precipitation alone adds essentially no predictive information. Thermal summaries improve LOSO-stability AUC by about +0.050 at 0.5? and +0.035 at 1.0?; however, this is potentially circular because the labels were built from association features that include MODIS LST/NDVI. Combining precipitation and thermal summaries improves AUC for both partitions, but these are predictions of existing statistical labels, not independent validation or causal climate explanations.</p><p><strong>Important:</strong> CHIRPS summaries are not independent gauge validation, and MODIS LST is surface skin temperature, not 2-m air temperature. Bootstrap intervals resample fixed out-of-fold predictions and omit model-refitting uncertainty.</p><p><a href=\"MODIS_LST_CLUSTER_CLIMATE_SPATIAL_CV.md\">Read methods, results and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_summary.csv\">Summary metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_predictors.csv\">Cell-level climate predictors</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_fold_metrics.csv\">Fold metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_oof_predictions.csv\">Out-of-fold predictions</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_block_bootstrap.csv\">Bootstrap records</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_manifest.json\">Method manifest</a></p></section><section><h2>Does the precipitation signal persist with another satellite product?</h2><p>We repeated the spatially blocked prediction test using GPM IMERG Final V07B monthly precipitation, aggregated over October?April wet seasons on its native 0.1? grid. The 0.05? cluster labels were transferred by nearest native-cell centre and modal aggregation; only cells with at least three source labels and at least 75% cluster-label purity were retained. All IMERG predictors use the same 23 complete winters as the underlying association labels.</p><img class=\"fig\" src=\"imerg-cluster-spatial-cv.png\" alt=\"Incremental spatial cross-validated AUC from IMERG wet-season mean and interannual variability\"><p><strong>Result:</strong> IMERG mean wet-season precipitation adds only small, uncertain AUC gains for the raw-only partition (+0.017 at 0.5? blocks; +0.016 at 1.0?), with both block-bootstrap intervals including zero. Interannual precipitation variability adds +0.032 AUC for the LOSO-stability partition at 0.5? blocks (interval +0.007 to +0.059), but only +0.015 at 1.0? (interval ?0.009 to +0.041). The combined mean-plus-variability model shows the same scale-sensitive pattern. None of the Brier-score intervals excludes zero.</p><p><strong>Critical sensitivity:</strong> When we require unanimous cluster labels (100% modal purity, at least three source subcells), the apparent LOSO-stability gain from IMERG interannual variability disappears: AUC changes are only +0.004 at 0.5? blocks and +0.001 at 1.0?, with both intervals crossing zero. A small raw-only CV gain remains at 0.5? but not 1.0?. The cross-product signal is therefore sensitive to mixed-cell aggregation and is not robust across label-purity rules.</p><img class=\"fig\" src=\"imerg-cluster-purity-sensitivity.png\" alt=\"Sensitivity of IMERG interannual-variability predictive gain to native-cell label purity\"><p><strong>Interpretation:</strong> We do not have evidence of a robust, scale-independent precipitation explanation for either exploratory partition. IMERG Final includes monthly gauge analysis, while CHIRPS also uses station data; therefore the products are not fully independent ground-truth observations. The labels remain exploratory statistical partitions, not validated climate zones.</p><p><a href=\"MODIS_LST_CLUSTER_IMERG_SPATIAL_CV.md\">Read methods, results and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_summary.csv\">Summary metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_purity_sensitivity.csv\">Strict label-purity sensitivity</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_native_cell_predictors_and_labels.csv\">Native IMERG cell predictors and aggregated labels</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_fold_metrics.csv\">Fold metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_oof_predictions.csv\">Out-of-fold predictions</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_block_bootstrap.csv\">Bootstrap records</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_manifest.json\">Method manifest</a></p></section><section><h2>Exploratory multivariate spatial pattern clusters</h2><p>Cellwise LSTâ€“NDVI and rainfallâ€“LST association fields were grouped using robust-standardized raw, precipitation/time-adjusted and leave-one-season-out features. The two-cluster solution has modest silhouette separation and is exploratory, not a set of validated climatic zones.</p><figure><img src=\"modis-lst-multivariate-pattern-clusters.png\" alt=\"Exploratory spatial pattern clusters on CHIRPS grid cell centres\"><figcaption>Exploratory k-means labels at native CHIRPS cell centres; cluster IDs are arbitrary.</figcaption></figure><figure><img src=\"modis-lst-multivariate-pattern-cluster-profiles.png\" alt=\"Robust standardized cluster feature profiles\"><figcaption>Median feature profiles by cluster.</figcaption></figure><p><a href=\"MODIS_LST_MULTIVARIATE_PATTERN_CLUSTERS.md\">Methods, results and limitations</a> | <a href=\"assets/modis-lst-multivariate-pattern-clusters.csv\">Cell-level assignments</a> | <a href=\"assets/modis-lst-pattern-cluster-profiles.csv\">Cluster profiles</a> | <span>Spatial component summary is not currently published</span></p><p><a href=\"MODIS_LST_MULTIVARIATE_PATTERN_SENSITIVITY.md\">Read the feature-set, cluster-count and land-cover sensitivity audit</a> | <a href=\"assets/modis_lst_multivariate_patterns/sensitivity.csv\">Download sensitivity results</a> | <a href=\"assets/modis_lst_multivariate_patterns/sensitivity_landcover.csv\">Download land-cover composition by sensitivity model</a></p><p><strong>Key qualification:</strong> The original partition is almost exactly reproduced by leave-one-season-out stability features alone (ARI 0.994), but not by raw correlations alone (ARI 0.019). Removing bare/sparse-dominated cells also changes the partition (ARI 0.221 on the retained cells). The clusters are exploratory statistical groupings, not validated environmental zones.</p></section></main></body></html>",
+        "+<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Rainfall Events and Vegetation | Syria From Space</title><style>body{margin:0;background:#f3f5ef;color:#20352b;font:16px/1.65 system-ui}header{background:#17382b;color:#fff;padding:42px max(22px,calc((100vw - 1080px)/2))}h1{font-size:clamp(32px,5vw,54px);line-height:1.1;margin:.3em 0}main{max-width:1080px;margin:auto;padding:28px 22px 60px}.card{background:white;border:1px solid #dce4da;border-radius:14px;padding:22px;margin:18px 0}.fig{width:100%;height:auto;border-radius:8px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.note{background:#f8f0e5;border-left:4px solid #b98c4d;padding:16px}.stat{font-size:28px;font-weight:700;color:#276044}a{color:#246444}@media(max-width:700px){.grid{grid-template-columns:1fr}}</style></head><body><header><div>SYRIA FROM SPACE ? SCIENTIFIC ANALYSIS</div><h1>Rainfall Events<br>and Vegetation</h1><p>How seasonal rainfall-event structure co-varies with MODIS winter vegetation greenness across Syria's governorates.</p></header><main><div class=\"card grid\"><div><div class=\"stat\">336</div>governorate-season pairs</div><div><div class=\"stat\">14 ? 24</div>governorates ? wet seasons</div><div><div class=\"stat\">322</div>MODIS-complete pairs</div><div><div class=\"stat\">1,000</div>governorate-cluster bootstrap resamples</div></div><div class=\"card\"><h2>Seasonal co-variation</h2><img class=\"fig\" src=\"chirps-v3-rnl-event-ndvi-association.png\" alt=\"Associations between rainfall event metrics and MODIS winter NDVI\"></div><div class=\"card\"><h2>Governorate-level wet-day frequency association</h2><img class=\"fig\" src=\"syria-governorate-wetday-ndvi-correlation-map.png\" alt=\"Map of within-governorate Spearman correlations between wet-day frequency and NDVI\"></div><div class=\"card\"><h2>Key findings</h2><ul><li>Within-governorate wet-day frequency and NDVI: Spearman rho +0.391.</li><li>Longest dry spell and NDVI: rho -0.345.</li><li>Top-event share and NDVI: rho -0.090, with cluster-bootstrap interval spanning zero.</li><li>After controlling for changes in seasonal precipitation, first-difference associations are smaller: +0.265 for wet-day frequency and -0.244 for longest dry spell.</li><li>One-season lag associations within governorates are near zero; no robust lagged response is established.</li></ul><p>href=\"https://github.com/fahad0samara/SyriaFromSpace/blob/main/docs/CHIRPS_V3_RNL_EVENT_NDVI_ASSOCIATION.md\" ? <a href=\"spatial-clusters.html\">Rainfall event analysis</a> ? <a href=\"rainfall-event-atlas.html\">Rainfall Event Regime Atlas</a></p></div><div class=\"card\"><h2>Spatial block-bootstrap stability audit</h2><p>Cellwise temporal correlation medians retained their signs under spatial-block resampling at 0.25?, 0.5? and 1? block widths (500 replicates each). The precipitation-controlled median correlations remain small and negative. This tests spatial sampling stability, not temporal uncertainty or causality.</p><p>href=\"https://github.com/fahad0samara/SyriaFromSpace/blob/main/docs/CHIRPS_V3_RNL_SPATIAL_NDVI_BLOCK_BOOTSTRAP.md\"</p></div><div class=\"card\"><h2>Spatially co-located rainfall and vegetation analysis</h2><p>We aggregated MODIS winter NDVI pixels to the native 0.05-degree CHIRPS cell footprints, then compared cell-level rainfall-event metrics with NDVI across 24 seasons. This preserves the rainfall grid support and avoids implying that rainfall is known at MODIS pixel resolution.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-cell-correlations.png\" alt=\"Cellwise temporal correlations between rainfall events and MODIS NDVI across Syria\"><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-landcover-fixed-effects.png\" alt=\"Fixed-effect partial rank associations by land-cover class\"><p>href=\"https://github.com/fahad0samara/SyriaFromSpace/blob/main/docs/CHIRPS_V3_RNL_SPATIAL_EVENT_NDVI.md\"<br><a href=\"assets/chirps_v3_rnl_daily_events/spatial_rainfall_ndvi_associations.csv\">Download cell-season fixed-effect association table</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_cellwise_temporal_ndvi_correlations.csv\">Download cellwise temporal correlations</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_modis_cell_coverage.csv\">Download MODIS spatial coverage audit</a></p><p><strong>Main finding:</strong> Cell- and season-adjusted associations are small; after additionally controlling cell-season rainfall totals, the all-pixel wet-day-frequency association is approximately zero (rho = -0.010). Cellwise raw correlations are stronger but attenuate or change sign after precipitation-total control. Sensitivity results across all four event definitions are included in the technical report.</p></div><div class=\"card\"><h2>Does the relationship differ by land cover?</h2><p>We compared class-stratified MODIS NDVI with the same governorate-wide rainfall-event metrics, using fixed 2021 WorldCover strata. The broad pattern is similar across tree cover, shrubland, grassland, cropland, built-up and bare/sparse vegetation.</p><img class=\"fig\" src=\"chirps-v3-rnl-landcover-event-ndvi-heatmap.png\" alt=\"Heatmap of rainfall event and NDVI correlations by land cover class\"><p>href=\"https://github.com/fahad0samara/SyriaFromSpace/blob/main/docs/CHIRPS_V3_RNL_LANDCOVER_EVENT_NDVI.md\"</p><p><strong>Important:</strong> Rainfall metrics are governorate-wide, not class-specific. The heatmap does not establish that rain falling on a given land-cover class caused its NDVI response. Built-up is included only as a contextual mixed-pixel stratum.</p></div><div class=\"note\"><strong>Critical caveat.</strong> CHIRPS v3 RNL daily rainfall is a temporal disaggregation of pentadal CHIRPS totals using ERA5 daily precipitation. Daily event timing is not independent daily gauge observation. These governorate-season associations are descriptive, not causal, not a crop-impact assessment and not a drought forecast. Fourteen MODIS governorate-seasons are flagged incomplete; complete-only sensitivity is included in the report.</div><div class=\"card\"><h2>Do macroregional rainfall?vegetation patterns survive spatial block resampling?</h2><p>A spatial-block bootstrap resamples neighbouring CHIRPS cells together rather than treating every cell as independent. The analysis uses 24 winters, cellwise temporal correlations, and 1,000 resamples at 0.25?, 0.5? and 1.0? block widths. North/northeast and west/coastal/upland raw associations remain directionally stable; all-pixel southern estimates are much less certain and their intervals include zero. Land-cover strata with fewer than 10 spatial blocks are not interpreted.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-macroregion-landcover-block-bootstrap.png\" alt=\"Spatial block bootstrap intervals for macroregion and land-cover rainfall vegetation associations\"><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_MACROREGION_LANDCOVER_BLOCK_BOOTSTRAP.md\">Methods, results and uncertainty limitations</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_landcover_block_bootstrap.csv\">Complete 252-row bootstrap summary CSV</a></p></div><div class=\"card\"><h2>Do land-cover associations differ by macroregion?</h2><p>A macroregion-by-WorldCover analysis uses the primary CHIRPS event definition and 24 winters. It estimates within-cell and within-season rank associations for class-specific NDVI, with and without controlling same-season total precipitation. The heatmap shows wet-day frequency and longest dry-spell results. Importantly, rainfall exposure remains cell-wide and is repeated across land-cover strata; this is not a class-specific rainfall measurement.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-macroregion-landcover.png\" alt=\"Heatmaps of macroregion and land-cover fixed-effect associations between rainfall events and winter NDVI\"><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_MACROREGION_LANDCOVER.md\">Methods, results and limitations</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_landcover_fixed_effects.csv\">Complete macroregion-by-class results CSV</a></p></div><div class=\"card\"><h2>How do rainfall?vegetation associations vary across Syria?</h2><p>Cellwise 24-winter correlations show geographic heterogeneity. To avoid letting large governorates dominate, each governorate is first summarized by its median across matched CHIRPS cells; macroregional summaries then give each governorate equal weight. The north/northeast and west/coastal/upland groupings show consistently positive raw wet-day associations and negative raw dry-spell associations, while southern/Damascus patterns are more heterogeneous. Controlling same-season total rainfall changes the picture and weakens regional consistency.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-governorate-heterogeneity.png\" alt=\"Four governorate maps of raw and precipitation-adjusted rainfall event and winter NDVI correlations\"><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_MACROREGIONS.md\">Macroregional methods, results and small-governorate sensitivity</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_heterogeneity.csv\">Macroregion table</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_governorate_heterogeneity.csv\">Governorate table</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_macroregion_heterogeneity_min30cells.csv\">Minimum-30-cell sensitivity</a></p></div><div class=\"card\"><h2>Do rainfall?vegetation associations form spatial clusters?</h2><p>A rook-neighbour audit on the native 0.05? CHIRPS grid finds strong global spatial autocorrelation in all four cellwise association fields. The map distinguishes raw sign-stable patterns from precipitation-controlled sign-stable patterns. Component permutation tests identify unusually large contiguous groups under a spatially random label null; these are exploratory spatial patterns, not local significance tests or causal hotspots.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-clusters.png\" alt=\"Four maps of contiguous spatial patterns in rainfall event and winter NDVI associations\"><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_CLUSTERS.md\">Methods, spatial autocorrelation and cluster results</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_moran.csv\">Moran statistics CSV</a> ? <a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_rook_components.csv\">Component statistics CSV</a></p></div><div class=\"card\"><h2>Where are the spatial associations stable?</h2><p>This map shows cell-level sign stability when each of the 24 winters is omitted in turn. The upper panels identify cells whose raw correlation direction survives every omission; the lower panels flag precipitation-controlled partial-rank ranges that cross zero. The maps describe sensitivity, not statistical significance or causal response.</p><img class=\"fig\" src=\"chirps-v3-rnl-spatial-ndvi-loso-stability.png\" alt=\"Maps of leave-one-season-out sign stability and partial-rank zero crossing across Syria\"><p><a href=\"assets/chirps_v3_rnl_daily_events/spatial_ndvi_cellwise_leave_one_season_out.csv\">Download cellwise leave-one-season-out results (14,750 cell-metric records)</a> ? <a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_LOSO.md\">Methods and interpretation</a></p></div><div class=\"card\"><h2>Single-season influence audit</h2><p>Cellwise temporal correlations were recomputed after omitting each of the 24 winters in turn. Raw wet-day-frequency and longest-dry-spell signs remained consistent in all omissions for about 84% of cells. After controlling seasonal precipitation totals, only 57?59% of cells maintained the partial-rank sign across every omission, and 41?43% of partial-rank ranges crossed zero. This reinforces the descriptive nature of the precipitation-adjusted associations.</p><p><a href=\"CHIRPS_V3_RNL_SPATIAL_NDVI_LOSO.md\">Read the leave-one-season-out stability audit</a>.</p></div><div class=\"card\"><h2>How do land-surface temperature, rainfall events and vegetation vary together?</h2><p>A matched governorate-season analysis links strict-QA MODIS Terra daytime and nighttime LST (MOD11A2.061), CHIRPS v3 RNL daily-event metrics and winter NDVI. The primary balanced panel includes 322 governorate-seasons (14 governorates ? 23 complete winters). Two-way fixed-effect partial rank correlations remove governorate and winter means; precipitation-adjusted estimates additionally control same-season CHIRPS total. Governorate-cluster bootstrap intervals use 1,000 resamples across 14 governorates.</p><img class=\"fig\" src=\"modis-lst-chirps-events-ndvi-associations.png\" alt=\"Two-way fixed-effect partial rank associations linking MODIS land-surface temperature, rainfall events and NDVI, with governorate-cluster bootstrap intervals\"><p><img class=\"fig\" src=\"modis-lst-ndvi-qa-sensitivity.png\" alt=\"Sensitivity of MODIS land-surface temperature and NDVI associations to strict versus detailed-review quality flags and the incomplete winter\"></p><p><a href=\"MODIS_LST_CHIRPS_EVENT_NDVI_ASSOCIATIONS.md\">Read methods, results and limitations</a> ? <a href=\"assets/modis_lst_chirps_event_ndvi/associations.csv\">Association table</a> ? <a href=\"assets/modis_lst_chirps_event_ndvi/governorate_bootstrap.csv\">Governorate-cluster bootstrap</a> ? <a href=\"assets/modis_lst_chirps_event_ndvi/qa_missing_season_sensitivity.csv\">QA and missing-season sensitivity</a></p></div><div class=\"card\"><h2>Where do surface-temperature and vegetation relationships differ across Syria?</h2><p>A governorate-specific temporal analysis estimates six relationships over 23 complete winters (2001?02 to 2024?25) in all 14 COD-AB governorates. Each coefficient is calculated within a governorate, with a partial-rank sensitivity controlling same-season total precipitation and linear time. These are administrative-scale temporal associations, not pixel-level effects.</p><img class=\"fig\" src=\"modis-lst-governorate-ndvi-heterogeneity.png\" alt=\"Three governorate maps of partial rank associations between daytime and nighttime land surface temperature metrics and winter NDVI\"><img class=\"fig\" src=\"modis-lst-governorate-association-dotplot.png\" alt=\"Dot plot of six temperature, rainfall event and vegetation associations across 14 Syrian governorates\"><p><a href=\"MODIS_LST_GOVERNORATE_HETEROGENEITY.md\">Read the geographic heterogeneity report</a> ? <a href=\"assets/modis_lst_governorate_heterogeneity/governorate_associations.csv\">Governorate association data</a> ? <a href=\"assets/modis_lst_governorate_heterogeneity/macroregion_summary.csv\">Macroregion summary</a></p></div><div class=\"card\"><h2>Cellwise LSTâ€“rainfall eventâ€“vegetation analysis</h2><p>Strict-QA MODIS day/night land-surface temperature was aggregated to CHIRPS 0.05-degree cells, enabling matched cellwise temporal associations over 23 complete winters and 7,051 cells with at least one relationship. Six metrics include LSTâ€“NDVI and rainfall-eventâ€“daytime-LST associations, leave-one-season-out sensitivity and spatial-block bootstrap summaries by macroregion and dominant footprint land-cover class.</p><img class=\"fig\" src=\"modis-lst-ndvi-regional-strata.png\" alt=\"Regional and land-cover partial LST vegetation coefficients with spatial block intervals\"><img class=\"fig\" src=\"modis-lst-ndvi-spatial-patterns.png\" alt=\"Three maps of cellwise LST and NDVI relationships\"><img class=\"fig\" src=\"modis-lst-ndvi-loso-stability-maps.png\" alt=\"Three maps of sign persistence under leave one winter out\"><img class=\"fig\" src=\"modis-lst-chirps-cellwise-association-maps.png\" alt=\"Six geographic maps of cellwise LST, NDVI and rainfall-event associations\"><img class=\"fig\" src=\"modis-lst-chirps-cellwise-associations.png\" alt=\"Cellwise spatial association summary for MODIS land surface temperature, rainfall events and vegetation\"><p><a href=\"MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md\">Methods, results and limitations</a> | <a href=\"assets/modis_lst_spatial/relationship_summary.csv\">Summary table</a> | <a href=\"assets/modis_lst_spatial/cellwise_associations.csv\">Cellwise correlations</a> | <a href=\"assets/modis_lst_spatial/macroregion_landcover_block_bootstrap.csv\">Bootstrap results</a></p><p><strong>Interpretation:</strong> Pervasive negative associations between dayâ€“night LST difference and NDVI, and positive associations between nighttime LST and NDVI, are descriptive temporal patterns, not causal responses.</p></div><div class=\"card\"><h2>Are cellwise LSTâ€“NDVI and rainfallâ€“LST association fields spatially clustered?</h2><p>A global rook-neighbour Moran audit on the native CHIRPS grid finds strong positive spatial autocorrelation across all six raw and precipitation/time-adjusted association fields. The permutation test (999 shuffles) assesses clustering of coefficient fields globally, not local significance or causality.</p><p><a href=\"MODIS_LST_SPATIAL_AUTOCORRELATION.md\">Methods, results and limitations</a> | <a href=\"modis-lst-spatial-association-moran.csv\">Download Moran results CSV</a></p></div><section><h2>Do raw association magnitudes and seasonal stability identify the same places?</h2><p>We fitted two separate two-cluster models on the same 6,967 CHIRPS grid cells: one uses six raw cellwise Spearman associations; the other uses 12 leave-one-season-out sign-persistence features. The adjusted Rand index is 0.018, showing that the two feature families produce substantially different cell partitions. Cluster 1 is labelled after fitting as the group with the more negative median raw day-night LST-difference/NDVI association; this shared naming rule is for comparison only and is not an input to the stability-only fit.</p><img class=\"fig\" src=\"modis-lst-raw-vs-stability-clusters.png\" alt=\"Side-by-side raw-association and leave-one-season-out stability-only spatial partitions\"><img class=\"fig\" src=\"modis-lst-raw-vs-stability-governorates.png\" alt=\"Within-governorate shares of the more-negative-association cluster under each model\"><p><a href=\"MODIS_LST_RAW_VS_STABILITY_GEOGRAPHY.md\">Methods, geographic comparison and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_cell_assignments.csv\">Cell assignments</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_governorate.csv\">Governorate composition</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_macroregion.csv\">Macroregion composition</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_cluster_profiles.csv\">Cluster profiles</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_crosswalk.csv\">Cross-tabulation</a> | <a href=\"assets/modis_lst_multivariate_patterns/raw_vs_stability_conditional_agreement.csv\">Within-stratum agreement</a></p><p><strong>Interpretation:</strong> Within the north/northeast, 54.8% of cells fall in cluster 1 under the raw-only model, compared with 81.3% under the stability-only model. The corresponding within-region shares are 26.9% versus 65.1% in the west/coastal/upland region, and 21.8% versus 64.9% in the south/Damascus region. The divergence also persists within strata: median within-governorate ARI is 0.028 across the 12 governorates with at least 30 cells; within-class ARI is -0.046 for bare/sparse vegetation and 0.171 for cropland. This is not a validated environmental boundary; spatial autocorrelation and only 23 winters limit interpretation.</p></section><section><h2>Terrain context across the full Syria grid</h2><p>Cloud-based Copernicus DEM GLO-30 sampling now covers all 6,967 CHIRPS grid cells used in the two alternative LST association partitions. A STAC inventory returned 48 one-degree DEM tile items for the study bounding box; the analysis reads the public COG mosaic through a remote GTI index rather than downloading all tiles. Elevation and slope are sampled from an average-resampled 9-arcsecond grid (about 276.4 m north-south and 228.7 m east-west at mid-latitude), so the slope values are smoother than native 30-m terrain derivatives.</p><figure><img class=\"fig\" src=\"modis-lst-cluster-terrain-national-map.png\" alt=\"Full-grid raw-only and LOSO-stability partitions with Copernicus DEM elevation and slope\"><figcaption>All 6,967 CHIRPS cell centres, with terrain sampled from the 9-arcsecond resampled Copernicus DEM surface.</figcaption></figure><figure><img class=\"fig\" src=\"modis-lst-cluster-terrain-national-profiles.png\" alt=\"Elevation and slope distributions by cluster for raw-only and LOSO-stability partitions\"><figcaption>Broad terrain distributions overlap in both alternative partitions.</figcaption></figure><p>Overall median elevation is 399 m versus 514 m between raw-only clusters 1 and 2, but the difference changes direction among macroregions. For the LOSO-stability partition, overall medians are 419 m versus 543 m, yet the adjusted partial rank associations after controlling macroregion and dominant land cover are close to zero (elevation rho = +0.018; slope rho = +0.012). A macroregion-stratified spatial block bootstrap (500 replicates at 0.25, 0.5 and 1.0 degree block widths) gives intervals crossing zero for both LOSO terrain associations at all three block widths. Raw-only associations are weakly negative after adjustment and less stable at the largest block width.</p><p><strong>Interpretation:</strong> Terrain does not independently separate the LOSO-stability clusters in this analysis. The overall median differences are sensitive to geographic composition and land-cover mix; neither partition is a mountain/lowland classification or a validated environmental boundary. Copernicus DEM GLO-30 is a digital surface model (DSM), and the resampled slope should not be equated with native 30-m slope.</p><p><a href=\"MODIS_LST_CLUSTER_TERRAIN_NATIONAL.md\">Read the full-coverage terrain methods, results and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_cell_assignments.csv\">All 6,967 cell assignments and terrain samples</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_cluster_profiles.csv\">Cluster profiles</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_strata_profiles.csv\">Macroregion and land-cover profiles</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_partial_associations.csv\">Adjusted partial associations</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap.csv\">Spatial block bootstrap summary</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_block_bootstrap_replicates.csv\">Bootstrap replicate records</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_native_overlap_validation.csv\">Native-resolution overlap validation</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_manifest.json\">Processing manifest</a></p></section><section><h2>Does terrain add predictive information beyond geography and land cover?</h2><p>A five-fold spatially blocked cross-validation compares ridge-logistic models using macroregion and dominant land cover against models that also include elevation and slope. Every cell in a 0.5-degree or 1-degree block is held out together. The test is applied separately to the raw-only and LOSO-stability partitions; it evaluates whether terrain helps predict these exploratory labels, not whether terrain causes the observed LST/NDVI patterns.</p><img class=\"fig\" src=\"modis-lst-cluster-terrain-spatial-cv.png\" alt=\"Change in spatially blocked out-of-fold AUC after adding elevation and slope to geography and land cover\"><p>Adding terrain changes raw-only AUC by only +0.006 at 0.5-degree blocks and +0.005 at 1-degree blocks; both block-bootstrap intervals include zero. For the LOSO-stability partition, the 0.5-degree AUC gain is +0.013 (interval +0.001 to +0.026), but at 1-degree blocks it is effectively zero (-0.000; interval -0.014 to +0.012). The raw-only Brier score worsens slightly at 0.5-degree blocks (delta +0.0020; interval +0.0001 to +0.0041); other Brier intervals include zero. The isolated small-scale stability gain is not consistent across block widths and does not support a terrain-defined regional classification.</p><p><a href=\"MODIS_LST_CLUSTER_TERRAIN_SPATIAL_CV.md\">Read the spatially blocked predictive test and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_summary.csv\">Summary metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_fold_metrics.csv\">Fold metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_oof_predictions.csv\">Out-of-fold cell predictions</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_block_bootstrap.csv\">Bootstrap replicates</a> | <a href=\"assets/modis_lst_multivariate_patterns/terrain_national_spatial_cv_manifest.json\">Method manifest</a></p></section><section><h2>Do long-term climate summaries help distinguish the exploratory patterns?</h2><p>We compared spatially blocked five-fold models using macroregion and dominant land cover alone against models adding 23-winter CHIRPS wet-season precipitation summaries, strict-QA MODIS daytime/nighttime land-surface temperature summaries, or both. The incomplete 2022?23 MODIS winter is excluded so all climate predictors use the same 23 complete seasons as the association labels.</p><img class=\"fig\" src=\"modis-lst-cluster-climate-spatial-cv.png\" alt=\"Incremental spatial cross-validated AUC from long-term precipitation and thermal summaries\"><p>For the raw-only partition, precipitation summaries improve AUC by about +0.048 at both 0.5? and 1.0? blocks. For the LOSO-stability partition, precipitation alone adds essentially no predictive information. Thermal summaries improve LOSO-stability AUC by about +0.050 at 0.5? and +0.035 at 1.0?; however, this is potentially circular because the labels were built from association features that include MODIS LST/NDVI. Combining precipitation and thermal summaries improves AUC for both partitions, but these are predictions of existing statistical labels, not independent validation or causal climate explanations.</p><p><strong>Important:</strong> CHIRPS summaries are not independent gauge validation, and MODIS LST is surface skin temperature, not 2-m air temperature. Bootstrap intervals resample fixed out-of-fold predictions and omit model-refitting uncertainty.</p><p><a href=\"MODIS_LST_CLUSTER_CLIMATE_SPATIAL_CV.md\">Read methods, results and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_summary.csv\">Summary metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_predictors.csv\">Cell-level climate predictors</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_fold_metrics.csv\">Fold metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_oof_predictions.csv\">Out-of-fold predictions</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_block_bootstrap.csv\">Bootstrap records</a> | <a href=\"assets/modis_lst_multivariate_patterns/cluster_climate_spatial_cv_manifest.json\">Method manifest</a></p></section><section><h2>Does the precipitation signal persist with another satellite product?</h2><p>We repeated the spatially blocked prediction test using GPM IMERG Final V07B monthly precipitation, aggregated over October?April wet seasons on its native 0.1? grid. The 0.05? cluster labels were transferred by nearest native-cell centre and modal aggregation; only cells with at least three source labels and at least 75% cluster-label purity were retained. All IMERG predictors use the same 23 complete winters as the underlying association labels.</p><img class=\"fig\" src=\"imerg-cluster-spatial-cv.png\" alt=\"Incremental spatial cross-validated AUC from IMERG wet-season mean and interannual variability\"><p><strong>Result:</strong> IMERG mean wet-season precipitation adds only small, uncertain AUC gains for the raw-only partition (+0.017 at 0.5? blocks; +0.016 at 1.0?), with both block-bootstrap intervals including zero. Interannual precipitation variability adds +0.032 AUC for the LOSO-stability partition at 0.5? blocks (interval +0.007 to +0.059), but only +0.015 at 1.0? (interval ?0.009 to +0.041). The combined mean-plus-variability model shows the same scale-sensitive pattern. None of the Brier-score intervals excludes zero.</p><p><strong>Critical sensitivity:</strong> When we require unanimous cluster labels (100% modal purity, at least three source subcells), the apparent LOSO-stability gain from IMERG interannual variability disappears: AUC changes are only +0.004 at 0.5? blocks and +0.001 at 1.0?, with both intervals crossing zero. A small raw-only CV gain remains at 0.5? but not 1.0?. The cross-product signal is therefore sensitive to mixed-cell aggregation and is not robust across label-purity rules.</p><img class=\"fig\" src=\"imerg-cluster-purity-sensitivity.png\" alt=\"Sensitivity of IMERG interannual-variability predictive gain to native-cell label purity\"><p><strong>Interpretation:</strong> We do not have evidence of a robust, scale-independent precipitation explanation for either exploratory partition. IMERG Final includes monthly gauge analysis, while CHIRPS also uses station data; therefore the products are not fully independent ground-truth observations. The labels remain exploratory statistical partitions, not validated climate zones.</p><p><a href=\"MODIS_LST_CLUSTER_IMERG_SPATIAL_CV.md\">Read methods, results and limitations</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_summary.csv\">Summary metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_purity_sensitivity.csv\">Strict label-purity sensitivity</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_native_cell_predictors_and_labels.csv\">Native IMERG cell predictors and aggregated labels</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_fold_metrics.csv\">Fold metrics</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_oof_predictions.csv\">Out-of-fold predictions</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_block_bootstrap.csv\">Bootstrap records</a> | <a href=\"assets/modis_lst_multivariate_patterns/imerg_cluster_spatial_cv_manifest.json\">Method manifest</a></p></section><section><h2>Exploratory multivariate spatial pattern clusters</h2><p>Cellwise LSTâ€“NDVI and rainfallâ€“LST association fields were grouped using robust-standardized raw, precipitation/time-adjusted and leave-one-season-out features. The two-cluster solution has modest silhouette separation and is exploratory, not a set of validated climatic zones.</p><figure><img src=\"modis-lst-multivariate-pattern-clusters.png\" alt=\"Exploratory spatial pattern clusters on CHIRPS grid cell centres\"><figcaption>Exploratory k-means labels at native CHIRPS cell centres; cluster IDs are arbitrary.</figcaption></figure><figure><img src=\"modis-lst-multivariate-pattern-cluster-profiles.png\" alt=\"Robust standardized cluster feature profiles\"><figcaption>Median feature profiles by cluster.</figcaption></figure><p><a href=\"MODIS_LST_MULTIVARIATE_PATTERN_CLUSTERS.md\">Methods, results and limitations</a> | <a href=\"assets/modis-lst-multivariate-pattern-clusters.csv\">Cell-level assignments</a> | <a href=\"assets/modis-lst-pattern-cluster-profiles.csv\">Cluster profiles</a> | <span>Spatial component summary is not currently published</span></p><p><a href=\"MODIS_LST_MULTIVARIATE_PATTERN_SENSITIVITY.md\">Read the feature-set, cluster-count and land-cover sensitivity audit</a> | <a href=\"assets/modis_lst_multivariate_patterns/sensitivity.csv\">Download sensitivity results</a> | <a href=\"assets/modis_lst_multivariate_patterns/sensitivity_landcover.csv\">Download land-cover composition by sensitivity model</a></p><p><strong>Key qualification:</strong> The original partition is almost exactly reproduced by leave-one-season-out stability features alone (ARI 0.994), but not by raw correlations alone (ARI 0.019). Removing bare/sparse-dominated cells also changes the partition (ARI 0.221 on the retained cells). The clusters are exploratory statistical groupings, not validated environmental zones.</p></section><div class=\"card\"><h2>Cellwise LST–rainfall event–vegetation analysis</h2><p>Strict-QA MODIS day/night land-surface temperature was aggregated to CHIRPS 0.05-degree cells, enabling matched cellwise temporal associations over 23 complete winters and 7,051 cells with at least one relationship. Six metrics include LST–NDVI and rainfall-event–daytime-LST associations, leave-one-season-out sensitivity and spatial-block bootstrap summaries by macroregion and dominant footprint land-cover class.</p><img class=\"fig\" src=\"modis-lst-chirps-cellwise-associations.png\" alt=\"Cellwise spatial association summary for MODIS land surface temperature, rainfall events and vegetation\"><p><a href=\"MODIS_LST_CHIRPS_CELLWISE_ASSOCIATIONS.md\">Methods, results and limitations</a> | <a href=\"assets/modis_lst_spatial/relationship_summary.csv\">Summary table</a> | <a href=\"assets/modis_lst_spatial/cellwise_associations.csv\">Cellwise correlations</a> | <a href=\"assets/modis_lst_spatial/macroregion_landcover_block_bootstrap.csv\">Bootstrap results</a></p><p><strong>Interpretation:</strong> Pervasive negative associations between day–night LST difference and NDVI, and positive associations between nighttime LST and NDVI, are descriptive temporal patterns, not causal responses.</p></div></main></body></html>"
+      ]
+    }
+  ],
+  "local_page_link_validation": {
+    "original_page_local_refs": 104,
+    "original_page_missing_refs": 0,
+    "sandbox_page_local_refs": 109,
+    "sandbox_page_missing_refs_when_checked_against_original_project_root": 0
+  },
+  "known_navigation_gap": "temporal-evolution.html is linked from national-grid-evolution.html but not directly from web/index.html",
+  "decision": "Do not replace any of the 16 byte-different originals automatically. Preserve originals; investigate missing n_locations and Markdown add-on sections before any future regeneration.",
+  "detailed_report": "docs/REPRODUCTION_OUTPUT_VISUAL_AND_CONTENT_REVIEW_AR_2026-12-15.md",
+  "local_audit_records": {
+    "image_pixel_comparison": "C:\\Users\\fahad\\AppData\\Local\\SyriaFromSpaceAudit\\image_pixel_comparison_20261215.json",
+    "textual_output_comparison": "C:\\Users\\fahad\\AppData\\Local\\SyriaFromSpaceAudit\\differing_textual_outputs_audit_20261215.json",
+    "candidate_output_manifest": "C:\\Users\\fahad\\AppData\\Local\\SyriaFromSpaceAudit\\candidate_18_script_output_manifest_20261215.json"
+  }
+}
