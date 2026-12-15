@@ -1,12 +1,15 @@
 {
-  "generated_utc": "2026-12-15T11:18:28.850755+00:00",
+  "generated_utc": "2026-12-15T16:49:00Z",
   "product_file_count": 835,
   "product_lineage_status": {
-    "directory reference only": 662,
-    "direct file reference": 173
+    "directory reference only": 635,
+    "direct file reference": 173,
+    "dynamic writer pattern": 24,
+    "documented external CHC source": 2,
+    "client-side export documented": 1
   },
-  "product_files_with_direct_builder_candidates": 173,
-  "product_files_directory_only": 662,
+  "product_files_with_direct_builder_candidates": 197,
+  "product_files_directory_only": 635,
   "product_files_unmapped": 0,
   "web_asset_rows": 233,
   "unique_web_assets": 228,
@@ -35,5 +38,14 @@
     "preprocessing": 2,
     "test_or_probe": 3
   },
-  "scripts_without_static_path_references": 79
+  "scripts_without_static_path_references": 79,
+  "product_provenance_refinement": {
+    "precipitation_climate_products": 299,
+    "direct_writer_call_products": 143,
+    "reference_only_products": 124,
+    "dynamic_writer_pattern_products": 24,
+    "documented_external_chc_products": 2,
+    "client_side_export_products": 1,
+    "unresolved_manual_provenance_products": 5
+  }
 }

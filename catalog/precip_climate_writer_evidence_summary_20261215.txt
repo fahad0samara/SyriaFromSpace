@@ -32,3 +32,7 @@ outputs/reports/chirps_v3_diagnostics_download_manifest.json => src/download_chi
 outputs/reports/chirps_v3_rnl_governorate_wetseason_sen_trends_2001_2025.csv => tools/audit/audit_chirps_wetseason_trend_reproducibility.py | tools/audit/seed_analysis_group_register.py
 outputs/reports/chirps_v3_rnl_governorate_wetseason_sen_trends_2001_2025_fdr.csv => tools/audit/audit_chirps_wetseason_trend_reproducibility.py | tools/audit/seed_analysis_group_register.py
 outputs/reports/imerg_chirps_monthly_details.csv => src/analyze_imerg_extreme_pixel_comparison.py
+
+
+Supplemental dynamic writer/source mapping — 2026-12-15
+The 32 products previously marked NO_EXACT_CODE_REFERENCE were reviewed against dynamic f-string output patterns and documentation. Resolved: 24 dynamic writer-pattern products, 2 documented CHC source montages, 1 documented client-side browser export. Five remain without a conclusive creation source. The 24 dynamic outputs are linked to four source scripts; see precip_climate_dynamic_writer_evidence_20261215.csv.
