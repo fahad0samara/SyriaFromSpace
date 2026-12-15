@@ -470,3 +470,11 @@ The remaining 124 reference-only precipitation/climate products have 239 referen
 
 ## Reference-only use classification — 2026-12-15
 Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed read calls (20 by `src/`, 45 by tests, 7 by audit tools, 2 by root visualization scripts; overlaps apply). 21 were classified as supporting data because source/visualization scripts read them; 35 test/audit-only products were classified as validation evidence. 24 have script references but no explicit read call; 42 lack a clear script name. Current 835-product disposition counts are recorded in `docs/PRODUCT_AND_SCRIPT_RETENTION_TRIAGE_AR_2026-12-15.md`.
+
+
+## MODIS LST product lineage review — 2026-12-15
+
+- تمت مراجعة 29 سجل LST وربط مخرجات السلسلة الأساسية بسكربتات القراءة/الكتابة؛ التقرير: `docs/MODIS_LST_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
+- MOD11A2: 1,294/1,296 سجلات tile-granule موجودة، 648 تاريخاً، 24 موسماً؛ جدول القياسات 9,072 صفاً، الملخص الموسمي 336، والاتجاهات 84.
+- ملف cache مطابق تماماً للجدول النهائي؛ لم يُحذف شيء. ملفات HDF الخام غير محفوظة محلياً، وMOD13Q1 NDVI منفصل عن LST.
+- بقيت مجموعة `integrated_climate_vegetation_lst` (35 منتجاً) للمراجعة التالية.
