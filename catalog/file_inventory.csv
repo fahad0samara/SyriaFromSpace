@@ -941,14 +941,15 @@ docs/REPOSITORY_WORKTREE_AUDIT_2026-12-13.md,docs,docs,REPOSITORY_WORKTREE_AUDIT
 docs/REPRODUCIBILITY.md,docs,docs,REPRODUCIBILITY.md,.md,4163,2026-12-14T09:11:10.972176+00:00,019cd58543cdf8a89c1eeb0d321c4b08d20c8839a56518eae422e67d849053c5
 docs/RESULTS.md,docs,docs,RESULTS.md,.md,1122,2026-12-14T09:11:10.974168+00:00,058acaab24b72b9df6d46a767b33a2dc39bddeebfa56b3291a6cfce7890b7b67
 docs/ROADMAP.md,docs,docs,ROADMAP.md,.md,4521,2026-12-14T09:11:10.975188+00:00,44c90382f468eee342f07071316cfb0108485a72f56ff43cae6a2e0b0dcda665
-docs/ROOT_SCRIPT_CONTENT_REVIEW_AR_2026-12-15.md,docs,docs,ROOT_SCRIPT_CONTENT_REVIEW_AR_2026-12-15.md,.md,7197,2026-12-15T16:04:13.892880+00:00,e77e2a85d9a8195f9bf596369c3644b3ee833e17e9099d1388556f95f574153b
+docs/ROOT_PATCH_SCRIPT_REVIEW_AR_2026-12-15.md,docs,docs,ROOT_PATCH_SCRIPT_REVIEW_AR_2026-12-15.md,.md,3637,2026-12-15T16:13:18.940814+00:00,61c7c8c0aa089742e803299b0b6887bd29f6be53d81aa1e520787421c8499c8a
+docs/ROOT_SCRIPT_CONTENT_REVIEW_AR_2026-12-15.md,docs,docs,ROOT_SCRIPT_CONTENT_REVIEW_AR_2026-12-15.md,.md,7530,2026-12-15T16:13:18.940814+00:00,28d4a27db8057bf153d4c6d0c8c044cc8a87573757797497cfa737c375a24593
 docs/ROOT_SCRIPT_REPRODUCIBILITY_AUDIT_AR_2026-12-15.md,docs,docs,ROOT_SCRIPT_REPRODUCIBILITY_AUDIT_AR_2026-12-15.md,.md,12358,2026-12-15T16:06:42.879822+00:00,ab183a38cf2a3024729ea21af90648bf332a73fc7773e0901b00e2de4e0c5ff8
 docs/SAME_BASENAME_COLLISION_REVIEW_2026-12-14.md,docs,docs,SAME_BASENAME_COLLISION_REVIEW_2026-12-14.md,.md,15904,2026-12-14T16:18:54.247246+00:00,d982ab0c98e625c6a677a7b81ae2c8c8e5cc6582c79f9c0aa9e74df15f6ec458
 docs/SCAN_FINDINGS.md,docs,docs,SCAN_FINDINGS.md,.md,671,2026-12-14T09:11:10.976192+00:00,b7360b4b05bc5431656d07596f1b3d782c89450e7503f9ccc5ca069357af8b78
 docs/SENTINEL2_VALIDATION_LINEAGE.md,docs,docs,SENTINEL2_VALIDATION_LINEAGE.md,.md,2983,2026-12-14T15:03:11.933384+00:00,f7b530c45172af0ce3d1502e4c445237f474e17d53296ce59504d9fc7d2a2399
 docs/SPATIAL_NDVI_TRENDS.md,docs,docs,SPATIAL_NDVI_TRENDS.md,.md,4563,2026-12-14T09:11:10.977220+00:00,eb7f796a0576bd595ff70139195534304b779ad30736ace5b7a5895a8b368456
 docs/STAC_SCAN_METHOD.md,docs,docs,STAC_SCAN_METHOD.md,.md,757,2026-12-14T09:11:10.978190+00:00,71161ceb6fc5cd6e478e447fd87e74c960efc3ac0303696140b18faab07cac84
-docs/STATUS.md,docs,docs,STATUS.md,.md,57820,2026-12-15T16:07:28.618765+00:00,c74ae95293753e0d1fb135ce9548a4298d0d755174d264b04531a67c4bf7e2b7
+docs/STATUS.md,docs,docs,STATUS.md,.md,59026,2026-12-15T16:14:26.043473+00:00,ab879ea106a417f2874cfe9e88c6226f7c3d02b59c735b44ec23bb92dfae74c9
 docs/SYRIA_CLIMATE_ATLAS.md,docs,docs,SYRIA_CLIMATE_ATLAS.md,.md,2359,2026-12-14T09:11:10.980161+00:00,bb934b2755f269da960d3275460094930645a30cb6f69ef0a473fe6ce61b7728
 docs/UNIFIED_EXPLORER_EXTENDED_INTEGRATION_2026-12-14.md,docs,docs,UNIFIED_EXPLORER_EXTENDED_INTEGRATION_2026-12-14.md,.md,39116,2026-12-15T03:02:19.470190+00:00,0a5dfd393291ace837c6b92a7e4a4c3bffe3135f63942a1dbabf12a251bf6be8
 docs/UNIFIED_RASTER_OVERLAYS_2026-12-14.md,docs,docs,UNIFIED_RASTER_OVERLAYS_2026-12-14.md,.md,3792,2026-12-14T17:51:13.384000+00:00,186b248dea8cd98e34d4510059d86b5c2ac14a61bd15bed4c0ca9480421868e7
@@ -1864,7 +1865,7 @@ outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_seasona
 outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_seasonal_metrics.csv,outputs,outputs/sentinel2_validation_2024_25/scaleup_top10,syria_top10_sentinel2_seasonal_metrics.csv,.csv,3528,2026-12-14T11:33:52.577125+00:00,43d46d58a80f5cffcdfb77f83949606c1adf0525c360366439b01aa5e0fe73b1
 outputs/sentinel2_validation_2024_25/scaleup_top10/syria_top10_sentinel2_validation_metadata.json,outputs,outputs/sentinel2_validation_2024_25/scaleup_top10,syria_top10_sentinel2_validation_metadata.json,.json,29461,2026-12-14T11:33:55.350677+00:00,7440722fed2a49b883cb5c55cfda7661822e20a7f6c1071a36276e03a4d4a915
 outputs/social_linkedin/README.md,outputs,outputs/social_linkedin,README.md,.md,2128,2026-12-14T15:44:11.794189+00:00,bfdb42e9259c654e8cbbe14ce7c841f9c508300c0983927336424231dd5bcabe
-outputs/work/README.md,outputs,outputs/work,README.md,.md,3718,2026-12-15T16:06:42.867266+00:00,42cdea2ad1e35e81f46fe06c7155fb8161781c819d48f54fa2000c29c4c4ff59
+outputs/work/README.md,outputs,outputs/work,README.md,.md,1412,2026-12-15T16:13:48.489004+00:00,81ecee8d5e4486dedbd1eb17853b4769aafb47cde8a4e8dbc06dc64057fb1daf
 outputs/work/chirps_imerg_reproduction_20261215/CHIRPS_IMERG_FULL_PERIOD_NATIVE_GRID.md,outputs,outputs/work/chirps_imerg_reproduction_20261215,CHIRPS_IMERG_FULL_PERIOD_NATIVE_GRID.md,.md,6559,2026-12-15T12:33:03.347309+00:00,2c8e6c4b9412cf39ef2a5dc5feb68363ce49b8704397911c6b846bc68a194503
 outputs/work/chirps_imerg_reproduction_20261215/README.md,outputs,outputs/work/chirps_imerg_reproduction_20261215,README.md,.md,2070,2026-12-15T16:03:00.421404+00:00,39283009c9088ad1798a039a5c59eef2f5062174237f01852a9e3ca1473cf262
 outputs/work/chirps_imerg_reproduction_20261215/chirps-imerg-full-period-native-grid.png,outputs,outputs/work/chirps_imerg_reproduction_20261215,chirps-imerg-full-period-native-grid.png,.png,547554,2026-12-15T12:33:03.323586+00:00,d0291ae033375448a733602bf1c8e7c3fb2fa4b2fb6452aea886f441f531e0cf
@@ -2184,7 +2185,7 @@ src/build_syria_2024_25_landcover_hotspots.py,src,src,build_syria_2024_25_landco
 src/build_syria_2024_25_locality_matching.py,src,src,build_syria_2024_25_locality_matching.py,.py,7082,2026-12-14T10:58:54.651237+00:00,fd42e803798a7b764f268a99a9f543bb8f5c3d193de55845d42e9dafb9b9374a
 src/build_syria_2024_25_observed_ndvi_hotspots.py,src,src,build_syria_2024_25_observed_ndvi_hotspots.py,.py,6364,2026-12-15T11:11:52.290510+00:00,16da8d7196f1f9b0783be245e25246f7d729d7c4d50d257a81a83b9916bb4b7b
 src/build_syria_2024_25_rain_ndvi_lst_linkage.py,src,src,build_syria_2024_25_rain_ndvi_lst_linkage.py,.py,6137,2026-12-15T11:11:52.292510+00:00,2861eecff7c49ede202d97e12b0ccb548d2d30bdbdf983fd60669b2f36c58c4e
-src/build_syria_2024_25_sentinel2_interactive_map.py,src,src,build_syria_2024_25_sentinel2_interactive_map.py,.py,7739,2026-12-14T13:23:22.458793+00:00,426727feea3238524a63915e16e804b223d9012c52ff661bcd91083ccc8b0e64
+src/build_syria_2024_25_sentinel2_interactive_map.py,src,src,build_syria_2024_25_sentinel2_interactive_map.py,.py,8117,2026-12-15T16:12:37.970564+00:00,36553f51496dfdc1bf06cf8aa1a4c1fd453f0f575031614f3cd08814d171a6a2
 src/build_syria_2024_25_wetseason_anomaly_map.py,src,src,build_syria_2024_25_wetseason_anomaly_map.py,.py,4335,2026-12-14T09:50:27.675930+00:00,164693134ba0665e7f27f1d6c6ebc8a6df2df1d1f4b14caa114b2481f4463bd8
 src/build_syria_climate_atlas.py,src,src,build_syria_climate_atlas.py,.py,18377,2026-12-14T09:11:13.120270+00:00,6f0c56cf7efb673ccb2b03e2c644b7e3e6de5870a2f7dad0e0a9489fb327800f
 src/build_syria_governorate_temporal_analysis.py,src,src,build_syria_governorate_temporal_analysis.py,.py,4887,2026-12-14T13:50:45.424470+00:00,865477c2acdde53f6622c6f6afc37a2bba4bd64f123ab6c654def31ba2d167d9

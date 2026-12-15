@@ -12,7 +12,7 @@ SFS is a national remote-sensing and geospatial research platform for Syria. It 
 
 Generated 2026-12-15 from the current workstation. The scan covers `data/`, `outputs/`, `src/`, `docs/`, `web/`, `tests/`, `national_database/`, `tools/` and selected root scripts/configuration, while excluding `.git`, `.venv`, `.cache`, `.pytest_cache`, `node_modules` and `__pycache__`.
 
-- Files inventoried: **3,045**
+- Files inventoried: **3,046**
 - Total inventoried size: **5.22 GiB (5.61 GB)**
 - Full SHA-256 hashes: **all inventoried files**
 - Exact duplicate groups: **129** (258 file instances)
@@ -22,9 +22,9 @@ Generated 2026-12-15 from the current workstation. The scan covers `data/`, `out
 | Area | Files | Size (MiB) |
 |---|---:|---:|
 | data | 810 | 3,667.57 |
-| outputs | 937 | 1,517.65 |
+| outputs | 937 | 1,517.64 |
 | src | 247 | 1.39 |
-| docs | 116 | 0.81 |
+| docs | 117 | 0.81 |
 | web | 531 | 152.63 |
 | tests | 77 | 0.15 |
 | national_database | 73 | 5.60 |
@@ -422,3 +422,10 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 - Verified Copernicus DEM tile hashes against the tile manifest. Existing top-10 Sentinel-2 output bundle contains 10 sites, 60 phase-scene records, 20 seasonal rows and 10 comparisons; live STAC retrieval was not repeated.
 - Detailed results and script-by-script dispositions: `docs/ROOT_SCRIPT_REPRODUCIBILITY_AUDIT_AR_2026-12-15.md`; `catalog/root_script_reproducibility_review_20261215.csv`.
 - No root scripts were deleted, moved, committed or uploaded. The 18 one-off patch scripts and 51 QA/inspection scripts remain for the next review phase.
+
+
+## Patch-script target review — 2026-12-15
+- تمت مراجعة أهداف سكربتات التعديل الـ18 دون إعادة تشغيلها. تغييرات 13 منها موجودة في أهدافها الحالية؛ ثلاثة أصبحت قديمة/مستبدلة؛ `patch_bilingual_map.py` لم يطابق هدفه الحالي بالكامل، فتم تصحيح popup labels واسم طبقة GeoJSON مباشرة ثم اجتاز المصدر py_compile؛ و`patch_monthly.py` أُعيد تصنيفه كمولّد شكل وليس patch.
+- اختبار MODIS LST المضاف إلى `tests/` نجح 2/2 عند تعطيل تحميل إضافات pytest التلقائي؛ التحميل العادي تعطل بسبب dependency مفقودة في plugin LangSmith قبل بدء جمع الاختبارات.
+- صُححت ثلاث روابط MODIS LST في `catalog/analysis_group_file_links.csv` إلى `restored_from_hf_verified` بعد استعادة الملفات. `verify_analysis_group_register.py` نجح؛ بقي وسيطان متوقع فقدهما.
+- التفاصيل: `docs/ROOT_PATCH_SCRIPT_REVIEW_AR_2026-12-15.md` و`catalog/root_patch_script_target_review_20261215.csv`.

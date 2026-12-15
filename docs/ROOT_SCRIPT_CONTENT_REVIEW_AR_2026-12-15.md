@@ -149,3 +149,8 @@
 ## المرحلة الثانية — تتبّع قابلية إعادة الإنتاج
 
 اكتملت مراجعة تشغيلية معزولة للمرشحين التحليليين الـ21، واستُعيدت حزمة MODIS LST المفقودة من Hugging Face مع التحقق من البصمات. راجع `docs/ROOT_SCRIPT_REPRODUCIBILITY_AUDIT_AR_2026-12-15.md` والجدول `catalog/root_script_reproducibility_review_20261215.csv`. لا تزال مراجعة سكربتات patch وQA والاستكشاف مفتوحة.
+
+
+## المرحلة الثالثة — مراجعة patch scripts
+
+تمت مراجعة أهداف سكربتات التعديل الـ18 والتحقق من علامات التغيير الحالية. راجع `docs/ROOT_PATCH_SCRIPT_REVIEW_AR_2026-12-15.md` والسجل `catalog/root_patch_script_target_review_20261215.csv`.

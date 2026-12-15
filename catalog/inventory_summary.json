@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-15T16:07:28.760247+00:00",
-  "files": 3045,
-  "total_bytes": 5606391701,
+  "generated_utc": "2026-12-15T16:14:26.168415+00:00",
+  "files": 3046,
+  "total_bytes": 5606394949,
   "by_area": {
     "data": {
       "files": 810,
@@ -9,15 +9,15 @@
     },
     "outputs": {
       "files": 937,
-      "bytes": 1591366894
+      "bytes": 1591364588
     },
     "src": {
       "files": 247,
-      "bytes": 1454002
+      "bytes": 1454380
     },
     "docs": {
-      "files": 116,
-      "bytes": 846455
+      "files": 117,
+      "bytes": 851631
     },
     "web": {
       "files": 531,

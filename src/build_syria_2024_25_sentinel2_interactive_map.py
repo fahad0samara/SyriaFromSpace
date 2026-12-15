@@ -1,4 +1,4 @@
-from pathlib import Path
+﻿from pathlib import Path
 import geopandas as gpd, folium
 from folium import FeatureGroup, GeoJson, CircleMarker, PolyLine
 from folium.plugins import Fullscreen, MiniMap, MeasureControl
@@ -16,9 +16,9 @@ def style(f):
  p=f['properties']; n=p.get('cells') or 0
  return {'fillColor':'#762a83' if p.get('sentinel2_checked') else ('#d73027' if n>=50 else '#fc8d59' if n>=10 else '#fee08b'),'color':'#542788' if p.get('sentinel2_checked') else '#8c2d04','weight':1.4 if p.get('sentinel2_checked') else .65,'fillOpacity':.68 if p.get('sentinel2_checked') else .48}
 fields=['cluster_id','governorate','cells','median_rain_anomaly_pct','median_ndvi_anomaly','HOT_2026_nearest_en','HOT_2026_distance_km','sentinel2_checked','s2_median_delta','s2_spring_median_delta','s2_pct_below_m002']
-alias=['Cluster ID','Governorate','Grid cells','Median rainfall anomaly (%)','Median historical NDVI anomaly','Nearest HOT locality','HOT distance to centre (km)','Sentinel-2 checked','S2 median delta (2024-25 vs 2023-24)','S2 spring median delta','S2 pixels below -0.02 (%)']
+alias=['Cluster ID | معرّف البؤرة','Governorate | المحافظة','Grid cells | عدد الخلايا','Median rainfall anomaly (%) | وسيط شذوذ المطر','Median historical NDVI anomaly | شذوذ NDVI التاريخي','Nearest HOT locality | أقرب تجمع سكاني','HOT distance to centre (km) | المسافة عن المركز (كم)','Sentinel-2 checked | فحص Sentinel-2','S2 median delta (2024-25 vs 2023-24) | فرق وسيط NDVI الموسمي','S2 spring median delta | فرق NDVI الربيعي','S2 pixels below -0.02 (%) | نسبة بكسلات الربيع المنخفضة']
 fg=FeatureGroup(name='Connected cropland hotspots (107) - click for details',show=True)
-GeoJson(poly.to_json(),name='?????? ????? | Hotspot polygons',style_function=style,tooltip=folium.GeoJsonTooltip(fields=['cluster_id','governorate','cells','sentinel2_checked'],aliases=['Cluster | البؤرة','Governorate | المحافظة','Cells | الخلايا','S2 checked | تحقق Sentinel-2'],sticky=True),popup=folium.GeoJsonPopup(fields=fields,aliases=alias,labels=True,localize=True,style='font-size:12px;')).add_to(fg)
+GeoJson(poly.to_json(),name='مضلعات البؤر الزراعية | Hotspot polygons',style_function=style,tooltip=folium.GeoJsonTooltip(fields=['cluster_id','governorate','cells','sentinel2_checked'],aliases=['Cluster | البؤرة','Governorate | المحافظة','Cells | الخلايا','S2 checked | تحقق Sentinel-2'],sticky=True),popup=folium.GeoJsonPopup(fields=fields,aliases=alias,labels=True,localize=True,style='font-size:12px;')).add_to(fg)
 fg.add_to(m)
 # Centroids with footprint-level nearest settlement match
 fc=FeatureGroup(name='Hotspot centres',show=True)
