@@ -15,3 +15,7 @@
 ## تحديث النشر
 
 يُعاد تجهيز مجلد النشر من محتويات `web/` ثم يُرفع إلى مستودع Space نفسه. لا تستخدم رفع جذر المشروع كاملاً إلى Hugging Face؛ يجب الحفاظ على الفصل بين واجهة العرض والبيانات الخام وقاعدة البيانات.
+
+## GitHub release
+
+The companion GitHub release was pushed to `main` at commit `a09faaf8e91b239cbadaa40706c9119d7f4838cc`. The curated release manifest is `catalog/github_release_manifest.csv`.

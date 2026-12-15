@@ -335,6 +335,7 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 - Software tests: **290 passed** in the full suite; four live integration tests were skipped when services were off and then passed **4/4** when PostgreSQL/API/UI were running. One third-party `dateutil` deprecation warning remains.
 - Backup risk: only the C: drive is available in the inspected workstation context and it had about 7.4 GB free. No independent backup of the PostgreSQL cluster and WaPOR archive was verified. Do not treat GitHub or the public Hugging Face Space as a database backup.
 - Hugging Face account `samara12s` had no existing repositories; a public Static Space `samara12s/syria-from-space` is now created and running. It contains 531 web files (~160.08 MB); the static `index.html` returned HTTP 200. No raw external data or live database was uploaded.
+- GitHub public release pushed to `main`: commit `a09faaf8e91b239cbadaa40706c9119d7f4838cc`, 708 files / about 129.2 MB. `catalog/github_release_manifest.csv` lists the 707 payload files, excluding the manifest itself. Untracked root-level inspection/patch/QA scripts and two local web QA harnesses were intentionally left out pending classification.
 - A preliminary current-tree secret scan found no `.env`, private-key or obvious token-like files/patterns. This is not a full historical Git-secret audit.
 
 ### Immediate priorities
@@ -343,4 +344,4 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 2. Resolve the 662 directory-only product links and classify the 737 unclassified products into current, legacy, QA, archive or discard-candidate without deleting anything.
 3. Decide whether to restore or formally deprecate the nine empty/manifest-only source folders.
 4. Recover the 153 missing IMERG months and the 168 CHIRPS monthly inputs only if the long-period cross-product analysis is still required.
-5. Push the audited code/catalog/portal release to GitHub; the curated static web demo is already live on Hugging Face. Keep raw source archives and database files out of public repositories.
+5. The audited code/catalog/portal release is now on GitHub and the curated static web demo is live on Hugging Face. Keep raw source archives and database files out of public repositories.
