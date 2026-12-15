@@ -488,3 +488,5 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 
 - اكتملت مراجعة مجموعة `integrated_climate_vegetation_lst` (35 منتجاً): صُنفت المنتجات الـ35 بأدوار تحليل/دعم/تحقق منفصلة، وتحقق GIFان من 24 إطاراً لكل منهما وتطابق نسخة النشر.
 - صُحح صف detailed-review QA في `web/MODIS_LST_CHIRPS_EVENT_NDVI_ASSOCIATIONS.md` بعد مطابقة القيم مع CSV المنشور؛ اختبارات التحليل الخمسة نجحت.
+
+- اكتملت مراجعة منتجات `land_surface_temperature` وعددها 29: 5 مخرجات تحليلية، 1 بيانات مساندة، 3 حساسية/تحقق حالي، 19 أدلة تحقق، ومرشح أرشفة واحد مع إبقاء الأصل. لا حذف أو نقل. التقرير: `docs/MODIS_LST_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
