@@ -49,6 +49,34 @@
     "unresolved_manual_provenance_products": 5,
     "reference_only_reference_count": 239,
     "reference_only_named_unique_scripts": 92,
-    "reference_only_products_without_clear_script_name": 42
+    "reference_only_products_without_clear_script_name": 42,
+    "reference_only_use_audit": {
+      "NO_NAMED_SCRIPT_REFERENCE": 42,
+      "SCRIPT_REFERENCE_UNCLASSIFIED": 24,
+      "SOURCE_ANALYSIS_READ": 7,
+      "TEST_ONLY_READ": 33,
+      "MULTI_CONTEXT_READ:src,tests": 9,
+      "AUDIT_TOOL_READ": 2,
+      "ROOT_VISUALIZATION_READ": 1,
+      "MULTI_CONTEXT_READ:tools,tests": 2,
+      "MULTI_CONTEXT_READ:src,tools": 3,
+      "MULTI_CONTEXT_READ:src,tests,root": 1
+    },
+    "reference_only_read_by_source_scripts": 20,
+    "reference_only_test_reads": 45,
+    "reference_only_read_by_tests": 45,
+    "reference_only_read_by_tools": 7,
+    "reference_only_read_by_root_visualizations": 2
+  },
+  "master_disposition_counts": {
+    "review_scientific_value": 492,
+    "retain_supporting_data": 119,
+    "retain_current_validation": 88,
+    "review_animation_sequence": 50,
+    "validation_evidence": 37,
+    "retain_current_analysis_output": 37,
+    "archive_candidate_keep_original": 8,
+    "retain_publication_output": 2,
+    "review_lineage_before_use": 2
   }
 }

@@ -390,7 +390,7 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 
 ## ???? ????? ????? ? ??? ??????? CHIRPS/IMERG? 15 ?????? 2026
 
-- آخر جرد شامل: **3,049 ملفاً / 5,606,422,343 bytes (5.61 GB؛ 5.22 GiB)**، مع SHA-256 لكل ملف. مجلد `data/` يحتوي 810 ملفات بحجم 3,845,725,905 bytes؛ منها 168 ملف CHIRPS و168 ملف IMERG تمت استعادتها والتحقق منها سابقاً.
+- آخر جرد شامل: **3,049 ملفاً / 5,606,425,062 bytes (5.61 GB؛ 5.22 GiB)**، مع SHA-256 لكل ملف. مجلد `data/` يحتوي 810 ملفات بحجم 3,845,725,905 bytes؛ منها 168 ملف CHIRPS و168 ملف IMERG تمت استعادتها والتحقق منها سابقاً.
 - التطابقات الدقيقة: **129 مجموعة / 258 ملفاً**. التوفير النظري الأقصى بحذف نسخة زائدة واحدة من كل مجموعة هو **68,188,314 bytes (~68.19 MB)**؛ لم يُحذف أو يُنقل أي ملف. توجد نسخ نشر مقصودة بين `outputs/` و`web/assets/` يجب عدم حذفها آلياً.
 - سكربتات الجذر الـ92 أصبحت مصنفة حسب المحتوى في ست مجموعات مراجعة؛ لم تُرفع السكربتات غير المتتبعة ولم تُحذف. تقارير المراجعة وسجلاتها ضمن `docs/ROOT_*_REVIEW*` و`catalog/root_*_review*`.
 
@@ -466,3 +466,7 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 
 ## Reference-only precipitation products — 2026-12-15
 The remaining 124 reference-only precipitation/climate products have 239 reference-only citations across 92 named scripts; 42 products still lack a clear script name in the reference field. Many references are audit/test consumers, so this is not yet proof of a production dependency. They remain preserved and pending input-vs-test-vs-documentation classification; no archive/delete action was taken. See `docs/PRECIP_CLIMATE_PRODUCT_LINEAGE_REVIEW_AR_2026-12-15.md`.
+
+
+## Reference-only use classification — 2026-12-15
+Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed read calls (20 by `src/`, 45 by tests, 7 by audit tools, 2 by root visualization scripts; overlaps apply). 21 were classified as supporting data because source/visualization scripts read them; 35 test/audit-only products were classified as validation evidence. 24 have script references but no explicit read call; 42 lack a clear script name. Current 835-product disposition counts are recorded in `docs/PRODUCT_AND_SCRIPT_RETENTION_TRIAGE_AR_2026-12-15.md`.

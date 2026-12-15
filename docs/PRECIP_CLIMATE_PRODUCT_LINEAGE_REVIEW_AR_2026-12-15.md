@@ -33,3 +33,18 @@
 من الـ299 منتجاً، هناك **124 منتجاً** لا يملك استدعاء كتابة مباشراً لكنه يظهر في مراجع/استخدامات لاحقة. سجل التدقيق يحصي **239 إحالة مرجعية**، ويذكر 92 سكربتاً فريداً في خانة script references (من `src/` و`tools/` و`tests/` وبعض سكربتات الجذر). 42 منتجاً من هذه المجموعة لا يملك اسم سكربت واضحاً في حقل المرجع، رغم وجود عدّاد مرجع في سجل lineage.
 
 وجود المنتج في اختبار أو أداة تدقيق لا يثبت أنه اعتماد إنتاجي؛ لذلك لا نغيّر هذه المجموعة تلقائياً إلى `retain_supporting_data` ولا نؤرشفها. تبقى للمراجعة حتى نميز بين المدخلات المستخدمة فعلياً، والاختبارات، ومراجع التوثيق.
+
+
+## Reference-only use classification — 2026-12-15
+The 124 reference-only products were further checked against AST read calls. **58** have an actual file-read call in at least one script: 20 are read by `src/` analysis scripts, 45 by tests, 7 by audit tools, and 2 by root visualization scripts (sets overlap). Within the 58, 33 are test-only reads and 2 are audit-tool-only reads; 21 products have source/root analysis readers and were classified as `retain_supporting_data`, while 35 test/audit-only products were classified as `validation_evidence`. The remaining 24 have named script references but no explicit read call found; 42 have no clear script name. No files were removed.
+
+Current master triage dispositions (835 products):
+- `review_scientific_value`: 492
+- `retain_supporting_data`: 119
+- `retain_current_validation`: 88
+- `review_animation_sequence`: 50
+- `validation_evidence`: 37
+- `retain_current_analysis_output`: 37
+- `archive_candidate_keep_original`: 8
+- `retain_publication_output`: 2
+- `review_lineage_before_use`: 2
