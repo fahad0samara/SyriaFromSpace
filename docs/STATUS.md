@@ -516,3 +516,11 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - اكتملت مراجعة 22 منتجاً من مقارنة CHIRPS–NASA POWER/MERRA-2: 76 موقعاً، 168 شهراً أكتوبر–أبريل، 24 موسماً، وفحوص DEM/terrain. التقرير: `docs/CHIRPS_MERRA2_POINTGRID_LINEAGE_REVIEW_AR_2026-12-15.md`.
 
 - اكتملت مراجعة 79 منتجاً من المقارنة القديمة والخلايا القصوى والخرائط الموحدة: حُسم 74 منتجاً، وبقيت 5 عناصر `review_lineage_before_use` مع منع استخدامها/أرشفتها حتى التتبع. التقرير: `docs/PRECIP_SELECTED_EXTREME_LEGACY_LINEAGE_REVIEW_AR_2026-12-15.md`.
+
+
+## متابعة lineage — 15 ديسمبر 2026
+
+- حُسمت 6/7 منتجات lineage المعلقة بإعادة إنتاج مستقلة أو ربطها بأدلة QA: سجل خلايا CHIRPS القصوى، حساسية connectivity، ارتباطات NDVI للمحافظات، ملخص الارتباطات الخلوية للمحافظات، ولقطة/سجل QA للمستكشف الموحد. بقيت `outputs/figures/_rain_qa_preview.jpg` وحدها قيد المراجعة لأن الكاتب المباشر غير مثبت.
+- نتائج QA: 633/633 سجل شهر-خلية متطابق المفتاح مع CHIRPS daily RNL (أقصى فرق 0.0001831 مم)؛ connectivity 12/12 مطابق تماماً؛ ارتباطات المحافظات 70/70 (أقصى فرق rho 9.71e-17)؛ ملخص المحافظات 14/14 (أقصى فرق 4.95e-7)؛ Unified Explorer 15/15 runtime checks ناجحة.
+- التوزيع المحدّث لفرز المنتجات الـ835: 258 supporting data، 221 current analysis output، 182 current validation، 160 validation evidence، 10 archive candidate keep original، 1 review_lineage_before_use، و3 publication outputs.
+- لم تُشغّل سكربتات كتابة على المخرجات الأصلية، ولم يُحذف أو يُنقل أو يُؤرشف أي ملف. الأدلة: `catalog/lineage_resolution_followup_20261215.csv` و`catalog/lineage_resolution_qa_20261215.json`.

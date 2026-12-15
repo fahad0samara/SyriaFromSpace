@@ -26,3 +26,8 @@
 - 13 منتجاً حُسمت كـ`retain_current_analysis_output` أو `retain_supporting_data` في هذه الجولة؛ بقي عنصر lineage واحد للمراجعة.
 - لا حذف أو نقل أو إعادة تشغيل لسكربتات كتابة على المخرجات الأصلية.
 - تم تصحيح توثيق count rasters المتقادم في `docs/GOVERNORATE_ANALYSIS.md` و`docs/MODIS_NDVI_WINTER_MIGRATION_READINESS.md` بعد التحقق من وجود 48/48 ومطابقة SHA-256.
+
+
+## متابعة lineage — 15 ديسمبر 2026
+
+أعيد اشتقاق `governorate_specific_event_ndvi_correlations.csv` من `governorate_rainfall_event_ndvi_panel.csv` (336 صفاً، 14 محافظة ×24 موسماً، إعداد `t1_consecutive`). طابقت النتائج السبعون القيم المخزنة، وأقصى فرق مطلق في Spearman rho بلغ 9.71e-17. لذلك يصنف الجدول كـ`validation_evidence` مشتق قابل لإعادة الإنتاج من اللوحة، وليس كمنتج مستقل أو writer حالي منفصل. لا يتغير القيد العلمي: الارتباطات وصفية بين مجاميع المحافظات/المواسم وليست قياسات pixel-matched أو علاقة سببية.

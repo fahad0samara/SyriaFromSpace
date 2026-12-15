@@ -57,3 +57,8 @@ Current master triage dispositions (835 products):
 تمت مراجعة 71 منتجاً من المقارنة الكاملة CHIRPS–IMERG، و55 منتج تضاريس، و14 منتج CHIRPS v3 RNL/دعم محطات، و22 منتج NASA POWER/MERRA-2، و74 منتج من مقارنة الأحداث القديمة والخلايا القصوى؛ إضافة إلى مراجعات سابقة لبقية عناصر المجموعة. راجع التقارير التخصصية المرتبطة في `docs/` وسجلات الأدلة في `catalog/`.
 
 التوزيع النهائي للمجموعة: 95 `retain_current_analysis_output`، و80 `retain_current_validation`، و77 `retain_supporting_data`، و41 `validation_evidence`، و5 `review_lineage_before_use`، و1 `retain_publication_output`. لا توجد منتجات متبقية تحت `review_scientific_value`. لم يُحذف أو يُنقل أي ملف.
+
+
+## متابعة lineage — 15 ديسمبر 2026
+
+بعد إعادة إنتاج سجل الخلايا القصوى وجدول connectivity، وتحديد دور لقطة الواجهة وسجل QA، انخفض عدد العناصر الخمسة المعلقة في مجموعة الهطول/المناخ إلى عنصر واحد فقط: `outputs/figures/_rain_qa_preview.jpg`. بقي الكاتب المباشر غير مستعاد لبعض الملفات التاريخية، لكن المصدر/الاشتقاق أو دور QA أصبح مثبتاً بما يكفي لتحديد الاحتفاظ والاستخدام. تفاصيل المقارنات وحدودها في `docs/PRECIP_SELECTED_EXTREME_LEGACY_LINEAGE_REVIEW_AR_2026-12-15.md`.

@@ -1,0 +1,2 @@
+﻿product_path,size_bytes,lineage_status,disposition,rationale_ar,confidence
+outputs/reports/chirps_v3_rnl_daily_events/governorate_specific_event_ndvi_correlations.csv,6692,exactly reproduced from tracked governorate-season panel,validation_evidence,أعيد حساب 70 ارتباط Spearman من لوحة المحافظات/المواسم ذات 336 صفاً؛ تطابقت الصفوف والعينات، وأقصى فرق في rho يساوي 9.71e-17. الجدول مشتق تاريخي قابل لإعادة الإنتاج من اللوحة، وليس نتيجة مستقلة أو writer حالي منفصل.,high

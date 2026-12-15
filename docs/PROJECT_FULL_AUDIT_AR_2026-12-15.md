@@ -240,4 +240,13 @@ The initial 0/1,344 HF result searched only the project repository. The complete
 
 - مستودع GitHub: `fahad0samara/SyriaFromSpace`، وآخر commit في هذه الدفعة `b050aa2` (تصنيف منتجات الأحداث القصوى والمقارنة القديمة).
 - مستودع Hugging Face الخاص للمشروع `samara12s/syria-from-space-full-project`، وآخر commit موثق `9172a2f20b180f40abf11579ad63409be0642d95`. قاعدة البيانات محفوظة في مستودع خاص مستقل.
-- آخر GitHub Actions Project QA: run `49608974864`، نجح `compileall` والاختبارات الآلية.
+- آخر GitHub Actions Project QA: run `49609320843`، نجح `compileall` والاختبارات الآلية.
+
+
+## متابعة لاحقة لفرز lineage — 15 ديسمبر 2026
+
+أُعيد تتبع العناصر السبعة المعلقة. حُسمت ستة عناصر من حيث المصدر/الاشتقاق والدور، وبقيت `outputs/figures/_rain_qa_preview.jpg` وحدها دون writer أو سجل تصدير حاسم. التوزيع المحدّث للمنتجات الـ835: 258 supporting data، 221 current analysis output، 182 current validation، 160 validation evidence، 10 archive candidate keep original، عنصر lineage واحد معلق، و3 publication outputs.
+
+أثبتت إعادة الإنتاج: 633/633 سجل شهر-خلية CHIRPS قصوى بمطابقة المفاتيح وأقصى فرق 0.0001831 مم؛ 12/12 صف connectivity مطابقة تماماً؛ 70/70 ارتباط NDVI للمحافظات بأقصى فرق rho 9.71e-17؛ 14/14 ملخصاً إدارياً بأقصى فرق 4.95e-7؛ و15/15 فحص runtime للمستكشف الموحد ناجحة. الملخص الخلوي القديم يستند إلى 7,380 خلية، بينما إعادة البناء المعزولة الأحدث 7,425 خلية؛ لا تخلط النسختين.
+
+لم تُحذف أو تُنقل أو تُؤرشف منتجات أو سكربتات. بقيت السكربتات الجذرية الـ92 غير المتتبعة دون رفع أو حذف، وانتقل العمل بعدها إلى مراجعة محتوى هذه السكربتات بدلاً من الاعتماد على أسمائها فقط.

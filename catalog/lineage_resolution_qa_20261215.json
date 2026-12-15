@@ -1,0 +1,77 @@
+{
+  "audit_date": "2026-12-15",
+  "file_sha256": {
+    "chirps_daily_array": "c1142439dd10b0da17c187b76b2c35c3797aea7ed72e8dc7890bdc7062cfcb06",
+    "chirps_daily_dates": "977664e056feaf109d5c5bb9da2223ffc9e717aa1f9bfa2724221c7205175c72",
+    "chirps_grid_cells": "b39f7c25482555f4e4dd6dfe40c6e5d29c3d23e3b3d4d53cc30571f8be0fa98e",
+    "extreme_pixel_records": "8d1a675bb408ad5ca20a109505fae8759485da41ff0b9fcc83649043e5db1885",
+    "connectivity_sensitivity": "16255f9e58183e296358d11b193637aeba3c924e40b92a046d7a338b678c4970",
+    "governorate_ndvi_panel": "19da275a048fbdded21ce3f1362fec24a3c5e36de7ab11583b5fa27ba93bd57e",
+    "governorate_ndvi_correlations": "7f6e35a5e5727651683a4b5891f84cc2313dfdea2bdbafc354d0f28532c5c478",
+    "spatial_cellwise_correlations": "0299e4b34953d387892a32d9aa19844adc1b0e72df40bb7bbf6388d14754b914",
+    "cell_governorate_lookup": "1149f5b112c810cedd14852379bb94fa07d5841d01c0b840d681db2157a03b31",
+    "spatial_governorate_summary": "3438d2367740aad2a47ebebe567ae23b8ab4c0fb0218fcf97a8a7164c28a3d20",
+    "unified_qa_json": "2e5a265ead477cba5990416dc6d9f2b91bae78a08fad8125ff61bbcfd6954b0f",
+    "unified_atlas_screenshot": "1613d845241e8d3225fce0dc2b9d4f8359217dd66c2fba395b9fb06d7d418e74",
+    "rain_qa_preview": "60d5a3a48b7dda3a09994e81c8a570c1a48ba756d616d0af36a5992d4750350b",
+    "rainfall_anomaly_builder": "188f88455883e1ef49835d7d9a48433cf24243f9c48c9c5d6e73fafdbf83b038",
+    "unified_explorer_qa_doc": "0a5dfd393291ace837c6b92a7e4a4c3bffe3135f63942a1dbabf12a251bf6be8"
+  },
+  "checks": {
+    "monthly_extreme_records": {
+      "stored_rows": 633,
+      "rebuilt_rows": 633,
+      "key_matches": 633,
+      "missing_or_extra_keys": 0,
+      "months": 18,
+      "unique_cells": 206,
+      "max_abs_value_difference_mm": 0.00018310546875,
+      "tolerance_mm": 0.0002,
+      "pass": true
+    },
+    "connectivity_sensitivity": {
+      "rows_rebuilt": 12,
+      "rows_stored": 12,
+      "all_fields_exact": true,
+      "pass": true
+    },
+    "governorate_ndvi_correlations": {
+      "stored_rows": 70,
+      "rebuilt_rows": 70,
+      "all_rows_match": true,
+      "max_abs_rho_difference": 9.71445146547012e-17,
+      "tolerance": 1e-12,
+      "pass": true
+    },
+    "spatial_governorate_summary": {
+      "stored_rows": 14,
+      "rebuilt_rows": 14,
+      "governorate_counts_exact": true,
+      "max_abs_numeric_difference": 4.950000000170096e-07,
+      "tolerance": 5e-07,
+      "pass": true
+    },
+    "unified_explorer": {
+      "qa_all_passed": true,
+      "runtime_boolean_checks": 15,
+      "runtime_checks_all_true": true,
+      "atlas_screenshot_size": [
+        1600,
+        1200
+      ],
+      "atlas_screenshot_sha256": "1613d845241e8d3225fce0dc2b9d4f8359217dd66c2fba395b9fb06d7d418e74",
+      "pass": true
+    }
+  },
+  "unresolved_preview": {
+    "visual_content": "Two-panel 2024-25 CHIRPS winter rainfall total and anomaly versus 2001-25 median map; image has a mojibake title.",
+    "candidate_related_builder": "src/build_chirps_anomaly.py",
+    "candidate_builder_output": "outputs/figures/syria_chirps_anomaly_2024_2025.png",
+    "exact_writer_verified": false,
+    "reason": "The candidate builder saves a PNG under a different name; no direct writer for the JPEG preview was found. Keep unresolved."
+  },
+  "no_original_products_modified": true,
+  "overall_resolved_count": 6,
+  "overall_unresolved_count": 1,
+  "audit_note_ar": "فحوص قراءة وإعادة إنتاج مستقلة؛ لم تُعدّل المنتجات الأصلية أو تُحذف أو تُنقل."
+}

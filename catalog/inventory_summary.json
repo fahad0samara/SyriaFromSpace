@@ -1,11 +1,23 @@
 {
-  "generated_utc": "2026-12-15T16:55:13.417208+00:00",
+  "generated_utc": "2026-12-15T18:20:31.855703+00:00",
   "files": 3049,
-  "total_bytes": 5606425062,
+  "total_bytes": 5606444577,
   "by_area": {
+    "root": {
+      "files": 99,
+      "bytes": 149110
+    },
     "data": {
       "files": 810,
       "bytes": 3845725905
+    },
+    "docs": {
+      "files": 120,
+      "bytes": 899485
+    },
+    "national_database": {
+      "files": 73,
+      "bytes": 5873661
     },
     "outputs": {
       "files": 937,
@@ -15,29 +27,17 @@
       "files": 247,
       "bytes": 1454380
     },
-    "docs": {
-      "files": 120,
-      "bytes": 879970
-    },
-    "web": {
-      "files": 531,
-      "bytes": 160046488
-    },
     "tests": {
       "files": 77,
       "bytes": 155430
-    },
-    "national_database": {
-      "files": 73,
-      "bytes": 5873661
     },
     "tools": {
       "files": 155,
       "bytes": 775530
     },
-    "root": {
-      "files": 99,
-      "bytes": 149110
+    "web": {
+      "files": 531,
+      "bytes": 160046488
     }
   },
   "exact_duplicate_groups": 129,
