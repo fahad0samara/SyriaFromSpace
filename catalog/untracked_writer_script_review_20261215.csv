@@ -1,0 +1,9 @@
+﻿script,lines,bytes,linked_product_count,linked_products,review_status
+analyze_relative_bias.py,23,1705,1,outputs/reports/terrain_0p5deg_cell_relative_bias_partial_associations.csv,UNREVIEWED_CONTENT
+append_matched_report.py,4,1959,1,outputs/reports/chirps_extreme_nearest_controls_with_replacement.csv,UNREVIEWED_CONTENT
+bootstrap_relative_bias.py,26,2265,1,outputs/reports/terrain_0p5deg_cell_relative_bias_spatial_block_bootstrap.csv,UNREVIEWED_CONTENT
+patch_monthly.py,10,1821,2,outputs/figures/chirps_extreme_pixels_terrain_overlay.png | outputs/reports/chirps_extreme_pixel_dem_samples.csv,UNREVIEWED_CONTENT
+plot_chirps_imerg_spatial.py,11,1288,1,outputs/figures/chirps_imerg_spatial_15months.png,UNREVIEWED_CONTENT
+plot_terrain_context.py,7,884,1,outputs/figures/chirps_terrain_grid_context.png,UNREVIEWED_CONTENT
+src/inspect_chirps_imerg_macroregion_grid.py,21,1476,1,outputs/reports/chirps_imerg_spatial_comparison_15months_full_syria.csv,UNREVIEWED_CONTENT
+summarize_chirps_imerg_months.py,5,1003,3,outputs/figures/chirps_imerg_monthly_group_ratios.png | outputs/reports/chirps_imerg_monthly_group_summary.csv | outputs/reports/chirps_imerg_spatial_comparison_15months.csv,UNREVIEWED_CONTENT

@@ -1,0 +1,23 @@
+products=299
+products_with_writer_evidence=253
+products_with_tracked_writer=248
+products_with_untracked_writer_only=5
+products_with_both_tracked_and_untracked=6
+unique_writer_scripts=104
+tracked_writer_scripts=96
+untracked_writer_scripts=8
+UNTRACKED_WRITER_SCRIPTS:
+analyze_relative_bias.py
+append_matched_report.py
+bootstrap_relative_bias.py
+patch_monthly.py
+plot_chirps_imerg_spatial.py
+plot_terrain_context.py
+src/inspect_chirps_imerg_macroregion_grid.py
+summarize_chirps_imerg_months.py
+PRODUCTS_WITH_UNTRACKED_ONLY:
+outputs/figures/chirps_extreme_pixels_terrain_overlay.png => patch_monthly.py
+outputs/figures/chirps_imerg_monthly_group_ratios.png => summarize_chirps_imerg_months.py
+outputs/figures/chirps_imerg_spatial_15months.png => plot_chirps_imerg_spatial.py
+outputs/figures/chirps_terrain_grid_context.png => plot_terrain_context.py
+outputs/reports/chirps_imerg_monthly_group_summary.csv => summarize_chirps_imerg_months.py

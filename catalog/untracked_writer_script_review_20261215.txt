@@ -1,0 +1,58 @@
+### analyze_relative_bias.py
+lines=23 bytes=1705 linked_products=1
+PRODUCT outputs/reports/terrain_0p5deg_cell_relative_bias_partial_associations.csv | evidence=2
+3: R='outputs/reports/'
+4: loc=pd.read_csv(R+'chirps_merra2_location_median_by_elevation.csv')[['lon','lat','median_ratio','median_difference_mm','median_chirps_mm','median_merra2_mm']]
+10: d=pd.read_csv(R+f'terrain_0p5deg_cell_syria_{prod}.csv').merge(loc,on=['lon','lat'],validate='one_to_one')
+21: out=pd.DataFrame(rows); out.to_csv(R+'terrain_0p5deg_cell_relative_bias_partial_associations.csv',index=False)
+
+### append_matched_report.py
+lines=4 bytes=1959 linked_products=1
+PRODUCT outputs/reports/chirps_extreme_nearest_controls_with_replacement.csv | evidence=2
+3: s=p.read_text(encoding='utf-8-sig').rstrip()+'''\n\n## Exploratory nearby-control matching\n\nA further local comparison paired each high-rainfall cell with a distinct non-threshold cell within 15 km and within 250 m elevation difference. A
+4: p.write_text(s+'\n',encoding='utf-8')
+
+### bootstrap_relative_bias.py
+lines=26 bytes=2265 linked_products=1
+PRODUCT outputs/reports/terrain_0p5deg_cell_relative_bias_spatial_block_bootstrap.csv | evidence=2
+3: R='outputs/reports/'
+4: loc=pd.read_csv(R+'chirps_merra2_location_median_by_elevation.csv')[['lon','lat','median_ratio','median_difference_mm','median_chirps_mm','median_merra2_mm']]
+9: d=pd.read_csv(R+f'terrain_0p5deg_cell_syria_{product}.csv').merge(loc,on=['lon','lat'])
+21: res=pd.DataFrame(out); res.to_csv(R+'terrain_0p5deg_cell_relative_bias_spatial_block_bootstrap.csv',index=False)
+24: d=pd.read_csv(R+f'terrain_0p5deg_cell_syria_{product}.csv').merge(loc,on=['lon','lat'])
+
+### patch_monthly.py
+lines=10 bytes=1821 linked_products=2
+PRODUCT outputs/figures/chirps_extreme_pixels_terrain_overlay.png | evidence=1
+PRODUCT outputs/reports/chirps_extreme_pixel_dem_samples.csv | evidence=2
+5: root=Path('.'); demfiles=list((root/'data/external/copernicus_dem_glo30_extremes').glob('*.tif')); src=[rasterio.open(f) for f in demfiles]; m,tr=merge(src); dem=m[0];
+6: rec=pd.read_csv(root/'outputs/reports/chirps_extreme_pixel_dem_samples.csv')
+10: fig,ax=plt.subplots(figsize=(10,8)); extent=[tr.c,tr.c+tr.a*dem.shape[1],tr.f+tr.e*dem.shape[0],tr.f]; im=ax.imshow(dem,extent=extent,origin='upper',cmap='terrain'); cb=fig.colorbar(im,ax=ax); cb.set_label('Elevation (m) Copernicus DEM GLO-
+
+### plot_chirps_imerg_spatial.py
+lines=11 bytes=1288 linked_products=1
+PRODUCT outputs/figures/chirps_imerg_spatial_15months.png | evidence=1
+2: D=pd.read_csv('outputs/reports/chirps_imerg_spatial_comparison_15months.csv')
+11: fig.suptitle('CHIRPS v3 vs GPM IMERG Final V07B — selected extreme-period months'); fig.tight_layout(); fig.savefig('outputs/figures/chirps_imerg_spatial_15months.png',dpi=300); plt.close(fig)
+
+### plot_terrain_context.py
+lines=7 bytes=884 linked_products=1
+PRODUCT outputs/figures/chirps_terrain_grid_context.png | evidence=1
+2: p=pd.read_csv('outputs/reports/chirps_terrain_all_grid_cells.csv'); hi=p[p.ever_ge500]; lo=p[~p.ever_ge500]
+6: fig.suptitle('Terrain context of CHIRPS high monthly rainfall cells\n712 CHIRPS grid cells within four Copernicus DEM tiles'); fig.tight_layout(); fig.savefig('outputs/figures/chirps_terrain_grid_context.png',dpi=300); plt.close(fig)
+
+### src/inspect_chirps_imerg_macroregion_grid.py
+lines=21 bytes=1476 linked_products=1
+PRODUCT outputs/reports/chirps_imerg_spatial_comparison_15months_full_syria.csv | evidence=8
+4: ROOT=Path('.'); R=ROOT/'outputs/reports'
+11: admin=gpd.read_file(ADMIN)[['adm1_name','geometry']].to_crs('EPSG:4326')
+13: d=pd.read_csv(R/'chirps_imerg_spatial_comparison_15months_full_syria.csv')
+
+### summarize_chirps_imerg_months.py
+lines=5 bytes=1003 linked_products=3
+PRODUCT outputs/figures/chirps_imerg_monthly_group_ratios.png | evidence=1
+PRODUCT outputs/reports/chirps_imerg_monthly_group_summary.csv | evidence=1
+PRODUCT outputs/reports/chirps_imerg_spatial_comparison_15months.csv | evidence=8
+2: D=pd.read_csv('outputs/reports/chirps_imerg_spatial_comparison_15months.csv')
+4: S.to_csv('outputs/reports/chirps_imerg_monthly_group_summary.csv',index=False)
+5: P=S.pivot(index='month',columns='ever_chirps_ge500',values='median_ratio'); fig,ax=plt.subplots(figsize=(11,5)); x=range(len(P)); ax.plot(x,P[False],marker='o',label='Never >=500 mm'); ax.plot(x,P[True],marker='o',label='Ever >=500 mm'); ax
