@@ -11,7 +11,6 @@ _patch_fullpoly_30m.py,repository root,utility_or_unclassified,0,,utf-8,0,no sta
 _peek_change_map.py,repository root,utility_or_unclassified,0,,utf-8,0,no static path references; inspect before archive
 _peek_timeslider.py,repository root,utility_or_unclassified,0,,utf-8,0,no static path references; inspect before archive
 _preflight_inspect.py,repository root,utility_or_unclassified,0,,utf-8,0,no static path references; inspect before archive
-_publish_hf_space.py,repository root,utility_or_unclassified,0,,utf-8,0,no static path references; inspect before archive
 _refresh_one_inventory_hash.py,repository root,utility_or_unclassified,0,,utf-8,0,no static path references; inspect before archive
 _top_clusters.py,repository root,utility_or_unclassified,2,outputs/reports/syria_2024_25_cropland_contiguous_clusters.csv | outputs/reports/syria_2024_25_cropland_hotspot_clusters.gpkg,utf-8,0,has static path references
 add_core_maps.py,repository root,utility_or_unclassified,0,,utf-8,0,no static path references; inspect before archive
@@ -311,7 +310,6 @@ src/plot_syria_2024_25_locality_links.py,src,visualization,4,data/external/hdx_c
 src/plot_terrain_0p5deg_cell_maps.py,src,visualization,2,data/external/hdx_cod_ab_syr/syr_admin0.geojson | data/external/hdx_cod_ab_syr/syr_admin1.geojson,utf-8,0,has static path references
 src/plot_terrain_macroregion_event_period_stability.py,src,visualization,2,outputs/figures | outputs/reports,utf-8,0,has static path references
 src/plot_terrain_macroregion_three_product_comparison.py,src,visualization,2,outputs/figures | outputs/reports,utf-8,0,has static path references
-src/polish_arabic_gif.py,src,visualization,0,,utf-8,0,no static path references; inspect before archive
 src/polish_arabic_gif_frames.py,src,visualization,0,,utf-8,0,no static path references; inspect before archive
 src/polish_professional_gif_arabic.py,src,visualization,0,,utf-8,0,no static path references; inspect before archive
 src/process_lst_8day_governorate_series.py,src,preprocessing,4,data/external/hdx_cod_ab_syr/syr_admin1.geojson | data/raw/modis_lst_laads | outputs/reports | outputs/reports/mod11a2_laads_inventory_2001_2025.csv,utf-8,0,has static path references

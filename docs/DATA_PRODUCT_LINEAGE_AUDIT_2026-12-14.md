@@ -23,9 +23,9 @@ See `catalog/web_asset_source_candidates.csv`. A same-basename match is only a c
 
 ## Script inventory
 
-- Python scripts indexed (top-level `src/` plus repository-root scripts): **340** (247 in `src/`, 93 at repository root).
-- Role counts: `{"utility_or_unclassified": 62, "analysis": 110, "product_or_visualization_build": 72, "acquisition": 8, "QA_or_discovery": 46, "maintenance_or_documentation": 13, "visualization": 24, "preprocessing": 2, "test_or_probe": 3}`.
-- Scripts with no static path references: **81**. Encoding warnings are listed in `catalog/script_role_inventory.csv`; do not execute an unreferenced repair/patch script merely because it exists.
+- Python scripts indexed (top-level `src/` plus repository-root scripts): **338** (246 in `src/`, 92 at repository root).
+- Role counts: `{"utility_or_unclassified": 61, "analysis": 110, "product_or_visualization_build": 72, "acquisition": 8, "QA_or_discovery": 46, "maintenance_or_documentation": 13, "visualization": 23, "preprocessing": 2, "test_or_probe": 3}`.
+- Scripts with no static path references: **79**. Encoding warnings are listed in `catalog/script_role_inventory.csv`; do not execute an unreferenced repair/patch script merely because it exists.
 
 See `catalog/script_role_inventory.csv`. Naming-based roles are preliminary. Scripts with no path references may use shared helpers, config files, environment variables, or be old experiments; they are not safe to archive solely on this result.
 

@@ -21,7 +21,6 @@ See `catalog/dataset_processing_graph.csv`. The graph intentionally labels outpu
 
 ## Empty or manifest-only data folders
 
-- `data/external/gpm_imerg_final_v07b` — external_sample_manifest_only_no_local_granules; static script references: 13
 - `data/processed/chirps_codab_monthly` — empty_legacy_processed_placeholder; static script references: 17
 - `data/processed/chirps_codab_winter` — empty_legacy_processed_placeholder; static script references: 4
 - `data/processed/chirps_winter` — empty_legacy_processed_placeholder; static script references: 6

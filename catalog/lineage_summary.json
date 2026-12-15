@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T11:04:02.976582+00:00",
+  "generated_utc": "2026-12-15T11:18:28.850755+00:00",
   "product_file_count": 835,
   "product_lineage_status": {
     "directory reference only": 662,
@@ -20,20 +20,20 @@
   "web_assets_exact_hash_source_matches": 74,
   "web_assets_with_basename_candidates": 81,
   "web_assets_without_basename_candidates": 152,
-  "python_scripts": 340,
-  "src_python_scripts": 247,
-  "root_python_scripts": 93,
+  "python_scripts": 338,
+  "src_python_scripts": 246,
+  "root_python_scripts": 92,
   "scripts_with_encoding_warnings": 2,
   "script_role_counts": {
-    "utility_or_unclassified": 62,
+    "utility_or_unclassified": 61,
     "analysis": 110,
     "product_or_visualization_build": 72,
     "acquisition": 8,
     "QA_or_discovery": 46,
     "maintenance_or_documentation": 13,
-    "visualization": 24,
+    "visualization": 23,
     "preprocessing": 2,
     "test_or_probe": 3
   },
-  "scripts_without_static_path_references": 81
+  "scripts_without_static_path_references": 79
 }

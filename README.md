@@ -49,7 +49,7 @@ The main SFS platform explores Syria and its governorates through a shared spati
 
 ## Current file inventory snapshot
 
-Fresh filesystem scan: **2,671 files**, 2.37 GiB (2.54 GB) total, SHA-256 calculated for each inventoried file. Exact duplicate analysis found **111 identical-content groups** (222 file instances). These are classified only; identical files may be required web copies or intentional snapshots and have not been deleted. Scan excludes `.git`, `.venv`, `.cache`, `.pytest_cache`, `__pycache__`, backup files and partial downloads. See `catalog/inventory_summary.json` and `catalog/file_inventory.csv`. Web asset reference QA: `catalog/web_reference_resolution_summary.json` and deployment lineage: `catalog/web_asset_build_manifest.csv`. ## Data governance rules
+Fresh filesystem scan: **2,670 files**, 2.37 GiB (2.54 GB) total, SHA-256 calculated for each inventoried file. Exact duplicate analysis found **111 identical-content groups** (222 file instances). These are classified only; identical files may be required web copies or intentional snapshots and have not been deleted. Scan excludes `.git`, `.venv`, `.cache`, `.pytest_cache`, `__pycache__`, backup files and partial downloads. See `catalog/inventory_summary.json` and `catalog/file_inventory.csv`. Web asset reference QA: `catalog/web_reference_resolution_summary.json` and deployment lineage: `catalog/web_asset_build_manifest.csv`. ## Data governance rules
 
 1. Do not infer a dataset's source from its filename. Check `catalog/datasets.csv`, its folder README and `docs/DATA_SOURCES.md`.
 2. Do not modify or replace raw/external originals. Preserve provider, exact product/version, URL/DOI, license, attribution, access date, checksum, period, coverage, resolution and cadence.

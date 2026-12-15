@@ -12,7 +12,7 @@ SFS is a national remote-sensing and geospatial research platform for Syria. It 
 
 Generated 2026-12-15 from the current workstation. The scan covers `data/`, `outputs/`, `src/`, `docs/`, `web/`, `tests/`, `national_database/` and selected root scripts/configuration, while excluding `.git`, `.venv`, `.cache`, `.pytest_cache` and `__pycache__`.
 
-- Files inventoried: **2,671**
+- Files inventoried: **2,670**
 - Total inventoried size: **2.37 GiB (2.54 GB)**
 - Full SHA-256 hashes: **all inventoried files**
 - Exact duplicate groups: **111** (222 file instances)
@@ -23,7 +23,7 @@ Generated 2026-12-15 from the current workstation. The scan covers `data/`, `out
 |---|---:|---:|
 | data | 489 | 958.50 |
 | outputs | 888 | 1,302.62 |
-| src | 248 | 1.39 |
+| src | 247 | 1.39 |
 | docs | 108 | 0.74 |
 | web | 531 | 152.63 |
 | tests | 77 | 0.15 |
@@ -325,17 +325,18 @@ No original source data were modified. No file moves/deletions, Git commit/push,
 
 ## Full repository and national database audit (2026-12-15)
 
-- Refreshed file inventory: **2,671 files / 2.54 GB (2.37 GiB)** with SHA-256 for every inventoried file; **111 exact-duplicate groups / 222 file instances**. Backups and partial downloads are excluded from the canonical inventory. No files were moved or deleted.
-- Refreshed product catalog: **835 products**; 173 have direct static file references, 662 have directory-only references, and no active product is unmapped; 86 isolated `outputs/work/` intermediates were excluded from this product index. 737 remain unclassified current-or-legacy; 8 are explicitly deprecated; the current Sentinel-2 validation families and atlas products remain separately identified. Script data links: 817 rows / 28 unresolved paths; 340 Python scripts, 81 without static path references and 2 encoding warnings. Candidate links are not proof of execution.
+- Refreshed file inventory: **2,670 files / 2.54 GB (2.37 GiB)** with SHA-256 for every inventoried file; **111 exact-duplicate groups / 222 file instances**. Backups and partial downloads are excluded from the canonical inventory. No files were moved or deleted.
+- Refreshed product catalog: **835 products**; 173 have direct static file references, 662 have directory-only references, and no active product is unmapped; 86 isolated `outputs/work/` intermediates were excluded from this product index. 737 remain unclassified current-or-legacy; 8 are explicitly deprecated; the current Sentinel-2 validation families and atlas products remain separately identified. Script data links: 817 rows / 28 unresolved paths; 338 Python scripts, 79 without static path references and 2 encoding warnings. Candidate links are not proof of execution.
 - Web audit: **317 local references, zero missing**. The lineage index contains 228 unique web assets: 72 exact-hash matches to canonical candidates, 7 with candidate sources requiring provenance review, and 152 present assets without a same-basename output candidate (possibly web-native or linked through a different source path).
 - Dataset registry: 22 dataset families; 457 data files have a registry mapping and source URL/license terms; the static processing graph has 406 candidate links across 20 datasets. Nine source folders are empty or manifest-only. A recorded URL does not by itself prove that local source granules, request parameters, CRS or acquisition lineage are complete.
 - Analysis-group register: two groups, both `PARTIALLY_REVIEWED`; 581 file links; all required chain fields and existing paths resolve; five expected missing intermediates remain. Neither group is promoted to `REVIEWED`.
 - PostgreSQL/PostGIS audit: PostgreSQL 17.9 / PostGIS 3.7.0; database size about 576 MB; 480,702 observations, 116,928 WaPOR administrative monthly statistics, 909 spatial units, 1,387 source assets, 1,352 processing runs, 14 ADM1, 62 ADM2, 272 ADM3, and 2,406 grid/admin weights. The database and WaPOR raster workspace remain outside Git.
 - Fixed the local PostgreSQL port mismatch: the documented/API port is now 55440. Read-only API health, WaPOR administrative series and the static UI were smoke-tested; all four WaPOR integration tests passed with services running.
+- GitHub Actions initially found a syntax error in a one-off GIF patcher incorrectly placed in `src/`; that patcher was removed. `python -m compileall -q src web tools national_database` now passes locally; the next remote Project QA run will confirm the fix.
 - Software tests: **290 passed** in the full suite; four live integration tests were skipped when services were off and then passed **4/4** when PostgreSQL/API/UI were running. One third-party `dateutil` deprecation warning remains.
 - Backup risk: only the C: drive is available in the inspected workstation context and it had about 7.4 GB free. No independent backup of the PostgreSQL cluster and WaPOR archive was verified. Do not treat GitHub or the public Hugging Face Space as a database backup.
 - Hugging Face account `samara12s` had no existing repositories; a public Static Space `samara12s/syria-from-space` is now created and running. It contains 531 web files (~160.08 MB); the static `index.html` returned HTTP 200. No raw external data or live database was uploaded.
-- GitHub public release pushed to `main`: commit `a09faaf8e91b239cbadaa40706c9119d7f4838cc`, 708 files / about 129.2 MB. `catalog/github_release_manifest.csv` lists the 707 payload files, excluding the manifest itself. Untracked root-level inspection/patch/QA scripts and two local web QA harnesses were intentionally left out pending classification.
+- The initial GitHub release commit `a09faaf8e91b239cbadaa40706c9119d7f4838cc` added 708 files (~129.2 MB). A broken one-off patcher was then removed from `src/`; the refreshed release manifest now lists the current public payload (706 files, excluding the manifest itself). Untracked root-level inspection/patch/QA scripts and two local web QA harnesses remain local pending classification.
 - A preliminary current-tree secret scan found no `.env`, private-key or obvious token-like files/patterns. This is not a full historical Git-secret audit.
 
 ### Immediate priorities
