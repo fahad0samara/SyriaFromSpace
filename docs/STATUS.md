@@ -478,3 +478,10 @@ Of the 124 reference-only precipitation/climate products, 58 have AST-confirmed 
 - MOD11A2: 1,294/1,296 سجلات tile-granule موجودة، 648 تاريخاً، 24 موسماً؛ جدول القياسات 9,072 صفاً، الملخص الموسمي 336، والاتجاهات 84.
 - ملف cache مطابق تماماً للجدول النهائي؛ لم يُحذف شيء. ملفات HDF الخام غير محفوظة محلياً، وMOD13Q1 NDVI منفصل عن LST.
 - بقيت مجموعة `integrated_climate_vegetation_lst` (35 منتجاً) للمراجعة التالية.
+
+
+## Integrated climate–vegetation–LST review — 2026-12-15
+
+- بدأت مراجعة 35 منتجاً من مجموعة `integrated_climate_vegetation_lst`؛ التقرير الأولي: `docs/INTEGRATED_CLIMATE_VEGETATION_LST_REVIEW_AR_2026-12-15.md`.
+- فحص AST لمسارات الملفات الحرفية رصد 15 منتجاً لها استدعاء كتابة مباشر و4 منتجات لها استدعاء قراءة مباشر؛ الفحص لا يحسم المسارات الديناميكية.
+- لم تتغير تصنيفات هذه المجموعة، ولم تُحذف/تؤرشف ملفات أو تُشغّل سكربتات كتابة على المخرجات الأصلية.
