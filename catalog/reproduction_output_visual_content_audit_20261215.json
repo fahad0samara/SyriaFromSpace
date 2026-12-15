@@ -882,5 +882,19 @@
     "image_pixel_comparison": "C:\\Users\\fahad\\AppData\\Local\\SyriaFromSpaceAudit\\image_pixel_comparison_20261215.json",
     "textual_output_comparison": "C:\\Users\\fahad\\AppData\\Local\\SyriaFromSpaceAudit\\differing_textual_outputs_audit_20261215.json",
     "candidate_output_manifest": "C:\\Users\\fahad\\AppData\\Local\\SyriaFromSpaceAudit\\candidate_18_script_output_manifest_20261215.json"
+  },
+  "publication_status": {
+    "github_repository": "fahad0samara/SyriaFromSpace",
+    "github_commit": "0250c824260ce525507017a22eb9b648040561df",
+    "github_actions_run": 49627432150,
+    "github_actions_conclusion": "success",
+    "hugging_face_repository": "samara12s/syria-from-space-full-project",
+    "hugging_face_repo_type": "dataset",
+    "hugging_face_initial_upload_head": "d68e12046b15cec60a0f0e2d12c614b80e683df3",
+    "uploaded_files_only": [
+      "docs/REPRODUCTION_OUTPUT_VISUAL_AND_CONTENT_REVIEW_AR_2026-12-15.md",
+      "catalog/reproduction_output_visual_content_audit_20261215.json"
+    ],
+    "temporary_sandbox_outputs_uploaded": false
   }
 }
