@@ -213,3 +213,31 @@
 
 ## WaPOR cloud archive correction — 2026-12-15
 The initial 0/1,344 HF result searched only the project repository. The complete 1,344-file WaPOR TIFF archive is present in the separate private database repository `samara12s/syria-national-environmental-database`; all remote sizes and sidecar-manifest SHA-256/size values match the local catalog. Eight sample TIFFs passed direct SHA-256 verification. One AETI scene was reproduced from the official global COG via HTTP range using the exact OCHA boundary restored from the same HF repo; output size and hash matched exactly. No full local restore is required. See `docs/WAPOR_ARCHIVE_RECOVERY_AUDIT_AR_2026-12-15.md`.
+
+
+## تحديث تنفيذي موثّق — 15 ديسمبر 2026 (يحل محل معلومات الاستعادة/النسخ الاحتياطي القديمة أعلاه)
+
+### النسخ الاحتياطي والتخزين السحابي
+
+- تم إنشاء نسخة PostgreSQL dump وglobals مع SHA-256، واختبار استعادة ناجح: 42 جدولاً، و480,702 سجل observation، و116,928 سجل WaPOR إداري/شهري، و19 عموداً مكانياً، و0 قيود غير متحققة. حُذفت قاعدة الاختبار المؤقتة وأُوقفت خدمتها بعد نجاح الاختبار؛ قاعدة الإنتاج لم تتغير.
+- مستودع قاعدة البيانات الخاص `samara12s/syria-national-environmental-database` يحتوي أرشيف WaPOR الكامل: 1,008 ملف dekadal خام و336 ملفاً شهرياً مشتقاً (1,344 TIFF). جميع metadata sizes وmanifest checks مطابقة، وفُحصت 8 عينات TIFF فعلياً. كما أُعيد إنتاج مشهد AETI واحد من مصدر COG عبر HTTP Range وخرج SHA-256 مطابقاً تماماً للـmanifest.
+- لذلك فإن الادعاء السابق بأن ملفات WaPOR غير موجودة في Hugging Face كان نتيجة بحث في المستودع الخطأ؛ الأرشيف موجود في مستودع قاعدة البيانات الخاص. لا حاجة إلى تنزيل 4.62 GB محلياً أو توصيل قرص خارجي. Hugging Face الخاص هو النسخة السحابية الخارجية المعتمدة، مع التنبيه إلى أن النسخ لا يشمل إلا الملفات التي تم رفعها والتحقق منها.
+
+### استعادة CHIRPS وIMERG وإعادة الإنتاج
+
+- أُعيدت ملفات CHIRPS الشهرية 168/168 وIMERG Final V07B الشهرية 168/168 من Hugging Face، بإجمالي يقارب 3.12 GB. طابقت ملفات CHIRPS أحجامها وGit blob SHA-1 (168/168)، وطابقت ملفات IMERG بصمات SHA-256 المسجلة (168/168).
+- أُعيد تشغيل التحليل الأصلي في مجلد معزول مع تغيير مسارات المخرجات فقط؛ تطابقت النتائج تماماً: 168 شهراً، و24 موسماً، و1,788 خلية، و300,384 matched cell-months، و42,912 سجل خلية-موسم. لم تُكتب فوق المخرجات الأصلية.
+- التغطية هنا أكتوبر–أبريل عبر 24 موسماً، وليست 288 شهراً تقويمياً؛ أشهر مايو–سبتمبر غير متاحة في سلسلة CHIRPS المعتمدة. المقارنة بين منتجين وليست تحققاً أرضياً أو معايرة.
+
+### نتيجة فرز المنتجات والسكربتات
+
+- اكتملت مراجعة القيمة العلمية للمنتجات الـ835. التوزيع النهائي: 257 بيانات مساندة، و221 مخرجات تحليل حالية، و181 تحققاً حالياً، و156 أدلة QA، و10 مرشحات أرشفة مع إبقاء الأصل، و7 عناصر lineage معلقة، و3 مخرجات نشر. لا توجد منتجات باقية في `review_scientific_value`.
+- العناصر السبعة المعلقة: خمسة في المطر/المناخ، وواحد في الجغرافيا الإدارية، وواحد في الغطاء النباتي. لا تستخدم أو تؤرشف قبل تتبع المصدر.
+- بقيت 92 سكربت Python غير متتبعة في الجذر؛ لم تُرفع أو تُحذف. 43 من تصنيفاتها منخفض الثقة وتحتاج قراءة كود فعلية.
+- لم يُحذف أو يُنقل أي منتج أو سكربت خلال المراجعة.
+
+### النشر والتحقق الحالي
+
+- مستودع GitHub: `fahad0samara/SyriaFromSpace`، وآخر commit في هذه الدفعة `b050aa2` (تصنيف منتجات الأحداث القصوى والمقارنة القديمة).
+- مستودع Hugging Face الخاص للمشروع `samara12s/syria-from-space-full-project`، وآخر commit موثق `9172a2f20b180f40abf11579ad63409be0642d95`. قاعدة البيانات محفوظة في مستودع خاص مستقل.
+- آخر GitHub Actions Project QA: run `49608974864`، نجح `compileall` والاختبارات الآلية.

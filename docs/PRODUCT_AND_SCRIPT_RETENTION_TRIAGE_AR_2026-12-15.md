@@ -102,3 +102,29 @@ Current master triage dispositions (835 products):
 - `archive_candidate_keep_original`: 8
 - `retain_publication_output`: 2
 - `review_lineage_before_use`: 2
+
+
+## تحديث حاسم لنتيجة الفرز — 15 ديسمبر 2026 (يحل محل أعداد اللقطات السابقة)
+
+أُنجزت مراجعة القيمة العلمية لجميع مجموعات المنتجات الـ835. التوزيع الحالي النهائي في `catalog/product_retention_triage.csv` هو:
+
+| القرار | العدد |
+|---|---:|
+| `retain_supporting_data` | 257 |
+| `retain_current_analysis_output` | 221 |
+| `retain_current_validation` | 181 |
+| `validation_evidence` | 156 |
+| `archive_candidate_keep_original` | 10 |
+| `review_lineage_before_use` | 7 |
+| `retain_publication_output` | 3 |
+| **المجموع** | **835** |
+
+لا يوجد أي منتج باقٍ تحت `review_scientific_value`. بقيت سبعة عناصر فقط تحتاج حسم lineage قبل الاستخدام: خمسة من المطر/المناخ، وواحد من الجغرافيا الإدارية، وواحد من الغطاء النباتي. هذه العناصر لا تُستخدم في النشر ولا تُؤرشف قبل تتبع مصدرها.
+
+مجموعة الهطول/المناخ وحدها تضم 299 منتجاً: 294 حُسمت أدوارها، وخمسة `review_lineage_before_use`. التفاصيل في تقارير المراجعة التخصصية وسجلات الأدلة داخل `catalog/`.
+
+## حالة سكربتات الجذر
+
+ما زالت 92 سكربت Python غير متتبعة في الجذر: 49 مرشحاً لأدلة QA، و25 مرشحاً لإعادة الإنتاج، و17 patch تاريخياً، وواحد للمراجعة اليدوية. 43 تصنيفاً منخفض الثقة لأنه مبني على الاسم والمراجع لا على قراءة الكود كاملة. لم تُرفع هذه السكربتات ولم تُحذف أو تُنقل.
+
+لم يُحذف أو يُنقل أي منتج في هذه المراجعة. `archive_candidate_keep_original` توصية فرز فقط، وليست عملية أرشفة منفذة.

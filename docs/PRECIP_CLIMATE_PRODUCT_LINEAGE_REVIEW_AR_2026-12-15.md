@@ -48,3 +48,12 @@ Current master triage dispositions (835 products):
 - `archive_candidate_keep_original`: 8
 - `retain_publication_output`: 2
 - `review_lineage_before_use`: 2
+
+
+## النتيجة النهائية لفرز مجموعة الهطول/المناخ — 15 ديسمبر 2026
+
+من أصل 299 منتجاً في المجموعة، حُسمت أدوار 294 منتجاً بعد مراجعة lineage والاستخدام والنتائج العلمية. بقيت خمسة ملفات فقط `review_lineage_before_use`: `_rain_qa_preview.jpg`، و`chirps_monthly_extreme_pixel_records_ge500.csv`، و`chirps_spatial_connectivity_sensitivity.csv`، و`unified_monthly_rainfall_atlas.png`، و`unified_monthly_rainfall_qa.json`. لا تستخدم ولا تؤرشف هذه الملفات قبل حسم مصدرها.
+
+تمت مراجعة 71 منتجاً من المقارنة الكاملة CHIRPS–IMERG، و55 منتج تضاريس، و14 منتج CHIRPS v3 RNL/دعم محطات، و22 منتج NASA POWER/MERRA-2، و74 منتج من مقارنة الأحداث القديمة والخلايا القصوى؛ إضافة إلى مراجعات سابقة لبقية عناصر المجموعة. راجع التقارير التخصصية المرتبطة في `docs/` وسجلات الأدلة في `catalog/`.
+
+التوزيع النهائي للمجموعة: 95 `retain_current_analysis_output`، و80 `retain_current_validation`، و77 `retain_supporting_data`، و41 `validation_evidence`، و5 `review_lineage_before_use`، و1 `retain_publication_output`. لا توجد منتجات متبقية تحت `review_scientific_value`. لم يُحذف أو يُنقل أي ملف.
