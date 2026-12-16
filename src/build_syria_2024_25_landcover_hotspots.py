@@ -10,7 +10,7 @@ MOD=ROOT/'data/processed/modis_codab_winter'; OUT=ROOT/'data/processed/worldcove
 REPORT=ROOT/'outputs/reports'; FIG=ROOT/'outputs/figures'
 RAIN_NDVI=REPORT/'syria_2024_25_cell_observed_ndvi_anomaly.csv'
 GRID=ROOT/'data/external/chirps_v3_daily_rnl_syria/grid_cells.csv'
-OUTTIF=OUT/'ESA_WorldCover_2021_v200_modal_on_MODIS_grid.tif'
+OUTTIF=OUT/'ESA_WorldCover_2021_v200_modal_on_MODIS_mosaic_unmasked.tif'
 # Establish the MODIS 250 m grid from the two adjacent Syria tiles.
 with rasterio.open(MOD/'NDVI_2024-2025_h20v5.tif') as a, rasterio.open(MOD/'NDVI_2024-2025_h21v5.tif') as b:
  assert a.crs==b.crs and a.transform.a==b.transform.a and a.transform.e==b.transform.e
@@ -40,7 +40,7 @@ if not OUTTIF.exists():
  with rasterio.open(OUTTIF,'w',**profile) as ds:
   ds.write(mosaic,1); ds.update_tags(product='ESA WorldCover 2021 v200',source_resolution='10m',aggregation='modal class to MODIS 231.66m grid',reference_year='2021')
  meta={'source':'ESA WorldCover 2021 v200','collection':'esa-worldcover','source_resolution_m':10,'target_resolution_m':float(res),'resampling':'modal categorical aggregation','tile_ids':[x.id for x in items],'reference_year':2021,'license':'CC BY 4.0','doi':'10.5281/zenodo.7254221'}
- (OUT/'worldcover_metadata.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')
+ (OUT/'worldcover_mosaic_unmasked_metadata.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')
 # Assign dominant class at each CHIRPS grid-cell centre using the aligned MODIS-scale land-cover grid.
 df=pd.read_csv(RAIN_NDVI); grid=pd.read_csv(GRID)
 assert df.cell_id.nunique()==len(grid)==7428

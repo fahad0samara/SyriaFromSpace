@@ -31,6 +31,15 @@ The countrywide class results conceal strong governorate differences. For exampl
 - `outputs/figures/syria_worldcover2021_landcover_modis_grid.png`
 - `outputs/figures/ndvi_trend_by_worldcover_class.png`
 
+## Distinct MODIS-grid WorldCover products
+
+The project intentionally keeps two different raster products separate:
+
+- `ESA_WorldCover_2021_v200_modal_on_MODIS_grid.tif` is the canonical Syria COD-AB ADM0-masked grid produced by `src/analyze_worldcover_stratified_ndvi.py`. The CHIRPS event/NDVI and seasonal land-cover analyses consume this country-masked product.
+- `ESA_WorldCover_2021_v200_modal_on_MODIS_mosaic_unmasked.tif` is a separate, unmasked two-tile MODIS-grid mosaic used only by `src/build_syria_2024_25_landcover_hotspots.py` for its 2024-25 CHIRPS-cell sampling workflow. Its companion metadata is `worldcover_mosaic_unmasked_metadata.json`.
+
+These products are not interchangeable. In particular, never write the unmasked mosaic to the canonical filename or use it for country-masked zonal analyses. Keeping the filenames and metadata distinct prevents the legacy hotspot workflow from replacing the validated Syria-clipped grid.
+
 ## Limitations
 
 WorldCover 2021 is a single-year map and is used here only as a reference stratum. It must not be used to infer historical class persistence or land-cover transitions during the full MODIS period. The 10 m to MODIS-grid mode operation reduces mixed-pixel detail and small linear features. MODIS NDVI is not crop yield, biomass, productivity, or ecological condition. Positive NDVI trends do not prove land restoration; negative trends do not prove degradation. Phenology, crop calendars, irrigation, rainfall, land management, atmospheric contamination, sensor QA, and classification errors can all influence the observed signal. No causal attribution or pixel-wise significance test is performed.
