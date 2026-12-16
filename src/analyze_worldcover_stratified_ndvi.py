@@ -46,6 +46,18 @@ def worldcover_items(country_bounds):
     return selected
 
 
+def worldcover_array_is_valid(array, expected_shape, inside_mask):
+    """Return True only for a correctly cropped, country-masked categorical grid."""
+    arr=np.asarray(array)
+    inside=np.asarray(inside_mask,dtype=bool)
+    if arr.shape!=tuple(expected_shape) or inside.shape!=arr.shape:
+        return False
+    if np.any(arr[~inside]!=0):
+        return False
+    allowed=np.array([0,*CLASSES.keys()],dtype=arr.dtype)
+    return bool(np.isin(arr,allowed).all())
+
+
 def build_worldcover_grid():
     OUT.mkdir(parents=True,exist_ok=True)
     with rasterio.open(TREND) as ref:
@@ -66,14 +78,27 @@ def build_worldcover_grid():
     print('WORLDCOVER_TILES',len(tiles),tile_ids,flush=True)
     outpath=OUT/'ESA_WorldCover_2021_v200_modal_on_MODIS_grid.tif'
     metadata_path=OUT/'worldcover_metadata.json'
+    country_geom=__import__('rasterio.warp',fromlist=['transform_geom']).transform_geom('EPSG:4326',target_crs,mapping(geom),precision=6)
+    inside=geometry_mask([country_geom],out_shape=(height,width),transform=dst_transform,invert=True,all_touched=False)
     if outpath.exists() and metadata_path.exists():
-        meta=json.loads(metadata_path.read_text(encoding='utf-8'))
-        meta.update({'license':'CC BY 4.0','doi':'10.5281/zenodo.7254221','access_date':'2026-11-28'})
-        metadata_path.write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
-        REPORT.mkdir(parents=True,exist_ok=True)
-        (REPORT/'worldcover2021_metadata.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
-        print('WORLDCOVER_GRID_REUSE',outpath.stat().st_size,flush=True)
-        return outpath
+        try:
+            with rasterio.open(outpath) as existing:
+                existing_array=existing.read(1)
+                reusable=(existing.width==width and existing.height==height
+                    and existing.transform==dst_transform and existing.crs==target_crs
+                    and existing.nodata==0
+                    and worldcover_array_is_valid(existing_array,(height,width),inside))
+            if reusable:
+                meta=json.loads(metadata_path.read_text(encoding='utf-8'))
+                meta.update({'license':'CC BY 4.0','doi':'10.5281/zenodo.7254221','access_date':'2026-11-28'})
+                metadata_path.write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
+                REPORT.mkdir(parents=True,exist_ok=True)
+                (REPORT/'worldcover2021_metadata.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
+                print('WORLDCOVER_GRID_REUSE_VALIDATED',outpath.stat().st_size,flush=True)
+                return outpath
+            print('WORLDCOVER_EXISTING_GRID_REJECTED_REBUILDING',flush=True)
+        except Exception as exc:
+            print('WORLDCOVER_EXISTING_GRID_REJECTED_REBUILDING',type(exc).__name__,str(exc),flush=True)
     mosaic=np.zeros((height,width),dtype='uint8')
     print('WORLDCOVER_TARGET_GRID',width,height,'cells',width*height,flush=True)
     for idx,item in enumerate(tiles,1):
@@ -88,13 +113,21 @@ def build_worldcover_grid():
             fill=(mosaic==0)&(tile!=0)
             mosaic[fill]=tile[fill]
             print('WORLDCOVER_TILE_DONE',idx,len(tiles),item.id,'cells',int(np.count_nonzero(fill)),flush=True)
-    country_geom=__import__('rasterio.warp',fromlist=['transform_geom']).transform_geom('EPSG:4326',target_crs,mapping(geom),precision=6)
-    inside=geometry_mask([country_geom],out_shape=(height,width),transform=dst_transform,invert=True,all_touched=False)
     mosaic[~inside]=0
-    with rasterio.open(outpath,'w',**profile) as dst:
+    if not worldcover_array_is_valid(mosaic,(height,width),inside):
+        raise RuntimeError('WorldCover grid failed shape / class / country-mask validation')
+    buildpath=outpath.with_name(outpath.stem+'.building.tif')
+    with rasterio.open(buildpath,'w',**profile) as dst:
         dst.write(mosaic,1)
         dst.update_tags(product='ESA WorldCover 2021 v200',resolution='10 m source; modal aggregation to native MODIS grid',
             resampling='categorical mode',reference_year='2021',source_collection='esa-worldcover',boundary='HDX/OCHA COD-AB Syria ADM0 v02')
+    with rasterio.open(buildpath) as check:
+        if (check.width!=width or check.height!=height or check.transform!=dst_transform
+                or check.crs!=target_crs or check.nodata!=0
+                or not worldcover_array_is_valid(check.read(1),(height,width),inside)):
+            buildpath.unlink(missing_ok=True)
+            raise RuntimeError('Temporary WorldCover GeoTIFF failed post-write validation')
+    buildpath.replace(outpath)
     meta={'source':'ESA WorldCover 2021 v200','collection':'esa-worldcover','source_resolution_m':10,
           'target_grid':'MODIS sinusoidal grid matching Syria COD-AB MOD13Q1 composites',
           'resampling':'modal categorical aggregation (Resampling.mode)','reference_year':2021,
