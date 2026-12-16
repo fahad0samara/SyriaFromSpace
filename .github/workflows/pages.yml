@@ -247,6 +247,9 @@ jobs:
         run: |
           mkdir -p site/assets
           cp web/index.html site/index.html
+          cp web/sentinel2-synchronized.html site/sentinel2-synchronized.html
+          cp web/assets/syria_sentinel2_seven_site_synchronized_spring_delta_20261216.png site/assets/syria_sentinel2_seven_site_synchronized_spring_delta_20261216.png
+          cp web/assets/syria_sentinel2_seven_site_baseline_vs_synchronized_spring_20261216.png site/assets/syria_sentinel2_seven_site_baseline_vs_synchronized_spring_20261216.png
           cp web/favicon.ico site/favicon.ico
           cp web/governorates.html site/governorates.html
           cp web/monthly-analysis.html site/monthly-analysis.html
