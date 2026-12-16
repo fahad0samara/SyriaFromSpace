@@ -1,0 +1,3 @@
+﻿cluster_id,governorate,phases_with_data,median_of_phase_medians,min_phase_median,max_phase_median,median_fraction_pixels_delta_below_minus_0_02_pct
+Aleppo_C010,Aleppo,3,-0.09293320775032043,-0.2666168510913849,-0.021143708378076553,90.09521744629339
+Ar-Raqqa_C007,Ar-Raqqa,3,-0.040631864219903946,-0.3046005964279175,-0.006552111357450485,71.57511024649385
