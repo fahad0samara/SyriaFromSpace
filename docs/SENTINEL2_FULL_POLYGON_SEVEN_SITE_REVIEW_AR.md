@@ -34,6 +34,7 @@
 - لا تثبت هذه النتائج تغير الغلة أو المساحة المحصودة ولا تحدد سبب تغير NDVI؛ لا يجوز نسبته إلى نقص الأمطار دون تحليل سببي مستقل وبيانات إضافية.
 
 ## ملفات المراجعة
+- خريطة مقارنة NDVI الربيعي للمواقع السبعة: outputs/figures/syria_sentinel2_seven_site_spring_delta_20261216.png.
 - seven_sites_overview.csv
 - seven_sites_phase_summary.csv
 - seven_sites_selected_scenes.csv
