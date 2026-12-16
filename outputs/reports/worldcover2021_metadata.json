@@ -35,5 +35,7 @@
   },
   "license": "CC BY 4.0",
   "doi": "10.5281/zenodo.7254221",
-  "access_date": "2026-11-28"
+  "access_date": "2026-11-28",
+  "country_mask_applied": true,
+  "boundary": "HDX/OCHA COD-AB Syria ADM0 v02"
 }

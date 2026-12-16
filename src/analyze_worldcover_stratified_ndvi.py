@@ -90,7 +90,7 @@ def build_worldcover_grid():
                     and worldcover_array_is_valid(existing_array,(height,width),inside))
             if reusable:
                 meta=json.loads(metadata_path.read_text(encoding='utf-8'))
-                meta.update({'license':'CC BY 4.0','doi':'10.5281/zenodo.7254221','access_date':'2026-11-28'})
+                meta.update({'license':'CC BY 4.0','doi':'10.5281/zenodo.7254221','access_date':'2026-11-28','country_mask_applied':True,'boundary':'HDX/OCHA COD-AB Syria ADM0 v02'})
                 metadata_path.write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
                 REPORT.mkdir(parents=True,exist_ok=True)
                 (REPORT/'worldcover2021_metadata.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
